@@ -6,6 +6,7 @@ Barcha modullar shu Base va mixinlardan foydalanadi. Celery tasklar
 
 from __future__ import annotations
 
+import os
 import uuid
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
@@ -18,13 +19,22 @@ from sqlalchemy.ext.asyncio import (
     create_async_engine,
 )
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+from sqlalchemy.pool import NullPool
 
 from app.core.config import settings
 
-_engine_kwargs: dict = {"pool_pre_ping": True}
-if not settings.database_url.startswith("sqlite"):
-    # Pool sozlamalari SQLite'da qo'llanmaydi (faqat Postgres uchun)
-    _engine_kwargs.update(pool_size=10, max_overflow=20)
+# Engine pool tanlovi:
+#  - SQLite (test): standart pool
+#  - Celery worker (CELERY_WORKER=1): NullPool — har task asyncio.run bilan alohida
+#    event loop yaratadi; poolli ulanish eski loop'ga bog'lanib "different loop" xatosi
+#    beradi. NullPool ulanishni saqlamaydi → loop-xavfsiz.
+#  - API (uvicorn, bitta loop): to'liq pool (ishlash uchun).
+if settings.database_url.startswith("sqlite"):
+    _engine_kwargs: dict = {}
+elif os.getenv("CELERY_WORKER") == "1":
+    _engine_kwargs = {"poolclass": NullPool}
+else:
+    _engine_kwargs = {"pool_pre_ping": True, "pool_size": 10, "max_overflow": 20}
 
 engine = create_async_engine(
     settings.database_url,

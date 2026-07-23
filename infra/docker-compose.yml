@@ -29,6 +29,15 @@ services:
     expose:
       - "8010"
 
+  # LLM server — CPU'da ham ishlaydi (sekinroq). GPU override GPU resurslarini qo'shadi.
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_models:/root/.ollama
+    expose:
+      - "11434"
+    restart: unless-stopped
+
   api:
     build:
       context: ..
@@ -51,9 +60,13 @@ services:
       context: ..
       dockerfile: infra/Dockerfile
     env_file: .env
+    environment:
+      CELERY_WORKER: "1"   # NullPool (asyncio.run per task uchun loop-xavfsiz)
     depends_on:
       - redis
       - postgres
+      - ollama
+      - languagetool
     volumes:
       - media:/data/media
       - models:/data/models
@@ -80,3 +93,4 @@ volumes:
   redisdata:
   media:
   models:
+  ollama_models:

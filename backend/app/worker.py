@@ -9,6 +9,7 @@ from __future__ import annotations
 from celery import Celery
 
 from app.core.config import settings
+from app.models_registry import metadata  # noqa: F401 — barcha jadvallar (FK) ro'yxatga olinadi
 
 celery_app = Celery(
     "englishteacher",

@@ -1,9 +1,10 @@
 """Yagona konfiguratsiya nuqtasi. Barcha sozlamalar faqat shu orqali o'qiladi."""
 
 from functools import lru_cache
+from typing import Annotated
 
 from pydantic import Field, field_validator
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 
 class Settings(BaseSettings):
@@ -19,7 +20,10 @@ class Settings(BaseSettings):
     environment: str = "development"
     debug: bool = True
     api_prefix: str = "/api/v1"
-    cors_origins: list[str] = Field(default_factory=lambda: ["http://localhost:5173"])
+    # NoDecode: pydantic-settings env qiymatini JSON deb o'qimasin — CSV validatorimiz ishlaydi
+    cors_origins: Annotated[list[str], NoDecode] = Field(
+        default_factory=lambda: ["http://localhost:5173"]
+    )
 
     # Ma'lumotlar bazasi
     database_url: str = "postgresql+asyncpg://et:et_password@localhost:5432/englishteacher"

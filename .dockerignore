@@ -1,0 +1,18 @@
+# Build kontekstini yengil qilish (Docker daemon'ga yuboriladigan hajm)
+.git
+.gitignore
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+backend/.venv
+backend/.ai_models
+backend/.ai_test_media
+backend/.test_media
+frontend/node_modules
+frontend/dist
+infra/models
+infra/.env
+**/.env
+*.md
+!backend/app/modules/ai/prompts/*.md

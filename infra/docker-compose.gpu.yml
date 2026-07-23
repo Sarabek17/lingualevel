@@ -3,12 +3,8 @@
 name: englishteacher
 
 services:
+  # ollama base compose'da aniqlangan — bu yerda faqat GPU resurslarini qo'shamiz
   ollama:
-    image: ollama/ollama:latest
-    volumes:
-      - models:/root/.ollama
-    expose:
-      - "11434"
     deploy:
       resources:
         reservations:
@@ -16,7 +12,6 @@ services:
             - driver: nvidia
               count: all
               capabilities: [gpu]
-    restart: unless-stopped
 
   # GPU worker: faqat og'ir (gpu) navbat — Whisper GPU + LLM chaqiruvlari
   worker-gpu:
@@ -25,6 +20,7 @@ services:
       dockerfile: infra/Dockerfile.gpu
     env_file: .env
     environment:
+      CELERY_WORKER: "1"   # NullPool (loop-xavfsiz)
       WHISPER_DEVICE: cuda
       WHISPER_COMPUTE_TYPE: float16
     depends_on:

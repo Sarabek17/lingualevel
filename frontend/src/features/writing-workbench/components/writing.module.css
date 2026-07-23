@@ -1,0 +1,122 @@
+.workbench {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.promptBox {
+  background: var(--c-primary-soft);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  margin-bottom: var(--space-4);
+}
+.counter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.evaluating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+/* Feedback */
+.scoreHero {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--c-secondary), var(--c-secondary-dark));
+  color: #fff;
+  margin-bottom: var(--space-5);
+}
+.scoreCircle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.scoreNum {
+  font-size: 2.2rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.rubricRow {
+  margin-bottom: var(--space-3);
+}
+.rubricTop {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.grammarText {
+  line-height: 2;
+  font-size: 1.05rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
+.issue {
+  background: #ffe1e1;
+  border-bottom: 2px wavy var(--c-red);
+  border-radius: 3px;
+  padding: 0 2px;
+  cursor: help;
+  position: relative;
+}
+.issueTip {
+  position: absolute;
+  bottom: 130%;
+  left: 0;
+  background: var(--text);
+  color: var(--bg-elevated);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: normal;
+  width: 240px;
+  box-shadow: var(--shadow-lg);
+  z-index: 10;
+  line-height: 1.4;
+}
+.repl {
+  color: var(--c-primary);
+  font-weight: 700;
+}
+
+.chips {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.chipGood {
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  background: var(--c-primary-soft);
+  color: var(--c-primary-dark);
+  font-weight: 600;
+}
+.chipImprove {
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  background: #fff2c2;
+  color: var(--c-gold-dark);
+  font-weight: 600;
+}

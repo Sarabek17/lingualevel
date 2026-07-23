@@ -1,0 +1,117 @@
+.session {
+  max-width: 520px;
+  margin: 0 auto;
+}
+.progress {
+  margin-bottom: var(--space-5);
+}
+
+.card {
+  perspective: 1200px;
+  height: 320px;
+  cursor: pointer;
+  margin-bottom: var(--space-5);
+}
+.inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+}
+.flipped {
+  transform: rotateY(180deg);
+}
+.face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  text-align: center;
+}
+.back {
+  transform: rotateY(180deg);
+  background: linear-gradient(160deg, var(--surface), var(--bg-sunken));
+}
+.term {
+  font-size: 2.2rem;
+  font-weight: 900;
+}
+.transcription {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+}
+.translation {
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--c-primary-dark);
+}
+.example {
+  color: var(--text-muted);
+  font-style: italic;
+  line-height: 1.5;
+}
+.hint {
+  position: absolute;
+  bottom: 14px;
+  font-size: 0.8rem;
+  color: var(--text-faint);
+}
+.audioBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: var(--c-secondary);
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--c-secondary-dark);
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+}
+.gradeBtn {
+  padding: var(--space-4) var(--space-2);
+  border-radius: var(--radius);
+  border: none;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+  font-size: 0.9rem;
+}
+.gradeBtn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+.statCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  text-align: center;
+}
+.statNum {
+  font-size: 2rem;
+  font-weight: 900;
+}

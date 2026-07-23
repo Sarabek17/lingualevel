@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Muhit va sirlar
+.env
+infra/.env
+infra/nginx/certs/*.key
+infra/nginx/certs/*.crt
+infra/nginx/certs/*.pfx
+infra/nginx/certs/*.cnf
+
+# AI modellari (og'ir — disk bilan ko'chiriladi, git'ga kirmaydi)
+infra/models/
+backend/.ai_models/
+backend/.ai_test_media/
+backend/.test_media/
+
+# Media va ma'lumotlar
+/data/
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

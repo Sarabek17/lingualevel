@@ -1,0 +1,154 @@
+/* Shared UI primitivlari uchun scoped uslublar (CSS Modules). */
+
+/* ── Modal ── */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 22, 35, 0.55);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  z-index: 1000;
+  animation: fade 0.15s ease;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+.modal {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalPop 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes modalPop {
+  from {
+    transform: scale(0.94) translateY(8px);
+    opacity: 0;
+  }
+}
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--border);
+}
+.modalTitle {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.modalBody {
+  padding: var(--space-5);
+}
+.iconBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 1.4rem;
+  line-height: 1;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.iconBtn:hover {
+  background: var(--bg-sunken);
+  color: var(--text);
+}
+
+/* ── StarRating ── */
+.stars {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+}
+.star {
+  color: var(--border-strong);
+  transition: transform 0.2s ease;
+}
+.starFilled {
+  color: var(--c-gold);
+  filter: drop-shadow(0 1px 1px rgba(230, 167, 0, 0.4));
+}
+.starPop {
+  animation: pop 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── EmptyState ── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  color: var(--text-muted);
+}
+.emptyIcon {
+  font-size: 3rem;
+  opacity: 0.8;
+}
+
+/* ── Toast ── */
+.toastHost {
+  position: fixed;
+  top: var(--space-4);
+  right: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  z-index: 2000;
+  max-width: 360px;
+}
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--c-secondary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-3) var(--space-4);
+  animation: toastIn 0.25s ease both;
+}
+.toastSuccess {
+  border-left-color: var(--c-primary);
+}
+.toastError {
+  border-left-color: var(--c-red);
+}
+.toastInfo {
+  border-left-color: var(--c-secondary);
+}
+.toastIcon {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+.toastMsg {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ── Centered full-page states ── */
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: 240px;
+  color: var(--text-muted);
+}

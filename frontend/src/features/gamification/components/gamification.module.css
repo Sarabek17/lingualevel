@@ -1,0 +1,113 @@
+.stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sunken);
+  white-space: nowrap;
+}
+.statIcon {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.streak {
+  color: var(--c-flame);
+}
+.xp {
+  color: var(--c-gold-dark);
+}
+.flame {
+  display: inline-block;
+  animation: flicker 1.6s ease-in-out infinite;
+}
+
+/* Daily goal ring */
+.ring {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.ringSvg {
+  transform: rotate(-90deg);
+}
+.ringTrack {
+  stroke: var(--bg-sunken);
+}
+.ringFill {
+  stroke: var(--c-primary);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ringLabel {
+  font-weight: 800;
+}
+
+/* Badges */
+.badgeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--space-3);
+}
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+}
+.badgeIcon {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+.badgeTitle {
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+/* Leaderboard */
+.lbRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.lbMe {
+  border-color: var(--c-primary);
+  background: var(--c-primary-soft);
+}
+.lbRank {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  background: var(--bg-sunken);
+  flex-shrink: 0;
+}
+.lbTop1 {
+  background: #fff2c2;
+  color: var(--c-gold-dark);
+}
+.lbTop2 {
+  background: #e9edf3;
+  color: #5a6472;
+}
+.lbTop3 {
+  background: #ffe6d2;
+  color: #b4642b;
+}
+.lbName {
+  flex: 1;
+  font-weight: 700;
+}

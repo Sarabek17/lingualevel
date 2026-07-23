@@ -1,0 +1,88 @@
+/* Dizayn tokenlari — Duolingo uslubidagi do'stona palitra.
+   Yorug' (default) va qorong'i mavzu. Barcha ranglar CSS o'zgaruvchilarida. */
+
+:root {
+  /* Brend ranglari */
+  --c-primary: #58cc02; /* Duo yashil */
+  --c-primary-dark: #46a302;
+  --c-primary-soft: #d7ffb8;
+  --c-secondary: #1cb0f6; /* moviy */
+  --c-secondary-dark: #1899d6;
+  --c-purple: #ce82ff;
+  --c-gold: #ffc800; /* yulduz / XP */
+  --c-gold-dark: #e6a700;
+  --c-flame: #ff9600; /* streak alanga */
+  --c-red: #ff4b4b;
+  --c-red-dark: #ea2b2b;
+
+  /* Neytrallar (yorug') */
+  --bg: #f7f9fc;
+  --bg-elevated: #ffffff;
+  --bg-sunken: #eef1f6;
+  --surface: #ffffff;
+  --border: #e5e8ef;
+  --border-strong: #d3d9e3;
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --text-faint: #9aa2b1;
+  --shadow-sm: 0 1px 2px rgba(20, 30, 50, 0.06);
+  --shadow-md: 0 4px 14px rgba(20, 30, 50, 0.08);
+  --shadow-lg: 0 12px 32px rgba(20, 30, 50, 0.14);
+  --shadow-btn: 0 4px 0;
+
+  /* O'lchamlar */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-8: 48px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu,
+    Cantarell, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono',
+    Menlo, monospace;
+
+  --nav-h: 68px;
+  --content-max: 960px;
+}
+
+:root[data-theme='dark'],
+html.dark {
+  --bg: #12161d;
+  --bg-elevated: #1a2029;
+  --bg-sunken: #0d1116;
+  --surface: #1a2029;
+  --border: #2a323e;
+  --border-strong: #3a4453;
+  --text: #eef2f8;
+  --text-muted: #a4adbb;
+  --text-faint: #6b7684;
+  --c-primary-soft: #1f3a12;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #12161d;
+    --bg-elevated: #1a2029;
+    --bg-sunken: #0d1116;
+    --surface: #1a2029;
+    --border: #2a323e;
+    --border-strong: #3a4453;
+    --text: #eef2f8;
+    --text-muted: #a4adbb;
+    --text-faint: #6b7684;
+    --c-primary-soft: #1f3a12;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  }
+}

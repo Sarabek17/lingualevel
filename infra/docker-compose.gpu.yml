@@ -1,0 +1,51 @@
+# GPU override — NVIDIA Container Toolkit o'rnatilgan serverda:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+name: englishteacher
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - models:/root/.ollama
+    expose:
+      - "11434"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  # GPU worker: faqat og'ir (gpu) navbat — Whisper GPU + LLM chaqiruvlari
+  worker-gpu:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.gpu
+    env_file: .env
+    environment:
+      WHISPER_DEVICE: cuda
+      WHISPER_COMPUTE_TYPE: float16
+    depends_on:
+      - redis
+      - postgres
+      - ollama
+    volumes:
+      - media:/data/media
+      - models:/data/models
+    command: >
+      celery -A app.worker.celery_app worker -Q gpu --concurrency=1 -l info
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  # CPU worker endi faqat yengil (cpu) navbatni oladi
+  worker-cpu:
+    command: >
+      celery -A app.worker.celery_app worker -Q cpu --concurrency=4 -l info

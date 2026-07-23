@@ -1,0 +1,158 @@
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.pathHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.moduleBlock {
+  margin-bottom: var(--space-6);
+}
+.moduleBanner {
+  background: linear-gradient(135deg, var(--c-primary), var(--c-primary-dark));
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.moduleBanner.alt {
+  background: linear-gradient(135deg, var(--c-secondary), var(--c-secondary-dark));
+}
+.moduleBanner.alt2 {
+  background: linear-gradient(135deg, var(--c-purple), #a94ee0);
+}
+.moduleTitle {
+  font-weight: 900;
+  font-size: 1.2rem;
+}
+.moduleMeta {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  font-weight: 700;
+}
+
+/* Vertikal yo'l — doiralar zig-zag */
+.trail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5) 0;
+  position: relative;
+}
+
+.node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  /* zig-zag chapga/o'ngga surish inline style bilan beriladi */
+}
+
+.circle {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+  transition: transform 0.08s ease, filter 0.12s ease;
+  user-select: none;
+}
+.circle:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+}
+.circle:disabled {
+  cursor: not-allowed;
+}
+
+.locked {
+  background: var(--bg-sunken);
+  color: var(--text-faint);
+  box-shadow: 0 6px 0 var(--border-strong);
+}
+.unlocked {
+  background: linear-gradient(160deg, var(--c-gold), var(--c-gold-dark));
+  color: #fff;
+}
+.completed {
+  background: linear-gradient(160deg, var(--c-primary), var(--c-primary-dark));
+  color: #fff;
+  box-shadow: 0 6px 0 var(--c-primary-dark);
+}
+.checkpoint {
+  width: 88px;
+  height: 88px;
+  border-radius: 26px;
+}
+.current {
+  outline: 4px solid var(--c-gold);
+  outline-offset: 4px;
+}
+.currentTag {
+  position: absolute;
+  top: -34px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--surface);
+  border: 2px solid var(--c-gold);
+  color: var(--c-gold-dark);
+  border-radius: var(--radius-pill);
+  padding: 3px 12px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  animation: bob 1.6s ease-in-out infinite;
+}
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-4px);
+  }
+}
+.nodeStars {
+  height: 18px;
+}
+.nodeLabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  max-width: 130px;
+  text-align: center;
+  line-height: 1.2;
+}
+.skillDot {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}

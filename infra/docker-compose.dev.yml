@@ -1,0 +1,33 @@
+# Dev override — hot-reload, ochiq portlar, USE_FAKE_AI (GPU'siz ishlash):
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+name: englishteacher
+
+services:
+  postgres:
+    ports:
+      - "5432:5432"
+
+  redis:
+    ports:
+      - "6379:6379"
+
+  api:
+    environment:
+      ENVIRONMENT: development
+      USE_FAKE_AI: "1"       # AI'siz to'liq ishlash (baholash deterministik fake bilan)
+    volumes:
+      - ../backend:/app
+      - media:/data/media
+      - models:/data/models
+    ports:
+      - "8000:8000"
+    command: >
+      uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  worker-cpu:
+    environment:
+      USE_FAKE_AI: "1"
+    volumes:
+      - ../backend:/app
+      - media:/data/media
+      - models:/data/models

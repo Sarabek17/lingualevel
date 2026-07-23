@@ -1,0 +1,504 @@
+/**
+ * Backend API tiplari — qo'lda yozilgan (backend Pydantic sxemalariga mos).
+ * Barcha modul javoblari shu yerda markazlashgan.
+ */
+
+// ─────────────── Enumlar ───────────────
+export type UserRole = 'admin' | 'teacher' | 'student';
+export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+export type SkillType =
+  | 'listening'
+  | 'reading'
+  | 'writing'
+  | 'speaking'
+  | 'grammar'
+  | 'vocabulary'
+  | 'mixed';
+export type SectionType = 'text' | 'audio' | 'video' | 'pdf' | 'image';
+export type PublishStatus = 'draft' | 'published';
+export type LessonState = 'locked' | 'unlocked' | 'completed';
+export type MediaKind = 'audio' | 'video' | 'pdf' | 'image';
+export type QuestionType =
+  | 'mcq_single'
+  | 'mcq_multi'
+  | 'true_false'
+  | 'gap_fill'
+  | 'matching'
+  | 'ordering'
+  | 'writing'
+  | 'speaking';
+export type TestKind = 'lesson_exercise' | 'checkpoint' | 'placement' | 'final';
+export type AttemptStatus = 'in_progress' | 'submitted' | 'pending_review' | 'graded';
+export type SubmissionStatus =
+  | 'pending'
+  | 'processing'
+  | 'needs_review'
+  | 'approved'
+  | 'failed';
+
+export type UUID = string;
+
+// ─────────────── Xatolik konverti ───────────────
+export interface ApiError {
+  code: string;
+  message: string;
+  details?: Record<string, unknown>;
+}
+export interface ApiErrorEnvelope {
+  error: ApiError;
+}
+
+// ─────────────── Pagination ───────────────
+export interface Page<T> {
+  items: T[];
+  total: number;
+  page: number;
+  size: number;
+}
+
+// ─────────────── Auth / Users ───────────────
+export interface TokenPair {
+  access_token: string;
+  refresh_token: string;
+  token_type: string;
+}
+
+export interface User {
+  id: UUID;
+  username: string;
+  full_name: string;
+  role: UserRole;
+  level: CEFRLevel;
+  is_active: boolean;
+  xp_total: number;
+  streak_days: number;
+  daily_xp_goal: number;
+  last_active_date: string | null;
+  created_at: string;
+}
+
+export interface UserCreate {
+  username: string;
+  full_name: string;
+  password: string;
+  role: UserRole;
+  level: CEFRLevel;
+  daily_xp_goal: number;
+}
+
+export interface UserUpdate {
+  full_name?: string;
+  role?: UserRole;
+  level?: CEFRLevel;
+  is_active?: boolean;
+  daily_xp_goal?: number;
+}
+
+// ─────────────── Content ───────────────
+export interface Course {
+  id: UUID;
+  title: string;
+  description: string;
+  level: CEFRLevel;
+  order_index: number;
+  status: PublishStatus;
+  created_at: string;
+}
+
+export interface Module {
+  id: UUID;
+  course_id: UUID;
+  title: string;
+  description: string;
+  order_index: number;
+  status: PublishStatus;
+}
+
+export interface Lesson {
+  id: UUID;
+  module_id: UUID;
+  title: string;
+  skill: SkillType;
+  order_index: number;
+  is_checkpoint: boolean;
+  pass_threshold: number;
+  xp_reward: number;
+  status: PublishStatus;
+}
+
+export interface Section {
+  id: UUID;
+  type: SectionType;
+  order_index: number;
+  body: string;
+  media_id: UUID | null;
+  transcript: string | null;
+}
+
+export interface LessonDetail extends Lesson {
+  sections: Section[];
+  /** Darsga biriktirilgan mashq testining ID'si (GET /learn/lessons/{id}). */
+  test_id?: UUID | null;
+}
+
+export interface SectionIn {
+  type: SectionType;
+  order_index: number;
+  body: string;
+  media_id?: UUID | null;
+  transcript?: string | null;
+}
+
+export interface CourseIn {
+  title: string;
+  description: string;
+  level: CEFRLevel;
+  order_index: number;
+}
+export interface ModuleIn {
+  title: string;
+  description: string;
+  order_index: number;
+}
+export interface LessonIn {
+  title: string;
+  skill: SkillType;
+  order_index: number;
+  is_checkpoint: boolean;
+  pass_threshold: number;
+  xp_reward: number;
+}
+export interface ReorderItem {
+  id: UUID;
+  order_index: number;
+}
+
+// ─────────────── Media ───────────────
+export interface Media {
+  id: UUID;
+  kind: MediaKind;
+  original_name: string;
+  content_type: string;
+  size_bytes: number;
+  created_at: string;
+}
+
+// ─────────────── Learning path ───────────────
+export interface PathNode {
+  lesson_id: UUID;
+  title: string;
+  skill: SkillType;
+  is_checkpoint: boolean;
+  state: LessonState;
+  stars: number;
+  best_score: number;
+}
+export interface PathModule {
+  module_id: UUID;
+  title: string;
+  order_index: number;
+  lessons: PathNode[];
+}
+export interface LearningPath {
+  course_id: UUID;
+  course_title: string;
+  modules: PathModule[];
+  completed_count: number;
+  total_count: number;
+}
+
+export interface Badge {
+  code: string;
+  title: string;
+  description: string;
+  icon: string;
+}
+
+export interface Progression {
+  lesson_completed: boolean;
+  stars: number;
+  xp_gained: number;
+  xp_total: number;
+  streak_days: number;
+  unlocked_lesson_id: UUID | null;
+  new_badges: Badge[];
+}
+
+export interface LeaderboardEntry {
+  user_id: UUID;
+  full_name: string;
+  xp_total: number;
+  streak_days: number;
+  rank: number;
+}
+
+export interface GamificationSummary {
+  xp_total: number;
+  streak_days: number;
+  daily_xp_goal: number;
+  xp_today: number;
+  goal_reached_today: boolean;
+  badges: Badge[];
+}
+
+// ─────────────── Testing ───────────────
+export interface McqOption {
+  id: string;
+  text: string;
+}
+export interface McqPayload {
+  options: McqOption[];
+}
+export interface GapFillBlank {
+  id: string;
+}
+export interface GapFillPayload {
+  text_template: string;
+  blanks: GapFillBlank[];
+}
+export interface MatchingPayload {
+  lefts: string[];
+  rights: string[];
+}
+export interface OrderingItem {
+  id: string;
+  text: string;
+}
+export interface OrderingPayload {
+  items: OrderingItem[];
+}
+
+export interface QuestionPublic {
+  id: UUID;
+  type: QuestionType;
+  prompt: string;
+  media_id: UUID | null;
+  payload: Record<string, unknown>;
+  points: number;
+}
+
+// Javob formatlari (turi bo'yicha)
+export type McqResponse = { selected_option_ids: string[] };
+export type TrueFalseResponse = { answer: boolean };
+export type GapFillResponse = { answers: Record<string, string> };
+export type MatchingResponse = { matches: Record<string, string> };
+export type OrderingResponse = { order: string[] };
+export type QuestionResponse =
+  | McqResponse
+  | TrueFalseResponse
+  | GapFillResponse
+  | MatchingResponse
+  | OrderingResponse
+  | Record<string, unknown>;
+
+export interface AttemptStart {
+  attempt_id: UUID;
+  test_id: UUID;
+  title: string;
+  time_limit_seconds: number | null;
+  questions: QuestionPublic[];
+}
+
+export interface AnswerSubmit {
+  question_id: UUID;
+  response: QuestionResponse;
+}
+
+export interface AnswerResult {
+  question_id: UUID;
+  is_correct: boolean | null;
+  points_awarded: number;
+  max_points: number;
+  explanation: string | null;
+}
+
+export interface AttemptResult {
+  attempt_id: UUID;
+  status: AttemptStatus;
+  score_percent: number;
+  passed: boolean;
+  stars: number;
+  results: AnswerResult[];
+  progression: Progression | null;
+}
+
+// Admin savol qurish
+export interface QuestionCreate {
+  type: QuestionType;
+  prompt: string;
+  media_id?: UUID | null;
+  payload: Record<string, unknown>;
+  points: number;
+  explanation?: string | null;
+  topic_tag?: string | null;
+}
+export interface QuestionAdmin extends QuestionCreate {
+  id: UUID;
+}
+export interface TestCreate {
+  title: string;
+  kind: TestKind;
+  lesson_id?: UUID | null;
+  pass_threshold: number;
+  time_limit_seconds?: number | null;
+  max_attempts?: number | null;
+  shuffle_questions: boolean;
+  draw_count?: number | null;
+}
+export interface Test {
+  id: UUID;
+  title: string;
+  kind: TestKind;
+  lesson_id: UUID | null;
+  pass_threshold: number;
+  time_limit_seconds: number | null;
+  max_attempts: number | null;
+  shuffle_questions: boolean;
+  draw_count: number | null;
+}
+
+// ─────────────── Writing (AI baholash) ───────────────
+export interface GrammarIssue {
+  offset: number;
+  length: number;
+  message: string;
+  replacements: string[];
+  rule_id: string | null;
+  category: string | null;
+}
+export interface RubricScore {
+  criterion: string;
+  score: number;
+  max_score: number;
+  comment: string;
+}
+export interface WritingFeedback {
+  overall_score: number;
+  rubric: RubricScore[];
+  grammar_issues: GrammarIssue[];
+  summary: string;
+  strengths: string[];
+  improvements: string[];
+}
+export interface WritingSubmission {
+  id: UUID;
+  user_id: UUID;
+  lesson_id: UUID | null;
+  prompt_text: string;
+  text: string;
+  word_count: number;
+  status: SubmissionStatus;
+  ai_feedback: WritingFeedback | null;
+  ai_score: number | null;
+  teacher_score: number | null;
+  final_score: number | null;
+  teacher_comment: string | null;
+  created_at: string;
+}
+
+// ─────────────── Speaking (AI baholash) ───────────────
+export interface SpeakingReport {
+  transcript: string;
+  duration_seconds: number;
+  words_per_minute: number;
+  accuracy_percent: number | null;
+  mispronounced_words: string[];
+  fluency_score: number;
+  overall_score: number;
+  summary: string;
+}
+export interface SpeakingSubmission {
+  id: UUID;
+  user_id: UUID;
+  lesson_id: UUID | null;
+  prompt_text: string;
+  reference_text: string | null;
+  audio_media_id: UUID;
+  status: SubmissionStatus;
+  transcript: string | null;
+  ai_report: SpeakingReport | null;
+  ai_score: number | null;
+  teacher_score: number | null;
+  final_score: number | null;
+  teacher_comment: string | null;
+  created_at: string;
+}
+
+// ─────────────── Vocab ───────────────
+export interface VocabSet {
+  id: UUID;
+  title: string;
+  description: string;
+}
+export interface VocabWord {
+  id: UUID;
+  set_id: UUID;
+  term: string;
+  translation: string;
+  transcription: string | null;
+  example: string | null;
+  audio_media_id: UUID | null;
+  image_media_id: UUID | null;
+}
+export interface ReviewCard {
+  word_id: UUID;
+  term: string;
+  translation: string;
+  transcription: string | null;
+  example: string | null;
+  audio_media_id: UUID | null;
+}
+export interface ReviewResult {
+  word_id: UUID;
+  next_due: string;
+  interval_days: number;
+}
+export interface VocabStats {
+  total_words: number;
+  learned: number;
+  due_today: number;
+}
+
+// ─────────────── Analytics ───────────────
+export interface SkillScore {
+  skill: SkillType;
+  avg_score: number;
+  attempts: number;
+}
+export interface RecentActivity {
+  lesson_id: UUID | null;
+  activity_type: string;
+  score_percent: number;
+  passed: boolean;
+  occurred_at: string;
+}
+export interface StudentDashboard {
+  xp_total: number;
+  streak_days: number;
+  completed_lessons: number;
+  skill_scores: SkillScore[];
+  recent: RecentActivity[];
+}
+export interface AdminStudentRow {
+  user_id: UUID;
+  full_name: string;
+  username: string;
+  level: string;
+  xp_total: number;
+  streak_days: number;
+  completed_lessons: number;
+  last_active_date: string | null;
+}
+export interface StuckStudent {
+  user_id: UUID;
+  full_name: string;
+  lesson_id: UUID;
+  lesson_title: string;
+  attempts_count: number;
+  best_score: number;
+}
+export interface WeakTopic {
+  topic_tag: string;
+  total_answers: number;
+  correct_ratio: number;
+}

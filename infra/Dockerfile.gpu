@@ -1,0 +1,22 @@
+# GPU worker — CUDA base (faster-whisper GPU + LLM chaqiruvlari)
+# Ishlatish uchun hostda NVIDIA Container Toolkit o'rnatilgan bo'lishi kerak.
+FROM nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.12 python3-pip libmagic1 ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY backend/pyproject.toml ./
+RUN pip3 install --upgrade pip && pip3 install .
+
+COPY backend/ ./
+RUN mkdir -p /data/media /data/models
+
+# GPU worker: gpu navbatini tinglaydi
+CMD ["celery", "-A", "app.worker.celery_app", "worker", "-Q", "gpu", "--concurrency=1", "-l", "info"]

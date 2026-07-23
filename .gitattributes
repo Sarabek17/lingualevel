@@ -1,0 +1,20 @@
+# Satr-oxirlarini normallashtirish — offline Linux serverida deploy uchun muhim.
+* text=auto
+
+# Shell skriptlari HAR DOIM LF (Linux serverida ishlaydi; CRLF bo'lsa "bad interpreter")
+*.sh   text eol=lf
+
+# PowerShell skriptlari Windows uchun — CRLF
+*.ps1  text eol=crlf
+
+# Binar fayllar (normalizatsiya qilinmasin)
+*.onnx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.pdf  binary
+*.mp3  binary
+*.mp4  binary
+*.wav  binary
+*.xlsx binary

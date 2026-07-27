@@ -8,3 +8,10 @@ dist-ssr
 .DS_Store
 *.log
 .vite
+
+# Playwright E2E artefaktlari
+test-results
+playwright-report
+blob-report
+.last-run.json
+/playwright/.cache

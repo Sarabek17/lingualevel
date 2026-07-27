@@ -13,9 +13,9 @@ from app.core.security import (
     create_access_token,
     create_refresh_token,
     decode_token,
-    hash_password,
+    hash_password_async,
     needs_rehash,
-    verify_password,
+    verify_password_async,
 )
 from app.modules.users.models import User, UserRole
 from app.modules.users.rate_limit import LoginRateLimiter
@@ -38,7 +38,7 @@ class UserService:
             )
 
         user = await self.repo.get_by_username(username)
-        if user is None or not verify_password(password, user.password_hash):
+        if user is None or not await verify_password_async(password, user.password_hash):
             if self.limiter is not None:
                 await self.limiter.hit(username)
             raise AuthError("Login yoki parol noto'g'ri", details={"reason": "bad_credentials"})
@@ -48,7 +48,7 @@ class UserService:
 
         # Parol xesh algoritmi eskirsa — jimgina yangilaymiz
         if needs_rehash(user.password_hash):
-            user.password_hash = hash_password(password)
+            user.password_hash = await hash_password_async(password)
 
         if self.limiter is not None:
             await self.limiter.reset(username)
@@ -77,7 +77,7 @@ class UserService:
         user = User(
             username=data.username,
             full_name=data.full_name,
-            password_hash=hash_password(data.password),
+            password_hash=await hash_password_async(data.password),
             role=data.role,
             level=data.level,
             daily_xp_goal=data.daily_xp_goal,
@@ -106,7 +106,7 @@ class UserService:
 
     async def reset_password(self, user_id: uuid.UUID, new_password: str) -> None:
         user = await self.get_user(user_id)
-        user.password_hash = hash_password(new_password)
+        user.password_hash = await hash_password_async(new_password)
         await self.repo.flush()
 
     async def deactivate(self, user_id: uuid.UUID) -> None:

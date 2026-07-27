@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import uuid
 from datetime import UTC, datetime, timedelta
 from typing import Any, Literal
@@ -13,7 +14,14 @@ from argon2.exceptions import VerifyMismatchError
 from app.core.config import settings
 from app.core.exceptions import AuthError
 
-_ph = PasswordHasher()
+# Argon2id parametrlari — OWASP tavsiyasi (Password Storage Cheat Sheet):
+#   m=19 MiB, t=2, p=1.  Standart (m=64 MiB, t=3, p=4) CPU-only serverda ko'p
+#   kursant bir vaqtda login qilganda xotira bandwidth va thread raqobatini
+#   keskin oshiradi. p=1 har xesh bitta yadroda ishlashini ta'minlaydi — shunda
+#   50 parallel login yadrolar bo'ylab tekis taqsimlanadi. Eski (og'ir) xeshlar
+#   baribir tekshiriladi (parametrlar xesh satrida) va keyingi login'da avtomatik
+#   yangi parametrlarga rehash qilinadi (authenticate -> needs_rehash).
+_ph = PasswordHasher(time_cost=2, memory_cost=19456, parallelism=1)
 
 TokenType = Literal["access", "refresh"]
 
@@ -33,7 +41,20 @@ def needs_rehash(hashed: str) -> bool:
     return _ph.check_needs_rehash(hashed)
 
 
-def _create_token(subject: str, token_type: TokenType, ttl: timedelta, extra: dict[str, Any]) -> str:
+# Async variantlar: argon2 (CPU-og'ir, GIL'ni bo'shatadi) event loop'ni bloklamasin.
+# `asyncio.to_thread` ni ishlatib xeshlashni ishchi threadga o'tkazamiz — shunda
+# ko'p kursant bir vaqtda login qilganda so'rovlar yadrolar bo'ylab parallellashadi.
+async def hash_password_async(plain: str) -> str:
+    return await asyncio.to_thread(hash_password, plain)
+
+
+async def verify_password_async(plain: str, hashed: str) -> bool:
+    return await asyncio.to_thread(verify_password, plain, hashed)
+
+
+def _create_token(
+    subject: str, token_type: TokenType, ttl: timedelta, extra: dict[str, Any]
+) -> str:
     now = datetime.now(UTC)
     payload: dict[str, Any] = {
         "sub": subject,

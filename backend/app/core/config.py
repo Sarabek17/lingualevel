@@ -3,8 +3,12 @@
 from functools import lru_cache
 from typing import Annotated
 
-from pydantic import Field, field_validator
+from pydantic import Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
+
+# Dev standart JWT kaliti. Production'da majburiy o'zgartiriladi
+# (pastdagi _validate_production_security validatori shuni ta'minlaydi).
+_DEV_JWT_SECRET = "dev-only-change-me"  # noqa: S105 — maxfiy emas, faqat dev default
 
 
 class Settings(BaseSettings):
@@ -34,7 +38,7 @@ class Settings(BaseSettings):
     celery_result_backend: str = "redis://localhost:6379/2"
 
     # Xavfsizlik
-    jwt_secret: str = "dev-only-change-me"
+    jwt_secret: str = _DEV_JWT_SECRET
     jwt_algorithm: str = "HS256"
     access_ttl_minutes: int = 30
     refresh_ttl_days: int = 14
@@ -76,6 +80,27 @@ class Settings(BaseSettings):
         if isinstance(v, str):
             return [item.strip() for item in v.split(",") if item.strip()]
         return v
+
+    @model_validator(mode="after")
+    def _validate_production_security(self) -> "Settings":
+        """Production'da zaif/standart maxfiylik sozlamalari bilan ishga tushishni to'sish.
+
+        Klient `.env.example` ni o'zgartirmasdan deploy qilsa, jimgina taxmin
+        qilinadigan JWT kalit ishlatilmasligi uchun tez muvaffaqiyatsizlik (fail-fast).
+        """
+        if self.environment == "production":
+            secret = self.jwt_secret
+            if (
+                secret == _DEV_JWT_SECRET
+                or "CHANGE_ME" in secret
+                or len(secret.encode()) < 32
+            ):
+                raise ValueError(
+                    "ENVIRONMENT=production uchun JWT_SECRET kuchli bo'lishi shart "
+                    "(kamida 32 bayt; standart yoki CHANGE_ME emas). Yarating:\n"
+                    '  python -c "import secrets; print(secrets.token_urlsafe(48))"'
+                )
+        return self
 
     @property
     def is_production(self) -> bool:

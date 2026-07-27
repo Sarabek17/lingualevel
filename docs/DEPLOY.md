@@ -54,15 +54,25 @@ docker compose up -d --build
 ## 5. Boshlang'ich sozlash
 
 ```bash
-# Jadvallarni yaratish (birinchi marta):
-docker compose exec api python -m scripts.init_db
-# Nishonlar:
+# 1) Jadval sxemasi — PRODUCTION uchun tavsiya: versiyalangan alembic migratsiyasi.
+#    Bo'sh bazada barcha jadvallarni yaratadi va alembic_version'ni head'ga qo'yadi,
+#    shunda kelajakdagi yangilanishlar `alembic upgrade head` bilan ziddiyatsiz o'tadi.
+docker compose exec api alembic upgrade head
+
+# 2) Nishonlar (badge'lar):
 docker compose exec api python -m scripts.seed_badges
-# Admin foydalanuvchi:
+# 3) Admin foydalanuvchi:
 docker compose exec api python -m scripts.create_admin admin "Administrator" "KUCHLI_PAROL"
 ```
 
-> Prod'da versiyalangan migratsiya uchun `alembic` ishlatiladi (backend/alembic/README.md).
+> Muqobil (tez dev/demo): `python -m scripts.init_db` — create_all bilan jadval
+> yaratadi VA alembic'ni head'ga stamp qiladi (kelajakdagi migratsiyalar buzilmaydi).
+> Production'da esa yuqoridagi `alembic upgrade head` afzal.
+>
+> **Muhim:** `.env` da `ENVIRONMENT=production` bo'lsa, `JWT_SECRET` kuchli bo'lishi
+> SHART (kamida 32 bayt; standart/CHANGE_ME emas) — aks holda API ataylab ishga
+> tushmaydi (fail-fast). Yarating:
+> `python -c "import secrets; print(secrets.token_urlsafe(48))"`
 
 ## 6. Tekshirish
 

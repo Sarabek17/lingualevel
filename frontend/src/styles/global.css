@@ -30,27 +30,31 @@ h1,
 h2,
 h3,
 h4 {
+  font-family: var(--font-display);
   line-height: 1.2;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
 }
 
 h1 {
-  font-size: 1.9rem;
+  font-size: 2rem;
 }
 h2 {
   font-size: 1.4rem;
+  font-weight: 600;
 }
 h3 {
   font-size: 1.15rem;
+  font-weight: 600;
 }
 
 a {
-  color: var(--c-secondary-dark);
+  color: var(--c-primary);
   text-decoration: none;
+  font-weight: 500;
 }
 a:hover {
-  text-decoration: underline;
+  color: var(--c-primary-darker);
 }
 
 button {
@@ -70,7 +74,7 @@ img {
 }
 
 :focus-visible {
-  outline: 3px solid var(--c-secondary);
+  outline: 3px solid var(--c-primary);
   outline-offset: 2px;
 }
 
@@ -160,76 +164,89 @@ img {
 
 .btn {
   --btn-bg: var(--c-primary);
-  --btn-shadow: var(--c-primary-dark);
+  --btn-bg-hover: var(--c-primary-dark);
   --btn-fg: #fff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
   border: none;
-  border-radius: var(--radius);
+  border-radius: var(--radius-sm);
   background: var(--btn-bg);
   color: var(--btn-fg);
-  font-weight: 800;
-  font-size: 0.95rem;
-  letter-spacing: 0.02em;
-  padding: 12px 22px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  padding: 10px 20px;
   cursor: pointer;
-  box-shadow: 0 4px 0 var(--btn-shadow);
-  transition: transform 0.06s ease, filter 0.12s ease, box-shadow 0.06s ease;
-  text-transform: uppercase;
+  transition: background 0.14s ease, box-shadow 0.14s ease, transform 0.06s ease;
   user-select: none;
   white-space: nowrap;
 }
 .btn:hover {
-  filter: brightness(1.04);
+  background: var(--btn-bg-hover);
+  box-shadow: var(--shadow-btn);
 }
 .btn:active {
-  transform: translateY(3px);
-  box-shadow: 0 1px 0 var(--btn-shadow);
+  transform: translateY(1px);
+  box-shadow: none;
 }
 .btn:disabled {
-  opacity: 0.5;
+  background: var(--border);
+  color: var(--text-faint);
   cursor: not-allowed;
-  box-shadow: 0 4px 0 var(--btn-shadow);
+  box-shadow: none;
   transform: none;
-  filter: none;
 }
 .btn-block {
   width: 100%;
 }
 .btn-lg {
-  padding: 16px 30px;
-  font-size: 1.05rem;
+  padding: 13px 26px;
+  font-size: 1rem;
 }
 .btn-sm {
-  padding: 8px 14px;
+  padding: 7px 14px;
   font-size: 0.8rem;
 }
 
+.btn-gradient {
+  background: var(--grad-brand);
+}
+.btn-gradient:hover {
+  background: var(--grad-brand);
+  box-shadow: 0 4px 14px rgba(109, 40, 217, 0.4);
+}
 .btn-secondary {
-  --btn-bg: var(--c-secondary);
-  --btn-shadow: var(--c-secondary-dark);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  --btn-bg-hover: var(--bg-sunken);
+}
+.btn-secondary:hover {
+  background: var(--bg-sunken);
+  border-color: var(--c-primary);
+  color: var(--c-primary);
+  box-shadow: none;
 }
 .btn-gold {
   --btn-bg: var(--c-gold);
-  --btn-shadow: var(--c-gold-dark);
-  --btn-fg: #573b00;
+  --btn-bg-hover: var(--c-gold-dark);
+  --btn-fg: #fff;
 }
 .btn-danger {
   --btn-bg: var(--c-red);
-  --btn-shadow: var(--c-red-dark);
+  --btn-bg-hover: var(--c-red-dark);
 }
 .btn-ghost {
   background: transparent;
-  color: var(--text);
+  color: var(--text-muted);
   box-shadow: none;
-  border: 2px solid var(--border-strong);
-  text-transform: none;
 }
 .btn-ghost:hover {
   background: var(--bg-sunken);
-  filter: none;
+  color: var(--text);
+  box-shadow: none;
 }
 .btn-ghost:active {
   transform: none;
@@ -253,17 +270,22 @@ img {
 .select {
   width: 100%;
   background: var(--bg-elevated);
-  border: 2px solid var(--border-strong);
-  border-radius: var(--radius);
-  padding: 12px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.9rem;
   color: var(--text);
-  transition: border-color 0.12s ease;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
 }
 .input:focus,
 .textarea:focus,
 .select:focus {
   outline: none;
-  border-color: var(--c-secondary);
+  border-color: var(--c-primary);
+  box-shadow: 0 0 0 4px var(--c-primary-soft);
+}
+.field > label {
+  color: var(--text-muted);
 }
 .textarea {
   resize: vertical;
@@ -277,44 +299,65 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 12px;
+  padding: 5px 12px;
   border-radius: var(--radius-pill);
-  font-weight: 700;
-  font-size: 0.8rem;
+  font-weight: 600;
+  font-size: 0.78rem;
   background: var(--bg-sunken);
   color: var(--text-muted);
 }
 .pill-primary {
   background: var(--c-primary-soft);
-  color: var(--c-primary-dark);
+  color: var(--c-primary);
 }
 .pill-gold {
-  background: #fff2c2;
+  background: #fffbeb;
   color: var(--c-gold-dark);
 }
 .pill-blue {
-  background: #d7f1ff;
-  color: var(--c-secondary-dark);
+  background: #e0e7ff;
+  color: var(--c-primary);
+}
+.pill-green {
+  background: #ecfdf5;
+  color: var(--c-success);
 }
 .pill-red {
-  background: #ffe1e1;
+  background: #fff1f2;
   color: var(--c-red-dark);
 }
+
+/* CEFR daraja nishonlari — har daraja o'z rangida (dizayndan) */
+.lvl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.78rem;
+  line-height: 1;
+}
+.lvl-A1 { background: #e0f2fe; color: #0369a1; }
+.lvl-A2 { background: #ccfbf1; color: #0f766e; }
+.lvl-B1 { background: #e0e7ff; color: #4338ca; }
+.lvl-B2 { background: #ede9fe; color: #6d28d9; }
+.lvl-C1 { background: #fae8ff; color: #a21caf; }
+.lvl-C2 { background: #fce7f3; color: #be185d; }
 
 /* ─────────────────────────  Progress bar  ───────────────────────── */
 
 .progress {
-  height: 16px;
-  background: var(--bg-sunken);
+  height: 8px;
+  background: var(--border);
   border-radius: var(--radius-pill);
   overflow: hidden;
-  border: 1px solid var(--border);
 }
 .progress > span {
   display: block;
   height: 100%;
   border-radius: var(--radius-pill);
-  background: linear-gradient(90deg, var(--c-primary), var(--c-primary-dark));
+  background: var(--grad-brand-90);
   transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -401,4 +444,11 @@ img {
   height: 1px;
   background: var(--border);
   border: none;
+}
+
+/* Login hero panel — tor ekranda yashiriladi (faqat form qoladi) */
+@media (max-width: 860px) {
+  .login-hero {
+    display: none !important;
+  }
 }

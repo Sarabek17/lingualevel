@@ -1,39 +1,55 @@
-/* Dizayn tokenlari — Duolingo uslubidagi do'stona palitra.
-   Yorug' (default) va qorong'i mavzu. Barcha ranglar CSS o'zgaruvchilarida. */
+/* Dizayn tokenlari — "LinguaLevel Pro" palitrasi.
+   Indigo/violet brend + issiq "stone" neytrallar. Lexend sarlavha, Inter UI.
+   Yorug' (default) va qorong'i mavzu. Barcha ranglar CSS o'zgaruvchilarida —
+   o'zgaruvchi nomlari saqlangan, shu bois barcha modul CSS'lar ishlashda davom etadi. */
 
 :root {
-  /* Brend ranglari */
-  --c-primary: #58cc02; /* Duo yashil */
-  --c-primary-dark: #46a302;
-  --c-primary-soft: #d7ffb8;
-  --c-secondary: #1cb0f6; /* moviy */
-  --c-secondary-dark: #1899d6;
-  --c-purple: #ce82ff;
-  --c-gold: #ffc800; /* yulduz / XP */
-  --c-gold-dark: #e6a700;
-  --c-flame: #ff9600; /* streak alanga */
-  --c-red: #ff4b4b;
-  --c-red-dark: #ea2b2b;
+  /* Brend ranglari (indigo → violet) */
+  --c-primary: #4338ca; /* Indigo 700 */
+  --c-primary-dark: #3730a3;
+  --c-primary-darker: #312e81;
+  --c-primary-soft: #eef2ff; /* Indigo 50 */
+  --c-secondary: #6d28d9; /* Violet 700 */
+  --c-secondary-dark: #5b21b6;
+  --c-purple: #7c3aed;
+  --c-gold: #f59e0b; /* XP / yulduz (amber) */
+  --c-gold-dark: #b45309;
+  --c-flame: #f59e0b; /* streak alanga */
+  --c-red: #e11d48; /* Error (rose) */
+  --c-red-dark: #be123c;
+  --c-success: #059669;
 
-  /* Neytrallar (yorug') */
-  --bg: #f7f9fc;
+  /* Brend gradient */
+  --grad-brand: linear-gradient(135deg, #4338ca, #7c3aed);
+  --grad-brand-90: linear-gradient(90deg, #4338ca, #7c3aed);
+
+  /* Neytrallar (issiq stone, yorug') */
+  --bg: #fafaf9; /* Stone 50 */
   --bg-elevated: #ffffff;
-  --bg-sunken: #eef1f6;
+  --bg-sunken: #f5f5f4; /* Stone 100 */
   --surface: #ffffff;
-  --border: #e5e8ef;
-  --border-strong: #d3d9e3;
-  --text: #1f2937;
-  --text-muted: #6b7280;
-  --text-faint: #9aa2b1;
-  --shadow-sm: 0 1px 2px rgba(20, 30, 50, 0.06);
-  --shadow-md: 0 4px 14px rgba(20, 30, 50, 0.08);
-  --shadow-lg: 0 12px 32px rgba(20, 30, 50, 0.14);
-  --shadow-btn: 0 4px 0;
+  --border: #e7e5e4; /* Stone 200 */
+  --border-strong: #d6d3d1; /* Stone 300 */
+  --text: #292524; /* Stone 800 */
+  --text-muted: #57534e; /* Stone 600 */
+  --text-faint: #a8a29e; /* Stone 400 */
+
+  /* Qora sidebar (har doim qorong'i) */
+  --c-sidebar: #1c1917; /* Stone 900 */
+  --c-sidebar-hover: #292524; /* Stone 800 */
+  --c-sidebar-text: #a8a29e;
+  --c-sidebar-active: rgba(67, 56, 202, 0.35);
+
+  /* Soyalar (issiq, yumshoq) */
+  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.06), 0 4px 12px rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 1px 2px rgba(28, 25, 23, 0.06), 0 8px 24px rgba(28, 25, 23, 0.06);
+  --shadow-lg: 0 2px 4px rgba(28, 25, 23, 0.05), 0 12px 32px rgba(28, 25, 23, 0.12);
+  --shadow-btn: 0 4px 12px rgba(67, 56, 202, 0.28); /* tugma hover yumshoq soya */
 
   /* O'lchamlar */
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 22px;
+  --radius-sm: 10px; /* tugmalar */
+  --radius: 12px;
+  --radius-lg: 16px; /* kartalar */
   --radius-pill: 999px;
   --space-1: 4px;
   --space-2: 8px;
@@ -43,46 +59,48 @@
   --space-6: 32px;
   --space-8: 48px;
 
-  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu,
-    Cantarell, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono',
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Lexend', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono',
     Menlo, monospace;
 
-  --nav-h: 68px;
-  --content-max: 960px;
+  --nav-h: 60px;
+  --sidebar-w: 236px;
+  --content-max: 1140px;
 }
 
 :root[data-theme='dark'],
 html.dark {
-  --bg: #12161d;
-  --bg-elevated: #1a2029;
-  --bg-sunken: #0d1116;
-  --surface: #1a2029;
-  --border: #2a323e;
-  --border-strong: #3a4453;
-  --text: #eef2f8;
-  --text-muted: #a4adbb;
-  --text-faint: #6b7684;
-  --c-primary-soft: #1f3a12;
+  --bg: #1c1917;
+  --bg-elevated: #292524;
+  --bg-sunken: #171310;
+  --surface: #292524;
+  --border: #3f3a36;
+  --border-strong: #57534e;
+  --text: #fafaf9;
+  --text-muted: #a8a29e;
+  --text-faint: #78716c;
+  --c-primary-soft: #312e81;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #12161d;
-    --bg-elevated: #1a2029;
-    --bg-sunken: #0d1116;
-    --surface: #1a2029;
-    --border: #2a323e;
-    --border-strong: #3a4453;
-    --text: #eef2f8;
-    --text-muted: #a4adbb;
-    --text-faint: #6b7684;
-    --c-primary-soft: #1f3a12;
+    --bg: #1c1917;
+    --bg-elevated: #292524;
+    --bg-sunken: #171310;
+    --surface: #292524;
+    --border: #3f3a36;
+    --border-strong: #57534e;
+    --text: #fafaf9;
+    --text-muted: #a8a29e;
+    --text-faint: #78716c;
+    --c-primary-soft: #312e81;
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
-    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
   }
 }

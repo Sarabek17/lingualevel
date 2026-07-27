@@ -1,6 +1,7 @@
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useAuthStore } from '@/features/auth/model/authStore';
 import { useLogout } from '@/features/auth/api/authApi';
+import { initials } from '@/shared/lib/format';
 import { t } from '@/app/i18n';
 import styles from './layout.module.css';
 
@@ -19,52 +20,60 @@ export function AdminLayout() {
   const navigate = useNavigate();
 
   return (
-    <div className={styles.adminShell}>
+    <div className={styles.shell}>
       <aside className={styles.sidebar}>
-        <NavLink to="/admin" className={styles.brand} style={{ marginBottom: 'var(--space-4)' }}>
-          <span className={styles.brandMark}>🛠️</span>
-          <span className={styles.sideText}>{t('admin.title')}</span>
+        <NavLink to="/admin" className={styles.brand}>
+          <span className={styles.brandMark}>L</span>
+          <span className={styles.brandText}>LinguaLevel</span>
         </NavLink>
 
-        <nav>
+        <div className={styles.navLabel}>
+          <span className={styles.navText}>{t('admin.title')}</span>
+        </div>
+        <nav className={styles.nav} style={{ marginTop: 0 }}>
           {NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.end}
-              className={({ isActive }) => `${styles.sideLink} ${isActive ? styles.sideActive : ''}`}
+              className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navActive : ''}`}
             >
-              <span>{item.icon}</span>
-              <span className={styles.sideText}>{t(item.labelKey)}</span>
+              <span className={styles.navIcon}>{item.icon}</span>
+              <span className={styles.navText}>{t(item.labelKey)}</span>
             </NavLink>
           ))}
         </nav>
 
-        <div className={styles.backToStudent}>
-          <NavLink to="/" className={styles.sideLink}>
-            <span>🎓</span>
-            <span className={styles.sideText}>Kursant ko'rinishi</span>
+        <div className={styles.sidebarFooter}>
+          <NavLink to="/" className={styles.navLink}>
+            <span className={styles.navIcon}>🎓</span>
+            <span className={styles.navText}>Kursant ko‘rinishi</span>
           </NavLink>
           <button
-            className={styles.sideLink}
-            style={{ width: '100%', background: 'transparent', cursor: 'pointer' }}
+            className={styles.userCard}
             onClick={() => {
               logout();
               navigate('/login');
             }}
           >
-            <span>🚪</span>
-            <span className={styles.sideText}>{t('nav.logout')}</span>
+            <span className={styles.userAvatar}>{user ? initials(user.full_name) : '?'}</span>
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span className={styles.userName} style={{ display: 'block' }}>
+                {user?.full_name}
+              </span>
+              <span className={styles.userMeta}>🚪 {t('nav.logout')}</span>
+            </span>
           </button>
-          <div className="small muted" style={{ padding: '8px 14px' }}>
-            <span className={styles.sideText}>{user?.full_name}</span>
-          </div>
         </div>
       </aside>
 
-      <main className={styles.adminMain}>
-        <Outlet />
-      </main>
+      <div className={styles.content}>
+        <main className={styles.main} style={{ paddingTop: 28 }}>
+          <div className={styles.mainInner}>
+            <Outlet />
+          </div>
+        </main>
+      </div>
     </div>
   );
 }

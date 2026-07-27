@@ -29,60 +29,56 @@ export function StudentLayout() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const isStaff = user?.role === 'admin' || user?.role === 'teacher';
+  const firstName = user?.full_name?.split(' ')[0] ?? '';
 
   return (
     <div className={styles.shell}>
-      <header className={styles.header}>
-        <div className={styles.headerInner}>
-          <NavLink to="/" className={styles.brand}>
-            <span className={styles.brandMark}>🦉</span>
-            <span className={styles.navText}>EnglishTeacher</span>
-          </NavLink>
+      <aside className={styles.sidebar}>
+        <NavLink to="/" className={styles.brand}>
+          <span className={styles.brandMark}>L</span>
+          <span className={styles.brandText}>LinguaLevel</span>
+        </NavLink>
 
-          <nav className={styles.nav}>
-            {NAV.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.to === '/'}
-                className={({ isActive }) =>
-                  `${styles.navLink} ${isActive ? styles.navActive : ''}`
-                }
-              >
-                <span className={styles.navIcon}>{item.icon}</span>
-                <span className={styles.navText}>{t(item.labelKey)}</span>
-              </NavLink>
-            ))}
-          </nav>
-
-          <div className={styles.headerRight}>
-            {user && <XpChip xp={user.xp_total} />}
-            {user && <StreakChip days={user.streak_days} />}
-            <button
-              className={styles.avatar}
-              onClick={() => setMenuOpen((v) => !v)}
-              aria-label="Profil menyusi"
+        <nav className={styles.nav}>
+          {NAV.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.to === '/'}
+              className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navActive : ''}`}
             >
-              {user ? initials(user.full_name) : '?'}
-            </button>
-          </div>
+              <span className={styles.navIcon}>{item.icon}</span>
+              <span className={styles.navText}>{t(item.labelKey)}</span>
+            </NavLink>
+          ))}
+        </nav>
+
+        <div className={styles.sidebarFooter}>
+          {user && (
+            <div className={styles.streakCard}>
+              <div className={styles.streakVal}>
+                <span>🔥</span>
+                {user.streak_days} kun
+              </div>
+              <div className={styles.streakSub}>{user.xp_total} XP · {user.level}</div>
+            </div>
+          )}
+          <button className={styles.userCard} onClick={() => setMenuOpen((v) => !v)}>
+            <span className={styles.userAvatar}>{user ? initials(user.full_name) : '?'}</span>
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span className={styles.userName} style={{ display: 'block' }}>
+                {user?.full_name}
+              </span>
+              <span className={styles.userMeta}>@{user?.username}</span>
+            </span>
+          </button>
         </div>
-      </header>
+      </aside>
 
       {menuOpen && (
         <>
-          <div
-            style={{ position: 'fixed', inset: 0, zIndex: 55 }}
-            onClick={() => setMenuOpen(false)}
-          />
+          <div style={{ position: 'fixed', inset: 0, zIndex: 55 }} onClick={() => setMenuOpen(false)} />
           <div className={styles.userMenu}>
-            <div style={{ padding: '8px 12px' }}>
-              <div className="strong">{user?.full_name}</div>
-              <div className="small muted">
-                @{user?.username} · {user?.level}
-              </div>
-            </div>
-            <hr className="divider" />
             <button
               className={styles.userMenuItem}
               onClick={() => {
@@ -117,11 +113,22 @@ export function StudentLayout() {
         </>
       )}
 
-      <main className={styles.main}>
-        <div className={styles.mainInner}>
-          <Outlet />
-        </div>
-      </main>
+      <div className={styles.content}>
+        <header className={styles.topbar}>
+          <div className={styles.topTitle}>
+            {firstName ? `Salom, ${firstName} 👋` : t('app.name')}
+          </div>
+          <div className={styles.topRight}>
+            {user && <XpChip xp={user.xp_total} />}
+            {user && <StreakChip days={user.streak_days} />}
+          </div>
+        </header>
+        <main className={styles.main}>
+          <div className={styles.mainInner}>
+            <Outlet />
+          </div>
+        </main>
+      </div>
     </div>
   );
 }

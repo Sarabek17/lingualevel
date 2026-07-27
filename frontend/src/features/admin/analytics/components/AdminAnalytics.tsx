@@ -25,9 +25,9 @@ import {
 } from '../api/adminAnalyticsApi';
 import styles from '../../admin.module.css';
 
-// Duolingo palitrasi — CEFR darajalari uchun barqaror ranglar.
-const LEVEL_COLORS = ['#58cc02', '#1cb0f6', '#ce82ff', '#ff9600', '#ff4b4b', '#2ec4b6'];
-const AXIS = '#94a3b8';
+// LinguaLevel indigo/violet palitrasi — CEFR darajalari uchun barqaror ranglar.
+const LEVEL_COLORS = ['#4338CA', '#6D28D9', '#7C3AED', '#818CF8', '#A21CAF', '#BE185D'];
+const AXIS = '#A8A29E';
 
 export function AdminAnalytics() {
   const students = useAdminStudents();
@@ -146,8 +146,8 @@ export function AdminAnalytics() {
               <BarChart data={topXp} layout="vertical" margin={{ left: 10, right: 20 }}>
                 <XAxis type="number" stroke={AXIS} fontSize={12} />
                 <YAxis type="category" dataKey="name" width={110} stroke={AXIS} fontSize={11} />
-                <Tooltip cursor={{ fill: 'rgba(88,204,2,0.08)' }} />
-                <Bar dataKey="XP" fill="#58cc02" radius={[0, 6, 6, 0]} />
+                <Tooltip cursor={{ fill: 'rgba(67,56,202,0.08)' }} />
+                <Bar dataKey="XP" fill="#4338CA" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           ) : (
@@ -163,10 +163,10 @@ export function AdminAnalytics() {
               <BarChart data={weakChart} margin={{ left: 0, right: 10 }}>
                 <XAxis dataKey="topic" stroke={AXIS} fontSize={11} interval={0} angle={-15} textAnchor="end" height={50} />
                 <YAxis domain={[0, 100]} stroke={AXIS} fontSize={12} />
-                <Tooltip cursor={{ fill: 'rgba(255,75,75,0.08)' }} />
+                <Tooltip cursor={{ fill: 'rgba(225,29,72,0.08)' }} />
                 <Bar dataKey="foiz" radius={[6, 6, 0, 0]}>
                   {weakChart.map((d, i) => (
-                    <Cell key={i} fill={d.foiz < 50 ? '#ff4b4b' : d.foiz < 75 ? '#ff9600' : '#58cc02'} />
+                    <Cell key={i} fill={d.foiz < 50 ? '#E11D48' : d.foiz < 75 ? '#F59E0B' : '#059669'} />
                   ))}
                 </Bar>
               </BarChart>

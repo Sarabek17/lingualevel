@@ -72,7 +72,7 @@ export function CoursesPage() {
       {orderedLevels.map((lvl) => (
         <section key={lvl} className="stack-sm">
           <div className="row" style={{ alignItems: 'center', gap: 'var(--space-2)' }}>
-            <span className="pill pill-blue" style={{ fontSize: '0.95rem', fontWeight: 800 }}>
+            <span className={`lvl lvl-${lvl}`} style={{ fontSize: '0.9rem' }}>
               {lvl}
             </span>
             <h2 style={{ margin: 0 }}>{LEVEL_NAMES[lvl]}</h2>

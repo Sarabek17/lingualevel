@@ -1,8 +1,21 @@
 import { useState } from 'react';
+import {
+  Bar,
+  BarChart,
+  Cell,
+  Legend,
+  Pie,
+  PieChart,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from 'recharts';
 import { Button, Card, QueryState, EmptyState, toast } from '@/shared/ui';
 import { ProgressBar } from '@/shared/ui';
 import { formatDate } from '@/shared/lib/format';
 import { isApiError } from '@/shared/api/client';
+import { CEFR_LEVELS } from '@/shared/lib/constants';
 import { errorMessage, t } from '@/app/i18n';
 import {
   useAdminStudents,
@@ -11,6 +24,10 @@ import {
   downloadStudentsXlsx,
 } from '../api/adminAnalyticsApi';
 import styles from '../../admin.module.css';
+
+// Duolingo palitrasi — CEFR darajalari uchun barqaror ranglar.
+const LEVEL_COLORS = ['#58cc02', '#1cb0f6', '#ce82ff', '#ff9600', '#ff4b4b', '#2ec4b6'];
+const AXIS = '#94a3b8';
 
 export function AdminAnalytics() {
   const students = useAdminStudents();
@@ -29,6 +46,24 @@ export function AdminAnalytics() {
       setExporting(false);
     }
   };
+
+  // ── Chart ma'lumotlari (jadval ma'lumotidan hisoblanadi) ──
+  const rows = students.data ?? [];
+  // 1) Daraja bo'yicha kursantlar taqsimoti
+  const levelData = CEFR_LEVELS.map((lvl) => ({
+    level: lvl,
+    count: rows.filter((s) => s.level === lvl).length,
+  })).filter((d) => d.count > 0);
+  // 2) Eng ko'p XP to'plagan top kursantlar
+  const topXp = [...rows]
+    .sort((a, b) => b.xp_total - a.xp_total)
+    .slice(0, 8)
+    .map((s) => ({ name: s.full_name, XP: s.xp_total }));
+  // 3) Zaif mavzular (to'g'ri javob ulushi %)
+  const weakChart = (weak.data ?? []).slice(0, 8).map((w) => ({
+    topic: w.topic_tag || '—',
+    foiz: Math.round(w.correct_ratio * 100),
+  }));
 
   return (
     <div className="stack">
@@ -80,6 +115,67 @@ export function AdminAnalytics() {
           )}
         </QueryState>
       </Card>
+
+      {/* ── Diagrammalar ── */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 'var(--space-4)', alignItems: 'start' }}>
+        {/* Daraja taqsimoti */}
+        <Card>
+          <h3 style={{ marginBottom: 'var(--space-3)' }}>🎯 Daraja taqsimoti</h3>
+          {levelData.length > 0 ? (
+            <ResponsiveContainer width="100%" height={240}>
+              <PieChart>
+                <Pie data={levelData} dataKey="count" nameKey="level" outerRadius={90} label>
+                  {levelData.map((_, i) => (
+                    <Cell key={i} fill={LEVEL_COLORS[i % LEVEL_COLORS.length]} />
+                  ))}
+                </Pie>
+                <Tooltip />
+                <Legend />
+              </PieChart>
+            </ResponsiveContainer>
+          ) : (
+            <EmptyState icon="📊" title={t('common.empty')} />
+          )}
+        </Card>
+
+        {/* Top kursantlar (XP) */}
+        <Card>
+          <h3 style={{ marginBottom: 'var(--space-3)' }}>🏆 Top kursantlar (XP)</h3>
+          {topXp.length > 0 ? (
+            <ResponsiveContainer width="100%" height={240}>
+              <BarChart data={topXp} layout="vertical" margin={{ left: 10, right: 20 }}>
+                <XAxis type="number" stroke={AXIS} fontSize={12} />
+                <YAxis type="category" dataKey="name" width={110} stroke={AXIS} fontSize={11} />
+                <Tooltip cursor={{ fill: 'rgba(88,204,2,0.08)' }} />
+                <Bar dataKey="XP" fill="#58cc02" radius={[0, 6, 6, 0]} />
+              </BarChart>
+            </ResponsiveContainer>
+          ) : (
+            <EmptyState icon="🏆" title={t('common.empty')} />
+          )}
+        </Card>
+
+        {/* Zaif mavzular (chart) */}
+        <Card>
+          <h3 style={{ marginBottom: 'var(--space-3)' }}>📉 Zaif mavzular (to‘g‘ri %)</h3>
+          {weakChart.length > 0 ? (
+            <ResponsiveContainer width="100%" height={240}>
+              <BarChart data={weakChart} margin={{ left: 0, right: 10 }}>
+                <XAxis dataKey="topic" stroke={AXIS} fontSize={11} interval={0} angle={-15} textAnchor="end" height={50} />
+                <YAxis domain={[0, 100]} stroke={AXIS} fontSize={12} />
+                <Tooltip cursor={{ fill: 'rgba(255,75,75,0.08)' }} />
+                <Bar dataKey="foiz" radius={[6, 6, 0, 0]}>
+                  {weakChart.map((d, i) => (
+                    <Cell key={i} fill={d.foiz < 50 ? '#ff4b4b' : d.foiz < 75 ? '#ff9600' : '#58cc02'} />
+                  ))}
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          ) : (
+            <EmptyState icon="📊" title={t('common.empty')} />
+          )}
+        </Card>
+      </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 'var(--space-4)', alignItems: 'start' }}>
         {/* Stuck students */}

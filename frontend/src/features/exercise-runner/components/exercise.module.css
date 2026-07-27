@@ -167,6 +167,29 @@
   border-radius: var(--radius);
   background: var(--surface);
   font-weight: 600;
+  cursor: grab;
+  transition: border-color 0.12s ease, opacity 0.12s ease, transform 0.12s ease;
+}
+.orderItem:active {
+  cursor: grabbing;
+}
+.orderHandle {
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  line-height: 1;
+  user-select: none;
+  flex-shrink: 0;
+  cursor: grab;
+}
+.orderDragging {
+  opacity: 0.45;
+  border-style: dashed;
+  border-color: var(--c-primary);
+  transform: scale(0.99);
+}
+.orderOver {
+  border-color: var(--c-primary);
+  box-shadow: 0 0 0 3px var(--c-primary-soft);
 }
 .orderIdx {
   width: 26px;

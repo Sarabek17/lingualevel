@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Button, Modal, toast, CenteredSpinner } from '@/shared/ui';
-import { CEFR_LEVELS, SKILL_ICONS } from '@/shared/lib/constants';
+import { CEFR_LEVELS, SKILL_ICONS, SKILL_LABELS } from '@/shared/lib/constants';
 import { isApiError } from '@/shared/api/client';
 import { errorMessage, t } from '@/app/i18n';
 import type {
@@ -468,11 +468,11 @@ function LessonModal({
         </div>
         <div className={styles.formRow2}>
           <div className="field">
-            <label>Ko‘nikma</label>
+            <label>Ko‘nikma (dars turi)</label>
             <select className="select" value={skill} onChange={(e) => setSkill(e.target.value as SkillType)}>
               {SKILLS.map((s) => (
                 <option key={s} value={s}>
-                  {s}
+                  {SKILL_ICONS[s]} {SKILL_LABELS[s]}
                 </option>
               ))}
             </select>

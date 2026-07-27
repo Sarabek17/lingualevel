@@ -1,6 +1,6 @@
 import type { CEFRLevel, SkillType, UserRole } from '@/shared/api/types';
 
-export const CEFR_LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
+export const CEFR_LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 export const USER_ROLES: UserRole[] = ['student', 'teacher', 'admin'];
 
 export const SKILL_ICONS: Record<SkillType, string> = {
@@ -11,6 +11,17 @@ export const SKILL_ICONS: Record<SkillType, string> = {
   grammar: '🔤',
   vocabulary: '📚',
   mixed: '🎯',
+};
+
+// Ko'nikma nomlari — dars yaratish/ko'rsatishda ikonka bilan chiroyli yorliq.
+export const SKILL_LABELS: Record<SkillType, string> = {
+  listening: 'Listening (Tinglash)',
+  reading: 'Reading (O‘qish)',
+  writing: 'Writing (Yozish)',
+  speaking: 'Speaking (Gapirish)',
+  grammar: 'Grammar (Grammatika)',
+  vocabulary: 'Vocabulary (So‘z boyligi)',
+  mixed: 'Mixed (Aralash)',
 };
 
 export const SKILL_COLORS: Record<SkillType, string> = {

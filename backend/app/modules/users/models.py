@@ -23,6 +23,7 @@ class CEFRLevel(str, enum.Enum):
     b1 = "B1"
     b2 = "B2"
     c1 = "C1"
+    c2 = "C2"
 
 
 class User(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):

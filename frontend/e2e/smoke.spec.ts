@@ -21,8 +21,8 @@ test('kursant login qiladi va o‘quv yo‘liga kiradi', async ({ page }) => {
   // Kursga kiramiz -> o'quv yo'li sahifasi
   await course.click();
   await expect(page).toHaveURL(/\/learn\/[0-9a-f-]+$/);
-  // Kamida bitta dars tuguni ko'rinadi (birinchi dars ochiq bo'lishi kerak)
-  await expect(page.getByText('Unit 1: Greetings')).toBeVisible();
+  // Birinchi dars tuguni ko'rinadi (ochiq)
+  await expect(page.getByText('Hello & Goodbye')).toBeVisible();
 });
 
 const SPEAKING_LESSON_ID = process.env.SPEAKING_LESSON_ID ?? '';

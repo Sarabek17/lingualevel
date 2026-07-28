@@ -94,8 +94,11 @@ export function ExerciseRunner({ attempt, onExit, onBackToPath, onRetry }: Exerc
           ×
         </button>
         <div className="grow">
-          <ProgressBar value={step + 1} max={total} height={14} />
+          <ProgressBar value={step + 1} max={total} height={8} />
         </div>
+        <span className="small muted" style={{ fontWeight: 500, whiteSpace: 'nowrap' }}>
+          {step + 1} / {total}
+        </span>
         {timeLeft !== null && (
           <span className={`${styles.timer} ${lowTime ? styles.timerLow : ''}`}>
             ⏱ {formatDuration(timeLeft)}
@@ -104,9 +107,7 @@ export function ExerciseRunner({ attempt, onExit, onBackToPath, onRetry }: Exerc
       </div>
 
       <div className={styles.qBody}>
-        <div className="small muted strong">
-          {t('exercise.question')} {step + 1} {t('common.of')} {total}
-        </div>
+        <div className={styles.promptLabel}>{t('exercise.question')}</div>
         <div className={styles.prompt}>{question.prompt}</div>
 
         {question.media_id && (

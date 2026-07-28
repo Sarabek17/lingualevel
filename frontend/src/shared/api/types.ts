@@ -14,7 +14,7 @@ export type SkillType =
   | 'grammar'
   | 'vocabulary'
   | 'mixed';
-export type SectionType = 'text' | 'audio' | 'video' | 'pdf' | 'image';
+export type SectionType = 'text' | 'audio' | 'video' | 'pdf' | 'image' | 'writing' | 'speaking';
 export type PublishStatus = 'draft' | 'published';
 export type LessonState = 'locked' | 'unlocked' | 'completed';
 export type MediaKind = 'audio' | 'video' | 'pdf' | 'image';

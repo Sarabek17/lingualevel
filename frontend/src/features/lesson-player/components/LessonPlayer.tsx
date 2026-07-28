@@ -24,7 +24,7 @@ export function LessonPlayer({ lesson }: { lesson: LessonDetail }) {
       ) : (
         <div>
           {sections.map((s) => (
-            <SectionRenderer key={s.id} section={s} />
+            <SectionRenderer key={s.id} section={s} lessonId={lesson.id} />
           ))}
         </div>
       )}

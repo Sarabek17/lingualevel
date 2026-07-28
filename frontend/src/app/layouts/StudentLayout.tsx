@@ -16,8 +16,6 @@ interface NavItem {
 const NAV: NavItem[] = [
   { to: '/', labelKey: 'nav.path', icon: '🗺️' },
   { to: '/vocab', labelKey: 'nav.vocab', icon: '📚' },
-  { to: '/writing', labelKey: 'nav.writing', icon: '✍️' },
-  { to: '/speaking', labelKey: 'nav.speaking', icon: '🎙️' },
   { to: '/stats', labelKey: 'nav.stats', icon: '📊' },
   { to: '/leaderboard', labelKey: 'nav.leaderboard', icon: '🏆' },
 ];

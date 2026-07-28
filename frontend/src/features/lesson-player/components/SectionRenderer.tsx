@@ -3,6 +3,8 @@ import type { Section } from '@/shared/api/types';
 import { renderMarkdown } from '@/shared/lib/markdown';
 import { t } from '@/app/i18n';
 import { AudioPlayer, VideoPlayer, PdfViewer, MediaImage } from '@/shared/media';
+import { WritingWorkbench } from '@/features/writing-workbench/components/WritingWorkbench';
+import { SpeakingRecorder } from '@/features/speaking-recorder/components/SpeakingRecorder';
 import styles from './lesson.module.css';
 
 function Transcript({ text }: { text: string }) {
@@ -17,7 +19,9 @@ function Transcript({ text }: { text: string }) {
   );
 }
 
-export function SectionRenderer({ section }: { section: Section }) {
+const MEDIA_TYPES = ['audio', 'video', 'pdf', 'image'];
+
+export function SectionRenderer({ section, lessonId }: { section: Section; lessonId: string }) {
   const { type, body, media_id, transcript } = section;
 
   return (
@@ -48,7 +52,14 @@ export function SectionRenderer({ section }: { section: Section }) {
         </>
       )}
 
-      {!media_id && type !== 'text' && (
+      {/* Mavzuga bog'langan topshiriqlar — o'qituvchi yozgan prompt bilan */}
+      {type === 'writing' && <WritingWorkbench prompt={body} lessonId={lessonId} />}
+
+      {type === 'speaking' && (
+        <SpeakingRecorder prompt={body} reference={transcript} lessonId={lessonId} />
+      )}
+
+      {!media_id && MEDIA_TYPES.includes(type) && (
         <div className={styles.mediaError}>Media biriktirilmagan</div>
       )}
     </div>

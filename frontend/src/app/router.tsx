@@ -9,8 +9,6 @@ import { PathPage } from '@/pages/student/PathPage';
 import { LessonPage } from '@/pages/student/LessonPage';
 import { ExercisePage } from '@/pages/student/ExercisePage';
 import { VocabPage } from '@/pages/student/VocabPage';
-import { WritingPage } from '@/pages/student/WritingPage';
-import { SpeakingPage } from '@/pages/student/SpeakingPage';
 import { DashboardPage } from '@/pages/student/DashboardPage';
 import { LeaderboardPage } from '@/pages/student/LeaderboardPage';
 import { ProfilePage } from '@/pages/student/ProfilePage';
@@ -42,8 +40,6 @@ export function AppRouter() {
           <Route path="/lesson/:lessonId" element={<LessonPage />} />
           <Route path="/exercise/:testId" element={<ExercisePage />} />
           <Route path="/vocab" element={<VocabPage />} />
-          <Route path="/writing" element={<WritingPage />} />
-          <Route path="/speaking" element={<SpeakingPage />} />
           <Route path="/stats" element={<DashboardPage />} />
           <Route path="/leaderboard" element={<LeaderboardPage />} />
           <Route path="/profile" element={<ProfilePage />} />

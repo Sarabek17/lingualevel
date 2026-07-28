@@ -25,13 +25,16 @@ test('kursant login qiladi va o‘quv yo‘liga kiradi', async ({ page }) => {
   await expect(page.getByText('Unit 1: Greetings')).toBeVisible();
 });
 
-test('mikrofon: getUserMedia + MediaRecorder haqiqiy brauzerda ishlaydi', async ({ page }) => {
+const SPEAKING_LESSON_ID = process.env.SPEAKING_LESSON_ID ?? '';
+
+test('mikrofon: dars ichidagi speaking topshirig‘ida getUserMedia + MediaRecorder', async ({ page }) => {
+  test.skip(!SPEAKING_LESSON_ID, 'SPEAKING_LESSON_ID env kerak');
   await login(page, STUDENT.username, STUDENT.password);
   await expect(page).toHaveURL('https://localhost/');
 
-  // Gapirish mashqi sahifasi
-  await page.goto('/speaking');
-  await expect(page.getByRole('heading', { name: 'Gapirish mashqi' })).toBeVisible();
+  // O'qituvchi mavzuga qo'shgan speaking topshirig'i (dars ichida)
+  await page.goto(`/lesson/${SPEAKING_LESSON_ID}`);
+  await expect(page.getByText(/Introduce yourself and your role/i)).toBeVisible();
 
   // Mikrofon bloklanmagan bo'lishi kerak (HTTPS + fake device + ruxsat berilgan)
   await expect(page.getByText("Mikrofonga kirish imkoni bo'lmadi")).toHaveCount(0);

@@ -8,18 +8,13 @@ import { FeedbackView } from './FeedbackView';
 import styles from './writing.module.css';
 
 interface WritingWorkbenchProps {
-  defaultPrompt?: string;
-  lessonId?: string | null;
+  /** O'qituvchi yozgan topshiriq matni (dars bo'limidan). */
+  prompt: string;
+  /** Bog'langan dars ID'si. */
+  lessonId: string;
 }
 
-const PROMPTS = [
-  'Describe your daily routine in the military academy. (60-100 words)',
-  'Write about your hometown and why it is important to you. (80-120 words)',
-  'Explain the importance of teamwork in a mission. (100-150 words)',
-];
-
-export function WritingWorkbench({ defaultPrompt, lessonId }: WritingWorkbenchProps) {
-  const [prompt, setPrompt] = useState(defaultPrompt ?? PROMPTS[0]!);
+export function WritingWorkbench({ prompt, lessonId }: WritingWorkbenchProps) {
   const [text, setText] = useState('');
   const [submissionId, setSubmissionId] = useState<string | null>(null);
 
@@ -107,23 +102,9 @@ export function WritingWorkbench({ defaultPrompt, lessonId }: WritingWorkbenchPr
   // Yozish formasi
   return (
     <div className={`${styles.workbench} stack`}>
-      <div>
-        <h1>{t('writing.title')}</h1>
-      </div>
-
-      <div className="field">
-        <label>{t('writing.prompt')}</label>
-        <select className="select" value={prompt} onChange={(e) => setPrompt(e.target.value)}>
-          {PROMPTS.map((p) => (
-            <option key={p} value={p}>
-              {p}
-            </option>
-          ))}
-        </select>
-      </div>
-
+      <div className={styles.taskLabel}>✍️ {t('writing.title')}</div>
       <div className={styles.promptBox}>
-        <span className="strong">📝 {prompt}</span>
+        <span className="strong">{prompt}</span>
       </div>
 
       <div className="field">

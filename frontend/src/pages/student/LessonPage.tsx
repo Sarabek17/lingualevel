@@ -35,11 +35,19 @@ export function LessonPage() {
             <div className={lessonStyles.lessonFooter}>
               {(() => {
                 const testId = data.test_id ?? searchParams.get('test');
-                return testId ? (
-                  <Button size="lg" block onClick={() => goExercise(testId)}>
-                    {t('lesson.startExercise')} →
-                  </Button>
-                ) : (
+                // Writing/Speaking bo'limi o'zi topshiriq — alohida "mashq" kerak emas
+                const hasTaskSection = data.sections.some(
+                  (s) => s.type === 'writing' || s.type === 'speaking',
+                );
+                if (testId) {
+                  return (
+                    <Button size="lg" block onClick={() => goExercise(testId)}>
+                      {t('lesson.startExercise')} →
+                    </Button>
+                  );
+                }
+                if (hasTaskSection) return null;
+                return (
                   <EmptyState
                     icon="📝"
                     title={t('lesson.noExercise')}

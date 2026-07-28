@@ -6,8 +6,18 @@ import { errorMessage, t } from '@/app/i18n';
 import type { LessonDetail, Section, SectionType, UUID } from '@/shared/api/types';
 import { useAddSection, useDeleteSection } from '../api/contentApi';
 
-const SECTION_TYPES: SectionType[] = ['text', 'audio', 'video', 'pdf', 'image'];
+const SECTION_TYPES: SectionType[] = ['text', 'audio', 'video', 'pdf', 'image', 'writing', 'speaking'];
 const NEEDS_MEDIA: SectionType[] = ['audio', 'video', 'pdf', 'image'];
+
+const SECTION_LABELS: Record<SectionType, string> = {
+  text: '📄 Matn',
+  audio: '🎧 Audio (listening)',
+  video: '🎬 Video',
+  pdf: '📕 PDF',
+  image: '🖼️ Rasm',
+  writing: '✍️ Insho topshirig‘i (writing)',
+  speaking: '🎙️ Gapirish topshirig‘i (speaking)',
+};
 
 export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
   const add = useAddSection();
@@ -33,7 +43,7 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
           order_index: sections.length,
           body: body.trim(),
           media_id: NEEDS_MEDIA.includes(type) ? (mediaId.trim() as UUID) : null,
-          transcript: type === 'audio' ? transcript.trim() || null : null,
+          transcript: type === 'audio' || type === 'speaking' ? transcript.trim() || null : null,
         },
       });
       toast.success('Bo‘lim qo‘shildi');
@@ -66,12 +76,14 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
           {sections.map((s) => (
             <Card key={s.id} tight>
               <div className="row-between">
-                <span className="pill pill-blue">{s.type}</span>
+                <span className="pill pill-blue">{SECTION_LABELS[s.type]}</span>
                 <button className="btn btn-ghost btn-sm" onClick={() => remove(s)}>
                   🗑️
                 </button>
               </div>
-              {s.type === 'text' && <p className="small" style={{ marginTop: 8 }}>{s.body.slice(0, 200)}</p>}
+              {(s.type === 'text' || s.type === 'writing' || s.type === 'speaking') && s.body && (
+                <p className="small" style={{ marginTop: 8 }}>{s.body.slice(0, 200)}</p>
+              )}
               {s.media_id && (
                 <div style={{ marginTop: 8 }}>
                   <SmartMedia mediaId={s.media_id} />
@@ -91,18 +103,13 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
             <select className="select" value={type} onChange={(e) => setType(e.target.value as SectionType)}>
               {SECTION_TYPES.map((tp) => (
                 <option key={tp} value={tp}>
-                  {tp}
+                  {SECTION_LABELS[tp]}
                 </option>
               ))}
             </select>
           </div>
 
-          {type === 'text' ? (
-            <div className="field">
-              <label>Matn (markdown qo‘llab-quvvatlanadi)</label>
-              <textarea className="textarea" value={body} onChange={(e) => setBody(e.target.value)} />
-            </div>
-          ) : (
+          {NEEDS_MEDIA.includes(type) ? (
             <>
               <div className="field">
                 <label>Media ID (Media sahifasidan nusxalang)</label>
@@ -116,8 +123,44 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
               )}
               {type === 'audio' && (
                 <div className="field">
-                  <label>Transkript (ixtiyoriy)</label>
+                  <label>Transkript (javobdan keyin ochiladi — listening uchun)</label>
                   <textarea className="textarea" style={{ minHeight: 60 }} value={transcript} onChange={(e) => setTranscript(e.target.value)} />
+                </div>
+              )}
+            </>
+          ) : type === 'text' ? (
+            <div className="field">
+              <label>Matn (markdown qo‘llab-quvvatlanadi)</label>
+              <textarea className="textarea" value={body} onChange={(e) => setBody(e.target.value)} />
+            </div>
+          ) : (
+            /* writing yoki speaking — o'qituvchi topshiriq matnini (prompt) yozadi */
+            <>
+              <div className="field">
+                <label>
+                  {type === 'writing' ? 'Insho topshirig‘i (prompt)' : 'Gapirish topshirig‘i (prompt)'}
+                </label>
+                <textarea
+                  className="textarea"
+                  style={{ minHeight: 80 }}
+                  value={body}
+                  onChange={(e) => setBody(e.target.value)}
+                  placeholder={
+                    type === 'writing'
+                      ? 'Masalan: Rejangiz kutilmaganda o‘zgargan holatni tasvirlang. Kamida 2 ta Past Perfect ishlating. (60–100 so‘z)'
+                      : 'Masalan: O‘zingizni va rolingizni 45 soniyada tanishtiring.'
+                  }
+                />
+              </div>
+              {type === 'speaking' && (
+                <div className="field">
+                  <label>Namuna matn / reference (ixtiyoriy — o‘qib berish uchun)</label>
+                  <textarea
+                    className="textarea"
+                    style={{ minHeight: 60 }}
+                    value={transcript}
+                    onChange={(e) => setTranscript(e.target.value)}
+                  />
                 </div>
               )}
             </>

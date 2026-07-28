@@ -39,6 +39,8 @@ class SectionType(str, enum.Enum):
     video = "video"
     pdf = "pdf"
     image = "image"
+    writing = "writing"  # o'qituvchi yozgan insho topshirig'i (body = prompt)
+    speaking = "speaking"  # gapirish topshirig'i (body = prompt, transcript = reference)
 
 
 class PublishStatus(str, enum.Enum):

@@ -8,18 +8,16 @@ import { useUploadAudio, useSubmitSpeaking, useSpeakingSubmission } from '../api
 import { SpeakingReport } from './SpeakingReport';
 import styles from './speaking.module.css';
 
-const PROMPTS = [
-  { prompt: 'Read the sentence aloud clearly.', reference: 'The mission requires careful planning and strong teamwork.' },
-  { prompt: 'Describe what you did yesterday. Speak for 30-60 seconds.', reference: '' },
-  { prompt: 'Introduce yourself and your role. Speak for about 45 seconds.', reference: '' },
-];
-
 interface SpeakingRecorderProps {
-  lessonId?: string | null;
+  /** O'qituvchi yozgan gapirish topshirig'i (dars bo'limidan). */
+  prompt: string;
+  /** O'qib berish uchun namuna matn (ixtiyoriy). */
+  reference?: string | null;
+  /** Bog'langan dars ID'si. */
+  lessonId: string;
 }
 
-export function SpeakingRecorder({ lessonId }: SpeakingRecorderProps) {
-  const [promptIdx, setPromptIdx] = useState(0);
+export function SpeakingRecorder({ prompt, reference, lessonId }: SpeakingRecorderProps) {
   const [submissionId, setSubmissionId] = useState<string | null>(null);
 
   const rec = useRecorder();
@@ -27,7 +25,7 @@ export function SpeakingRecorder({ lessonId }: SpeakingRecorderProps) {
   const submit = useSubmitSpeaking();
   const poll = useSpeakingSubmission(submissionId);
 
-  const active = PROMPTS[promptIdx]!;
+  const active = { prompt, reference: reference ?? '' };
   const submission = poll.data;
 
   const isEvaluating =
@@ -111,26 +109,7 @@ export function SpeakingRecorder({ lessonId }: SpeakingRecorderProps) {
 
   return (
     <div className={`${styles.workbench} stack`}>
-      <h1>{t('speaking.title')}</h1>
-
-      <div className="field">
-        <label>{t('speaking.prompt')}</label>
-        <select
-          className="select"
-          value={promptIdx}
-          onChange={(e) => {
-            setPromptIdx(Number(e.target.value));
-            rec.reset();
-          }}
-        >
-          {PROMPTS.map((p, i) => (
-            <option key={i} value={i}>
-              {p.prompt}
-            </option>
-          ))}
-        </select>
-      </div>
-
+      <div className={styles.taskLabel}>🎙️ {t('speaking.title')}</div>
       <div className={styles.promptBox}>
         <span className="strong">🗣️ {active.prompt}</span>
       </div>

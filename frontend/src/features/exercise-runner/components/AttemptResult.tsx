@@ -1,7 +1,7 @@
+import type { CSSProperties } from 'react';
 import type { AttemptResult as AttemptResultType, QuestionPublic } from '@/shared/api/types';
-import { Button, StarRating } from '@/shared/ui';
+import { StarRating } from '@/shared/ui';
 import { t } from '@/app/i18n';
-import styles from './exercise.module.css';
 
 interface AttemptResultProps {
   result: AttemptResultType;
@@ -10,82 +10,101 @@ interface AttemptResultProps {
   onRetry: () => void;
 }
 
+/** Dizayn 13 — dars tugadi (qorong'i gradient + statistika), 1:1. */
 export function AttemptResult({ result, questions, onBackToPath, onRetry }: AttemptResultProps) {
   const prog = result.progression;
   const promptById = new Map(questions.map((q) => [q.id, q.prompt]));
+  const correct = result.results.filter((r) => r.is_correct).length;
 
   return (
-    <div className={`${styles.result} animate-slide-up`}>
-      <div className={`${styles.resultHero} ${result.passed ? styles.resultPass : styles.resultFail}`}>
-        <div style={{ fontSize: '2.6rem' }}>{result.passed ? '🎉' : '💪'}</div>
-        <h2 style={{ color: '#fff' }}>
-          {result.passed ? t('exercise.passed') : t('exercise.failed')}
-        </h2>
-        <div className={styles.bigScore}>{result.score_percent}%</div>
-        <div style={{ marginTop: 12, display: 'flex', justifyContent: 'center' }}>
-          <StarRating value={result.stars} max={3} size={34} animate />
+    <div style={wrap}>
+      <div style={{ width: 560, maxWidth: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
+        <div style={{ ...trophy, background: result.passed ? 'linear-gradient(135deg,#F59E0B,#FBBF24)' : 'linear-gradient(135deg,#6D28D9,#818CF8)' }}>
+          {result.passed ? '🏆' : '💪'}
         </div>
-      </div>
-
-      {prog && (
-        <div className={styles.rewardRow}>
-          <div className={styles.rewardChip}>⚡ +{prog.xp_gained} XP</div>
-          <div className={styles.rewardChip}>🔥 {prog.streak_days} {t('gamification.days')}</div>
-        </div>
-      )}
-
-      {prog?.unlocked_lesson_id && (
-        <div className={styles.unlockCard}>
-          <div style={{ fontSize: '2rem' }}>🔓</div>
-          <h3>{t('exercise.unlockedTitle')}</h3>
-          <p>{t('exercise.unlockedBody')}</p>
-        </div>
-      )}
-
-      {prog && prog.new_badges.length > 0 && (
-        <div className="stack-sm" style={{ margin: 'var(--space-4) 0' }}>
-          {prog.new_badges.map((b) => (
-            <div key={b.code} className="pill pill-gold animate-pop" style={{ padding: '10px 16px', justifyContent: 'center' }}>
-              {b.icon || '🏅'} {t('gamification.newBadge')} — {b.title}
-            </div>
-          ))}
-        </div>
-      )}
-
-      {/* Savollar bo'yicha tahlil */}
-      <div className={styles.reviewList}>
-        <h3>{t('exercise.result')}</h3>
-        {result.results.map((r, i) => (
-          <div key={r.question_id} className={styles.reviewItem}>
-            <span className={styles.reviewMark}>
-              {r.is_correct === null ? '⏳' : r.is_correct ? '✅' : '❌'}
-            </span>
-            <div className="grow">
-              <div className="strong small">
-                {i + 1}. {promptById.get(r.question_id) ?? ''}
-              </div>
-              <div className="small muted">
-                {r.points_awarded} / {r.max_points} ball
-              </div>
-              {r.explanation && (
-                <div className="small" style={{ marginTop: 4 }}>
-                  <span className="muted">{t('exercise.explanation')}: </span>
-                  {r.explanation}
-                </div>
-              )}
-            </div>
+        <div style={{ textAlign: 'center' }}>
+          <div style={{ fontFamily: 'var(--font-display)', fontSize: 34, fontWeight: 700, color: '#fff' }}>
+            {result.passed ? 'Dars tugatildi!' : 'Yana urinib ko‘ring'}
           </div>
-        ))}
-      </div>
+          <div style={{ fontSize: 15, color: '#C7D2FE', marginTop: 6 }}>
+            {correct} / {result.results.length} savol to‘g‘ri
+          </div>
+        </div>
 
-      <div className="row" style={{ marginTop: 'var(--space-5)', justifyContent: 'center' }}>
-        {!result.passed && (
-          <Button variant="ghost" onClick={onRetry}>
-            {t('exercise.tryAgain')}
-          </Button>
-        )}
-        <Button onClick={onBackToPath}>{t('exercise.backToPath')}</Button>
+        {/* Statistika kartalari */}
+        <div style={{ display: 'flex', gap: 14, width: '100%' }}>
+          <StatCard value={`+${prog?.xp_gained ?? 0}`} label="XP olindi" color="#FBBF24" />
+          <StatCard value={`${result.score_percent}%`} label="Aniqlik" color="#34D399" />
+          <StatCard value={`${result.stars}★`} label="Yulduz" color="#fff" />
+        </div>
+
+        {/* Yulduzlar + savol tahlili */}
+        <div style={{ background: '#fff', borderRadius: 16, padding: '20px 24px', width: '100%', boxSizing: 'border-box' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <div style={{ fontSize: 13, fontWeight: 600, color: '#57534e' }}>Natija</div>
+            <StarRating value={result.stars} max={3} size={26} animate />
+          </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 14, maxHeight: 200, overflowY: 'auto' }}>
+            {result.results.map((r, i) => (
+              <div key={r.question_id} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13 }}>
+                <span>{r.is_correct === null ? '⏳' : r.is_correct ? '✅' : '❌'}</span>
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <div style={{ fontWeight: 600, color: '#292524' }}>{i + 1}. {promptById.get(r.question_id) ?? ''}</div>
+                  <div style={{ color: '#78716c' }}>{r.points_awarded} / {r.max_points} ball</div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {prog?.unlocked_lesson_id && (
+            <div style={{ marginTop: 16, background: '#ECFDF5', border: '1px solid #A7F3D0', borderRadius: 12, padding: '12px 14px', display: 'flex', gap: 10, alignItems: 'center', color: '#065F46', fontSize: 13 }}>
+              <span>🔓</span><b>{t('exercise.unlockedTitle')}</b> — keyingi dars ochildi!
+            </div>
+          )}
+          {prog && prog.new_badges.length > 0 && (
+            <div style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 8 }}>
+              {prog.new_badges.map((b) => (
+                <div key={b.code} className="pill pill-gold" style={{ padding: '10px 16px', justifyContent: 'center' }}>
+                  {b.icon || '🏅'} {t('gamification.newBadge')} — {b.title}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div style={{ display: 'flex', gap: 12, width: '100%' }}>
+          {!result.passed && (
+            <button style={ghostBtn} onClick={onRetry}>↺ {t('exercise.tryAgain')}</button>
+          )}
+          <button style={primaryBtn} onClick={onBackToPath}>{t('exercise.backToPath')} →</button>
+        </div>
       </div>
     </div>
   );
 }
+
+function StatCard({ value, label, color }: { value: string; label: string; color: string }) {
+  return (
+    <div style={{ flex: 1, background: 'rgba(255,255,255,.08)', border: '1px solid rgba(255,255,255,.14)', borderRadius: 16, padding: 18, textAlign: 'center' }}>
+      <div style={{ fontFamily: 'var(--font-display)', fontSize: 28, fontWeight: 700, color }}>{value}</div>
+      <div style={{ fontSize: 12, color: '#C7D2FE', marginTop: 2 }}>{label}</div>
+    </div>
+  );
+}
+
+const wrap: CSSProperties = {
+  background: 'linear-gradient(180deg,#1E1B4B,#312E81 60%,#4338CA)',
+  borderRadius: 16,
+  minHeight: '72vh',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  padding: 40,
+  margin: '-16px -32px',
+};
+const trophy: CSSProperties = {
+  width: 88, height: 88, borderRadius: 999, display: 'flex', alignItems: 'center', justifyContent: 'center',
+  fontSize: 40, boxShadow: '0 0 0 10px rgba(251,191,36,.2),0 0 0 22px rgba(251,191,36,.08)',
+};
+const ghostBtn: CSSProperties = { flex: 1, padding: 14, borderRadius: 12, border: '1px solid rgba(255,255,255,.35)', background: 'transparent', color: '#fff', fontWeight: 600, fontSize: 14, cursor: 'pointer' };
+const primaryBtn: CSSProperties = { flex: 2, padding: 14, borderRadius: 12, border: 'none', background: '#fff', color: '#312E81', fontWeight: 700, fontSize: 15, cursor: 'pointer', boxShadow: '0 8px 24px rgba(0,0,0,.3)' };

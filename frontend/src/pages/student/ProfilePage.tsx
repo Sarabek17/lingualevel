@@ -27,13 +27,13 @@ export function ProfilePage() {
               width: 72,
               height: 72,
               borderRadius: '50%',
-              background: 'var(--c-secondary)',
+              background: 'var(--grad-brand)',
               color: '#fff',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               fontSize: '1.6rem',
-              fontWeight: 900,
+              fontWeight: 700,
             }}
           >
             {initials(user.full_name)}

@@ -9,15 +9,15 @@ import styles from './layout.module.css';
 
 interface NavItem {
   to: string;
-  labelKey: string;
+  label: string;
   icon: string;
 }
 
 const NAV: NavItem[] = [
-  { to: '/', labelKey: 'nav.path', icon: '🗺️' },
-  { to: '/vocab', labelKey: 'nav.vocab', icon: '📚' },
-  { to: '/stats', labelKey: 'nav.stats', icon: '📊' },
-  { to: '/leaderboard', labelKey: 'nav.leaderboard', icon: '🏆' },
+  { to: '/', label: 'Bosh sahifa', icon: '▦' },
+  { to: '/courses', label: 'O‘quv yo‘li', icon: '🗺️' },
+  { to: '/vocab', label: 'Lug‘at', icon: '📚' },
+  { to: '/profile', label: 'Profil', icon: '👤' },
 ];
 
 export function StudentLayout() {
@@ -46,7 +46,7 @@ export function StudentLayout() {
               className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navActive : ''}`}
             >
               <span className={styles.navIcon}>{item.icon}</span>
-              <span className={styles.navText}>{t(item.labelKey)}</span>
+              <span className={styles.navText}>{item.label}</span>
             </NavLink>
           ))}
         </nav>

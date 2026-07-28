@@ -9,7 +9,8 @@ async function login(page: Page, username: string, password: string) {
 
 test('kurslar CEFR darajasi bo‘yicha guruhlanadi (A1/A2/C2)', async ({ page }) => {
   await login(page, 'kursant', 'kursant123');
-  await expect(page).toHaveURL('https://localhost/');
+  await page.waitForURL('https://localhost/');
+  await page.goto('/courses');
 
   // Har daraja uchun bo'lim sarlavhasi (pill) ko'rinadi
   await expect(page.getByText('A1', { exact: true })).toBeVisible();

@@ -17,7 +17,7 @@ async function expectPageOk(page: Page) {
 
 test('kursant tomoni: barcha sahifalar ochiladi', async ({ page }) => {
   await login(page, 'kursant', 'kursant123');
-  for (const path of ['/', '/vocab', '/writing', '/speaking', '/stats', '/leaderboard', '/profile']) {
+  for (const path of ['/', '/courses', '/vocab', '/stats', '/leaderboard', '/profile']) {
     await page.goto(path);
     await page.waitForTimeout(300);
     await expectPageOk(page);

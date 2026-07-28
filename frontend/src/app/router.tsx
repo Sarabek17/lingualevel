@@ -4,6 +4,7 @@ import { StudentLayout } from './layouts/StudentLayout';
 import { AdminLayout } from './layouts/AdminLayout';
 
 import { LoginPage } from '@/pages/LoginPage';
+import { HomePage } from '@/pages/student/HomePage';
 import { CoursesPage } from '@/pages/student/CoursesPage';
 import { PathPage } from '@/pages/student/PathPage';
 import { LessonPage } from '@/pages/student/LessonPage';
@@ -35,7 +36,8 @@ export function AppRouter() {
       {/* ── Kursant (va staff ham ko'ra oladi) ── */}
       <Route element={<RequireAuth />}>
         <Route element={<StudentLayout />}>
-          <Route path="/" element={<CoursesPage />} />
+          <Route path="/" element={<HomePage />} />
+          <Route path="/courses" element={<CoursesPage />} />
           <Route path="/learn/:courseId" element={<PathPage />} />
           <Route path="/lesson/:lessonId" element={<LessonPage />} />
           <Route path="/exercise/:testId" element={<ExercisePage />} />

@@ -11,10 +11,10 @@ async function login(page: Page, username: string, password: string) {
 
 test('kursant login qiladi va o‘quv yo‘liga kiradi', async ({ page }) => {
   await login(page, STUDENT.username, STUDENT.password);
+  await page.waitForURL('https://localhost/');
 
-  // Login muvaffaqiyatli -> kurslar sahifasi (/)
-  await expect(page).toHaveURL('https://localhost/');
-  // Demo kurs ko'rinadi
+  // O'quv yo'li (kurslar) sahifasi
+  await page.goto('/courses');
   const course = page.getByText('Beginner English (Demo)').first();
   await expect(course).toBeVisible();
 

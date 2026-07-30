@@ -18,6 +18,8 @@ class SectionIn(BaseModel):
     body: str = ""
     media_id: uuid.UUID | None = None
     transcript: str | None = None
+    # Game bo'lim manbasi: {game_type, data, config}
+    payload: dict | None = None
 
 
 class SectionOut(BaseModel):
@@ -29,6 +31,7 @@ class SectionOut(BaseModel):
     body: str
     media_id: uuid.UUID | None
     transcript: str | None
+    payload: dict | None = None
 
 
 # ── Lesson ──

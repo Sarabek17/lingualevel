@@ -7,6 +7,7 @@ from datetime import UTC, datetime
 
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.events import CoursePublished, bus
 from app.core.exceptions import NotFoundError
 from app.modules.content.models import (
     Course,
@@ -55,8 +56,11 @@ class ContentService:
 
     async def set_course_status(self, course_id: uuid.UUID, status: PublishStatus) -> Course:
         course = await self.get_course(course_id)
+        was_published = course.status == PublishStatus.published
         course.status = status
         await self.repo.flush()
+        if status == PublishStatus.published and not was_published:
+            await bus.publish(CoursePublished(course_id=course.id, title=course.title))
         return course
 
     async def delete_course(self, course_id: uuid.UUID) -> None:
@@ -140,6 +144,12 @@ class ContentService:
         return lesson
 
     # ── Section ──
+    async def get_section(self, section_id: uuid.UUID) -> LessonSection:
+        section = await self.repo.get_section(section_id)
+        if section is None:
+            raise NotFoundError("Bo'lim topilmadi")
+        return section
+
     async def add_section(self, lesson_id: uuid.UUID, data: SectionIn) -> LessonSection:
         await self.get_lesson(lesson_id)
         order = data.order_index or await self.repo.next_section_order(lesson_id)
@@ -150,6 +160,7 @@ class ContentService:
             body=data.body,
             media_id=data.media_id,
             transcript=data.transcript,
+            payload=data.payload,
         )
         self.repo.add(section)
         await self.repo.flush()

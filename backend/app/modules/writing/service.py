@@ -12,6 +12,7 @@ from sqlalchemy import desc, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import settings
+from app.core.events import SubmissionReviewed, bus
 from app.core.exceptions import ConflictError, NotFoundError, PermissionError
 from app.modules.ai.review_status import SubmissionStatus
 from app.modules.ai.schemas import WritingFeedback
@@ -94,6 +95,15 @@ class WritingService:
         sub.teacher_comment = comment
         await self._finalize(sub, final_score, reviewer=teacher.id)
         await self.db.flush()
+        await bus.publish(
+            SubmissionReviewed(
+                user_id=sub.user_id,
+                kind="writing",
+                final_score=final_score,
+                lesson_id=sub.lesson_id,
+                teacher_comment=comment,
+            )
+        )
         return sub
 
     async def _finalize(

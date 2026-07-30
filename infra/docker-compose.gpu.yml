@@ -41,7 +41,8 @@ services:
               capabilities: [gpu]
     restart: unless-stopped
 
-  # CPU worker endi faqat yengil (cpu) navbatni oladi
+  # CPU worker endi faqat yengil (cpu) navbatni oladi (+beat — faqat shu bitta)
   worker-cpu:
     command: >
       celery -A app.worker.celery_app worker -Q cpu --concurrency=4 -l info
+      --beat --schedule=/tmp/celerybeat-schedule

@@ -17,6 +17,7 @@ from sqlalchemy import (
     Text,
     UniqueConstraint,
 )
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.db import Base, SoftDeleteMixin, TimestampMixin, UUIDMixin
@@ -41,6 +42,7 @@ class SectionType(str, enum.Enum):
     image = "image"
     writing = "writing"  # o'qituvchi yozgan insho topshirig'i (body = prompt)
     speaking = "speaking"  # gapirish topshirig'i (body = prompt, transcript = reference)
+    game = "game"  # o'yinli mashq (payload = {game_type, data, config})
 
 
 class PublishStatus(str, enum.Enum):
@@ -127,5 +129,7 @@ class LessonSection(UUIDMixin, TimestampMixin, Base):
     )
     # Listening uchun audio transkripti (javobdan keyin ko'rsatiladi)
     transcript: Mapped[str | None] = mapped_column(Text, nullable=True)
+    # Game bo'lim manbasi: {game_type: str, data: {pairs|sentences}, config: {...}}
+    payload: Mapped[dict | None] = mapped_column(JSONB, nullable=True)
 
     lesson: Mapped[Lesson] = relationship(back_populates="sections")

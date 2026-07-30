@@ -7,6 +7,7 @@ cpu navbati: Piper TTS, LanguageTool, eksport — kengroq.
 from __future__ import annotations
 
 from celery import Celery
+from celery.schedules import crontab
 
 from app.core.config import settings
 from app.models_registry import metadata  # noqa: F401 — barcha jadvallar (FK) ro'yxatga olinadi
@@ -26,10 +27,23 @@ celery_app.conf.update(
         "app.modules.ai.tasks.evaluate_writing": {"queue": "gpu"},
         "app.modules.ai.tasks.evaluate_speaking": {"queue": "gpu"},
         "app.modules.ai.tasks.generate_tts": {"queue": "cpu"},
+        "app.modules.notifications.tasks.send_daily_reminders": {"queue": "cpu"},
+        "app.modules.notifications.tasks.send_streak_warnings": {"queue": "cpu"},
+    },
+    # Kunlik eslatmalar — worker `--beat` bilan ishga tushadi (bitta worker deploy)
+    beat_schedule={
+        "daily-reminders": {
+            "task": "app.modules.notifications.tasks.send_daily_reminders",
+            "schedule": crontab(hour=10, minute=0),
+        },
+        "streak-warnings": {
+            "task": "app.modules.notifications.tasks.send_streak_warnings",
+            "schedule": crontab(hour=19, minute=0),
+        },
     },
 )
 
-celery_app.autodiscover_tasks(["app.modules.ai"])
+celery_app.autodiscover_tasks(["app.modules.ai", "app.modules.notifications"])
 
 
 def enqueue(task_name: str, *args: object) -> None:

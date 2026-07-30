@@ -51,6 +51,13 @@ async def create_test(payload: TestCreate, db: DbSession) -> TestOut:
     return TestOut.model_validate(await TestingService(db).create_test(payload))
 
 
+@admin_router.get("/lessons/{lesson_id}/test", response_model=TestOut | None)
+async def get_lesson_test(lesson_id: uuid.UUID, db: DbSession) -> TestOut | None:
+    """Darsga biriktirilgan test (bo'lmasa null) — muharrir shu orqali topadi."""
+    test = await TestingService(db).find_lesson_test(lesson_id)
+    return TestOut.model_validate(test) if test is not None else None
+
+
 @admin_router.post("/tests/{test_id}/questions", response_model=TestOut)
 async def attach_questions(
     test_id: uuid.UUID, payload: AttachQuestions, db: DbSession

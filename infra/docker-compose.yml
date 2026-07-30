@@ -70,9 +70,11 @@ services:
     volumes:
       - media:/data/media
       - models:/data/models
-    # CPU rejimida bitta worker HAMMA navbatni (gpu+cpu) oladi
+    # CPU rejimida bitta worker HAMMA navbatni (gpu+cpu) oladi.
+    # --beat: kunlik eslatma tasklari jadvali (bitta worker deploy'da xavfsiz).
     command: >
       celery -A app.worker.celery_app worker -Q gpu,cpu --concurrency=4 -l info
+      --beat --schedule=/tmp/celerybeat-schedule
     restart: unless-stopped
 
   nginx:

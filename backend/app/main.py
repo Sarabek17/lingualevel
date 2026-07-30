@@ -17,6 +17,8 @@ from app.modules.analytics.router import router as analytics_router
 from app.modules.analytics.subscriber import register_analytics_subscribers
 from app.modules.content.router import router as content_router
 from app.modules.media.router import router as media_router
+from app.modules.notifications.router import router as notifications_router
+from app.modules.notifications.subscriber import register_notification_subscribers
 from app.modules.path.router import router as path_router
 from app.modules.speaking.router import review_router as speaking_review_router
 from app.modules.speaking.router import router as speaking_router
@@ -53,6 +55,7 @@ def create_app() -> FastAPI:
 
     # Domen hodisalari tinglovchilari
     register_analytics_subscribers()
+    register_notification_subscribers()
 
     # Routerlar (barchasi /api/v1 ostida)
     p = settings.api_prefix
@@ -61,6 +64,7 @@ def create_app() -> FastAPI:
         users_router,
         content_router,
         media_router,
+        notifications_router,
         path_router,
         testing_router,
         testing_admin_router,

@@ -11,8 +11,8 @@ import uuid
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.events import ActivityCompleted, bus
-from app.core.exceptions import LessonLockedError
-from app.modules.content.models import Lesson, PublishStatus
+from app.core.exceptions import LessonLockedError, ValidationError
+from app.modules.content.models import Lesson, PublishStatus, SectionType
 from app.modules.content.service import ContentService
 from app.modules.path.badges import BadgeContext, newly_earned
 from app.modules.path.models import LessonState, UserLessonProgress
@@ -93,15 +93,35 @@ class PathService:
             total_count=len(lessons),
         )
 
-    async def get_lesson_for_student(self, user: User, lesson_id: uuid.UUID) -> Lesson:
-        """Ochilish tekshiruvi bilan dars kontentini qaytaradi."""
+    async def _ensure_lesson_unlocked(self, user: User, lesson_id: uuid.UUID) -> None:
         course_id = await self.content.course_of_lesson(lesson_id)
         ordered = [lesson.id for lesson in await self.content.ordered_published_lessons(course_id)]
         completed_ids = await self.repo.completed_lesson_ids(user.id)
         states = compute_states(ordered, completed_ids)
         if states.get(lesson_id, LessonState.locked) == LessonState.locked:
             raise LessonLockedError("Bu dars hali ochilmagan")
+
+    async def get_lesson_for_student(self, user: User, lesson_id: uuid.UUID) -> Lesson:
+        """Ochilish tekshiruvi bilan dars kontentini qaytaradi."""
+        await self._ensure_lesson_unlocked(user, lesson_id)
         return await self.content.get_lesson_detail(lesson_id)
+
+    # ── O'yinli bo'lim natijasi ──
+    async def complete_game(
+        self, user: User, section_id: uuid.UUID, score_percent: int
+    ) -> ProgressionResult:
+        """O'yin tugadi — ball progressga yoziladi (test bilan bir xil qoidalar).
+
+        O'yin balli klientda hisoblanadi (arkada mashqi, past-stavka faoliyat);
+        yakuniy nazorat baribir server tomonda baholanadigan checkpoint testlarda.
+        """
+        section = await self.content.get_section(section_id)
+        if section.type != SectionType.game:
+            raise ValidationError("Bu bo'lim o'yin emas")
+        await self._ensure_lesson_unlocked(user, section.lesson_id)
+        return await self.on_activity_completed(
+            user, section.lesson_id, score_percent, activity_type="game"
+        )
 
     # ── Faoliyat tugadi (testing/vocab chaqiradi) ──
     async def on_activity_completed(
@@ -190,7 +210,15 @@ class PathService:
                 score_percent=score_percent,
                 passed=passed,
                 occurred_at=self.clock.now(),
-                context={"stars": stars, "xp_gained": xp_gained},
+                context={
+                    "stars": stars,
+                    "xp_gained": xp_gained,
+                    "lesson_completed": newly_completed,
+                    "lesson_title": lesson.title,
+                    "streak_days": user.streak_days,
+                    "unlocked_lesson_id": str(unlocked_id) if unlocked_id else None,
+                    "new_badges": [b.title for b in new_badges],
+                },
             )
         )
 

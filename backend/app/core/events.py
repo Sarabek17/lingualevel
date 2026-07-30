@@ -36,6 +36,25 @@ class ActivityCompleted(DomainEvent):
     context: dict[str, object] = field(default_factory=dict)
 
 
+@dataclass(frozen=True)
+class SubmissionReviewed(DomainEvent):
+    """O'qituvchi writing/speaking topshiriqni tasdiqladi — kursantga xabar."""
+
+    user_id: uuid.UUID
+    kind: str  # "writing" | "speaking"
+    final_score: int
+    lesson_id: uuid.UUID | None
+    teacher_comment: str = ""
+
+
+@dataclass(frozen=True)
+class CoursePublished(DomainEvent):
+    """Yangi kurs e'lon qilindi — barcha kursantlarga xabar."""
+
+    course_id: uuid.UUID
+    title: str
+
+
 Handler = Callable[[DomainEvent], Awaitable[None] | None]
 
 

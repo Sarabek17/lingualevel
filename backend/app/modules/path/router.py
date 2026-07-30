@@ -10,9 +10,11 @@ from app.core.deps import CurrentUser, DbSession
 from app.modules.content.schemas import CourseOut
 from app.modules.content.service import ContentService
 from app.modules.path.schemas import (
+    GameResultIn,
     GamificationSummary,
     LeaderboardEntry,
     LearningPathOut,
+    ProgressionResult,
     StudentLessonOut,
 )
 from app.modules.path.service import PathService
@@ -42,6 +44,14 @@ async def open_lesson(
     lesson = await PathService(db).get_lesson_for_student(user, lesson_id)
     test_id = await TestingService(db).find_lesson_test_id(lesson_id)
     return StudentLessonOut.model_validate(lesson).model_copy(update={"test_id": test_id})
+
+
+@router.post("/sections/{section_id}/game-result", response_model=ProgressionResult)
+async def submit_game_result(
+    section_id: uuid.UUID, payload: GameResultIn, user: CurrentUser, db: DbSession
+) -> ProgressionResult:
+    """O'yinli bo'lim tugadi — ball progress/XP/streak'ka yoziladi."""
+    return await PathService(db).complete_game(user, section_id, payload.score_percent)
 
 
 @router.get("/gamification", response_model=GamificationSummary)

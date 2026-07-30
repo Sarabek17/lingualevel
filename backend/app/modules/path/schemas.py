@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import uuid
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
 
 from app.modules.content.models import SkillType
 from app.modules.content.schemas import LessonDetailOut
@@ -49,6 +49,12 @@ class BadgeOut(BaseModel):
     title: str
     description: str
     icon: str
+
+
+class GameResultIn(BaseModel):
+    """O'yin tugagach kursant yuboradigan natija."""
+
+    score_percent: int = Field(ge=0, le=100)
 
 
 class ProgressionResult(BaseModel):

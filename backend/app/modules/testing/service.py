@@ -96,6 +96,10 @@ class TestingService:
         test = await self.repo.get_test_by_lesson(lesson_id)
         return test.id if test is not None else None
 
+    async def find_lesson_test(self, lesson_id: uuid.UUID) -> Test | None:
+        """Darsga biriktirilgan test obyekti (muharrir uchun; bo'lmasa None)."""
+        return await self.repo.get_test_by_lesson(lesson_id)
+
     async def attach_questions(self, test_id: uuid.UUID, question_ids: list[uuid.UUID]) -> Test:
         await self.get_test(test_id)
         order = await self.repo.max_order_in_test(test_id)

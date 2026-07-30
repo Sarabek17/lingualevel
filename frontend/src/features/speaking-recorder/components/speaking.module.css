@@ -11,7 +11,7 @@
 }
 .promptBox {
   background: var(--c-primary-soft);
-  border: 1px solid #c7d2fe;
+  border: 1px solid var(--c-teal-200);
   border-radius: var(--radius-lg);
   padding: 16px 20px;
   font-family: var(--font-display);

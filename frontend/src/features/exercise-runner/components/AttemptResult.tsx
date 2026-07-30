@@ -19,21 +19,21 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
   return (
     <div style={wrap}>
       <div style={{ width: 560, maxWidth: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
-        <div style={{ ...trophy, background: result.passed ? 'linear-gradient(135deg,#F59E0B,#FBBF24)' : 'linear-gradient(135deg,#6D28D9,#818CF8)' }}>
+        <div style={{ ...trophy, background: result.passed ? 'linear-gradient(135deg,#de9a2e,#f4c55e)' : 'linear-gradient(135deg,#0f766e,#5fc3b8)' }}>
           {result.passed ? '🏆' : '💪'}
         </div>
         <div style={{ textAlign: 'center' }}>
           <div style={{ fontFamily: 'var(--font-display)', fontSize: 34, fontWeight: 700, color: '#fff' }}>
             {result.passed ? 'Dars tugatildi!' : 'Yana urinib ko‘ring'}
           </div>
-          <div style={{ fontSize: 15, color: '#C7D2FE', marginTop: 6 }}>
+          <div style={{ fontSize: 15, color: '#a6ded6', marginTop: 6 }}>
             {correct} / {result.results.length} savol to‘g‘ri
           </div>
         </div>
 
         {/* Statistika kartalari */}
         <div style={{ display: 'flex', gap: 14, width: '100%' }}>
-          <StatCard value={`+${prog?.xp_gained ?? 0}`} label="XP olindi" color="#FBBF24" />
+          <StatCard value={`+${prog?.xp_gained ?? 0}`} label="XP olindi" color="#f4c55e" />
           <StatCard value={`${result.score_percent}%`} label="Aniqlik" color="#34D399" />
           <StatCard value={`${result.stars}★`} label="Yulduz" color="#fff" />
         </div>
@@ -41,7 +41,7 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
         {/* Yulduzlar + savol tahlili */}
         <div style={{ background: '#fff', borderRadius: 16, padding: '20px 24px', width: '100%', boxSizing: 'border-box' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            <div style={{ fontSize: 13, fontWeight: 600, color: '#57534e' }}>Natija</div>
+            <div style={{ fontSize: 13, fontWeight: 600, color: '#5b6a66' }}>Natija</div>
             <StarRating value={result.stars} max={3} size={26} animate />
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 14, maxHeight: 200, overflowY: 'auto' }}>
@@ -49,8 +49,8 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
               <div key={r.question_id} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13 }}>
                 <span>{r.is_correct === null ? '⏳' : r.is_correct ? '✅' : '❌'}</span>
                 <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ fontWeight: 600, color: '#292524' }}>{i + 1}. {promptById.get(r.question_id) ?? ''}</div>
-                  <div style={{ color: '#78716c' }}>{r.points_awarded} / {r.max_points} ball</div>
+                  <div style={{ fontWeight: 600, color: '#23302e' }}>{i + 1}. {promptById.get(r.question_id) ?? ''}</div>
+                  <div style={{ color: '#5b6a66' }}>{r.points_awarded} / {r.max_points} ball</div>
                 </div>
               </div>
             ))}
@@ -87,13 +87,13 @@ function StatCard({ value, label, color }: { value: string; label: string; color
   return (
     <div style={{ flex: 1, background: 'rgba(255,255,255,.08)', border: '1px solid rgba(255,255,255,.14)', borderRadius: 16, padding: 18, textAlign: 'center' }}>
       <div style={{ fontFamily: 'var(--font-display)', fontSize: 28, fontWeight: 700, color }}>{value}</div>
-      <div style={{ fontSize: 12, color: '#C7D2FE', marginTop: 2 }}>{label}</div>
+      <div style={{ fontSize: 12, color: '#a6ded6', marginTop: 2 }}>{label}</div>
     </div>
   );
 }
 
 const wrap: CSSProperties = {
-  background: 'linear-gradient(180deg,#1E1B4B,#312E81 60%,#4338CA)',
+  background: 'linear-gradient(180deg,#08302e,#0a5450 60%,#12817b)',
   borderRadius: 16,
   minHeight: '72vh',
   display: 'flex',
@@ -107,4 +107,4 @@ const trophy: CSSProperties = {
   fontSize: 40, boxShadow: '0 0 0 10px rgba(251,191,36,.2),0 0 0 22px rgba(251,191,36,.08)',
 };
 const ghostBtn: CSSProperties = { flex: 1, padding: 14, borderRadius: 12, border: '1px solid rgba(255,255,255,.35)', background: 'transparent', color: '#fff', fontWeight: 600, fontSize: 14, cursor: 'pointer' };
-const primaryBtn: CSSProperties = { flex: 2, padding: 14, borderRadius: 12, border: 'none', background: '#fff', color: '#312E81', fontWeight: 700, fontSize: 15, cursor: 'pointer', boxShadow: '0 8px 24px rgba(0,0,0,.3)' };
+const primaryBtn: CSSProperties = { flex: 2, padding: 14, borderRadius: 12, border: 'none', background: '#fff', color: '#0a5450', fontWeight: 700, fontSize: 15, cursor: 'pointer', boxShadow: '0 8px 24px rgba(0,0,0,.3)' };

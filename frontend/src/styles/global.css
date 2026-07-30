@@ -215,7 +215,7 @@ img {
 }
 .btn-gradient:hover {
   background: var(--grad-brand);
-  box-shadow: 0 4px 14px rgba(109, 40, 217, 0.4);
+  box-shadow: 0 4px 14px rgba(18, 129, 123, 0.34);
 }
 .btn-secondary {
   background: var(--surface);
@@ -311,19 +311,19 @@ img {
   color: var(--c-primary);
 }
 .pill-gold {
-  background: #fffbeb;
+  background: #faf0db;
   color: var(--c-gold-dark);
 }
 .pill-blue {
-  background: #e0e7ff;
-  color: var(--c-primary);
+  background: #e3eff3;
+  color: #2c6b82;
 }
 .pill-green {
-  background: #ecfdf5;
+  background: var(--c-success-soft);
   color: var(--c-success);
 }
 .pill-red {
-  background: #fff1f2;
+  background: #f7e4e3;
   color: var(--c-red-dark);
 }
 
@@ -338,12 +338,13 @@ img {
   font-size: 0.78rem;
   line-height: 1;
 }
-.lvl-A1 { background: #e0f2fe; color: #0369a1; }
-.lvl-A2 { background: #ccfbf1; color: #0f766e; }
-.lvl-B1 { background: #e0e7ff; color: #4338ca; }
-.lvl-B2 { background: #ede9fe; color: #6d28d9; }
-.lvl-C1 { background: #fae8ff; color: #a21caf; }
-.lvl-C2 { background: #fce7f3; color: #be185d; }
+/* CEFR — sovuqdan iliqqa muloyim progressiya ("daraja oshgani sari isiysan") */
+.lvl-A1 { background: #e3eff3; color: #2c6b82; } /* osmon */
+.lvl-A2 { background: #d9ede8; color: #197a70; } /* teal (brendga yaqin) */
+.lvl-B1 { background: #deebd9; color: #467c4e; } /* yashil */
+.lvl-B2 { background: #f3ead5; color: #93671c; } /* amber */
+.lvl-C1 { background: #f1e3d9; color: #9a583a; } /* loy */
+.lvl-C2 { background: #f1dddf; color: #9c4650; } /* marjon */
 
 /* ─────────────────────────  Progress bar  ───────────────────────── */
 

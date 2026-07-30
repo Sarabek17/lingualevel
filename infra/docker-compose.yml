@@ -24,7 +24,7 @@ services:
   languagetool:
     image: erikvl87/languagetool:latest
     environment:
-      langtool_languageModel: /ngrams   # ixtiyoriy n-gram (yaxshiroq aniqlik)
+      # langtool_languageModel: /ngrams — ixtiyoriy n-gram; faqat /ngrams volume ulanganda yoqing
       Java_Xmx: 1g
     expose:
       - "8010"

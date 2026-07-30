@@ -53,13 +53,13 @@ export function DashboardHome() {
           <div style={heroCard}>
             <div style={{ position: 'absolute', right: -40, top: -40, width: 220, height: 220, borderRadius: 999, background: 'rgba(255,255,255,.06)' }} />
             <div style={{ position: 'absolute', right: 40, bottom: -70, width: 160, height: 160, borderRadius: 999, background: 'rgba(255,255,255,.05)' }} />
-            <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: '#C7D2FE' }}>
+            <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: '#a6ded6' }}>
               Kaldirilgan joydan davom eting
             </div>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, marginTop: 10 }}>
               {firstCourse?.title ?? 'Kursni tanlang'}
             </div>
-            <div style={{ fontSize: 14, color: '#C7D2FE', marginTop: 6 }}>
+            <div style={{ fontSize: 14, color: '#a6ded6', marginTop: 6 }}>
               {currentUnit ? `${currentUnit.title} · ${totalCount - doneCount} dars qoldi` : 'Yangi kursni boshlang'}
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 20, position: 'relative' }}>
@@ -70,7 +70,7 @@ export function DashboardHome() {
                 ▶ Davom etish
               </button>
               <div style={{ flex: 1, maxWidth: 280 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, color: '#C7D2FE', marginBottom: 6 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, color: '#a6ded6', marginBottom: 6 }}>
                   <span>Kurs jarayoni</span>
                   <span>{coursePct}%</span>
                 </div>
@@ -86,12 +86,12 @@ export function DashboardHome() {
             <div style={whiteCard}>
               <div style={cardLabel}>Kunlik maqsad</div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 14 }}>
-                <Ring size={88} stroke={9} pct={goalPct} color="#059669" track="#F5F5F4"
-                  center={<><tspan x="44" y="42" fontSize="17" fontWeight="700" fill="#292524" fontFamily="Lexend">{xpToday}</tspan><tspan x="44" y="57" fontSize="10" fill="#78716c">/ {goal} XP</tspan></>} />
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13, color: '#57534e' }}>
-                  <span style={legendRow}><span style={{ ...dot, background: '#059669' }} />{completed} dars tugatildi</span>
-                  <span style={legendRow}><span style={{ ...dot, background: '#7C3AED' }} />🔥 {gam.data?.streak_days ?? 0} kunlik seriya</span>
-                  <span style={{ fontSize: 12, color: '#A8A29E' }}>{goalPct >= 100 ? 'Maqsad bajarildi!' : `Seriya uchun ${goal - xpToday} XP`}</span>
+                <Ring size={88} stroke={9} pct={goalPct} color="#2e9e6b" track="#efede5"
+                  center={<><tspan x="44" y="42" fontSize="17" fontWeight="700" fill="#23302e" fontFamily="Lexend">{xpToday}</tspan><tspan x="44" y="57" fontSize="10" fill="#5b6a66">/ {goal} XP</tspan></>} />
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13, color: '#5b6a66' }}>
+                  <span style={legendRow}><span style={{ ...dot, background: '#2e9e6b' }} />{completed} dars tugatildi</span>
+                  <span style={legendRow}><span style={{ ...dot, background: '#e8823c' }} />🔥 {gam.data?.streak_days ?? 0} kunlik seriya</span>
+                  <span style={{ fontSize: 12, color: '#98a49f' }}>{goalPct >= 100 ? 'Maqsad bajarildi!' : `Seriya uchun ${goal - xpToday} XP`}</span>
                 </div>
               </div>
             </div>
@@ -99,13 +99,13 @@ export function DashboardHome() {
             <div style={whiteCard}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
                 <span style={cardLabel}>Haftalik faollik</span>
-                <span style={{ fontSize: 12, color: '#A8A29E' }}>{week.reduce((s, d) => s + d.count, 0)} ta</span>
+                <span style={{ fontSize: 12, color: '#98a49f' }}>{week.reduce((s, d) => s + d.count, 0)} ta</span>
               </div>
               <div style={{ display: 'flex', gap: 10, marginTop: 16, alignItems: 'flex-end', height: 80 }}>
                 {week.map((d) => (
                   <div key={d.label} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, flex: 1 }}>
-                    <div style={{ width: 22, height: Math.max(8, (d.count / weekMax) * 56), borderRadius: 6, background: d.today ? '#4338CA' : d.count ? '#818CF8' : '#E0E7FF' }} />
-                    <span style={{ fontSize: 11, color: d.today ? '#4338CA' : '#A8A29E', fontWeight: d.today ? 600 : 400 }}>{d.label}</span>
+                    <div style={{ width: 22, height: Math.max(8, (d.count / weekMax) * 56), borderRadius: 6, background: d.today ? '#12817b' : d.count ? '#5fc3b8' : '#cdeae5' }} />
+                    <span style={{ fontSize: 11, color: d.today ? '#12817b' : '#98a49f', fontWeight: d.today ? 600 : 400 }}>{d.label}</span>
                   </div>
                 ))}
               </div>
@@ -122,15 +122,15 @@ export function DashboardHome() {
               {upNext.length === 0 && <span className="muted small">Barcha darslar tugatilgan yoki kurs yo'q.</span>}
               {upNext.map((n, i) => {
                 const locked = n.state === 'locked';
-                const badgeBg = locked ? '#F5F5F4' : i === 0 ? '#EEF2FF' : '#FAE8FF';
-                const badgeFg = locked ? '#A8A29E' : i === 0 ? '#4338CA' : '#A21CAF';
+                const badgeBg = locked ? '#efede5' : i === 0 ? '#e2f1ee' : '#f3ead5';
+                const badgeFg = locked ? '#98a49f' : i === 0 ? '#12817b' : '#b0740f';
                 return (
                   <div key={n.lesson_id} style={{ ...nextCard, opacity: locked ? 0.55 : 1, cursor: locked ? 'default' : 'pointer' }}
                     onClick={() => !locked && navigate(`/lesson/${n.lesson_id}`)}>
                     <div style={{ ...nextBadge, background: badgeBg, color: badgeFg }}>{locked ? '🔒' : SKILL_ICONS[n.skill]}</div>
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: 14, fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{n.title}</div>
-                      <div style={{ fontSize: 12, color: '#78716c' }}>{locked ? 'Qulf' : 'Ochiq'}</div>
+                      <div style={{ fontSize: 12, color: '#5b6a66' }}>{locked ? 'Qulf' : 'Ochiq'}</div>
                     </div>
                   </div>
                 );
@@ -144,23 +144,23 @@ export function DashboardHome() {
           {/* Daraja jarayoni */}
           <div style={{ ...whiteCard, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             <div style={{ ...cardLabel, alignSelf: 'flex-start' }}>Daraja jarayoni</div>
-            <Ring size={150} stroke={12} pct={lvlPct} gradient track="#F5F5F4"
-              center={<><tspan x="75" y="70" fontSize="26" fontWeight="700" fill="#292524" fontFamily="Lexend">{user?.level}</tspan><tspan x="75" y="90" fontSize="11" fill="#78716c">{gam.data?.xp_total ?? 0} XP</tspan></>} />
-            <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', marginTop: 10, fontSize: 12, color: '#78716c' }}>
-              <span style={{ fontWeight: 700, color: '#4338CA' }}>{user?.level}</span>
+            <Ring size={150} stroke={12} pct={lvlPct} gradient track="#efede5"
+              center={<><tspan x="75" y="70" fontSize="26" fontWeight="700" fill="#23302e" fontFamily="Lexend">{user?.level}</tspan><tspan x="75" y="90" fontSize="11" fill="#5b6a66">{gam.data?.xp_total ?? 0} XP</tspan></>} />
+            <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', marginTop: 10, fontSize: 12, color: '#5b6a66' }}>
+              <span style={{ fontWeight: 700, color: '#12817b' }}>{user?.level}</span>
               <span>{lvlPct}% keyingi darajaga</span>
             </div>
           </div>
 
           {/* AI maslahat */}
           <div style={aiCard}>
-            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg,#EEF2FF,transparent 60%)' }} />
+            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg,#e2f1ee,transparent 60%)' }} />
             <div style={{ position: 'relative' }}>
               <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                 <div style={aiMark}>✦</div>
-                <span style={{ fontSize: 13, fontWeight: 700, color: '#4338CA' }}>AI ustoz maslahati</span>
+                <span style={{ fontSize: 13, fontWeight: 700, color: '#12817b' }}>AI ustoz maslahati</span>
               </div>
-              <div style={{ fontSize: 14, lineHeight: 1.55, marginTop: 10, color: '#292524' }}>
+              <div style={{ fontSize: 14, lineHeight: 1.55, marginTop: 10, color: '#23302e' }}>
                 {weakest
                   ? <>Eng zaif ko'nikmangiz — <b>{SKILL_ICONS[weakest.skill]} {weakest.skill}</b> (o'rtacha {Math.round(weakest.avg_score)}%). Shu bo'yicha mashq qiling.</>
                   : <>Bugun bitta dars bajaring va seriyangizni davom ettiring. Kichik qadamlar katta natija beradi.</>}
@@ -176,14 +176,14 @@ export function DashboardHome() {
           <div style={whiteCard}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
               <span style={cardLabel}>So'nggi 5 hafta</span>
-              <span style={{ fontSize: 11, color: '#A8A29E' }}>faollik</span>
+              <span style={{ fontSize: 11, color: '#98a49f' }}>faollik</span>
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7,1fr)', gap: 5, marginTop: 14 }}>
               {heatmap(dash.data?.recent ?? []).map((lvl, i) => (
                 <div key={i} style={{ aspectRatio: '1', borderRadius: 4, background: HEAT[lvl] }} />
               ))}
             </div>
-            <div style={{ display: 'flex', gap: 6, alignItems: 'center', marginTop: 12, fontSize: 11, color: '#A8A29E' }}>
+            <div style={{ display: 'flex', gap: 6, alignItems: 'center', marginTop: 12, fontSize: 11, color: '#98a49f' }}>
               Kam{HEAT.map((c, i) => <span key={i} style={{ width: 10, height: 10, borderRadius: 3, background: c }} />)}Ko'p
             </div>
           </div>
@@ -208,7 +208,7 @@ function Ring({ size, stroke, pct, color, gradient, track, center }: {
       {gradient && (
         <defs>
           <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#4338CA" /><stop offset="1" stopColor="#7C3AED" />
+            <stop offset="0" stopColor="#12817b" /><stop offset="1" stopColor="#17998c" />
           </linearGradient>
         </defs>
       )}
@@ -233,7 +233,7 @@ function weeklyActivity(recent: RecentActivity[]) {
   return labels.map((label, i) => ({ label, count: counts[i]!, today: i === todayIdx }));
 }
 
-const HEAT = ['#EEF2FF', '#C7D2FE', '#818CF8', '#4338CA'];
+const HEAT = ['#e2f1ee', '#a6ded6', '#5fc3b8', '#12817b'];
 function heatmap(recent: RecentActivity[]): number[] {
   const byDay = new Map<string, number>();
   for (const r of recent) {
@@ -257,13 +257,13 @@ function levelProgress(xp: number): number {
 }
 
 // ── Uslublar (dizayn 07 aniq qiymatlari) ──
-const whiteCard: CSSProperties = { background: '#fff', border: '1px solid #E7E5E4', borderRadius: 16, padding: 22 };
-const cardLabel: CSSProperties = { fontSize: 13, fontWeight: 600, color: '#57534e' };
-const heroCard: CSSProperties = { background: 'linear-gradient(135deg,#4338CA 0%,#6D28D9 70%,#7C3AED 100%)', borderRadius: 16, padding: '28px 32px', color: '#fff', position: 'relative', overflow: 'hidden' };
-const heroBtn: CSSProperties = { padding: '12px 28px', borderRadius: 10, border: 'none', background: '#fff', color: '#4338CA', fontWeight: 700, fontSize: 14, cursor: 'pointer', boxShadow: '0 6px 16px rgba(0,0,0,.2)', whiteSpace: 'nowrap' };
+const whiteCard: CSSProperties = { background: '#fefdfb', border: '1px solid #e7e2d8', borderRadius: 16, padding: 22 };
+const cardLabel: CSSProperties = { fontSize: 13, fontWeight: 600, color: '#5b6a66' };
+const heroCard: CSSProperties = { background: 'linear-gradient(135deg,#159a8f 0%,#0e7a76 62%,#0b6467 100%)', borderRadius: 16, padding: '28px 32px', color: '#fff', position: 'relative', overflow: 'hidden' };
+const heroBtn: CSSProperties = { padding: '12px 28px', borderRadius: 10, border: 'none', background: '#fff', color: '#12817b', fontWeight: 700, fontSize: 14, cursor: 'pointer', boxShadow: '0 6px 16px rgba(0,0,0,.2)', whiteSpace: 'nowrap' };
 const legendRow: CSSProperties = { display: 'flex', gap: 8, alignItems: 'center' };
 const dot: CSSProperties = { width: 8, height: 8, borderRadius: 2, flexShrink: 0 };
-const nextCard: CSSProperties = { flex: 1, border: '1px solid #E7E5E4', borderRadius: 12, padding: 14, display: 'flex', gap: 12, alignItems: 'center', minWidth: 0 };
+const nextCard: CSSProperties = { flex: 1, border: '1px solid #e7e2d8', borderRadius: 12, padding: 14, display: 'flex', gap: 12, alignItems: 'center', minWidth: 0 };
 const nextBadge: CSSProperties = { width: 38, height: 38, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 15, flexShrink: 0 };
-const aiCard: CSSProperties = { background: '#fff', border: '1px solid #C7D2FE', borderRadius: 16, padding: 20, position: 'relative', overflow: 'hidden' };
-const aiMark: CSSProperties = { width: 32, height: 32, borderRadius: 999, background: 'linear-gradient(135deg,#4338CA,#7C3AED)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14 };
+const aiCard: CSSProperties = { background: '#fefdfb', border: '1px solid #a6ded6', borderRadius: 16, padding: 20, position: 'relative', overflow: 'hidden' };
+const aiMark: CSSProperties = { width: 32, height: 32, borderRadius: 999, background: 'linear-gradient(135deg,#12817b,#17998c)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14 };

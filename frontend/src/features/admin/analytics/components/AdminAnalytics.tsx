@@ -25,9 +25,9 @@ import {
 } from '../api/adminAnalyticsApi';
 import styles from '../../admin.module.css';
 
-// LinguaLevel indigo/violet palitrasi — CEFR darajalari uchun barqaror ranglar.
-const LEVEL_COLORS = ['#4338CA', '#6D28D9', '#7C3AED', '#818CF8', '#A21CAF', '#BE185D'];
-const AXIS = '#A8A29E';
+// "Tinch Teal & Qum" — CEFR sovuqdan→iliqqa muloyim ramp (nishonlar bilan bir xil).
+const LEVEL_COLORS = ['#2c6b82', '#197a70', '#467c4e', '#93671c', '#9a583a', '#9c4650'];
+const AXIS = '#98a49f';
 
 export function AdminAnalytics() {
   const students = useAdminStudents();
@@ -146,8 +146,8 @@ export function AdminAnalytics() {
               <BarChart data={topXp} layout="vertical" margin={{ left: 10, right: 20 }}>
                 <XAxis type="number" stroke={AXIS} fontSize={12} />
                 <YAxis type="category" dataKey="name" width={110} stroke={AXIS} fontSize={11} />
-                <Tooltip cursor={{ fill: 'rgba(67,56,202,0.08)' }} />
-                <Bar dataKey="XP" fill="#4338CA" radius={[0, 6, 6, 0]} />
+                <Tooltip cursor={{ fill: 'rgba(18,129,123,0.08)' }} />
+                <Bar dataKey="XP" fill="#12817b" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           ) : (
@@ -166,7 +166,7 @@ export function AdminAnalytics() {
                 <Tooltip cursor={{ fill: 'rgba(225,29,72,0.08)' }} />
                 <Bar dataKey="foiz" radius={[6, 6, 0, 0]}>
                   {weakChart.map((d, i) => (
-                    <Cell key={i} fill={d.foiz < 50 ? '#E11D48' : d.foiz < 75 ? '#F59E0B' : '#059669'} />
+                    <Cell key={i} fill={d.foiz < 50 ? '#d9534f' : d.foiz < 75 ? '#de9a2e' : '#2e9e6b'} />
                   ))}
                 </Bar>
               </BarChart>

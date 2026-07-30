@@ -33,7 +33,7 @@
   font-size: 0.85rem;
 }
 .timerLow {
-  background: #fff1f2;
+  background: #f7e4e3;
   color: var(--c-red-dark);
 }
 
@@ -77,7 +77,7 @@
 }
 .option:hover {
   border-color: var(--c-primary);
-  box-shadow: 0 2px 10px rgba(67, 56, 202, 0.08);
+  box-shadow: 0 2px 10px rgba(18, 129, 123, 0.08);
 }
 .optionSelected {
   border: 2px solid var(--c-primary);

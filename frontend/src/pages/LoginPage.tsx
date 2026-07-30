@@ -10,7 +10,7 @@ const FEATURES = [
 
 export function LoginPage() {
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', background: '#FAFAF9' }}>
+    <div style={{ minHeight: '100vh', display: 'flex', background: 'var(--bg)' }}>
       {/* Chap panel — brend gradient (tor ekranda yashiriladi) */}
       <div className="login-hero" style={heroStyle}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
@@ -31,7 +31,7 @@ export function LoginPage() {
         >
           Sizga moslashadigan ingliz tili — aksincha emas.
         </div>
-        <div style={{ marginTop: 16, fontSize: 16, color: '#C7D2FE', lineHeight: 1.6, maxWidth: 440 }}>
+        <div style={{ marginTop: 16, fontSize: 16, color: '#bfe1da', lineHeight: 1.6, maxWidth: 440 }}>
           AI joylashtiradi, AI sur‘at beradi. Kursantlar uchun yaratilgan.
         </div>
 
@@ -83,7 +83,7 @@ export function LoginPage() {
 const heroStyle: CSSProperties = {
   width: 620,
   flexShrink: 0,
-  background: 'linear-gradient(160deg,#312E81 0%,#4338CA 55%,#6D28D9 100%)',
+  background: 'linear-gradient(160deg,#0a423d 0%,#12817b 55%,#17998c 100%)',
   color: '#fff',
   padding: 56,
   display: 'flex',

@@ -1,50 +1,75 @@
-/* Dizayn tokenlari — "LinguaLevel Pro" palitrasi.
-   Indigo/violet brend + issiq "stone" neytrallar. Lexend sarlavha, Inter UI.
+/* Dizayn tokenlari — "Tinch Teal & Qum" palitrasi (ko'zga qulay).
+   Past to'yingan teal brend + issiq "qum" (sand) neytrallar. Energiya faqat
+   kichik aksentlarda (XP/streak — amber). Lexend sarlavha, Inter UI.
    Yorug' (default) va qorong'i mavzu. Barcha ranglar CSS o'zgaruvchilarida —
-   o'zgaruvchi nomlari saqlangan, shu bois barcha modul CSS'lar ishlashda davom etadi. */
+   o'zgaruvchi nomlari saqlangan, shu bois barcha modul CSS'lar ishlashda davom etadi.
+
+   Ko'z charchashini kamaytirish tamoyillari:
+   - Sof oq/qora yo'q — yumshoq issiq neytrallar (yaltirash kam).
+   - Asosiy rang past to'yingan teal — uzoq o'qishda ko'z eng kam charchaydi.
+   - Yorqin/issiq aksentlar faqat kichik geymifikatsiya elementlarida.
+   - Yumshoq, biroz teal-tusli soyalar. */
 
 :root {
-  /* Brend ranglari (indigo → violet) */
-  --c-primary: #4338ca; /* Indigo 700 */
-  --c-primary-dark: #3730a3;
-  --c-primary-darker: #312e81;
-  --c-primary-soft: #eef2ff; /* Indigo 50 */
-  --c-secondary: #6d28d9; /* Violet 700 */
-  --c-secondary-dark: #5b21b6;
-  --c-purple: #7c3aed;
-  --c-gold: #f59e0b; /* XP / yulduz (amber) */
-  --c-gold-dark: #b45309;
-  --c-flame: #f59e0b; /* streak alanga */
-  --c-red: #e11d48; /* Error (rose) */
-  --c-red-dark: #be123c;
-  --c-success: #059669;
+  /* Brend ranglari — tinch teal ramp */
+  --c-primary: #12817b; /* asosiy teal (past to'yingan) */
+  --c-primary-dark: #0e6e68; /* hover */
+  --c-primary-darker: #0a5450; /* active / havola hover / chuqur */
+  --c-primary-deep: #083e3b; /* eng chuqur (gradient/tungi) */
+  --c-primary-soft: #e3f1ee; /* yumshoq teal fon / fokus halqasi */
+  --c-teal-light: #17998c; /* yorqinroq teal (gradient yorug' nuqta / aksent) */
 
-  /* Brend gradient */
-  --grad-brand: linear-gradient(135deg, #4338ca, #7c3aed);
-  --grad-brand-90: linear-gradient(90deg, #4338ca, #7c3aed);
+  /* Teal ramp (heatmap, bar, halqa) */
+  --c-teal-50: #e3f1ee;
+  --c-teal-100: #cdeae5;
+  --c-teal-200: #a6ded6;
+  --c-teal-300: #5fc3b8;
+  --c-teal-400: #2aa79a;
 
-  /* Neytrallar (issiq stone, yorug') */
-  --bg: #fafaf9; /* Stone 50 */
-  --bg-elevated: #ffffff;
-  --bg-sunken: #f5f5f4; /* Stone 100 */
-  --surface: #ffffff;
-  --border: #e7e5e4; /* Stone 200 */
-  --border-strong: #d6d3d1; /* Stone 300 */
-  --text: #292524; /* Stone 800 */
-  --text-muted: #57534e; /* Stone 600 */
-  --text-faint: #a8a29e; /* Stone 400 */
+  /* Ikkilamchi (chart 2-tus — muloyim dengiz ko'k) */
+  --c-secondary: #0e766e; /* chuqur teal */
+  --c-secondary-dark: #0a5b54;
+  --c-purple: #5b8aa6; /* muloyim dengiz ko'k (chartlarda 2-hue) */
 
-  /* Qora sidebar (har doim qorong'i) */
-  --c-sidebar: #1c1917; /* Stone 900 */
-  --c-sidebar-hover: #292524; /* Stone 800 */
-  --c-sidebar-text: #a8a29e;
-  --c-sidebar-active: rgba(67, 56, 202, 0.35);
+  /* Aksentlar — energiya (XP / streak / yulduz) */
+  --c-gold: #de9a2e; /* amber (biroz muloyimlashtirilgan) */
+  --c-gold-dark: #b0740f;
+  --c-gold-light: #f4c55e;
+  --c-flame: #e8823c; /* streak alanga (iliq to'q sariq) */
 
-  /* Soyalar (issiq, yumshoq) */
-  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.06), 0 4px 12px rgba(28, 25, 23, 0.05);
-  --shadow-md: 0 1px 2px rgba(28, 25, 23, 0.06), 0 8px 24px rgba(28, 25, 23, 0.06);
-  --shadow-lg: 0 2px 4px rgba(28, 25, 23, 0.05), 0 12px 32px rgba(28, 25, 23, 0.12);
-  --shadow-btn: 0 4px 12px rgba(67, 56, 202, 0.28); /* tugma hover yumshoq soya */
+  /* Holat ranglari */
+  --c-success: #2e9e6b; /* muloyim emerald */
+  --c-success-soft: #e3f1e9;
+  --c-red: #d9534f; /* muloyim qizil (harsh emas) */
+  --c-red-dark: #b23e3a;
+
+  /* Brend gradientlar */
+  --grad-brand: linear-gradient(135deg, #17998c, #0c6e70);
+  --grad-brand-90: linear-gradient(90deg, #17998c, #0c6e70);
+  --grad-hero: linear-gradient(135deg, #159a8f 0%, #0e7a76 62%, #0b6467 100%);
+
+  /* Neytrallar — issiq qum (yorug'), sof oq/qora emas */
+  --bg: #f7f5f0; /* issiq qog'oz */
+  --bg-elevated: #fefdfb; /* deyarli oq (yaltiramaydi) */
+  --bg-sunken: #efede5; /* chuqurroq qum (input/well) */
+  --surface: #fefdfb;
+  --border: #e7e2d8; /* qum chegara */
+  --border-strong: #d7d1c4;
+  --text: #23302e; /* yumshoq teal-siyoh (sof qora emas) */
+  --text-muted: #5b6a66; /* muted teal-kulrang */
+  --text-faint: #98a49f;
+
+  /* Sidebar — chuqur qarag'ay (har doim qorong'i) */
+  --c-sidebar: #0e2b29; /* chuqur pine-teal */
+  --c-sidebar-hover: #16403c;
+  --c-sidebar-text: #8ea7a1;
+  --c-sidebar-active: rgba(26, 160, 147, 0.28); /* teal nur */
+
+  /* Soyalar (yumshoq, biroz teal-neytral) */
+  --shadow-sm: 0 1px 2px rgba(20, 38, 35, 0.05), 0 4px 12px rgba(20, 38, 35, 0.045);
+  --shadow-md: 0 1px 2px rgba(20, 38, 35, 0.05), 0 8px 24px rgba(20, 38, 35, 0.06);
+  --shadow-lg: 0 2px 4px rgba(20, 38, 35, 0.05), 0 12px 32px rgba(20, 38, 35, 0.1);
+  --shadow-btn: 0 4px 12px rgba(18, 129, 123, 0.26); /* teal glow */
 
   /* O'lchamlar */
   --radius-sm: 10px; /* tugmalar */
@@ -72,35 +97,57 @@
 
 :root[data-theme='dark'],
 html.dark {
-  --bg: #1c1917;
-  --bg-elevated: #292524;
-  --bg-sunken: #171310;
-  --surface: #292524;
-  --border: #3f3a36;
-  --border-strong: #57534e;
-  --text: #fafaf9;
-  --text-muted: #a8a29e;
-  --text-faint: #78716c;
-  --c-primary-soft: #312e81;
+  /* Qorong'i mavzu — sof qora emas, chuqur teal-ko'mir (ko'zga qulay) */
+  --bg: #12191a;
+  --bg-elevated: #1b2426;
+  --bg-sunken: #0c1213;
+  --surface: #1b2426;
+  --border: #2c3739;
+  --border-strong: #3d4a4c;
+  --text: #ecf1ef;
+  --text-muted: #9daca8;
+  --text-faint: #6c7a76;
+
+  /* Teal qorong'ida biroz yorqinroq — kontrast uchun */
+  --c-primary: #23a79a;
+  --c-primary-dark: #1b8e83;
+  --c-primary-darker: #7fd3c9; /* havola hover (yorug'roq) */
+  --c-primary-soft: #143634;
+  --c-teal-50: #143634;
+  --c-teal-100: #1a4744;
+  --c-success-soft: #14352a;
+  --c-sidebar: #0b1516;
+  --c-sidebar-hover: #16403c;
+
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
   --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --shadow-btn: 0 4px 12px rgba(35, 167, 154, 0.3);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #1c1917;
-    --bg-elevated: #292524;
-    --bg-sunken: #171310;
-    --surface: #292524;
-    --border: #3f3a36;
-    --border-strong: #57534e;
-    --text: #fafaf9;
-    --text-muted: #a8a29e;
-    --text-faint: #78716c;
-    --c-primary-soft: #312e81;
+    --bg: #12191a;
+    --bg-elevated: #1b2426;
+    --bg-sunken: #0c1213;
+    --surface: #1b2426;
+    --border: #2c3739;
+    --border-strong: #3d4a4c;
+    --text: #ecf1ef;
+    --text-muted: #9daca8;
+    --text-faint: #6c7a76;
+    --c-primary: #23a79a;
+    --c-primary-dark: #1b8e83;
+    --c-primary-darker: #7fd3c9;
+    --c-primary-soft: #143634;
+    --c-teal-50: #143634;
+    --c-teal-100: #1a4744;
+    --c-success-soft: #14352a;
+    --c-sidebar: #0b1516;
+    --c-sidebar-hover: #16403c;
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
     --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
     --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+    --shadow-btn: 0 4px 12px rgba(35, 167, 154, 0.3);
   }
 }

@@ -49,12 +49,28 @@ _GAME_PAIRS = [
 
 
 async def _ensure_games_lesson(db) -> bool:
-    """Demo kursga o'yinli darsni qo'shadi (bo'lmasa). True = yaratildi."""
+    """Demo kursga o'yinli darsni qo'shadi (bo'lmasa). True = o'zgarish bo'ldi."""
     from app.modules.content.models import Lesson
 
     existing = await db.scalar(select(Lesson).where(Lesson.title == GAMES_LESSON_TITLE))
     if existing is not None:
-        return False
+        # Dars bor — krossvord bo'limi yo'q bo'lsa qo'shamiz (idempotent yangilash)
+        content = ContentService(db)
+        detail = await content.get_lesson_detail(existing.id)
+        has_crossword = any(
+            s.payload and s.payload.get("game_type") == "crossword" for s in detail.sections
+        )
+        if has_crossword:
+            return False
+        await content.add_section(
+            existing.id,
+            SectionIn(
+                type=SectionType.game,
+                order_index=len(detail.sections) + 1,
+                payload={"game_type": "crossword", "data": {"pairs": _GAME_PAIRS}, "config": {}},
+            ),
+        )
+        return True
 
     course = await db.scalar(select(Course).where(Course.title == DEMO_TITLE))
     if course is None:
@@ -107,6 +123,14 @@ async def _ensure_games_lesson(db) -> bool:
             },
         ),
     )
+    await content.add_section(
+        lesson.id,
+        SectionIn(
+            type=SectionType.game,
+            order_index=4,
+            payload={"game_type": "crossword", "data": {"pairs": _GAME_PAIRS}, "config": {}},
+        ),
+    )
     await content.set_lesson_status(lesson.id, PublishStatus.published)
     return True
 
@@ -137,7 +161,9 @@ async def main() -> None:
         # ── Modul ──
         module = await content.create_module(
             course.id,
-            ModuleIn(title="Unit 1: Greetings", description="Salomlashish va tanishuv", order_index=1),
+            ModuleIn(
+                title="Unit 1: Greetings", description="Salomlashish va tanishuv", order_index=1
+            ),
         )
         await content.set_module_status(module.id, PublishStatus.published)
 

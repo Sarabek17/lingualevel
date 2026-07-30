@@ -8,6 +8,7 @@ import { WordScramble } from './WordScramble';
 import { SentenceBuilder } from './SentenceBuilder';
 import { QuizRush } from './QuizRush';
 import { Hangman } from './Hangman';
+import { Crossword } from './Crossword';
 
 export function GameSection({ section }: { section: Section }) {
   const payload = parseGamePayload(section.payload);
@@ -44,6 +45,8 @@ export function GameSection({ section }: { section: Section }) {
         );
       case 'hangman':
         return <Hangman pairs={pairs} {...props} />;
+      case 'crossword':
+        return <Crossword pairs={pairs} {...props} />;
     }
   };
 

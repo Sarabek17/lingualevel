@@ -7,7 +7,8 @@ export type GameType =
   | 'word_scramble'
   | 'sentence_builder'
   | 'quiz_rush'
-  | 'hangman';
+  | 'hangman'
+  | 'crossword';
 
 export interface WordPair {
   en: string;
@@ -82,6 +83,13 @@ export const GAME_META: Record<GameType, GameMeta> = {
     tagline: "Harflarni tanlab yashirin so'zni toping — 6 ta imkon bor.",
     source: 'pairs',
     minItems: 3,
+  },
+  crossword: {
+    icon: '🧩',
+    title: 'Krossvord',
+    tagline: "Izoh — tarjima, javob — inglizcha so'z. Katakchalarni to'ldiring!",
+    source: 'pairs',
+    minItems: 4,
   },
 };
 

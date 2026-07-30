@@ -251,6 +251,39 @@
   pointer-events: none;
 }
 
+/* ── Ordering — kartalarni qatorga yig'ish ── */
+.obLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 62px;
+  padding: var(--space-3);
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius);
+  background: transparent;
+}
+.obPlaced {
+  border-color: var(--c-primary);
+  background: var(--c-primary-soft);
+  animation: pop 0.25s var(--ease-bounce);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.obIdx {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* Ordering */
 .orderList {
   display: flex;

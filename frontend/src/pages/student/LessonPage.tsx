@@ -35,9 +35,9 @@ export function LessonPage() {
             <div className={lessonStyles.lessonFooter}>
               {(() => {
                 const testId = data.test_id ?? searchParams.get('test');
-                // Writing/Speaking bo'limi o'zi topshiriq — alohida "mashq" kerak emas
+                // Writing/Speaking/Game bo'limi o'zi topshiriq — alohida "mashq" kerak emas
                 const hasTaskSection = data.sections.some(
-                  (s) => s.type === 'writing' || s.type === 'speaking',
+                  (s) => s.type === 'writing' || s.type === 'speaking' || s.type === 'game',
                 );
                 if (testId) {
                   return (

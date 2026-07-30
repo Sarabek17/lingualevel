@@ -14,7 +14,15 @@ export type SkillType =
   | 'grammar'
   | 'vocabulary'
   | 'mixed';
-export type SectionType = 'text' | 'audio' | 'video' | 'pdf' | 'image' | 'writing' | 'speaking';
+export type SectionType =
+  | 'text'
+  | 'audio'
+  | 'video'
+  | 'pdf'
+  | 'image'
+  | 'writing'
+  | 'speaking'
+  | 'game';
 export type PublishStatus = 'draft' | 'published';
 export type LessonState = 'locked' | 'unlocked' | 'completed';
 export type MediaKind = 'audio' | 'video' | 'pdf' | 'image';
@@ -54,6 +62,27 @@ export interface Page<T> {
   total: number;
   page: number;
   size: number;
+}
+
+// ─────────────── Notifications ───────────────
+export type NotificationType =
+  | 'reminder'
+  | 'streak'
+  | 'badge'
+  | 'unlock'
+  | 'review'
+  | 'course'
+  | 'system';
+
+export interface AppNotification {
+  id: UUID;
+  type: NotificationType;
+  title: string;
+  body: string;
+  icon: string;
+  link: string | null;
+  is_read: boolean;
+  created_at: string;
 }
 
 // ─────────────── Auth / Users ───────────────
@@ -133,6 +162,8 @@ export interface Section {
   body: string;
   media_id: UUID | null;
   transcript: string | null;
+  /** Game bo'lim manbasi: {game_type, data, config} */
+  payload?: Record<string, unknown> | null;
 }
 
 export interface LessonDetail extends Lesson {
@@ -147,6 +178,7 @@ export interface SectionIn {
   body: string;
   media_id?: UUID | null;
   transcript?: string | null;
+  payload?: Record<string, unknown> | null;
 }
 
 export interface CourseIn {

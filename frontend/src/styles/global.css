@@ -423,11 +423,170 @@ img {
   }
 }
 
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-6deg);
+  }
+  75% {
+    transform: rotate(6deg);
+  }
+}
+@keyframes shakeX {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(240%);
+  }
+}
+@keyframes glowPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(23, 153, 140, 0.45);
+  }
+  60% {
+    box-shadow: 0 0 0 12px rgba(23, 153, 140, 0);
+  }
+}
+@keyframes riseIn {
+  from {
+    transform: translateY(22px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
 .animate-pop {
   animation: pop 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .animate-slide-up {
   animation: slideUp 0.3s ease both;
+}
+.animate-bounce-in {
+  animation: bounceIn 0.5s var(--ease-bounce) both;
+}
+.animate-rise {
+  animation: riseIn 0.45s var(--ease-spring) both;
+}
+.animate-float {
+  animation: floatY 3.4s ease-in-out infinite;
+}
+.animate-wiggle {
+  animation: wiggle 0.5s ease-in-out;
+}
+.animate-shake {
+  animation: shakeX 0.45s ease-in-out;
+}
+.animate-glow {
+  animation: glowPulse 2.2s ease-out infinite;
+}
+
+/* Ketma-ket kirish (stagger) — ro'yxat/grid bolalari birin-ketin ko'tariladi */
+.stagger > * {
+  animation: riseIn 0.5s var(--ease-spring) both;
+}
+.stagger > *:nth-child(1) { animation-delay: 0.03s; }
+.stagger > *:nth-child(2) { animation-delay: 0.09s; }
+.stagger > *:nth-child(3) { animation-delay: 0.15s; }
+.stagger > *:nth-child(4) { animation-delay: 0.21s; }
+.stagger > *:nth-child(5) { animation-delay: 0.27s; }
+.stagger > *:nth-child(6) { animation-delay: 0.33s; }
+.stagger > *:nth-child(7) { animation-delay: 0.39s; }
+.stagger > *:nth-child(8) { animation-delay: 0.45s; }
+.stagger > *:nth-child(9) { animation-delay: 0.51s; }
+.stagger > *:nth-child(10) { animation-delay: 0.57s; }
+.stagger > *:nth-child(11) { animation-delay: 0.63s; }
+.stagger > *:nth-child(12) { animation-delay: 0.69s; }
+
+/* Kuchliroq hover ko'tarilish (kurs kartalari va h.k.) */
+.hover-lift {
+  transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Jonli gradient fon (hero/login) — sekin siljiydigan brend gradient */
+.grad-animated {
+  background: linear-gradient(270deg, #159a8f, #0b6467, #0e7a76, #17998c);
+  background-size: 300% 300%;
+  animation: gradientShift 14s ease infinite;
+}
+
+/* Shimmer chizig'i — progress/hero ustidan yorug' o'tadi */
+.shimmer-line {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  animation: shimmer 2.8s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

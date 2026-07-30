@@ -4,9 +4,20 @@ import { SmartMedia } from '@/shared/media';
 import { isApiError } from '@/shared/api/client';
 import { errorMessage, t } from '@/app/i18n';
 import type { LessonDetail, Section, SectionType, UUID } from '@/shared/api/types';
+import { GAME_META, parseGamePayload } from '@/features/games/model/types';
 import { useAddSection, useDeleteSection } from '../api/contentApi';
+import { buildGamePayload, EMPTY_GAME_SOURCE, GameEditor, type GameSource } from './GameEditor';
 
-const SECTION_TYPES: SectionType[] = ['text', 'audio', 'video', 'pdf', 'image', 'writing', 'speaking'];
+const SECTION_TYPES: SectionType[] = [
+  'text',
+  'audio',
+  'video',
+  'pdf',
+  'image',
+  'writing',
+  'speaking',
+  'game',
+];
 const NEEDS_MEDIA: SectionType[] = ['audio', 'video', 'pdf', 'image'];
 
 const SECTION_LABELS: Record<SectionType, string> = {
@@ -17,6 +28,7 @@ const SECTION_LABELS: Record<SectionType, string> = {
   image: '🖼️ Rasm',
   writing: '✍️ Insho topshirig‘i (writing)',
   speaking: '🎙️ Gapirish topshirig‘i (speaking)',
+  game: '🎮 O‘yinli mashq',
 };
 
 export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
@@ -27,12 +39,18 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
   const [body, setBody] = useState('');
   const [mediaId, setMediaId] = useState('');
   const [transcript, setTranscript] = useState('');
+  const [game, setGame] = useState<GameSource>(EMPTY_GAME_SOURCE);
 
   const sections = [...lesson.sections].sort((a, b) => a.order_index - b.order_index);
 
   const submit = async () => {
     if (NEEDS_MEDIA.includes(type) && !mediaId.trim()) {
       toast.error('Media ID kiriting (Media sahifasidan nusxalang)');
+      return;
+    }
+    const gamePayload = type === 'game' ? buildGamePayload(game) : null;
+    if (type === 'game' && !gamePayload) {
+      toast.error("O'yin manbasi yetarli emas — ko'proq qator kiriting");
       return;
     }
     try {
@@ -44,12 +62,14 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
           body: body.trim(),
           media_id: NEEDS_MEDIA.includes(type) ? (mediaId.trim() as UUID) : null,
           transcript: type === 'audio' || type === 'speaking' ? transcript.trim() || null : null,
+          payload: gamePayload ? (gamePayload as unknown as Record<string, unknown>) : null,
         },
       });
       toast.success('Bo‘lim qo‘shildi');
       setBody('');
       setMediaId('');
       setTranscript('');
+      setGame(EMPTY_GAME_SOURCE);
     } catch (e) {
       toast.error(isApiError(e) ? errorMessage(e.code, e.message) : t('common.error'));
     }
@@ -83,6 +103,17 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
               </div>
               {(s.type === 'text' || s.type === 'writing' || s.type === 'speaking') && s.body && (
                 <p className="small" style={{ marginTop: 8 }}>{s.body.slice(0, 200)}</p>
+              )}
+              {s.type === 'game' && (
+                <p className="small" style={{ marginTop: 8 }}>
+                  {(() => {
+                    const gp = parseGamePayload(s.payload);
+                    if (!gp) return 'Manba yaroqsiz';
+                    const m = GAME_META[gp.game_type];
+                    const n = gp.data.pairs?.length ?? gp.data.sentences?.length ?? 0;
+                    return `${m.icon} ${m.title} — ${n} ta element`;
+                  })()}
+                </p>
               )}
               {s.media_id && (
                 <div style={{ marginTop: 8 }}>
@@ -128,6 +159,8 @@ export function SectionEditor({ lesson }: { lesson: LessonDetail }) {
                 </div>
               )}
             </>
+          ) : type === 'game' ? (
+            <GameEditor value={game} onChange={setGame} />
           ) : type === 'text' ? (
             <div className="field">
               <label>Matn (markdown qo‘llab-quvvatlanadi)</label>

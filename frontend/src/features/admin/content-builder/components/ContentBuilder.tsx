@@ -27,6 +27,7 @@ import {
   useReorderLessons,
 } from '../api/contentApi';
 import { SectionEditor } from './SectionEditor';
+import { LessonWizard } from './LessonWizard';
 import { LessonTestBuilder } from '@/features/admin/question-builder/components/LessonTestBuilder';
 import styles from '../../admin.module.css';
 
@@ -59,6 +60,7 @@ export function ContentBuilder() {
   const [courseModal, setCourseModal] = useState(false);
   const [moduleModal, setModuleModal] = useState(false);
   const [lessonModal, setLessonModal] = useState(false);
+  const [wizardOpen, setWizardOpen] = useState(false);
 
   const courses = useAdminCourses();
   const modules = useModules(courseId);
@@ -207,9 +209,14 @@ export function ContentBuilder() {
         <div className={styles.treeCol}>
           <div className={styles.treeColHead}>
             <span className="strong">{t('admin.lesson')}</span>
-            <Button size="sm" disabled={!moduleId} onClick={() => setLessonModal(true)}>
-              +
-            </Button>
+            <div className="row" style={{ gap: 6 }}>
+              <Button size="sm" disabled={!moduleId} onClick={() => setWizardOpen(true)} title="Dars ustaxonasi — shablon bilan yaratish">
+                🪄 Ustaxona
+              </Button>
+              <Button size="sm" variant="secondary" disabled={!moduleId} onClick={() => setLessonModal(true)} title="Oddiy (bo'sh) dars">
+                +
+              </Button>
+            </div>
           </div>
           {!moduleId ? (
             <p className="muted small">Modulni tanlang</p>
@@ -296,6 +303,14 @@ export function ContentBuilder() {
       )}
       {moduleId && (
         <LessonModal open={lessonModal} onClose={() => setLessonModal(false)} moduleId={moduleId} nextIndex={lessons.data?.length ?? 0} />
+      )}
+      {moduleId && wizardOpen && (
+        <LessonWizard
+          moduleId={moduleId}
+          existingCount={lessons.data?.length ?? 0}
+          onClose={() => setWizardOpen(false)}
+          onCreated={(id) => setLessonId(id)}
+        />
       )}
     </div>
   );

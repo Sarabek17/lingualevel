@@ -5,6 +5,7 @@ import { t } from '@/app/i18n';
 import { AudioPlayer, VideoPlayer, PdfViewer, MediaImage } from '@/shared/media';
 import { WritingWorkbench } from '@/features/writing-workbench/components/WritingWorkbench';
 import { SpeakingRecorder } from '@/features/speaking-recorder/components/SpeakingRecorder';
+import { GameSection } from '@/features/games/components/GameSection';
 import styles from './lesson.module.css';
 
 function Transcript({ text }: { text: string }) {
@@ -58,6 +59,9 @@ export function SectionRenderer({ section, lessonId }: { section: Section; lesso
       {type === 'speaking' && (
         <SpeakingRecorder prompt={body} reference={transcript} lessonId={lessonId} />
       )}
+
+      {/* O'yinli mashq — o'qituvchi bergan manbadan avtomatik quriladi */}
+      {type === 'game' && <GameSection section={section} />}
 
       {!media_id && MEDIA_TYPES.includes(type) && (
         <div className={styles.mediaError}>Media biriktirilmagan</div>

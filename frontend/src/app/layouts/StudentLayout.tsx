@@ -3,6 +3,7 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useAuthStore } from '@/features/auth/model/authStore';
 import { useLogout } from '@/features/auth/api/authApi';
 import { XpChip, StreakChip } from '@/features/gamification/components/StatChips';
+import { NotificationBell } from '@/features/notifications/components/NotificationBell';
 import { initials } from '@/shared/lib/format';
 import { t } from '@/app/i18n';
 import styles from './layout.module.css';
@@ -119,6 +120,7 @@ export function StudentLayout() {
           <div className={styles.topRight}>
             {user && <XpChip xp={user.xp_total} />}
             {user && <StreakChip days={user.streak_days} />}
+            <NotificationBell />
           </div>
         </header>
         <main className={styles.main}>

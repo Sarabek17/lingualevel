@@ -1,0 +1,464 @@
+/* O'yinlar uslublari — GameShell + 6 o'yin. Token-asosli, dark-mode mos. */
+
+/* ── Shell ── */
+.shell {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.intro {
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  background:
+    radial-gradient(600px 220px at 15% -40%, rgba(23, 153, 140, 0.14), transparent),
+    radial-gradient(500px 200px at 85% 130%, rgba(244, 197, 94, 0.12), transparent);
+}
+.introIcon {
+  font-size: 56px;
+  line-height: 1;
+  margin-bottom: var(--space-3);
+  display: inline-block;
+}
+.introTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+.introTag {
+  color: var(--text-muted);
+  max-width: 420px;
+  margin: 0 auto var(--space-4);
+}
+.introMeta {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+/* ── HUD ── */
+.hud {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+.hudProgress {
+  flex: 1;
+  height: 10px;
+  background: var(--border);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+.hudProgress > span {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--grad-brand-90);
+  transition: width 0.4s var(--ease-spring);
+}
+.hudChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sunken);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.hudCombo {
+  background: var(--grad-gold);
+  color: #5c430e;
+  animation: pop 0.3s var(--ease-bounce);
+}
+
+.playArea {
+  padding: var(--space-5);
+  min-height: 300px;
+}
+
+/* ── Natija ekrani ── */
+.result {
+  position: relative;
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+}
+.resultScore {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.resultStars {
+  font-size: 2rem;
+  letter-spacing: 6px;
+  margin: var(--space-3) 0;
+}
+.rewardRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin: var(--space-4) 0;
+}
+.rewardChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: var(--c-primary-soft);
+  color: var(--c-primary-darker);
+}
+
+/* ── Umumiy interaktiv kartochka ── */
+.tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s var(--ease-spring), border-color 0.15s ease,
+    background 0.15s ease, box-shadow 0.15s ease, opacity 0.2s ease;
+}
+.tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--c-primary);
+  box-shadow: var(--shadow-sm);
+}
+.tileSelected {
+  border-color: var(--c-primary);
+  background: var(--c-primary-soft);
+  box-shadow: 0 0 0 4px var(--c-primary-soft);
+}
+.tileCorrect {
+  border-color: var(--c-success);
+  background: var(--c-success-soft);
+  color: var(--c-success);
+  animation: pop 0.35s var(--ease-bounce);
+  pointer-events: none;
+}
+.tileWrong {
+  border-color: var(--c-red);
+  background: #f7e4e3;
+  animation: shakeX 0.4s ease-in-out;
+}
+.tileDone {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* ── Word Match ── */
+.matchCols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3) var(--space-5);
+}
+.matchCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* ── Flip Memory ── */
+.memGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: var(--space-3);
+}
+.memCard {
+  perspective: 700px;
+  height: 84px;
+  cursor: pointer;
+}
+.memInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.45s var(--ease-spring);
+}
+.memFlipped .memInner {
+  transform: rotateY(180deg);
+}
+.memFace {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  text-align: center;
+  border-radius: var(--radius);
+  backface-visibility: hidden;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.memBack {
+  background: var(--grad-brand);
+  color: #fff;
+  font-size: 1.4rem;
+}
+.memFront {
+  background: var(--bg-elevated);
+  border: 2px solid var(--c-primary);
+  color: var(--text);
+  transform: rotateY(180deg);
+}
+.memMatched .memFront {
+  border-color: var(--c-success);
+  background: var(--c-success-soft);
+  color: var(--c-success);
+}
+.memMatched {
+  animation: pop 0.4s var(--ease-bounce);
+  pointer-events: none;
+}
+
+/* ── Word Scramble ── */
+.scrambleWord {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  min-height: 56px;
+  margin-bottom: var(--space-4);
+}
+.letterSlot {
+  width: 46px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 2px dashed var(--border-strong);
+  background: var(--bg-sunken);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+.letterSlotFilled {
+  border-style: solid;
+  border-color: var(--c-primary);
+  background: var(--c-primary-soft);
+  color: var(--c-primary-darker);
+  animation: pop 0.25s var(--ease-bounce);
+}
+.letterPool {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.letterTile {
+  width: 46px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-strong);
+  background: var(--bg-elevated);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.12s var(--ease-spring), border-color 0.12s ease, opacity 0.15s;
+}
+.letterTile:hover {
+  transform: translateY(-3px) rotate(-2deg);
+  border-color: var(--c-primary);
+}
+.letterUsed {
+  opacity: 0.25;
+  pointer-events: none;
+}
+.hintText {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+/* ── Sentence Builder ── */
+.sentenceLine {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  min-height: 54px;
+  padding: var(--space-3);
+  border-radius: var(--radius);
+  border: 2px dashed var(--border-strong);
+  background: var(--bg-sunken);
+  margin-bottom: var(--space-4);
+}
+
+/* ── Quiz Rush ── */
+.rushTimer {
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--border);
+  overflow: hidden;
+  margin-bottom: var(--space-4);
+}
+.rushTimer > span {
+  display: block;
+  height: 100%;
+  background: var(--grad-gold);
+  border-radius: var(--radius-pill);
+  transition: width 0.2s linear;
+}
+.rushTimerLow > span {
+  background: var(--c-red);
+}
+.rushPrompt {
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: var(--space-5);
+}
+.rushOptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+/* ── Hangman ── */
+.hangWord {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: var(--space-4) 0 var(--space-5);
+}
+.hangLetter {
+  width: 38px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 4px;
+  border-bottom: 3px solid var(--border-strong);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+.hangRevealed {
+  border-color: var(--c-primary);
+  color: var(--c-primary-darker);
+  animation: bounceIn 0.4s var(--ease-bounce);
+}
+.hangLives {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  font-size: 1.2rem;
+  margin-bottom: var(--space-3);
+}
+.lifeDead {
+  filter: grayscale(1);
+  opacity: 0.35;
+}
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+.key {
+  width: 40px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-elevated);
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.1s var(--ease-spring), border-color 0.1s, background 0.1s;
+}
+.key:hover {
+  transform: translateY(-2px);
+  border-color: var(--c-primary);
+}
+.keyHit {
+  background: var(--c-success-soft);
+  border-color: var(--c-success);
+  color: var(--c-success);
+  pointer-events: none;
+}
+.keyMiss {
+  background: #f7e4e3;
+  border-color: var(--c-red);
+  color: var(--c-red);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ── Savol oralig'i feedback bannerlari ── */
+.feedback {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-align: center;
+  animation: riseIn 0.3s var(--ease-spring);
+}
+.feedbackOk {
+  background: var(--c-success-soft);
+  color: var(--c-success);
+}
+.feedbackNo {
+  background: #f7e4e3;
+  color: var(--c-red-dark);
+}
+
+@media (max-width: 640px) {
+  .matchCols {
+    gap: var(--space-2) var(--space-3);
+  }
+  .rushOptions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dark mode uchun qizil fonlar */
+:global(html.dark) .tileWrong,
+:global([data-theme='dark']) .tileWrong,
+:global(html.dark) .keyMiss,
+:global([data-theme='dark']) .keyMiss,
+:global(html.dark) .feedbackNo,
+:global([data-theme='dark']) .feedbackNo {
+  background: #3d2422;
+}

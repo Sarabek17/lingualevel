@@ -47,6 +47,13 @@
   --grad-brand: linear-gradient(135deg, #17998c, #0c6e70);
   --grad-brand-90: linear-gradient(90deg, #17998c, #0c6e70);
   --grad-hero: linear-gradient(135deg, #159a8f 0%, #0e7a76 62%, #0b6467 100%);
+  --grad-gold: linear-gradient(135deg, #f4c55e, #de9a2e);
+  --grad-flame: linear-gradient(135deg, #f4a15d, #e8823c);
+  --grad-night: linear-gradient(150deg, #0e2b29 0%, #0a3f3b 55%, #083e3b 100%);
+
+  /* Harakat (motion) tokenlari */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
 
   /* Neytrallar — issiq qum (yorug'), sof oq/qora emas */
   --bg: #f7f5f0; /* issiq qog'oz */

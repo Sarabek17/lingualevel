@@ -1,22 +1,19 @@
 import { useState } from 'react';
-import { Button, Card, toast } from '@/shared/ui';
+import { Button, Card, CenteredSpinner, toast } from '@/shared/ui';
 import { isApiError } from '@/shared/api/client';
 import { errorMessage, t } from '@/app/i18n';
 import type { Lesson, UUID } from '@/shared/api/types';
-import { useCreateTest, useAttachQuestions } from '../api/questionApi';
+import { useCreateTest, useAttachQuestions, useLessonTest } from '../api/questionApi';
 import { QuestionForm } from './QuestionForm';
-
-const lessonTestKey = (lessonId: string) => `et.lessonTest.${lessonId}`;
 
 /**
  * Dars uchun test + savollarni quradi.
- * Backendda test<->dars bog'lanishini qaytaruvchi endpoint yo'qligi sabab,
- * yaratilgan test ID sini localStorage'ga yozamiz (et.lessonTest.<lessonId>) —
- * shunda kursant dars sahifasida "Mashqni boshlash" avtomatik shu testni ochadi.
+ * Mavjud test backenddan olinadi (GET /testing/admin/lessons/{id}/test) —
+ * shu bois istalgan brauzer/kompyuterda davom ettirish mumkin.
  */
 export function LessonTestBuilder({ lesson }: { lesson: Lesson }) {
-  const existing = localStorage.getItem(lessonTestKey(lesson.id));
-  const [testId, setTestId] = useState<UUID | null>(existing);
+  const existing = useLessonTest(lesson.id);
+  const [createdId, setCreatedId] = useState<UUID | null>(null);
   const [title, setTitle] = useState(`${lesson.title} — mashq`);
   const [passThreshold, setPassThreshold] = useState(lesson.pass_threshold);
   const [timeLimit, setTimeLimit] = useState<number | ''>('');
@@ -24,6 +21,8 @@ export function LessonTestBuilder({ lesson }: { lesson: Lesson }) {
 
   const createTest = useCreateTest();
   const attach = useAttachQuestions();
+
+  const testId = createdId ?? existing.data?.id ?? null;
 
   const doCreateTest = async () => {
     try {
@@ -37,8 +36,7 @@ export function LessonTestBuilder({ lesson }: { lesson: Lesson }) {
         shuffle_questions: true,
         draw_count: null,
       });
-      setTestId(test.id);
-      localStorage.setItem(lessonTestKey(lesson.id), test.id);
+      setCreatedId(test.id);
       toast.success('Test yaratildi');
     } catch (e) {
       toast.error(isApiError(e) ? errorMessage(e.code, e.message) : t('common.error'));
@@ -54,6 +52,8 @@ export function LessonTestBuilder({ lesson }: { lesson: Lesson }) {
       toast.error(isApiError(e) ? errorMessage(e.code, e.message) : t('common.error'));
     }
   };
+
+  if (existing.isLoading) return <CenteredSpinner />;
 
   if (!testId) {
     return (
@@ -101,13 +101,15 @@ export function LessonTestBuilder({ lesson }: { lesson: Lesson }) {
         <div className="row-between wrap">
           <div>
             <span className="strong">✅ Test tayyor</span>
+            {existing.data?.title && <div className="small muted">{existing.data.title}</div>}
             <div className="small muted mono">test id: {testId}</div>
           </div>
-          <span className="pill pill-primary">{addedQuestions.length} ta savol</span>
+          <span className="pill pill-primary">
+            {addedQuestions.length > 0 ? `+${addedQuestions.length} ta savol` : 'savol qo‘shing'}
+          </span>
         </div>
         <div className="small muted" style={{ marginTop: 8 }}>
-          Kursant dars sahifasida “Mashqni boshlash” tugmasi shu testni ochadi (shu brauzerda).
-          Sinov havolasi: <span className="mono">/lesson/{lesson.id}?test={testId}</span>
+          Kursant dars sahifasida “Mashqni boshlash” tugmasi shu testni ochadi.
         </div>
       </Card>
 

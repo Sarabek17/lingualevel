@@ -1,6 +1,16 @@
-import { useMutation } from '@tanstack/react-query';
+import { useMutation, useQuery } from '@tanstack/react-query';
 import { http } from '@/shared/api/client';
 import type { QuestionAdmin, QuestionCreate, Test, TestCreate, UUID } from '@/shared/api/types';
+
+/** Darsga biriktirilgan test (bo'lmasa null) — muharrir shu orqali topadi. */
+export function useLessonTest(lessonId: UUID | null) {
+  return useQuery({
+    queryKey: ['testing', 'lessonTest', lessonId],
+    queryFn: async () =>
+      (await http.get<Test | null>(`/testing/admin/lessons/${lessonId}/test`)).data,
+    enabled: Boolean(lessonId),
+  });
+}
 
 export function useCreateQuestion() {
   return useMutation({

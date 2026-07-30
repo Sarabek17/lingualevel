@@ -33,10 +33,91 @@ async def _already_seeded(db) -> bool:
     ) is not None
 
 
+GAMES_LESSON_TITLE = "Word Games: Greetings"
+
+# O'yin bo'limlari uchun umumiy manba (so'z juftlari)
+_GAME_PAIRS = [
+    {"en": "hello", "uz": "salom"},
+    {"en": "goodbye", "uz": "xayr"},
+    {"en": "please", "uz": "iltimos"},
+    {"en": "thank you", "uz": "rahmat"},
+    {"en": "name", "uz": "ism"},
+    {"en": "morning", "uz": "ertalab"},
+    {"en": "friend", "uz": "do'st"},
+    {"en": "teacher", "uz": "o'qituvchi"},
+]
+
+
+async def _ensure_games_lesson(db) -> bool:
+    """Demo kursga o'yinli darsni qo'shadi (bo'lmasa). True = yaratildi."""
+    from app.modules.content.models import Lesson
+
+    existing = await db.scalar(select(Lesson).where(Lesson.title == GAMES_LESSON_TITLE))
+    if existing is not None:
+        return False
+
+    course = await db.scalar(select(Course).where(Course.title == DEMO_TITLE))
+    if course is None:
+        return False
+    content = ContentService(db)
+    modules = await content.list_modules(course.id)
+    if not modules:
+        return False
+    module = modules[0]
+    lessons = await content.list_lessons(module.id)
+
+    lesson = await content.create_lesson(
+        module.id,
+        LessonIn(
+            title=GAMES_LESSON_TITLE,
+            skill=SkillType.vocabulary,
+            order_index=len(lessons) + 1,
+            pass_threshold=60,
+            xp_reward=20,
+        ),
+    )
+    await content.add_section(
+        lesson.id,
+        SectionIn(
+            type=SectionType.text,
+            order_index=1,
+            body=(
+                "<h2>O'yin vaqti!</h2>"
+                "<p>Salomlashish so'zlarini o'yinlar bilan mustahkamlang.</p>"
+            ),
+        ),
+    )
+    await content.add_section(
+        lesson.id,
+        SectionIn(
+            type=SectionType.game,
+            order_index=2,
+            payload={"game_type": "word_match", "data": {"pairs": _GAME_PAIRS}, "config": {}},
+        ),
+    )
+    await content.add_section(
+        lesson.id,
+        SectionIn(
+            type=SectionType.game,
+            order_index=3,
+            payload={
+                "game_type": "quiz_rush",
+                "data": {"pairs": _GAME_PAIRS},
+                "config": {"seconds_per_question": 10},
+            },
+        ),
+    )
+    await content.set_lesson_status(lesson.id, PublishStatus.published)
+    return True
+
+
 async def main() -> None:
     async with session_scope() as db:
         if await _already_seeded(db):
-            print("[INFO] Demo kontent allaqachon mavjud - o'tkazib yuborildi.")
+            if await _ensure_games_lesson(db):
+                print("[OK] O'yinli dars qo'shildi: " + GAMES_LESSON_TITLE)
+            else:
+                print("[INFO] Demo kontent allaqachon mavjud - o'tkazib yuborildi.")
             return
 
         content = ContentService(db)
@@ -123,7 +204,10 @@ async def main() -> None:
                 vset.id, VocabWordIn(term=term, translation=tr, transcription=ts, example=ex)
             )
 
-    print("[OK] Demo kontent yaratildi: 1 kurs, 1 modul, 4 dars, 4 test, 5 so'z.")
+        # ── O'yinli dars ──
+        await _ensure_games_lesson(db)
+
+    print("[OK] Demo kontent yaratildi: 1 kurs, 1 modul, 5 dars (1 o'yinli), 4 test, 5 so'z.")
 
 
 async def _make_questions(testing: TestingService, seed: int):

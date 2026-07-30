@@ -12,10 +12,11 @@ test('kurslar CEFR darajasi bo‘yicha guruhlanadi (A1/A2/C2)', async ({ page })
   await page.waitForURL('https://localhost/');
   await page.goto('/courses');
 
-  // Har daraja uchun bo'lim sarlavhasi (pill) ko'rinadi
-  await expect(page.getByText('A1', { exact: true })).toBeVisible();
-  await expect(page.getByText('A2', { exact: true })).toBeVisible();
-  await expect(page.getByText('C2', { exact: true })).toBeVisible();
+  // Har daraja uchun bo'lim sarlavhasi ko'rinadi (yangi dizaynda daraja
+  // matni pill va kurs muqovasida ham bor — birinchisini tekshiramiz)
+  await expect(page.getByText('A1', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('A2', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('C2', { exact: true }).first()).toBeVisible();
 
   // Har darajadagi kurs o'z bo'limida
   await expect(page.getByText('Beginner English (Demo)')).toBeVisible();

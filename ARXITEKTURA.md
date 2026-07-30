@@ -156,7 +156,7 @@ backend/
 │   │   │                        #    schemas.py   - Pydantic DTO (in/out alohida)
 │   │   │
 │   │   ├── users/               # auth, foydalanuvchilar, rollar
-│   │   ├── content/             # kurs → modul → dars → bo'lim (section)
+│   │   ├── content/             # kurs → modul → dars → bo'lim (section; game turi = payload JSONB)
 │   │   ├── media/               # yuklash, validatsiya, saqlash, berish (X-Accel)
 │   │   ├── path/                # ❤ o'quv yo'li: ochilish, XP, streak, badge, leaderboard
 │   │   │   ├── ...standart skelet...
@@ -172,6 +172,10 @@ backend/
 │   │   │   └── sm2.py           # SRS algoritmi — sof funksiya
 │   │   ├── writing/             # insho topshirish, AI+inson baholash oqimi
 │   │   ├── speaking/            # audio topshirish, AI+inson baholash oqimi
+│   │   ├── notifications/       # in-app bildirishnomalar (eslatma/nishon/tasdiq/kurs)
+│   │   │   ├── reminders.py     # rotatsion eslatma matnlari — sof funksiya
+│   │   │   ├── subscriber.py    # hodisalarni tinglab xabar yaratadi
+│   │   │   └── tasks.py         # Celery beat: kunlik eslatma + streak ogohlantirishi
 │   │   ├── analytics/           # dashboardlar, hisobotlar, xlsx eksport
 │   │   └── ai/                  # ── AI orkestratsiya (domen emas, texnik modul) ──
 │   │       ├── ports.py         # interfeyslar: LLMProvider, STTProvider, TTSProvider, GrammarChecker

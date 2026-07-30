@@ -106,7 +106,8 @@ export function ExerciseRunner({ attempt, onExit, onBackToPath, onRetry }: Exerc
         )}
       </div>
 
-      <div className={styles.qBody}>
+      {/* key={step} — har savol yangi kirish animatsiyasi bilan keladi */}
+      <div className={`${styles.qBody} animate-rise`} key={step}>
         <div className={styles.promptLabel}>{t('exercise.question')}</div>
         <div className={styles.prompt}>{question.prompt}</div>
 

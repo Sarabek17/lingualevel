@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { ReviewCard } from '@/shared/api/types';
 import { ProgressBar, Button, EmptyState } from '@/shared/ui';
+import { Confetti } from '@/shared/ui/Confetti';
 import { REVIEW_GRADES } from '@/shared/lib/constants';
 import { t } from '@/app/i18n';
 import { Flashcard } from './Flashcard';
@@ -23,8 +24,9 @@ export function VocabSession({ cards, onDone }: VocabSessionProps) {
 
   if (index >= cards.length) {
     return (
-      <div className={`${styles.session} text-center animate-slide-up`}>
-        <div style={{ fontSize: '3.5rem' }}>🎉</div>
+      <div className={`${styles.session} text-center animate-slide-up`} style={{ position: 'relative' }}>
+        <Confetti burst count={110} />
+        <div className="animate-bounce-in" style={{ fontSize: '3.5rem' }}>🎉</div>
         <h2>{t('vocab.sessionDone')}</h2>
         <p className="muted">
           {cards.length} {t('vocab.cardsReviewed')}

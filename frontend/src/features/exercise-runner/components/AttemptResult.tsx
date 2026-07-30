@@ -1,6 +1,8 @@
 import type { CSSProperties } from 'react';
 import type { AttemptResult as AttemptResultType, QuestionPublic } from '@/shared/api/types';
 import { StarRating } from '@/shared/ui';
+import { Confetti } from '@/shared/ui/Confetti';
+import { useCountUp } from '@/shared/hooks/useCountUp';
 import { t } from '@/app/i18n';
 
 interface AttemptResultProps {
@@ -15,11 +17,14 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
   const prog = result.progression;
   const promptById = new Map(questions.map((q) => [q.id, q.prompt]));
   const correct = result.results.filter((r) => r.is_correct).length;
+  const scoreShown = useCountUp(result.score_percent, 900);
+  const xpShown = useCountUp(prog?.xp_gained ?? 0, 900);
 
   return (
     <div style={wrap}>
-      <div style={{ width: 560, maxWidth: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
-        <div style={{ ...trophy, background: result.passed ? 'linear-gradient(135deg,#de9a2e,#f4c55e)' : 'linear-gradient(135deg,#0f766e,#5fc3b8)' }}>
+      <Confetti burst={result.passed} count={170} />
+      <div className="stagger" style={{ width: 560, maxWidth: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
+        <div className="animate-bounce-in" style={{ ...trophy, background: result.passed ? 'linear-gradient(135deg,#de9a2e,#f4c55e)' : 'linear-gradient(135deg,#0f766e,#5fc3b8)' }}>
           {result.passed ? '🏆' : '💪'}
         </div>
         <div style={{ textAlign: 'center' }}>
@@ -33,8 +38,8 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
 
         {/* Statistika kartalari */}
         <div style={{ display: 'flex', gap: 14, width: '100%' }}>
-          <StatCard value={`+${prog?.xp_gained ?? 0}`} label="XP olindi" color="#f4c55e" />
-          <StatCard value={`${result.score_percent}%`} label="Aniqlik" color="#34D399" />
+          <StatCard value={`+${xpShown}`} label="XP olindi" color="#f4c55e" />
+          <StatCard value={`${scoreShown}%`} label="Aniqlik" color="#34D399" />
           <StatCard value={`${result.stars}★`} label="Yulduz" color="#fff" />
         </div>
 
@@ -101,6 +106,8 @@ const wrap: CSSProperties = {
   justifyContent: 'center',
   padding: 40,
   margin: '-16px -32px',
+  position: 'relative',
+  overflow: 'hidden',
 };
 const trophy: CSSProperties = {
   width: 88, height: 88, borderRadius: 999, display: 'flex', alignItems: 'center', justifyContent: 'center',

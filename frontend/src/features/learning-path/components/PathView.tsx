@@ -29,7 +29,7 @@ export function PathView({ path }: { path: LearningPath }) {
         {/* ── Timeline ── */}
         <div style={{ flex: 1, position: 'relative', minWidth: 0 }}>
           <div style={{ position: 'absolute', left: 31, top: 24, bottom: 24, width: 3, borderRadius: 2, background: lineGradient(percent) }} />
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 14, position: 'relative' }}>
+          <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 14, position: 'relative' }}>
             {nodes.map((n, i) => (
               <PathRow key={n.lesson_id} node={n} index={i} current={n.lesson_id === currentId} onOpen={() => navigate(`/lesson/${n.lesson_id}`)} />
             ))}
@@ -92,7 +92,7 @@ function PathRow({ node, index, current, onOpen }: { node: PathNode; index: numb
   } else if (completed) {
     circle = <div style={{ ...circleBase, background: '#2e9e6b', color: '#fff', fontSize: 22, fontWeight: 700, boxShadow: '0 0 0 4px #d8ede4' }}>✓</div>;
   } else if (current) {
-    circle = <div style={{ ...circleBase, background: 'linear-gradient(135deg,#12817b,#17998c)', color: '#fff', fontFamily: 'var(--font-display)', fontSize: 15, fontWeight: 700, boxShadow: '0 0 0 5px #cdeae5,0 8px 20px rgba(18,129,123,.4)' }}>{index + 1}</div>;
+    circle = <div className="animate-glow" style={{ ...circleBase, background: 'linear-gradient(135deg,#12817b,#17998c)', color: '#fff', fontFamily: 'var(--font-display)', fontSize: 15, fontWeight: 700, boxShadow: '0 0 0 5px #cdeae5,0 8px 20px rgba(18,129,123,.4)' }}>{index + 1}</div>;
   } else if (locked) {
     circle = <div style={{ ...circleBase, background: '#fff', border: '2px dashed #d7d1c4', color: '#98a49f', fontSize: 18 }}>🔒</div>;
   } else {
@@ -112,7 +112,7 @@ function PathRow({ node, index, current, onOpen }: { node: PathNode; index: numb
   return (
     <div style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
       {circle}
-      <div style={cardStyle} onClick={() => clickable && onOpen()}>
+      <div className={clickable ? 'hover-lift' : undefined} style={cardStyle} onClick={() => clickable && onOpen()}>
         {current ? (
           <>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>

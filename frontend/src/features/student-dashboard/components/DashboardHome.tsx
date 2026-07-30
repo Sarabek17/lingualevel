@@ -5,6 +5,8 @@ import { useGamification } from '@/features/gamification/api/gamificationApi';
 import { useDashboard } from '../api/dashboardApi';
 import { useCourses, useLearningPath } from '@/features/learning-path/api/pathApi';
 import { CenteredSpinner } from '@/shared/ui';
+import { Confetti } from '@/shared/ui/Confetti';
+import { useCountUp } from '@/shared/hooks/useCountUp';
 import type { PathNode, RecentActivity } from '@/shared/api/types';
 import { SKILL_ICONS } from '@/shared/lib/constants';
 
@@ -19,11 +21,16 @@ export function DashboardHome() {
   const firstCourse = courses.data?.[0];
   const path = useLearningPath(firstCourse?.id);
 
+  // Hooklar shartli returndan OLDIN — sanab chiqadigan raqamlar
+  const xpTodayShown = useCountUp(gam.data?.xp_today ?? 0);
+  const xpTotalShown = useCountUp(gam.data?.xp_total ?? 0, 1100);
+
   if (gam.isLoading || dash.isLoading) return <CenteredSpinner />;
 
   const xpToday = gam.data?.xp_today ?? 0;
   const goal = gam.data?.daily_xp_goal ?? 50;
   const goalPct = Math.min(100, Math.round((xpToday / Math.max(1, goal)) * 100));
+  const goalReached = goalPct >= 100;
   const completed = dash.data?.completed_lessons ?? 0;
 
   // "Keyingi darslar" — birinchi kursning yo'lidagi ochilgan/qulf darslar
@@ -48,9 +55,9 @@ export function DashboardHome() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 356px', gap: 20 }}>
         {/* ── Chap ustun ── */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 20, minWidth: 0 }}>
+        <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 20, minWidth: 0 }}>
           {/* Continue hero */}
-          <div style={heroCard}>
+          <div style={heroCard} className="shimmer-line">
             <div style={{ position: 'absolute', right: -40, top: -40, width: 220, height: 220, borderRadius: 999, background: 'rgba(255,255,255,.06)' }} />
             <div style={{ position: 'absolute', right: 40, bottom: -70, width: 160, height: 160, borderRadius: 999, background: 'rgba(255,255,255,.05)' }} />
             <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: '#a6ded6' }}>
@@ -65,6 +72,7 @@ export function DashboardHome() {
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 20, position: 'relative' }}>
               <button
                 style={heroBtn}
+                className="hover-lift"
                 onClick={() => firstCourse && navigate(`/learn/${firstCourse.id}`)}
               >
                 ▶ Davom etish
@@ -83,11 +91,12 @@ export function DashboardHome() {
 
           {/* Kunlik maqsad + Haftalik faollik */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
-            <div style={whiteCard}>
-              <div style={cardLabel}>Kunlik maqsad</div>
+            <div style={{ ...whiteCard, position: 'relative', overflow: 'hidden' }}>
+              <Confetti burst={goalReached} count={90} />
+              <div style={cardLabel}>Kunlik maqsad {goalReached && '🎉'}</div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 14 }}>
                 <Ring size={88} stroke={9} pct={goalPct} color="#2e9e6b" track="#efede5"
-                  center={<><tspan x="44" y="42" fontSize="17" fontWeight="700" fill="#23302e" fontFamily="Lexend">{xpToday}</tspan><tspan x="44" y="57" fontSize="10" fill="#5b6a66">/ {goal} XP</tspan></>} />
+                  center={<><tspan x="44" y="42" fontSize="17" fontWeight="700" fill="#23302e" fontFamily="Lexend">{xpTodayShown}</tspan><tspan x="44" y="57" fontSize="10" fill="#5b6a66">/ {goal} XP</tspan></>} />
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13, color: '#5b6a66' }}>
                   <span style={legendRow}><span style={{ ...dot, background: '#2e9e6b' }} />{completed} dars tugatildi</span>
                   <span style={legendRow}><span style={{ ...dot, background: '#e8823c' }} />🔥 {gam.data?.streak_days ?? 0} kunlik seriya</span>
@@ -102,9 +111,19 @@ export function DashboardHome() {
                 <span style={{ fontSize: 12, color: '#98a49f' }}>{week.reduce((s, d) => s + d.count, 0)} ta</span>
               </div>
               <div style={{ display: 'flex', gap: 10, marginTop: 16, alignItems: 'flex-end', height: 80 }}>
-                {week.map((d) => (
+                {week.map((d, i) => (
                   <div key={d.label} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, flex: 1 }}>
-                    <div style={{ width: 22, height: Math.max(8, (d.count / weekMax) * 56), borderRadius: 6, background: d.today ? '#12817b' : d.count ? '#5fc3b8' : '#cdeae5' }} />
+                    <div
+                      className="animate-rise"
+                      style={{
+                        width: 22,
+                        height: Math.max(8, (d.count / weekMax) * 56),
+                        borderRadius: 6,
+                        background: d.today ? '#12817b' : d.count ? '#5fc3b8' : '#cdeae5',
+                        animationDelay: `${0.3 + i * 0.06}s`,
+                        transition: 'height 0.4s var(--ease-spring)',
+                      }}
+                    />
                     <span style={{ fontSize: 11, color: d.today ? '#12817b' : '#98a49f', fontWeight: d.today ? 600 : 400 }}>{d.label}</span>
                   </div>
                 ))}
@@ -140,12 +159,12 @@ export function DashboardHome() {
         </div>
 
         {/* ── O'ng ustun ── */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
           {/* Daraja jarayoni */}
           <div style={{ ...whiteCard, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             <div style={{ ...cardLabel, alignSelf: 'flex-start' }}>Daraja jarayoni</div>
             <Ring size={150} stroke={12} pct={lvlPct} gradient track="#efede5"
-              center={<><tspan x="75" y="70" fontSize="26" fontWeight="700" fill="#23302e" fontFamily="Lexend">{user?.level}</tspan><tspan x="75" y="90" fontSize="11" fill="#5b6a66">{gam.data?.xp_total ?? 0} XP</tspan></>} />
+              center={<><tspan x="75" y="70" fontSize="26" fontWeight="700" fill="#23302e" fontFamily="Lexend">{user?.level}</tspan><tspan x="75" y="90" fontSize="11" fill="#5b6a66">{xpTotalShown} XP</tspan></>} />
             <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', marginTop: 10, fontSize: 12, color: '#5b6a66' }}>
               <span style={{ fontWeight: 700, color: '#12817b' }}>{user?.level}</span>
               <span>{lvlPct}% keyingi darajaga</span>

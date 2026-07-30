@@ -1,27 +1,32 @@
 import type { CSSProperties } from 'react';
 import { LoginForm } from '@/features/auth/components/LoginForm';
+import { FloatingWords } from '@/shared/ui/FloatingWords';
 import { t } from '@/app/i18n';
 
 const FEATURES = [
-  'Joylashtiruv testi CEFR darajangizni aniqlaydi (A1–C2)',
-  'AI yozma va gapirish ishingizni tekshiradi, xatolarni topadi',
-  'O‘qituvchilar kim orqada qolayotganini oldindan ko‘radi',
+  { icon: '🎯', text: 'Joylashtiruv testi CEFR darajangizni aniqlaydi (A1–C2)' },
+  { icon: '🤖', text: 'AI yozma va gapirish ishingizni tekshiradi, xatolarni topadi' },
+  { icon: '🎮', text: "O'yinli mashqlar — o'rganish zerikarli emas, qiziqarli" },
+  { icon: '🔥', text: 'Streak, XP va nishonlar — har kun yangi motivatsiya' },
 ];
 
 export function LoginPage() {
   return (
     <div style={{ minHeight: '100vh', display: 'flex', background: 'var(--bg)' }}>
-      {/* Chap panel — brend gradient (tor ekranda yashiriladi) */}
-      <div className="login-hero" style={heroStyle}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-          <div style={heroMark}>L</div>
+      {/* Chap panel — jonli brend gradient + suzuvchi so'zlar */}
+      <div className="login-hero grad-animated" style={heroStyle}>
+        <FloatingWords color="#dff5f0" />
+        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div style={heroMark} className="animate-float">L</div>
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 18 }}>
             LinguaLevel Pro
           </span>
         </div>
 
         <div
+          className="animate-rise"
           style={{
+            position: 'relative',
             marginTop: 'auto',
             fontFamily: 'var(--font-display)',
             fontSize: 38,
@@ -31,12 +36,23 @@ export function LoginPage() {
         >
           Sizga moslashadigan ingliz tili — aksincha emas.
         </div>
-        <div style={{ marginTop: 16, fontSize: 16, color: '#bfe1da', lineHeight: 1.6, maxWidth: 440 }}>
-          AI joylashtiradi, AI sur‘at beradi. Kursantlar uchun yaratilgan.
+        <div
+          style={{
+            position: 'relative',
+            marginTop: 16,
+            fontSize: 16,
+            color: '#bfe1da',
+            lineHeight: 1.6,
+            maxWidth: 440,
+          }}
+        >
+          AI joylashtiradi, o'yinlar o'rgatadi, natija o'zi keladi. Kursantlar uchun yaratilgan.
         </div>
 
         <div
+          className="stagger"
           style={{
+            position: 'relative',
             marginTop: 36,
             marginBottom: 'auto',
             display: 'flex',
@@ -45,9 +61,9 @@ export function LoginPage() {
           }}
         >
           {FEATURES.map((f) => (
-            <div key={f} style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-              <span style={checkMark}>✓</span>
-              <span style={{ fontSize: 15 }}>{f}</span>
+            <div key={f.text} style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
+              <span style={checkMark}>{f.icon}</span>
+              <span style={{ fontSize: 15 }}>{f.text}</span>
             </div>
           ))}
         </div>
@@ -63,10 +79,10 @@ export function LoginPage() {
           padding: 24,
         }}
       >
-        <div style={{ width: '100%', maxWidth: 400 }} className="stack">
+        <div style={{ width: '100%', maxWidth: 400 }} className="stack animate-rise">
           <div>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 600 }}>
-              Xush kelibsiz
+              Xush kelibsiz 👋
             </div>
             <div className="muted" style={{ marginTop: 4 }}>
               {t('auth.loginSubtitle')}
@@ -81,13 +97,14 @@ export function LoginPage() {
 }
 
 const heroStyle: CSSProperties = {
+  position: 'relative',
   width: 620,
   flexShrink: 0,
-  background: 'linear-gradient(160deg,#0a423d 0%,#12817b 55%,#17998c 100%)',
   color: '#fff',
   padding: 56,
   display: 'flex',
   flexDirection: 'column',
+  overflow: 'hidden',
 };
 
 const heroMark: CSSProperties = {
@@ -105,13 +122,14 @@ const heroMark: CSSProperties = {
 };
 
 const checkMark: CSSProperties = {
-  width: 28,
-  height: 28,
-  borderRadius: 8,
+  width: 32,
+  height: 32,
+  borderRadius: 10,
   background: 'rgba(255,255,255,.15)',
+  border: '1px solid rgba(255,255,255,.18)',
   display: 'inline-flex',
   alignItems: 'center',
   justifyContent: 'center',
-  fontSize: 13,
+  fontSize: 15,
   flexShrink: 0,
 };

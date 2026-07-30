@@ -74,23 +74,40 @@
   font-weight: 500;
   color: var(--c-sidebar-text);
   text-decoration: none;
-  transition: background 0.12s ease, color 0.12s ease;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.18s var(--ease-spring);
 }
 .navLink:hover {
   background: var(--c-sidebar-hover);
   color: #dce6e2;
   text-decoration: none;
+  transform: translateX(3px);
 }
 .navActive {
   background: var(--c-sidebar-active);
   color: #fff;
   font-weight: 600;
+  position: relative;
+}
+/* Faol bo'limda chapdan teal indikator chizig'i */
+.navActive::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  top: 20%;
+  bottom: 20%;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--c-teal-light);
 }
 .navIcon {
   font-size: 1.05rem;
   width: 20px;
   text-align: center;
   flex-shrink: 0;
+  transition: transform 0.2s var(--ease-bounce);
+}
+.navLink:hover .navIcon {
+  transform: scale(1.18);
 }
 
 .sidebarFooter {

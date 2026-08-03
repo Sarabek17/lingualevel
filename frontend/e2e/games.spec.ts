@@ -25,52 +25,50 @@ async function createGameCourse(request: APIRequestContext): Promise<string> {
   const h = { Authorization: `Bearer ${token}` };
   const stamp = Date.now();
 
+  // Har API chaqiruvi tekshiriladi — aks holda setup jimgina buzilib,
+  // test tushunarsiz "element topilmadi" timeout'i bilan yiqiladi.
+  const post = async (url: string, data: unknown) => {
+    const res = await request.post(url, { headers: h, data });
+    if (!res.ok()) {
+      throw new Error(`Setup so'rovi muvaffaqiyatsiz: ${url} -> ${res.status()} ${await res.text()}`);
+    }
+    return res;
+  };
+
   const course = await (
-    await request.post(`${API}/content/courses`, {
-      headers: h,
-      data: { title: `E2E Games ${stamp}`, description: 'e2e', level: 'A1', order_index: 90 },
+    await post(`${API}/content/courses`, {
+      title: `E2E Games ${stamp}`,
+      description: 'e2e',
+      level: 'A1',
+      order_index: 90,
     })
   ).json();
-  await request.post(`${API}/content/courses/${course.id}/status`, {
-    headers: h,
-    data: { status: 'published' },
-  });
+  await post(`${API}/content/courses/${course.id}/status`, { status: 'published' });
   const module = await (
-    await request.post(`${API}/content/courses/${course.id}/modules`, {
-      headers: h,
-      data: { title: 'Games Unit', description: '', order_index: 1 },
-    })
-  ).json();
-  await request.post(`${API}/content/modules/${module.id}/status`, {
-    headers: h,
-    data: { status: 'published' },
-  });
-  const lesson = await (
-    await request.post(`${API}/content/modules/${module.id}/lessons`, {
-      headers: h,
-      data: {
-        title: 'Word Match E2E',
-        skill: 'vocabulary',
-        order_index: 1,
-        is_checkpoint: false,
-        pass_threshold: 60,
-        xp_reward: 10,
-      },
-    })
-  ).json();
-  await request.post(`${API}/content/lessons/${lesson.id}/sections`, {
-    headers: h,
-    data: {
-      type: 'game',
+    await post(`${API}/content/courses/${course.id}/modules`, {
+      title: 'Games Unit',
+      description: '',
       order_index: 1,
-      body: '',
-      payload: { game_type: 'word_match', data: { pairs: PAIRS }, config: {} },
-    },
+    })
+  ).json();
+  await post(`${API}/content/modules/${module.id}/status`, { status: 'published' });
+  const lesson = await (
+    await post(`${API}/content/modules/${module.id}/lessons`, {
+      title: 'Word Match E2E',
+      skill: 'vocabulary',
+      order_index: 1,
+      is_checkpoint: false,
+      pass_threshold: 60,
+      xp_reward: 10,
+    })
+  ).json();
+  await post(`${API}/content/lessons/${lesson.id}/sections`, {
+    type: 'game',
+    order_index: 1,
+    body: '',
+    payload: { game_type: 'word_match', data: { pairs: PAIRS }, config: {} },
   });
-  await request.post(`${API}/content/lessons/${lesson.id}/status`, {
-    headers: h,
-    data: { status: 'published' },
-  });
+  await post(`${API}/content/lessons/${lesson.id}/status`, { status: 'published' });
   return course.id as string;
 }
 

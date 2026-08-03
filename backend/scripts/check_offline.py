@@ -10,10 +10,21 @@ import re
 import sys
 from pathlib import Path
 
-# Ruxsat etilgan lokal manzillar (server ichidagi servislar)
-_ALLOWED = ("localhost", "127.0.0.1", "0.0.0.0", "ollama", "languagetool", "redis", "postgres")
+# Ruxsat etilgan lokal manzillar (server ichidagi servislar).
+# noqa: S104 — bu tarmoqqa bog'lanish emas, matn ichidan qidiriladigan ro'yxat.
+_ALLOWED = (
+    "localhost",
+    "127.0.0.1",
+    "0.0.0.0",  # noqa: S104
+    "ollama",
+    "languagetool",
+    "redis",
+    "postgres",
+)
 _URL_RE = re.compile(r"https?://([a-zA-Z0-9.\-]+)")
-_SKIP_DIRS = {"node_modules", ".git", "dist", "build", "__pycache__", ".venv", "models"}
+# Testlar brauzerga chiqmaydi — ASGI transport uchun soxta base_url ishlatadi,
+# shuning uchun ular tekshiruvdan tashqarida.
+_SKIP_DIRS = {"node_modules", ".git", "dist", "build", "__pycache__", ".venv", "models", "tests"}
 _EXTS = {".ts", ".tsx", ".js", ".jsx", ".html", ".css", ".py"}
 
 
@@ -25,7 +36,8 @@ def main(root: str) -> int:
             continue
         if any(part in _SKIP_DIRS for part in path.parts):
             continue
-        for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        for lineno, line in enumerate(text.splitlines(), 1):
             for host in _URL_RE.findall(line):
                 if not any(a in host for a in _ALLOWED):
                     offenders.append(f"{path}:{lineno}  →  {host}")

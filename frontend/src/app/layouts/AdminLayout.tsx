@@ -7,7 +7,8 @@ import styles from './layout.module.css';
 
 const NAV = [
   { to: '/admin', labelKey: 'admin.dashboard', icon: '📋', end: true },
-  { to: '/admin/users', labelKey: 'admin.users', icon: '👥' },
+  // Foydalanuvchilarni boshqarish faqat admin huquqi (backend ham shunday talab qiladi)
+  { to: '/admin/users', labelKey: 'admin.users', icon: '👥', adminOnly: true },
   { to: '/admin/content', labelKey: 'admin.content', icon: '📚' },
   { to: '/admin/media', labelKey: 'admin.media', icon: '🎬' },
   { to: '/admin/review', labelKey: 'admin.review', icon: '✅' },
@@ -31,7 +32,7 @@ export function AdminLayout() {
           <span className={styles.navText}>{t('admin.title')}</span>
         </div>
         <nav className={styles.nav} style={{ marginTop: 0 }}>
-          {NAV.map((item) => (
+          {NAV.filter((item) => !item.adminOnly || user?.role === 'admin').map((item) => (
             <NavLink
               key={item.to}
               to={item.to}

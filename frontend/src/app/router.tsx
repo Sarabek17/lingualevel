@@ -51,7 +51,10 @@ export function AppRouter() {
         <Route element={<RequireRole roles={['admin', 'teacher']} />}>
           <Route element={<AdminLayout />}>
             <Route path="/admin" element={<AdminDashboardPage />} />
-            <Route path="/admin/users" element={<AdminUsersPage />} />
+            {/* Foydalanuvchilarni boshqarish — faqat admin (backend ham require_admin) */}
+            <Route element={<RequireRole roles={['admin']} />}>
+              <Route path="/admin/users" element={<AdminUsersPage />} />
+            </Route>
             <Route path="/admin/content" element={<AdminContentPage />} />
             <Route path="/admin/media" element={<AdminMediaPage />} />
             <Route path="/admin/review" element={<AdminReviewPage />} />

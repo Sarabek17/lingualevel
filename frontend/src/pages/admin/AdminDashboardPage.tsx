@@ -8,7 +8,8 @@ import styles from '@/features/admin/admin.module.css';
 
 const LINKS = [
   { to: '/admin/content', icon: '📚', labelKey: 'admin.content', desc: 'Kurs, modul, dars va mashqlar' },
-  { to: '/admin/users', icon: '👥', labelKey: 'admin.users', desc: 'Foydalanuvchilar boshqaruvi' },
+  // Faqat admin — backend `require_admin` talab qiladi
+  { to: '/admin/users', icon: '👥', labelKey: 'admin.users', desc: 'Foydalanuvchilar boshqaruvi', adminOnly: true },
   { to: '/admin/media', icon: '🎬', labelKey: 'admin.media', desc: 'Audio, video, PDF, rasm' },
   { to: '/admin/review', icon: '✅', labelKey: 'admin.review', desc: 'Writing / Speaking tasdiqlash' },
   { to: '/admin/analytics', icon: '📈', labelKey: 'admin.analytics', desc: 'Kursantlar statistikasi' },
@@ -55,7 +56,7 @@ export function AdminDashboardPage() {
           gap: 'var(--space-4)',
         }}
       >
-        {LINKS.map((l) => (
+        {LINKS.filter((l) => !l.adminOnly || user?.role === 'admin').map((l) => (
           <Card key={l.to} hover onClick={() => navigate(l.to)}>
             <div style={{ fontSize: '2rem' }}>{l.icon}</div>
             <h3 style={{ marginTop: 8 }}>{t(l.labelKey)}</h3>

@@ -37,3 +37,26 @@ test('admin analitikada diagrammalar (recharts) chiziladi', async ({ page }) => 
   // recharts SVG haqiqatan render bo'lgan (kamida bitta chart yuzasi)
   await expect(page.locator('.recharts-surface').first()).toBeVisible({ timeout: 10_000 });
 });
+
+test("o‘qituvchiga foydalanuvchilar bo‘limi ko‘rinmaydi (backend require_admin)", async ({ page }) => {
+  await login(page, 'teacher', 'teacher123');
+  await expect(page).toHaveURL(/\/admin/);
+
+  // Menyuda ham, panel kartalarida ham bo'lmasligi kerak
+  await expect(page.locator('aside').getByText('Foydalanuvchilar')).toHaveCount(0);
+  await expect(page.locator('main').getByText('Foydalanuvchilar')).toHaveCount(0);
+
+  // To'g'ridan-to'g'ri URL ham ochilmaydi — xato ekrani o'rniga yo'naltirish
+  await page.goto('/admin/users');
+  await expect(page).toHaveURL('https://localhost/');
+  await expect(page.getByText(/ruxsatingiz yo‘q|ruxsatingiz yo'q/)).toHaveCount(0);
+});
+
+test('admin foydalanuvchilar bo‘limini ocha oladi', async ({ page }) => {
+  await login(page, 'admin', 'admin123');
+  // Login yakunlanmasdan goto qilinsa RequireAuth /login ga qaytaradi
+  await expect(page).toHaveURL(/\/admin/);
+  await page.goto('/admin/users');
+  await expect(page.getByRole('heading', { name: 'Foydalanuvchilar' })).toBeVisible();
+  await expect(page.getByText(/ruxsatingiz yo‘q|ruxsatingiz yo'q/)).toHaveCount(0);
+});

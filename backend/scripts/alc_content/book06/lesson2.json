@@ -1,0 +1,232 @@
+{
+  "book": 6,
+  "lesson": 2,
+  "title": "Taking a Trip",
+  "title_uz": "Sayohatga chiqish",
+  "skill": "mixed",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Taking a Trip — Sayohatga chiqish\n\nBu darsda transport turlari, sayohat qilish, restoranda buyurtma berish va *would like (to)* qurilmasini o'rganasiz. Shuningdek *something / anything / nothing / else* so'zlari va obyekt olmoshlari bilan ishlaymiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — *I'm going in the Navy*: rejalar haqida suhbat\n- Vocabulary — transport: *jet, helicopter, train, ship, boat*\n- Grammar — *How + verb* savollari: *How did you get to Dallas?*\n- Reading — paragrafning mavzusini aniqlash va scanning\n- Vocabulary — restoranda buyurtma berish\n- Grammar — *would like (to)* bilan gap va savol\n- Grammar — *something, nothing, anything, else*\n- Grammar — obyekt olmoshlari: *me, you, him, her, it, us, them*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: I'm going in the Navy — Men flotga ketyapman\n\nBruce Sara'ga qo'ng'iroq qilib, yangiligini aytadi. Suhbatni o'qing va rollarga bo'lib takrorlang.\n\n**Sara:** Hello?\n**Bruce:** Sara? Hi, this is Bruce.\n**Sara:** Hi. What's up?\n**Bruce:** Can you have lunch with me this afternoon? I want to talk to you.\n**Sara:** Sure. Where are you? Is anything wrong?\n**Bruce:** I'm at my house. No, nothing's wrong. I'm going in the Navy.\n**Sara:** The Navy?! When?\n**Bruce:** I'll tell you about it later.\n**Sara:** Not later. Tell me now.\n**Bruce:** Okay, I talked to a Navy officer yesterday, and I'm sure I want to go in.\n**Sara:** But you'll have to leave your nice home and live on a boat.\n**Bruce:** That's okay. I like the water, I like boats, and I want to travel.\n**Sara:** Well, that's good. The Navy has bases in many countries in the world.\n**Bruce:** It sure does. I'll tell you about it at lunch.\n\nFoydali iboralar: *What's up?* — Nima gap? *Is anything wrong?* — Biror narsa noto'g'rimi? *Nothing's wrong.* — Hech narsa noto'g'ri emas."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Traveling and transportation — Sayohat va transport\n\n- This is a **jet**. — Bu reaktiv samolyot.\n- This is a **helicopter**. — Bu vertolyot.\n- This is a **train**. — Bu poyezd.\n- This is a **ship**. — Bu kema.\n- This is a **boat**. — Bu qayiq.\n\n**Get in / get out** — kichik transportga (car, taxi, truck) chiqish va tushish uchun:\n- Will he **get in** a car? — He'll **get out of** the taxi.\n\n**Get on / get off** — katta transportga (bus, plane, train, ship) chiqish va tushish uchun:\n- Will he **get on** a bus? — He'll **get off** the plane.\n\n**Bruce's trip to San Diego** — to'g'ri tartibda:\n1. Bruce will get in a taxi.\n2. He'll get out of the taxi.\n3. He'll get on a train.\n4. He'll get off the train.\n5. He'll get on a plane.\n6. He'll get off the plane.\n7. He'll get to San Diego."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "jet", "uz": "reaktiv samolyot"},
+        {"en": "helicopter", "uz": "vertolyot"},
+        {"en": "ship", "uz": "kema"},
+        {"en": "boat", "uz": "qayiq"},
+        {"en": "vehicle", "uz": "transport vositasi"},
+        {"en": "travel", "uz": "sayohat qilmoq"},
+        {"en": "menu", "uz": "menyu"},
+        {"en": "check", "uz": "hisob (restoranda)"},
+        {"en": "tip", "uz": "choychaqa"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking questions with How + verb\n\n*How + fe'l* savoli usulni so'raydi — qanday, nima bilan.\n\n- **How** do you get downtown? — I go by bus.\n- **How** did you get to Dallas? — We went there by bus.\n- **How** will Bruce travel to San Diego? — He'll go by plane.\n\n**From San Antonio to San Diego:**\n- Car — 36 hours — $60.00/day\n- Bus — 31 hours — $97.50\n- Train — 24 hours — $173.00\n- Plane — 4 hours — $317.00\n\nBruce'll go **by plane**. It will cost $317.00, and it will take 4 hours to fly from San Antonio to San Diego.\n\nO'zbekcha izoh: transport nomi oldidan artikl qo'yilmaydi — *by bus, by train, by plane, by car*."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Identifying the topic of a paragraph — Mavzuni aniqlash\n\nHar bir paragrafda bitta asosiy mavzu (topic) bo'ladi. Mavzu — paragraf **nima haqida** ekanini bildiruvchi qisqa ibora.\n\n**Misol paragraf:** The Defense Language Institute English Language Center (DLIELC) has a small library. DLIELC's library has many books and tapes. It also has maps and dictionaries. The library is open all day long. Its hours are from 8:30 a.m. to 8:30 p.m. The students like to go there to study, but it's always very crowded.\n\n**TOPIC:** the DLIELC library.\n\n**Mashq:** Of all the seasons, I like fall. In fall, the days are clear and cool. It isn't windy like spring, it isn't hot like summer, and it isn't wet and cold like winter. → **Topic: fall.**\n\nO'zbekcha izoh: mavzuni topish uchun «paragrafda eng ko'p nima haqida gapirilyapti?» degan savolni bering."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Ordering at a restaurant — Restoranda buyurtma\n\n**Server:** Would you like to order now?\n**Bruce:** Yes. I'd like a chicken sandwich and a salad.\n**Server:** Anything else?\n**Bruce:** No, nothing else, thank you.\n**Sara:** I'll have a ham and cheese sandwich with an order of fries.\n**Server:** Would you like something to drink?\n**Sara:** I'd like a large soda without ice, please.\n**Bruce:** Excuse me, I'd like something else, too. I'll have a glass of water now, and I'd like some coffee later.\n**Server:** All right. May I take your menus, please?\n**Bruce:** Sure. Thank you.\n\n*Later...*\n\n**Sara:** I need a different knife. The blade on this one is awful. I can't cut my sandwich with it.\n**Bruce:** I'll call the waitress.\n**Server:** How's your meal?\n**Bruce:** It's delicious, but my friend would like a different knife.\n**Server:** Yes, sir. I'll get that for you right now.\n\nO'zbekcha izoh: *a server* — ofitsiant; erkak bo'lsa *waiter*, ayol bo'lsa *waitress*."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role play: one student is the server, the other is the customer. Order a main dish, a dessert, and a drink from the menu (Beef and rice, Chicken and vegetables $3.75, Fish and French fries $4.25, Vanilla ice cream, Apple pie). Rollarga bo'linib restoranda buyurtma bering.",
+      "reference": "Server: Would you like to order now? — Customer: Yes, I'd like fish and French fries, please. — Server: Would you like something to drink? — Customer: Yes, I'll have tea. — Server: Anything else? — Customer: Not right now, thank you. Please bring the check."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: would like (to) — Xohish bildirish\n\n*Would like* = *want*, lekin muloyimroq. Qisqartmalari: *I'd, you'd, he'd, she'd, we'd, they'd*.\n\n**Otdan oldin — would like:**\n- I would like a salad.\n- I'd like a chicken sandwich.\n- She'd like a new knife.\n- They'd like some coffee.\n\n**Fe'ldan oldin — would like to:**\n- They would like to order.\n- I'd like to drink some coffee.\n- We'd like to go home now.\n- He'd like to eat some ice cream.\n\n**Savollar:**\n- Would you like to go to the movies with me? — Sure, I'd like to go with you.\n- Would they like to take the test today? — No, they wouldn't.\n- **Where** would you like to go? — I'd like to go to Canada.\n- **What** would you like to see there?\n\nO'zbekcha izoh: *would like* barcha shaxslar uchun bir xil — -s qo'shilmaydi (*he would like*, *he wants* emas)."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I would like a chicken sandwich.",
+        "Would you like something to drink?",
+        "We went there by bus.",
+        "He will get off the plane.",
+        "Please bring us the check.",
+        "I did not eat anything for lunch."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: something, nothing, anything, else\n\n**Server:** Would you like to order dessert?\n**Sara:** Yes, I'd like a piece of apple pie.\n**Server:** I'm sorry. We don't have apple pie today. Would you like something else?\n**Sara:** OK, I'll have the cherry pie then.\n**Server:** Anything else?\n**Sara:** No, nothing else for me. Anything else for you, Bruce?\n**Bruce:** Just some coffee, please.\n\n**Qoidalar:**\n- **Statement (tasdiq):** Let's order **something** for dessert.\n- **Negative (inkor):** I didn't eat **anything** for lunch.\n- **Question (savol):** Would you like **something** to eat? / Did you have **anything** to eat?\n- Fe'l inkor bo'lsa — *anything*: *Sara didn't say anything.*\n- Fe'l tasdiq bo'lsa — *nothing*: *Sara said nothing.* (Ma'nosi bir xil.)\n- *else* — «yana, boshqa»: *something else, anything else, nothing else*.\n\n**Yana bir dialog:**\n\n**Bruce:** Excuse me, Miss. Please bring us the check.\n**Server:** Here you are.\n**Sara:** I'll take it. You don't have to pay anything, Bruce. This is on me.\n**Bruce:** I don't have to pay anything?\n**Sara:** No, nothing.\n**Bruce:** I'd like to pay something. Let me leave the tip.\n\nFoydali iboralar: *This is on me* — men to'layman; *Here you are* — mana, oling; *leave a tip* — choychaqa qoldirmoq."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Object pronouns — Obyekt olmoshlari\n\n**Sara:** So, you're leaving for San Diego in two weeks. Do your parents know?\n**Bruce:** Yes, I talked to **them** last night.\n**Sara:** What did your mother say?\n**Bruce:** You know **her**. She started to cry. She wants **me** to stay home. She's upset. My father's happy. The military was good for **him**.\n**Sara:** But what will you do with your car?\n**Bruce:** I'm leaving **it** for my brother to drive.\n\n**Subject → Object:**\n- I → **me**\n- you → **you**\n- he → **him**\n- she → **her**\n- it → **it**\n- we → **us**\n- they → **them**\n\n**Misollar:**\n- Sara ate lunch with Bruce. → She ate lunch with **him**.\n- The server talked to Bruce and Sara. → She talked to **them**.\n- The book is under the chair. → The book is under **it**.\n\nO'zbekcha izoh: obyekt olmoshi fe'ldan yoki predlogdan (*with, to, at, for, under, from*) keyin keladi."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "waiter", "uz": "ofitsiant (erkak)"},
+        {"en": "waitress", "uz": "ofitsiantka"},
+        {"en": "order", "uz": "buyurtma bermoq"},
+        {"en": "delicious", "uz": "mazali"},
+        {"en": "awful", "uz": "juda yomon"},
+        {"en": "upset", "uz": "xafa"},
+        {"en": "leave", "uz": "tark etmoq (left)"},
+        {"en": "cry", "uz": "yig'lamoq"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write the paragraph again with correct capital letters and punctuation: \"do you like to walk i do its good for you all you need is good shoes take a friend with you you can talk and walk at the same time walk together every day youll feel good\" — Matnni bosh harflar, nuqta, savol belgisi va apostrof bilan to'g'rilab yozing."
+    },
+    {
+      "type": "writing",
+      "prompt": "Interview three classmates about how they travel around town, to class, and on vacation. Then write 4-5 simple sentences with the results (for example: \"Ali goes to class by bus. He travels by train on vacation.\"). Sinfdoshlaringizdan qanday sayohat qilishlarini so'rab, natijani sodda gaplarda yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "travel", "translation": "sayohat qilmoq", "transcription": "/ˈtrævəl/", "example": "I like boats, and I want to travel."},
+    {"term": "vehicle", "translation": "transport vositasi", "transcription": "/ˈviːɪkəl/", "example": "A car is a vehicle."},
+    {"term": "jet", "translation": "reaktiv samolyot", "transcription": "/dʒɛt/", "example": "This is a jet."},
+    {"term": "helicopter", "translation": "vertolyot", "transcription": "/ˈhɛlɪkɑːptər/", "example": "This is a helicopter."},
+    {"term": "ship", "translation": "kema", "transcription": "/ʃɪp/", "example": "I wouldn't like to travel by ship."},
+    {"term": "boat", "translation": "qayiq", "transcription": "/boʊt/", "example": "You'll have to live on a boat."},
+    {"term": "get to", "translation": "yetib bormoq", "transcription": "/ɡɛt tuː/", "example": "How did you get to Dallas?"},
+    {"term": "get on", "translation": "chiqmoq (avtobus, poyezd)", "transcription": "/ɡɛt ɑːn/", "example": "He'll get on a train."},
+    {"term": "get off", "translation": "tushmoq (avtobus, poyezd)", "transcription": "/ɡɛt ɔːf/", "example": "He'll get off the plane."},
+    {"term": "menu", "translation": "menyu", "transcription": "/ˈmɛnjuː/", "example": "May I take your menus, please?"},
+    {"term": "order", "translation": "buyurtma bermoq", "transcription": "/ˈɔːrdər/", "example": "Would you like to order now?"},
+    {"term": "server", "translation": "ofitsiant", "transcription": "/ˈsɜːrvər/", "example": "A server can be a waiter or a waitress."},
+    {"term": "waitress", "translation": "ofitsiantka", "transcription": "/ˈweɪtrəs/", "example": "I'll call the waitress."},
+    {"term": "check", "translation": "hisob (restoranda)", "transcription": "/tʃɛk/", "example": "Please bring us the check."},
+    {"term": "tip", "translation": "choychaqa", "transcription": "/tɪp/", "example": "Let me leave the tip."},
+    {"term": "delicious", "translation": "mazali", "transcription": "/dɪˈlɪʃəs/", "example": "It's delicious."},
+    {"term": "awful", "translation": "juda yomon", "transcription": "/ˈɔːfəl/", "example": "The blade on this knife is awful."},
+    {"term": "upset", "translation": "xafa, asabiy", "transcription": "/ʌpˈsɛt/", "example": "She's upset."},
+    {"term": "else", "translation": "yana, boshqa", "transcription": "/ɛls/", "example": "Anything else?"},
+    {"term": "without", "translation": "-siz", "transcription": "/wɪˈðaʊt/", "example": "I'd like a large soda without ice."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Complete: \"I'd like a chicken sandwich.\" — \"___ else?\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Anything"},
+          {"id": "b", "text": "Nothing"},
+          {"id": "c", "text": "Everyone"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Savolda anything ishlatiladi: Anything else? — Yana biror narsa kerakmi?",
+      "topic_tag": "something_anything"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct phrasal verb.",
+      "payload": {
+        "text_template": "He'll pay the taxi driver and get ___ of the taxi.",
+        "blanks": [{"id": 1, "accepted": ["out"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Kichik transportdan tushish — get out of; katta transportdan — get off.",
+      "topic_tag": "transportation"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the restaurant dialog, Sara wants ice in her soda.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Sara aytadi: \"I'd like a large soda without ice, please\" — muzsiz.",
+      "topic_tag": "restaurant"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He would likes to order now."},
+          {"id": "b", "text": "He would like to order now."},
+          {"id": "c", "text": "He would like order now."},
+          {"id": "d", "text": "He likes to would order now."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "would like barcha shaxslar uchun o'zgarmaydi, fe'ldan oldin to qo'yiladi.",
+      "topic_tag": "would_like"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the subject pronouns with their object forms.",
+      "payload": {
+        "pairs": [
+          {"left": "I", "right": "me"},
+          {"left": "he", "right": "him"},
+          {"left": "she", "right": "her"},
+          {"left": "we", "right": "us"},
+          {"left": "they", "right": "them"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Obyekt olmoshlari fe'l va predlogdan keyin keladi: talk to them, with her.",
+      "topic_tag": "object_pronouns"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "We"},
+          {"id": "w2", "text": "go"},
+          {"id": "w3", "text": "to school"},
+          {"id": "w4", "text": "with"},
+          {"id": "w5", "text": "them"},
+          {"id": "w6", "text": "every day."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Predlogdan (with) keyin obyekt olmoshi them keladi, vaqt ifodasi gap oxirida.",
+      "topic_tag": "object_pronouns"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with something, anything or nothing.",
+      "payload": {
+        "text_template": "Bruce doesn't have ___ in his suitcase, but I have ___ in mine.",
+        "blanks": [
+          {"id": 1, "accepted": ["anything"], "case_sensitive": false},
+          {"id": 2, "accepted": ["something"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor gapda anything, tasdiq gapda something ishlatiladi.",
+      "topic_tag": "something_anything"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"How did you get to Dallas?\" is a question about the way (means) of travel.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "How + fe'l usulni so'raydi. Javob: We went there by bus.",
+      "topic_tag": "how_verb_questions"
+    }
+  ]
+}

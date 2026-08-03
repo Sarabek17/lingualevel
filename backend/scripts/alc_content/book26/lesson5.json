@@ -1,0 +1,519 @@
+{
+  "book": 26,
+  "lesson": 5,
+  "title": "Let's Review",
+  "title_uz": "Keling, takrorlaymiz",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Let's Review\n\nThis is the checkpoint lesson of Book 26. Here you will review everything from Lessons 1-4: asking for and giving or denying **permission**, asking for and giving **opinions**, giving **contrastive information**, and describing a **trip**, together with all the grammar and vocabulary of the book.\n\n**Bu darsda:** 26-kitobning barcha mavzulari takrorlanadi — ruxsat so'rash, fikr bildirish, qarama-qarshi ma'lumot berish va sayohat haqida gapirish, shuningdek barcha grammatik qoidalar va lug'at.\n\n### What you should be able to do\n1. Ask for permission and give or deny it (*be allowed to / be permitted to*).\n2. Ask for and give an opinion (*What's your opinion...? / As far as I'm concerned...*).\n3. Contrast two ideas (*although, even though, however, nevertheless, despite, no matter*).\n4. Use all the progressive tenses, the present perfect, and the past progressive correctly.\n5. Describe a trip and use the adverb negators *never, seldom, rarely, hardly, scarcely*."
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Permission and the Vocabulary of Lesson 1\n\n**Excuse me, please. Are we permitted to swim here?**\n**No, I'm sorry, but this area is dangerous. Go to the roped area.**\n\nAsk for and either give or deny permission using *be allowed to* or *be permitted to*.\n\nSample exchange:\n**S1:** I know it isn't permitted to board a plane without a ticket, but could I be allowed to help my old mother to her seat?\n**S2:** I'm sorry, sir. The regulation is that one of our flight attendants will help people to their seats.\n\n### Match the word to its meaning\n- **go ahead** — you first / yes, do it\n- **bear** — endure, take it\n- **dispose of** — get rid of, throw away\n- **capacity** — ability to do or hold\n- **reference** — source of information\n- **practically** — almost\n- **ample** — plenty, more than enough\n\n### Use the right word\n*activate, allowance, bring up, concerning, hang on to, instantly, pertains to, practical*\n1. I know it has a hole in it, but I want to **hang on to** this shirt. It's my old favorite.\n2. This machine will not start automatically. The only way to **activate** it is manually.\n3. It's just not **practical** to try to put it together without the instruction booklet.\n4. If you fly in a private plane, your baggage **allowance** will only be forty-five pounds.\n5. I can't answer this letter because I can't figure out what it **pertains to**.\n6. It's hard for a divorced person to **bring up** the children alone.\n7. When you push the red button, the camera **instantly** takes a picture.\n8. I don't have any ideas **concerning** this project.\n\n**Izoh:** 1-darsning kalit so'zlarini eslang. *Be allowed to* va *be permitted to* — bir xil ma'noda, ikkinchisi rasmiyroq."
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Progressive Tenses and the Suffix -y\n\nComplete the sentences with the correct progressive tense.\n1. What's Elizabeth doing? — She**'s catching up on** her sleep; she's taking a nap. *(catch up on)*\n2. What was Mr. Jones talking about? — He **was referring to** an article in the newspaper. *(refer to)*\n3. Where are you planning to go for the holidays? — We**'re visiting** George's parents for Christmas. *(visit)*\n4. What have you been reading? — I**'ve been looking** at a photography book. *(look)*\n5. Did you hear that Dave had been feeling bad? — He told me that his stomach **had been hurting** all day. *(hurt)*\n6. Has Allen been riding his bike to work? — No, he**'s been taking** the bus. *(take)*\n\n### Complete with a noun ending in -y\n1. Who **discovered** that sound waves compress air? — I don't know who made that **discovery**.\n2. Could you **inquire** about the prices? — Should the **inquiry** be by phone or letter?\n3. They're going to try to **recover** the plane that went down. — The **recovery** mission is scheduled for 0600 tomorrow.\n4. I heard your wife had **delivered** a baby. — Yes, the **delivery** was easy, thank goodness.\n\n### Use one of these verbs\n*break in on, check out on, chop down, clear away, live on, set out*\n1. **Chopping down** the rain forest causes the thin soil to wash away.\n2. After the accident, the ground crew had to **clear away** the broken up pieces of junk.\n3. I love fresh fruit; I think I could **live on** it.\n4. Let's get an early start tomorrow. Let's **set out** before dawn, at sunrise.\n5. Have you **checked** Richard **out on** the procedure for brake installation yet?\n\n**Izoh:** *-y* qo'shimchasi fe'lni otga aylantiradi. Jim *e* tushib qoladi: *inquire → inquiry*."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "forbid",
+          "uz": "taqiqlamoq"
+        },
+        {
+          "en": "dispose of",
+          "uz": "yo'q qilmoq, tashlamoq"
+        },
+        {
+          "en": "resign",
+          "uz": "iste'foga chiqmoq"
+        },
+        {
+          "en": "oppose",
+          "uz": "qarshi chiqmoq"
+        },
+        {
+          "en": "conceal",
+          "uz": "yashirmoq"
+        },
+        {
+          "en": "survive",
+          "uz": "omon qolmoq"
+        },
+        {
+          "en": "accompany",
+          "uz": "hamrohlik qilmoq"
+        },
+        {
+          "en": "confirm",
+          "uz": "tasdiqlamoq"
+        },
+        {
+          "en": "part with",
+          "uz": "ajralmoq, voz kechmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Opinions, Past vs. Present Perfect, and -ous Adjectives\n\n**I can't decide whether to get the cheap automatic camera or the expensive one with a good lens. What's your opinion?**\n**I think you should get the good one. You'll get better pictures.**\n\n### Simple past or present perfect?\n1. We all **went** to a rock concert last night.\n2. Bob **has gone** to all the concerts since June.\n3. I **dug** three holes in my garden before I ate lunch.\n4. Fred and I together **have dug** a total of nine holes.\n5. He **gave** his daughter $2.00 for lunch money today.\n6. He **has given** her $6.25 since the first of the month.\n7. We **did** the whole assignment in about 35 minutes.\n8. Al **has always done** a good job cutting the grass.\n\n### Add -ous and complete the sentences\n*advantage, adventure, courtesy, danger, error, humor, joy, poison*\n1. Don't drink that water! It could be **poisonous**.\n2. It'd be more **advantageous** for me to get an early start.\n3. Merry Christmas! Have a **joyous** holiday.\n4. Sorry, but I think that information is **erroneous**.\n5. Phil is so **adventurous**. He likes to climb mountains.\n6. A **courteous** person doesn't break in on other people.\n7. The cartoons in the paper are more political than **humorous**.\n\n### Match a time phrase to each clause\n1. Meet me for dinner — **at six o'clock**.\n2. I plan to go to my parents' — **for the holidays**.\n3. My lunch hour is — **from noon till one**.\n4. He usually gets up — **before sunrise**.\n5. I haven't seen him — **since last July**.\n6. We got soaked — **during the storm**.\n\n**Izoh:** Aniq vaqt ko'rsatilgan bo'lsa simple past; *since*, *for*, *always* bilan present perfect ishlatiladi."
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Contrast Structures and the Vocabulary of Lesson 3\n\n**Even though (he is) unhappy at work, Jim still has not quit.**\n\n### Shorten these sentences by omitting the subject and the BE form\n1. Although she is studying Italian, Janet can't speak it yet. → **Although studying Italian**, Janet can't speak it yet.\n2. Even though it was waterproof, Henry's watch stopped when he went swimming. → **Even though waterproof**, Henry's watch stopped.\n3. The flowers had a strange smell though they were pretty. → The flowers had a strange smell **though pretty**.\n4. Though he was welcome, he wasn't invited to the party. → **Though welcome**, he wasn't invited to the party.\n5. Carlos survived basic training though he was exhausted. → Carlos survived basic training **though exhausted**.\n\n### Complete with a connective which shows contrast\n*even so, however, nevertheless, nonetheless, on the other hand*\n1. Her application was accepted; **however**, she may not attend university next fall.\n2. The weather was awful; **nevertheless**, we had a good time.\n3. I like to fly; **on the other hand**, train trips are more relaxing.\n4. He doesn't make a lot of money; **even so**, he tries to put something in his savings account every month.\n5. The mechanic said the motorcycle needs work; **nonetheless**, it still runs pretty well.\n\n### Complete with the right word\n*armor, blast, burst, conceal, reverse, rotor, shallow, suspend*\n1. The electrical wires are **suspended** from some tall poles.\n2. Smart people **conceal** their money while traveling.\n3. Ships use sonar to make their way through **shallow** water.\n4. The **blast** from the explosion knocked them flat.\n5. This little electrical motor has a **rotor** in it.\n6. Put it in **reverse** when you want the truck to go backwards.\n7. When the fuel line **burst**, my clothes got saturated.\n8. Some animals have a tough skin, like **armor**, which protects them from their enemies.\n\n### Match the word to its definition\n- **obstacle** — something in the way\n- **proficient** — skilled, capable, able\n- **spin** — turn\n- **hoist** — pull up, raise up\n- **contrast** — show a difference\n- **shield** — thing that protects\n- **rainproof** — protected from rain\n\n**Izoh:** Ergash gapni qisqartirish uchun ega bosh gapdagi ega bilan bir xil bo'lishi va *be* fe'li ishtirok etishi kerak."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "obstacle",
+          "uz": "to'siq"
+        },
+        {
+          "en": "proficient",
+          "uz": "mohir, malakali"
+        },
+        {
+          "en": "hoist",
+          "uz": "ko'tarmoq"
+        },
+        {
+          "en": "shield",
+          "uz": "qalqon"
+        },
+        {
+          "en": "shallow",
+          "uz": "sayoz"
+        },
+        {
+          "en": "ample",
+          "uz": "yetarli, mo'l"
+        },
+        {
+          "en": "hardship",
+          "uz": "qiyinchilik"
+        },
+        {
+          "en": "identical",
+          "uz": "bir xil"
+        },
+        {
+          "en": "scarcely",
+          "uz": "zo'rg'a, deyarli emas"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Past Progressive, Compounds and Negators\n\n### Simple past or past progressive?\n1. I **was looking** for my shoes when I **heard** the explosion.\n2. Mexico **was exporting** a lot of silver in the 1930's and 40's when it **sold** its silver to various countries.\n3. He **traded** his new radio in exchange for her picture.\n4. Mary **was waiting on** table seven the last time I **made** eye contact with her.\n5. The hotel clerk **confirmed** our plane reservations before we checked out of the hotel.\n\n### Add an adjective after the compound word\n*something, someone, anything, anyone, everything, everyone, nothing*\n- Kathy will eat **anything sweet**.\n- **Anyone afraid** of horses shouldn't go riding.\n- There's **nothing dangerous** here. Don't be afraid.\n- Put **everything breakable** in the overhead compartment.\n\n### Complete with barely, hardly or scarcely (you may add *at all*)\n- Could you please turn up the radio; I can **hardly** hear it.\n- That wasn't much of a storm; it **scarcely** rained **at all**.\n- He's so short that he can **barely** reach the top shelf.\n\n### Choose the best answer\n1. *Where'd you go on your trip?* — **We went to the mountains; it was cool and rainy.**\n2. *May I have the afternoon off tomorrow?* — **Sure. But get the trade report done before you go.**\n3. *Do you think I should add a bedroom to the house?* — **Yes; you need an extra one if your mother comes to stay.**\n\n**Izoh:** Javob savolga mos bo'lishi kerak: *Where* — joy haqida, *May I...?* — ruxsat haqida, *Do you think...?* — fikr haqida."
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Reading and Note-Taking — Things That Help Animals Survive\n\nRead the text and take notes in the form of an outline (A, B, C with supporting details).\n\nIn order to survive, some animals have natural **camouflage**. For instance, some insects look like tree branches or leaves, so they're hard to see. Other animals and fish can change color and so **conceal** themselves by looking similar to their surroundings.\n\nAnother survival mechanism is having natural protective **armor**. Some animals have hard shells on their backs while others have very thick skin which is hard to penetrate.\n\nAn animal's motion or lack of motion can help it to survive, too. Some animals respond by remaining absolutely still. Since our eyes tend to follow movement, a stationary animal is hard to spot. Other animals escape by moving out of range, either by **suspending** themselves from a branch in a tree, submerging into deeper water, flying into the trees, or racing away to hide.\n\nSuggested outline:\n- **A. Natural camouflage** — 1. Insects that look like branches or leaves; 2. Animals and fish that change color\n- **B. Natural protective armor** — 1. Hard shells; 2. Very thick skin\n- **C. Motion or lack of motion** — 1. Remaining absolutely still; 2. Moving out of range (hanging from a branch, submerging, flying into the trees, racing away)\n\n**Izoh:** Reja tuzganda har bir xatboshining asosiy g'oyasi katta harf (A, B, C) ostiga, tafsilotlar esa raqamlar ostiga yoziladi. Bu matnda 3-darsning lug'ati takrorlangan."
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Skimming — What Sort of Fuel Will Be Used in Cars?\n\nRead the questions first. Then skim the article for 30 seconds and write the answers.\n\nWe are rapidly using up the world's supply of petroleum which is processed into gasoline. Scientists are developing new kinds of fuel and energy sources to power cars of the future.\n\nHydrogen is being tested. There are no dangerous or polluting emissions when hydrogen is used; only water comes out of the car's exhaust pipe. Using hydrogen is expensive right now, but could be cheaper in the future with improved production technology.\n\nBattery driven cars are being tested, also. Electric cars have no polluting emissions, but have a limited range of 100 miles before they have to be recharged.\n\nEthanol is also being tested. It is a kind of alcohol which can be made from corn and other plants which would otherwise go to waste.\n\nQuestions: Why are scientists developing new kinds of fuel? When the fuel used is hydrogen, are the emissions toxic? What's the problem with electric cars? What's ethanol made out of?\n\n### Methanol: The New Fuel of the Future?\n\nMethanol is a product made from processing natural gas. Natural gas is more abundant than petroleum. Right now, there are many cars on the highway which run on a mixture of 85% methanol and 15% gas. It's easier to make methanol from natural gas than it is to refine gasoline from petroleum, but some energy is lost in both processes.\n\nAn automobile equipped to run on methanol costs $300.00 more than a standard car which uses gasoline. The fuel tank and fuel lines must be made of stainless steel, because methanol is corrosive to most metals. Cars powered by methanol also require larger fuel tanks because it takes a larger volume of methanol than gas to go the same number of miles.\n\nMethanol burns clean and doesn't produce ozone which is destructive to our atmosphere. So while cars which use methanol have reduced emissions, they also have better performance than gasoline powered cars.\n\n**Izoh:** Ikkala matnda ham qarama-qarshilik bog'lovchilari bor (*but*, *while*). Ularni topib, qaysi ikki fikr qarshi qo'yilayotganini ayting."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "forbid",
+          "uz": "taqiqlamoq"
+        },
+        {
+          "en": "editor",
+          "uz": "muharrir"
+        },
+        {
+          "en": "armor",
+          "uz": "zirh"
+        },
+        {
+          "en": "chopper",
+          "uz": "vertolyot"
+        },
+        {
+          "en": "economy",
+          "uz": "iqtisodiyot"
+        },
+        {
+          "en": "resign",
+          "uz": "iste'foga chiqmoq"
+        },
+        {
+          "en": "shallow",
+          "uz": "sayoz"
+        },
+        {
+          "en": "confirm",
+          "uz": "tasdiqlamoq"
+        },
+        {
+          "en": "capacity",
+          "uz": "sig'im"
+        }
+      ]
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Are we permitted to swim here?",
+        "What is your opinion about this plan?",
+        "Although tired, he finished the work.",
+        "I was looking for my shoes when I heard the explosion.",
+        "She has given him money since the first of the month.",
+        "He can barely reach the top shelf."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Checkpoint speaking. Work with a partner and do all four functions of Book 26 in one conversation. 1) Ask for permission to do something and let your partner give or deny it, with a reason (be allowed to / be permitted to). 2) Ask for your partner's opinion about a topic you feel strongly about and give your own opinion with an explanation. 3) Tell your partner about something surprising or unexpected, using at least three contrast connectives (although, even though, however, nevertheless, in spite of the fact that, no matter how). 4) Ask your partner about a trip he or she has taken: facts (where, how long, method of travel, hotels, prices) and opinions (how was it, what did you enjoy most, would you go back). Har bir bo'limda kamida uchta gap ayting va sabab/izoh qo'shing.",
+      "reference": "S1: Excuse me, are we allowed to park here?\nS2: I'm afraid not. Only staff cars are permitted in this lot, but you can park across the street.\nS1: What's your opinion about electric cars?\nS2: As far as I'm concerned, they're the future. It seems clear to me that we can't go on using petroleum forever.\nS1: Something strange happened to me last week. Although I left home very early, I barely caught my plane. Even though the traffic was light, there was an accident on the highway; nevertheless, I made it to the gate two minutes before they closed the door.\nS2: How was your trip?\nS1: It was excellent, in spite of that start. We stayed for ten days and visited several historic landmarks. The hotel rates were reasonable, and I'd go back no matter how far it is."
+    },
+    {
+      "type": "writing",
+      "prompt": "Checkpoint writing. Task 1 — Take notes in outline form on the text \"Things That Help Animals Survive,\" using capital letters for the three main survival mechanisms and numbers for the supporting details. Task 2 — Write a short composition (one or two paragraphs) about a trip you have taken or about something unexpected that happened to you. Your composition must include: at least two contrast connectives (although, however, nevertheless, despite the fact that, no matter how), at least one sentence with the past progressive interrupted by the simple past, and at least five vocabulary words from Book 26. Yozib bo'lgach, matningizni qaytadan o'qib chiqing: zamonlar to'g'ri qo'llanganini va vergullar joyida ekanini tekshiring."
+    },
+    {
+      "type": "text",
+      "md": "## Book 26 Checklist\n\nBefore you take the test, make sure you can do all of these.\n\n### Functions\n1. Ask for permission: *Are we allowed to...? / Would you mind if...? / Is it okay if...?*\n2. Give or deny permission: *Sure, go ahead. / I'm afraid not. / I wish you wouldn't.*\n3. Ask for an opinion: *What do you think about...? / What's your opinion about...?*\n4. Give an opinion: *I believe that... / As far as I'm concerned... / In my opinion...*\n5. Give contrastive information: *Although..., ... still... / ...; nevertheless, ...*\n6. Inquire about and describe a trip: *How long did you stay? / What did you enjoy most?*\n\n### Grammar\n1. **be allowed to / be permitted to** + verb\n2. All the progressive tenses: present, past, future, present perfect, past perfect\n3. **Simple past vs. present perfect** — specific time vs. unspecified time or time up to now\n4. **Simple past vs. past progressive** — completed action vs. action in progress\n5. Suffix **-y** (verb to noun): discover → discovery\n6. Suffix **-ous** (noun to adjective): danger → dangerous\n7. Reducing adverbial clauses of contrast: *Although (he was) tired, Tom studied.*\n8. Connectives of contrast: *even so, however, nevertheless, nonetheless, on the other hand, regardless of that*\n9. **No matter / in spite of / despite / regardless of** + WH-clause or *the fact (that)*\n10. Adjectives after **some- / any- / no- / every-** compounds: *something hot*\n11. Adverb negators and intensifiers: *never, seldom, rarely, hardly, scarcely, barely, at all*\n12. Prepositions of time: *at, on, in, by, during, for, since, until, over, past, toward, under*\n\n**Izoh:** Ro'yxatdagi har bir bandga o'zingiz bitta misol gap tuzib ko'ring. Agar biror band qiyin bo'lsa, mos darsga qaytib takrorlang."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "forbid",
+      "translation": "taqiqlamoq",
+      "transcription": "/fərˈbɪd/",
+      "example": "The regulation forbids smoking inside the building."
+    },
+    {
+      "term": "dispose of",
+      "translation": "yo'q qilmoq, tashlab yubormoq",
+      "transcription": "/dɪˈspoʊz əv/",
+      "example": "Please dispose of your ashes in the metal waste can."
+    },
+    {
+      "term": "capacity",
+      "translation": "sig'im; imkoniyat",
+      "transcription": "/kəˈpæsəti/",
+      "example": "What's the capacity of your gas tank?"
+    },
+    {
+      "term": "ample",
+      "translation": "yetarli, mo'l",
+      "transcription": "/ˈæmpl/",
+      "example": "With ample rest and care, her chances of recovery are good."
+    },
+    {
+      "term": "reference",
+      "translation": "ma'lumotnoma, manba",
+      "transcription": "/ˈrefrəns/",
+      "example": "Both books have become valuable references."
+    },
+    {
+      "term": "resign",
+      "translation": "iste'foga chiqmoq",
+      "transcription": "/rɪˈzaɪn/",
+      "example": "The chairman was forced to resign when the company lost money."
+    },
+    {
+      "term": "oppose",
+      "translation": "qarshi chiqmoq",
+      "transcription": "/əˈpoʊz/",
+      "example": "The editor opposes the proposed law."
+    },
+    {
+      "term": "objective",
+      "translation": "xolis, obyektiv",
+      "transcription": "/əbˈdʒektɪv/",
+      "example": "Do you think you can be an objective judge?"
+    },
+    {
+      "term": "hardship",
+      "translation": "qiyinchilik, mashaqqat",
+      "transcription": "/ˈhɑːrdʃɪp/",
+      "example": "Not being able to drive has created a hardship for him."
+    },
+    {
+      "term": "chopper",
+      "translation": "vertolyot",
+      "transcription": "/ˈtʃɑːpər/",
+      "example": "The ranger asked the chopper pilot to help him find the lost girl."
+    },
+    {
+      "term": "armor",
+      "translation": "zirh, himoya qoplama",
+      "transcription": "/ˈɑːrmər/",
+      "example": "Some animals have a tough skin, like armor, which protects them."
+    },
+    {
+      "term": "conceal",
+      "translation": "yashirmoq",
+      "transcription": "/kənˈsiːl/",
+      "example": "Smart people conceal their money while traveling."
+    },
+    {
+      "term": "obstacle",
+      "translation": "to'siq, g'ov",
+      "transcription": "/ˈɑːbstəkl/",
+      "example": "There were many obstacles set up to obstruct the path of the tank."
+    },
+    {
+      "term": "proficient",
+      "translation": "mohir, malakali",
+      "transcription": "/prəˈfɪʃnt/",
+      "example": "They were proficient climbers with a lot of experience."
+    },
+    {
+      "term": "survive",
+      "translation": "omon qolmoq",
+      "transcription": "/sərˈvaɪv/",
+      "example": "In order to survive, some animals have natural camouflage."
+    },
+    {
+      "term": "shallow",
+      "translation": "sayoz",
+      "transcription": "/ˈʃæloʊ/",
+      "example": "Ships use sonar to make their way through shallow water."
+    },
+    {
+      "term": "economy",
+      "translation": "iqtisodiyot",
+      "transcription": "/ɪˈkɑːnəmi/",
+      "example": "The economy here is relatively poor."
+    },
+    {
+      "term": "confirm",
+      "translation": "tasdiqlamoq",
+      "transcription": "/kənˈfɜːrm/",
+      "example": "The hotel clerk confirmed our plane reservations."
+    },
+    {
+      "term": "identical",
+      "translation": "bir xil, aynan o'xshash",
+      "transcription": "/aɪˈdentɪkl/",
+      "example": "Our orders were identical: a cheeseburger, fries and a milkshake."
+    },
+    {
+      "term": "scarcely",
+      "translation": "zo'rg'a, deyarli emas",
+      "transcription": "/ˈskersli/",
+      "example": "That wasn't much of a storm; it scarcely rained at all."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which answer correctly denies permission?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, go ahead. I don't need it."
+          },
+          {
+            "id": "b",
+            "text": "I'm afraid not. This area is dangerous."
+          },
+          {
+            "id": "c",
+            "text": "Yes, of course. You don't have to stay."
+          },
+          {
+            "id": "d",
+            "text": "No, I don't mind at all."
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "*I'm afraid not* — ruxsatni muloyim rad etish. Qolgan uchtasi ruxsat berish iboralari (*No, I don't mind at all* ham rozilikni bildiradi).",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the simple past or the present perfect.",
+      "payload": {
+        "text_template": "Bob ___ to all the concerts since June.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "has gone",
+              "'s gone",
+              "has been going"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Since June* — harakat iyundan hozirgacha davom etmoqda, shuning uchun present perfect kerak.",
+      "topic_tag": "present_perfect"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the sentence 'Even though waterproof, Henry's watch stopped', the words 'it was' have been omitted.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. To'liq shakli: *Even though it was waterproof...*. Ega va *be* fe'li tushirilib, ergash gap iboraga qisqartirilgan.",
+      "topic_tag": "reduced_clauses"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct word order.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "We need hot something to drink."
+          },
+          {
+            "id": "b",
+            "text": "We need something hot to drink."
+          },
+          {
+            "id": "c",
+            "text": "We need to drink something of hot."
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Some-/any-/no-/every-* qo'shma so'zlarida sifat doim so'zdan **keyin** keladi: *something hot*, *anyone interesting*, *nothing wrong*.",
+      "topic_tag": "compound_words"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "obstacle",
+            "right": "something in the way"
+          },
+          {
+            "left": "proficient",
+            "right": "skilled, capable"
+          },
+          {
+            "left": "hoist",
+            "right": "pull up, raise up"
+          },
+          {
+            "left": "shield",
+            "right": "thing that protects"
+          },
+          {
+            "left": "ample",
+            "right": "plenty, more than enough"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar 1- va 3-darslarning takrorlash mashqlaridan olingan.",
+      "topic_tag": "vocabulary_review"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a contrastive sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "The"
+          },
+          {
+            "id": "w2",
+            "text": "weather"
+          },
+          {
+            "id": "w3",
+            "text": "was"
+          },
+          {
+            "id": "w4",
+            "text": "awful"
+          },
+          {
+            "id": "w5",
+            "text": "nevertheless"
+          },
+          {
+            "id": "w6",
+            "text": "we"
+          },
+          {
+            "id": "w7",
+            "text": "had"
+          },
+          {
+            "id": "w8",
+            "text": "fun"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "w8"
+        ]
+      },
+      "points": 1,
+      "explanation": "Bog'lovchi ikki fikr orasida turadi: *The weather was awful; nevertheless, we had fun.*",
+      "topic_tag": "connectives_of_contrast"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the article, electric cars produce no polluting emissions but have a limited range.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Matnda: \"Electric cars have no polluting emissions, but have a limited range of 100 miles before they have to be recharged\".",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the past progressive and the simple past.",
+      "payload": {
+        "text_template": "I ___ looking for my shoes when I heard the explosion.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "was"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Davom etayotgan harakat past progressive'da (*was looking*), uni bo'lgan harakat esa simple past'da (*heard*).",
+      "topic_tag": "past_progressive"
+    }
+  ]
+}

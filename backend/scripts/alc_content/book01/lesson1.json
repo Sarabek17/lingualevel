@@ -1,0 +1,293 @@
+{
+  "book": 1,
+  "lesson": 1,
+  "title": "The Classroom",
+  "title_uz": "Sinf xonasi",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# The Classroom — Sinf xonasi\n\nBu darsda ingliz tilida salomlashish va tanishish, sinf xonasidagi buyumlar nomlari, alifbo, 0–20 raqamlari hamda *this/that* va *my/your* so'zlarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Greetings — salomlashish: *Hello. Good morning. How are you?*\n- Introductions — tanishish: *What's your name? Nice to meet you.*\n- Vocabulary — sinf xonasi buyumlari\n- Grammar — sodda savol-javoblar, buyruq gaplar, *this/that*, *my/your*\n- Alphabet — kichik va bosh harflar\n- Numbers — 0 dan 20 gacha\n- Pronunciation — bo'g'inlar va ohang"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 1, New words.mp3",
+      "transcript": "Lesson 1, new words. Nouns: alphabet, board, book, capital letter, chair, classroom, clock, desk, door, example, lab, letter, map, name, notebook, number, page, pen, pencil, picture, small letter, table, window, word. Verbs: circle, close, go to, listen to, look at, open, repeat, sit down, stand up, turn off, turn on, write. Numbers: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+    },
+    {
+      "type": "text",
+      "md": "## Greetings — Salomlashish\n\nQuyidagi suhbatlarda kishilar salomlashib tanishmoqda. Dialoglarni o'qing va ovoz chiqarib takrorlang.\n\n**Jim:** Good morning. My name is Jim Smith. What's your name?\n**Tom:** My name's Tom Robertson. Nice to meet you, Jim. Please call me Tom.\n**Jim:** Nice to meet you, Tom.\n\n**Maj Nelson:** Hello. My name's Major Bob Nelson. What's your name?\n**Cpt Sims:** Good afternoon, sir. My name's Captain Susan Sims.\n**Maj Nelson:** Good afternoon, Captain Sims. Nice to meet you."
+    },
+    {
+      "type": "audio",
+      "file": "Page 3,greetings.mp3",
+      "transcript": "Jim: Good morning. My name is Jim Smith. What's your name? Tom: My name's Tom Robertson. Nice to meet you, Jim. Please call me Tom. Jim: Nice to meet you, Tom. Maj Nelson: Hello. My name's Major Bob Nelson. What's your name? Cpt Sims: Good afternoon, sir. My name's Captain Susan Sims. Maj Nelson: Good afternoon, Captain Sims. Nice to meet you."
+    },
+    {
+      "type": "text",
+      "md": "## Introductions — Tanishtirish\n\nBir kishini boshqasiga tanishtirishni o'rganamiz. *This is ...* — «Bu — ...» degani.\n\n**Mary:** Sam, this is John Martin. John, this is Sam Bishop.\n**John:** Hello, Sam. How do you do?\n**Sam:** Hello, John. Glad to meet you.\n**John:** How are you, Mary?\n**Mary:** Fine, thanks.\n**John:** This is my classroom. See you later.\n**Mary:** Okay, John. Goodbye."
+    },
+    {
+      "type": "audio",
+      "file": "page 4, introductions.mp3",
+      "transcript": "Mary: Sam, this is John Martin. John, this is Sam Bishop. John: Hello, Sam. How do you do? Sam: Hello, John. Glad to meet you. John: How are you, Mary? Mary: Fine, thanks. John: This is my classroom. See you later. Mary: Okay, John. Goodbye."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Greet a classmate and introduce yourself: say your name and ask for theirs. O'zingizni tanishtiring va suhbatdoshingizdan ismini so'rang.",
+      "reference": "Hello. My name's Tom. What's your name? — My name's Jim. Nice to meet you, Tom. — Nice to meet you, Jim."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The Classroom — Sinf xonasi buyumlari\n\nQuyidagi gaplarni tinglang va takrorlang. *This is a ...* — «Bu — ...».\n\n- This is a pen.\n- This is a pencil.\n- This is a book.\n- This is a notebook.\n- This is a desk.\n- This is a chair.\n- This is a table.\n- This is a clock.\n- This is a map.\n- This is a picture.\n- This is a classroom.\n- This is a door.\n- This is a window.\n- This is a letter.\n- This is a word.\n- This is a number.\n- This is a page.\n- This is a lab."
+    },
+    {
+      "type": "audio",
+      "file": "page 6, vocabulary.mp3",
+      "transcript": "Listen and repeat the sentences. This is a pen. This is a pencil. This is a book. This is a clock. This is a desk. This is a chair. This is a table. This is a map. This is a picture. This is a classroom. This is a letter. This is a word. This is a lab. This is a door. This is a number. This is a page."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "book", "uz": "kitob"},
+        {"en": "pen", "uz": "ruchka"},
+        {"en": "pencil", "uz": "qalam"},
+        {"en": "chair", "uz": "stul"},
+        {"en": "desk", "uz": "parta"},
+        {"en": "door", "uz": "eshik"},
+        {"en": "window", "uz": "deraza"},
+        {"en": "clock", "uz": "soat"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Simple questions and answers — Sodda savol-javoblar\n\nUch xil sodda savolni ko'ramiz: *yes/no* savollari, *or* (yoki) savollari va *what* (nima) savollari.\n\n**Yes/No savollari:**\n- Is this a notebook? — Yes, it is.\n- Is this a pen? — Yes, it is.\n- Is this a window? — No, it isn't.\n\n**Or savollari:**\n- Is this a book or a notebook? — It's a book.\n- Is this a pen or a pencil? — It's a pencil.\n- Is this a door or a window? — It's a window.\n\n**What savollari:**\n- What is this? — It's a pen.\n- What is this? — It's a chair."
+    },
+    {
+      "type": "audio",
+      "file": "page 8 ,grammar.mp3",
+      "transcript": "Yes/no questions with affirmative responses: Is this a notebook? Yes, it is. Is this a pen? Yes, it is. Is this a chair? Yes, it is. Yes/no questions with negative responses: Is this a notebook? No, it isn't. Is this a pen? No, it isn't. Is this a window? No, it isn't. Or questions: Is this a book or a notebook? It's a book. Is this a pen or a pencil? It's a pencil. What questions: What is this? It's a pen. What is this? It's a book."
+    },
+    {
+      "type": "text",
+      "md": "## The Alphabet — Alifbo\n\nIngliz alifbosida 26 ta harf bor. Har harfning kichik (small/lowercase) va bosh (capital/uppercase) shakli mavjud.\n\n**Kichik harflar:**\na b c d e f g h i j k l m n o p q r s t u v w x y z\n\n**Bosh harflar:**\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\nBu darsda avval **A–G** harflarini tinglab, aytib va yozib mashq qilamiz."
+    },
+    {
+      "type": "audio",
+      "file": "page 10, Alphabet.mp3",
+      "transcript": "Listen, read, and write the letters: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z. Capital letters: A, B, C, D, E, F, G."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write the small letters (a–z) and the capital letters (A–Z) of the alphabet in order. Alifboning kichik va bosh harflarini tartib bilan daftaringizga yozing."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Giving commands — Buyruq gaplar\n\nBuyruq gap fe'lning asosiy shakli bilan boshlanadi. Muloyim bo'lishi uchun *please* qo'shiladi.\n\n- Stand up. — Sit down.\n- Open the book. — Close the book.\n- Turn on the light. — Turn off the light.\n- Go to the board.\n- Look at the board.\n- Listen to the teacher.\n- Repeat the word.\n- Circle the letter.\n- Write the word.\n- Please open the door."
+    },
+    {
+      "type": "text",
+      "md": "## Numbers 0–20 — Raqamlar\n\n0 dan 20 gacha bo'lgan sonlarni yodlang.\n\n- 0 zero, 1 one, 2 two, 3 three, 4 four, 5 five\n- 6 six, 7 seven, 8 eight, 9 nine, 10 ten\n- 11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen\n- 16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty"
+    },
+    {
+      "type": "audio",
+      "file": "page 14, numbers.mp3",
+      "transcript": "The numbers zero to twenty: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "PENCIL", "uz": "qalam"},
+        {"en": "WINDOW", "uz": "deraza"},
+        {"en": "NOTEBOOK", "uz": "daftar"},
+        {"en": "LETTER", "uz": "harf"},
+        {"en": "NUMBER", "uz": "raqam"},
+        {"en": "CHAIR", "uz": "stul"},
+        {"en": "CLOCK", "uz": "soat"},
+        {"en": "PICTURE", "uz": "rasm"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: this / that — Bu / Anavi\n\n*This* — yaqindagi narsa uchun («bu»), *that* — uzoqroqdagi narsa uchun («anavi»). Qisqartma: *that is = that's*.\n\n- This is a book. (kitob yaqinda)\n- That is a table. (stol uzoqroqda)\n- That's a door.\n\nSavol-javob:\n- What is this? — This is a pencil.\n- What is that? — That's a notebook."
+    },
+    {
+      "type": "audio",
+      "file": "page 17, grammar ex A.mp3",
+      "transcript": "Listen and repeat the sentences. This is a door. That's a door. This is a number. That is a number. This is a picture. That's a picture. This is a window. That is a window. This is a notebook. That's a notebook. This is a clock. That is a clock."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: my / your — Mening / Sizning\n\n*My* — «mening», *your* — «sizning». Ular doim otdan oldin keladi.\n\n- This is my pen. — That's your pen.\n- This is my book. — That is your book.\n- This is my notebook. — That's your notebook.\n- This is my chair. — That is your chair.\n\nSavol-javob:\n- What's this? — This is my notebook.\n- What's that? — That's your pencil."
+    },
+    {
+      "type": "audio",
+      "file": "page 18,grammar.mp3",
+      "transcript": "Listen and repeat the sentences. This is my pen. That's your pen. This is my book. That is your book. This is my notebook. That's your notebook. This is my picture. That is your picture. This is my pencil. That's your pencil. This is my chair. That is your chair."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "My name is Tom Robertson.",
+        "Nice to meet you, Tom.",
+        "Good morning, my name is Jim Smith.",
+        "Is this a pen or a pencil?",
+        "Is this a book or a notebook?"
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Syllables and intonation — Bo'g'in va ohang\n\nSo'zlarda nechta bo'g'in borligini sanang: *door* — 1, *map* — 1, *book* — 1, *open* — 2, *hello* — 2, *table* — 2, *letter* — 2, *pencil* — 2, *window* — 2, *classroom* — 2.\n\nGaplarni to'g'ri ohang bilan takrorlang:\n- Good morning.\n- How are you?\n- What's your name?\n- My name's Captain Jones.\n- Nice to meet you.\n- This is a book.\n- That's a map."
+    },
+    {
+      "type": "audio",
+      "file": "page 20,pronunciation.mp3",
+      "transcript": "Listen and repeat after your instructor. Hello. Good morning. Good afternoon. How are you? What's your name? My name's Captain Jones. This is Sam. Nice to meet you. This is a book. This is a pencil. It's a chair. It's a window. That's a map. That's a notebook."
+    },
+    {
+      "type": "audio",
+      "file": "EE-1, Ex A.mp3",
+      "transcript": "Evaluation Exercises — Lesson 1, Exercise A. Tinglang va eshitgan so'z hamda gaplaringizni takrorlab, mashqni bajaring."
+    }
+  ],
+  "vocab": [
+    {"term": "alphabet", "translation": "alifbo", "transcription": "/ˈælfəbɛt/", "example": "Write the letters of the alphabet."},
+    {"term": "board", "translation": "doska", "transcription": "/bɔːrd/", "example": "Go to the board."},
+    {"term": "book", "translation": "kitob", "transcription": "/bʊk/", "example": "This is a book."},
+    {"term": "chair", "translation": "stul", "transcription": "/tʃɛr/", "example": "This is a chair."},
+    {"term": "classroom", "translation": "sinf xonasi", "transcription": "/ˈklæsruːm/", "example": "This is my classroom."},
+    {"term": "clock", "translation": "soat (devor soati)", "transcription": "/klɑːk/", "example": "This is a clock."},
+    {"term": "desk", "translation": "parta, ish stoli", "transcription": "/dɛsk/", "example": "This is a desk."},
+    {"term": "door", "translation": "eshik", "transcription": "/dɔːr/", "example": "Please open the door."},
+    {"term": "letter", "translation": "harf", "transcription": "/ˈlɛtər/", "example": "Circle the letter."},
+    {"term": "map", "translation": "xarita", "transcription": "/mæp/", "example": "That's a map."},
+    {"term": "name", "translation": "ism", "transcription": "/neɪm/", "example": "What's your name?"},
+    {"term": "notebook", "translation": "daftar", "transcription": "/ˈnoʊtbʊk/", "example": "It's a notebook."},
+    {"term": "number", "translation": "raqam, son", "transcription": "/ˈnʌmbər/", "example": "Circle the number."},
+    {"term": "page", "translation": "sahifa, bet", "transcription": "/peɪdʒ/", "example": "This is a page."},
+    {"term": "pen", "translation": "ruchka", "transcription": "/pɛn/", "example": "This is a pen."},
+    {"term": "pencil", "translation": "qalam", "transcription": "/ˈpɛnsəl/", "example": "This is a pencil."},
+    {"term": "picture", "translation": "rasm", "transcription": "/ˈpɪktʃər/", "example": "This is a picture."},
+    {"term": "window", "translation": "deraza", "transcription": "/ˈwɪndoʊ/", "example": "Is this a door or a window?"},
+    {"term": "listen (to)", "translation": "tinglamoq", "transcription": "/ˈlɪsən/", "example": "Listen to the teacher."},
+    {"term": "write", "translation": "yozmoq", "transcription": "/raɪt/", "example": "Write the word."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Ertalabki salomlashishni tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Good morning."},
+          {"id": "b", "text": "Good night."},
+          {"id": "c", "text": "Goodbye."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ertalab «Good morning» deb salomlashiladi.",
+      "topic_tag": "greetings"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "A: What's your ___? B: My name's Tom.",
+        "blanks": [
+          {"id": 1, "accepted": ["name"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ism so'ralganda «What's your name?» deyiladi.",
+      "topic_tag": "introductions"
+    },
+    {
+      "type": "matching",
+      "prompt": "So'zlarni tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "book", "right": "kitob"},
+          {"left": "pen", "right": "ruchka"},
+          {"left": "chair", "right": "stul"},
+          {"left": "window", "right": "deraza"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Sinf xonasi buyumlari: book — kitob, pen — ruchka, chair — stul, window — deraza.",
+      "topic_tag": "classroom_vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan to'g'ri gap tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Nice"},
+          {"id": "w2", "text": "to"},
+          {"id": "w3", "text": "meet"},
+          {"id": "w4", "text": "you"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri gap: «Nice to meet you» — tanishganimdan xursandman.",
+      "topic_tag": "introductions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "*This* so'zi uzoqdagi narsani ko'rsatadi.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "*This* — yaqindagi narsa uchun, uzoqdagi narsa uchun *that* ishlatiladi.",
+      "topic_tag": "this_that"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "«15» soni inglizcha qanday o'qiladi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "fifteen"},
+          {"id": "b", "text": "fifty"},
+          {"id": "c", "text": "five"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "15 — fifteen, 50 — fifty, 5 — five.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring («mening» so'zi bilan).",
+      "payload": {
+        "text_template": "This is ___ pen, and that is your pen.",
+        "blanks": [
+          {"id": 1, "accepted": ["my"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "«Mening» — my, «sizning» — your.",
+      "topic_tag": "possessives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What's this? — To'g'ri javobni tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It's a book."},
+          {"id": "b", "text": "Yes, it is."},
+          {"id": "c", "text": "Fine, thanks."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "«What's this?» savoliga narsaning nomi bilan javob beriladi: It's a book.",
+      "topic_tag": "questions"
+    }
+  ]
+}

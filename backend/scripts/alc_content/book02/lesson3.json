@@ -1,0 +1,221 @@
+{
+  "book": 2,
+  "lesson": 3,
+  "title": "Are You Studying?",
+  "title_uz": "Sen o'qiyapsanmi?",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Are You Studying? — Sen o'qiyapsanmi?\n\nBu darsda ovqat va ichimlik nomlarini, *a/an* artikllarini va eng muhimi — **Present Progressive** (hozirgi davomiy zamon: *I'm eating, she's drinking*) qurilmasini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Dialogs — *I'm going to the commissary*\n- Vocabulary — ovqatlar va ichimliklar\n- Grammar — *a/an* artikllari; Present Progressive gaplar va yes/no savollar\n- Reading — menyuni o'qish\n- Pronunciation — urg'u, ohang va ko'plik tovushlari"
+    },
+    {
+      "type": "text",
+      "md": "## New Vocabulary — Yangi so'zlar\n\nBu darsning so'zlari — ovqat, ichimlik va kundalik fe'llar.\n\n**Meals (ovqatlanish vaqtlari):** breakfast, lunch, dinner, meal\n\n**Food (ovqatlar):** apple, banana, pear, cherry, orange, bread, toast, egg, rice, salad, fruit, meat, beef, pork, lamb, chicken, fish\n\n**Drinks (ichimliklar):** water, milk, coffee, tea (iced tea, hot tea), juice\n\n**Verbs (fe'llar):** buy, come, drink, eat, read, study, talk, watch\n\n**Other words:** an, bored, both, here, hungry, just, now, thirsty\n\n**Useful phrases:** *Come on. How about you? Not really. What about you?*"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 3, new vocabulary.mp3",
+      "transcript": "Lesson 3, new vocabulary. Nouns: alphabet, apple, banana, beef, bread, breakfast, cherry, chicken, coffee, consonant, dinner, drink, egg, fish, food, fruit, juice, lamb, lunch, meal, meat, milk, movie, orange, pear, pork, rice, salad, tea, iced tea, hot tea, toast, vowel, water. Verbs: buy, come, drink, eat, read, study, talk, watch. Other words: an, bored, both, here, hungry, just, now, thirsty."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: I'm Going to the Commissary — Do'konga ketyapman\n\nDialogda Present Progressive ko'p ishlatiladi: *are you studying?*, *I'm going*, *you're buying*. O'qing.\n\n*In the dorm...*\n\n**Sgt Banks:** Hey, are you studying?\n**Sgt Murphy:** Not really. I'm bored. How about you?\n**Sgt Banks:** I'm going to the commissary. Come with me.\n**Sgt Murphy:** OK. My refrigerator's empty. I need food.\n**Sgt Banks:** Come on, let's go!\n\n*At the commissary...*\n\n**Sgt Banks:** You're buying a lot of fruit.\n**Sgt Murphy:** Yeah, apples, bananas, and pears. I'm getting bread and coffee, too. What about you?\n**Sgt Banks:** I'm getting beef, rice, and orange juice.\n**Sgt Murphy:** Let's go home. I'm hungry and thirsty now."
+    },
+    {
+      "type": "audio",
+      "file": "page 51, dialogs.mp3",
+      "transcript": "Sgt Banks: Hey, are you studying? Sgt Murphy: Not really. I'm bored. How about you? Sgt Banks: I'm going to the commissary. Come with me. Sgt Murphy: OK. My refrigerator's empty. I need food. Sgt Banks: Come on, let's go! At the commissary. Sgt Banks: You're buying a lot of fruit. Sgt Murphy: Yeah, apples, bananas, and pears. I'm getting bread and coffee, too. What about you? Sgt Banks: I'm getting beef, rice, and orange juice. Sgt Murphy: Let's go home. I'm hungry and thirsty now."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Food and Drinks — Ovqatlar va ichimliklar\n\n**Drinks (ichimliklar):** coffee, tea, iced tea, water, milk, orange juice\n\n**Breakfast (nonushta):** eggs, toast, fruit\n\n**Dinner (kechki ovqat):** fish, chicken, pork, beef, lamb, rice, salad\n\n**Fruit (mevalar):** oranges, bananas, cherries, pears, apples\n\nHar bir ovqat qaysi guruhga kirishini eslab qoling: *meat* (go'sht) — beef, pork, lamb, chicken; *fruit* (meva) — apple, banana, pear, cherry, orange."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "breakfast", "uz": "nonushta"},
+        {"en": "chicken", "uz": "tovuq go'shti"},
+        {"en": "orange", "uz": "apelsin"},
+        {"en": "coffee", "uz": "qahva"},
+        {"en": "banana", "uz": "banan"},
+        {"en": "salad", "uz": "salat"},
+        {"en": "bread", "uz": "non"},
+        {"en": "water", "uz": "suv"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The Indefinite Articles — *a/an* artikllari\n\nUnli tovush bilan boshlangan so'zdan oldin **an**, undosh tovush bilan boshlanganidan oldin **a** ishlatiladi.\n\n**an** (unli tovushlar — a, e, i, o, u):\n- an apple, an egg, an ID card, an orange, an umbrella, an alphabet, an example, an office\n\n**a** (undosh tovushlar):\n- a classroom, a dollar, a pear, a snack bar, a woman, a box, a word, a cherry, a question, a fish"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress Patterns — Urg'u qoliplari\n\nOvqat so'zlarini urg'usiga qarab guruhlang:\n\n- 1 bo'g'in: *milk, beef, eggs, fruit, bread*\n- 2 bo'g'in, urg'u birinchisida: *DIN-ner, CHICK-en, CHER-ry, AP-ple*\n- 3 bo'g'in, urg'u ikkinchisida: *ba-NA-na*\n- Qo'shma so'zlar: *ICED tea, AP-ple juice*"
+    },
+    {
+      "type": "audio",
+      "file": "page 55, pronunciation.mp3",
+      "transcript": "Classifying words by stress pattern. Write the words in the correct columns: banana, milk, apple, beef, dinner, iced tea, chicken, apple juice, cherry, eggs, fruit, bread."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Present Progressive — Hozirgi davomiy zamon\n\nHozir bo'layotgan ish-harakat uchun **be + fe'l-ing** ishlatiladi.\n\n- I **am eating** breakfast now.\n- You / We / They **are eating** breakfast now.\n- He / She / It **is eating** breakfast now.\n\nOg'zaki nutqda qisqartmalar ishlatiladi: *I'm, you're, we're, they're, she's, he's, it's*.\n\n**Matn:** It's 7:05. Sgt Jones and Sgt Peterson are eating breakfast in the dining hall. Sgt Jones is eating eggs and toast. He's drinking coffee and orange juice, too. Sgt Peterson isn't hungry. She's just eating an apple and drinking tea. They are both drinking water."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Yes/No Questions — Present Progressive savollari\n\nSavol yasash uchun *be* fe'li egadan oldinga o'tadi:\n\n- Sgt Jones **is** eating. → **Is** Sgt Jones eating**?**\n\n**Yes javoblari:**\n- Are you eating? — Yes, I am. / Yes, I'm eating.\n- Is she eating? — Yes, she is. / Yes, she's eating.\n- Are they eating? — Yes, they are.\n\n**No javoblari:**\n- Are you eating? — No, I'm not.\n- Is he eating? — No, he isn't. / No, he's not.\n- Are we eating? — No, we aren't. / No, we're not.\n- Are they eating? — No, they aren't."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Jim's Letter — Jimning xati\n\nXatni o'qing va Present Progressive fe'llarini toping.\n\n*Dear Mom,*\n\n*Today is Saturday. I'm not writing to you in my room. I'm sitting in the Food Court at the BX with my friends Tom and Brian. We're having lunch, and the food is good here.*\n\n*Tom is studying, and Brian is reading and drinking coffee. I'm not studying, I'm watching the people. They're buying food and drinks, talking, and eating. Now we're going to a movie. How are you doing? Please write!*"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning a Menu — Menyuni o'qish\n\n**LUNCH (11 a.m. to 2 p.m.):**\n- Hamburger — $2.65 / Small hamburger — $1.00\n- French fries: large — $1.99, small — $0.99\n- Chicken salad — $2.80\n- Fruit salad — $1.50\n- Beef and rice — $3.50\n- Lamb and rice — $4.50\n\n**Drinks:**\n- Coffee — $0.75\n- Tea — $0.50\n- Soda — $1.00 (refills — $0.75)\n- Water — Free\n\nSavol-javob namunasi: *How much is coffee? — It's seventy-five cents. Is fruit salad on the menu? — Yes, it is.*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "hungry", "uz": "och (qorni ochgan)"},
+        {"en": "thirsty", "uz": "chanqagan"},
+        {"en": "eat", "uz": "yemoq"},
+        {"en": "drink", "uz": "ichmoq"},
+        {"en": "buy", "uz": "sotib olmoq"},
+        {"en": "study", "uz": "o'qimoq, o'rganmoq"},
+        {"en": "read", "uz": "o'qimoq (kitob)"},
+        {"en": "watch", "uz": "tomosha qilmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Intonation and Plural Sounds — Ohang va ko'plik tovushlari\n\nSavolda ohang ko'tariladi, javobda tushadi:\n\n**Sgt Banks:** Are you studying? ↗\n**Sgt Murphy:** Not really. I'm bored. ↘\n\n**Ko'plik qo'shimchasining uch tovushi:**\n- /s/ — jarangsiz tovushdan keyin: *students, maps, books, mechanics*\n- /z/ — jarangli tovushdan keyin: *labs, doors, days, dialogs*\n- /əz/ (alohida bo'g'in) — /s, ʃ, tʃ, z, ʒ, dʒ/ dan keyin: *bases, dishes, lunches, oranges*"
+    },
+    {
+      "type": "audio",
+      "file": "page 64, pronunciation.mp3",
+      "transcript": "Intonation, stress patterns, and plural sounds. Copy the intonation pattern: Are you studying? Not really. I'm bored. I'm going to the movies. Come with me. OK, let's go. Listen and write s or z for the sound you hear: labs, students, maps, books, doors, days, mechanics, dialogs. Listen and repeat: the student, the students; the lunch, the lunches; base, bases; dish, dishes; orange, oranges."
+    },
+    {
+      "type": "text",
+      "md": "## Letter Recognition — So'zlarni tanish\n\nQuyidagi so'zlarning yozilishiga diqqat qiling, keyin audio bo'yicha eshitgan so'zingizni yozing:\n\n*lamb, breakfast, pear, water, chicken, coffee, really, cherry, dinner, lunch, fruit, drink*"
+    },
+    {
+      "type": "audio",
+      "file": "page 66, ex b.mp3",
+      "transcript": "Listen. Then write the word you hear: water, coffee, really, lamb, dinner, pear, cherry, fruit, drink, breakfast, chicken, lunch."
+    },
+    {
+      "type": "writing",
+      "prompt": "Meals in your country: write the names of foods you eat for breakfast, lunch, and dinner (2-3 lines each). O'z mamlakatingizda nonushta, tushlik va kechki ovqatga nima yeyishingizni yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "They are eating breakfast now.",
+        "She is drinking tea and water.",
+        "I am going to the commissary.",
+        "Tom is studying at the Food Court.",
+        "We are having lunch with friends."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "EE 14, Ex b.mp3",
+      "transcript": "End-of-lesson listening exercise. Listen to the present progressive questions and answers: Are you studying? Yes, I am. Is Jane eating lunch? No, she isn't. Are they drinking coffee? Yes, they are."
+    }
+  ],
+  "vocab": [
+    {"term": "breakfast", "translation": "nonushta", "transcription": "/ˈbrekfəst/", "example": "They are eating breakfast in the dining hall."},
+    {"term": "lunch", "translation": "tushlik", "transcription": "/lʌntʃ/", "example": "We're having lunch at the BX."},
+    {"term": "dinner", "translation": "kechki ovqat", "transcription": "/ˈdɪnər/", "example": "Fish and rice are for dinner."},
+    {"term": "fruit", "translation": "meva", "transcription": "/fruːt/", "example": "You're buying a lot of fruit."},
+    {"term": "apple", "translation": "olma", "transcription": "/ˈæpl/", "example": "She's just eating an apple."},
+    {"term": "banana", "translation": "banan", "transcription": "/bəˈnænə/", "example": "I'm buying apples, bananas, and pears."},
+    {"term": "orange", "translation": "apelsin", "transcription": "/ˈɔːrɪndʒ/", "example": "He's drinking orange juice."},
+    {"term": "bread", "translation": "non", "transcription": "/bred/", "example": "I'm getting bread and coffee, too."},
+    {"term": "egg", "translation": "tuxum", "transcription": "/eɡ/", "example": "Sgt Jones is eating eggs and toast."},
+    {"term": "chicken", "translation": "tovuq go'shti", "transcription": "/ˈtʃɪkɪn/", "example": "Chicken salad is $2.80."},
+    {"term": "fish", "translation": "baliq", "transcription": "/fɪʃ/", "example": "Fish is on the dinner menu."},
+    {"term": "beef", "translation": "mol go'shti", "transcription": "/biːf/", "example": "I'm getting beef, rice, and orange juice."},
+    {"term": "rice", "translation": "guruch", "transcription": "/raɪs/", "example": "Beef and rice is $3.50."},
+    {"term": "salad", "translation": "salat", "transcription": "/ˈsæləd/", "example": "Fruit salad is $1.50."},
+    {"term": "milk", "translation": "sut", "transcription": "/mɪlk/", "example": "Milk is a drink."},
+    {"term": "coffee", "translation": "qahva", "transcription": "/ˈkɔːfi/", "example": "Brian is reading and drinking coffee."},
+    {"term": "tea", "translation": "choy", "transcription": "/tiː/", "example": "She is drinking hot tea."},
+    {"term": "hungry", "translation": "och", "transcription": "/ˈhʌŋɡri/", "example": "I'm hungry and thirsty now."},
+    {"term": "thirsty", "translation": "chanqagan", "transcription": "/ˈθɜːrsti/", "example": "Are you thirsty? Drink some water."},
+    {"term": "drink", "translation": "ichmoq; ichimlik", "transcription": "/drɪŋk/", "example": "They are both drinking water."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct article: ___ apple.",
+      "payload": {"options": [{"id": "a", "text": "a"}, {"id": "b", "text": "an"}, {"id": "c", "text": "the"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "\"Apple\" unli tovush bilan boshlanadi, shuning uchun \"an\" ishlatiladi.",
+      "topic_tag": "articles"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence about the sergeants' breakfast.",
+      "payload": {"text_template": "Sgt Jones is eating eggs and ___.", "blanks": [{"id": 1, "accepted": ["toast"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Matnda: Sgt Jones is eating eggs and toast.",
+      "topic_tag": "present-progressive"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In his letter, Jim is writing from his room.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri: Jim xatda \"I'm not writing to you in my room. I'm sitting in the Food Court at the BX\" deydi.",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Is Brian drinking tea or coffee?",
+      "payload": {"options": [{"id": "a", "text": "He's drinking coffee."}, {"id": "b", "text": "He's drinking tea."}, {"id": "c", "text": "He's drinking milk."}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Xatda: Brian is reading and drinking coffee.",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {"items": [{"id": "w1", "text": "Is"}, {"id": "w2", "text": "Sgt Jones"}, {"id": "w3", "text": "eating"}, {"id": "w4", "text": "breakfast"}, {"id": "w5", "text": "now?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5"]},
+      "points": 1,
+      "explanation": "Savolda \"be\" fe'li egadan oldinga o'tadi: Is Sgt Jones eating breakfast now?",
+      "topic_tag": "present-progressive"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the meat words with their Uzbek translations.",
+      "payload": {"pairs": [{"left": "chicken", "right": "tovuq go'shti"}, {"left": "beef", "right": "mol go'shti"}, {"left": "lamb", "right": "qo'y go'shti"}, {"left": "fish", "right": "baliq"}]},
+      "points": 1,
+      "explanation": "Go'sht turlari: chicken — tovuq, beef — mol, lamb — qo'y, fish — baliq.",
+      "topic_tag": "food"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the present progressive sentence.",
+      "payload": {"text_template": "They ___ eating breakfast now.", "blanks": [{"id": 1, "accepted": ["are"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "\"They\" bilan \"are\" ishlatiladi: They are eating.",
+      "topic_tag": "present-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Look at the menu. How much is water?",
+      "payload": {"options": [{"id": "a", "text": "$0.50"}, {"id": "b", "text": "$1.00"}, {"id": "c", "text": "It's free."}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "Menyuda: Water — Free (bepul).",
+      "topic_tag": "menu-reading"
+    }
+  ]
+}

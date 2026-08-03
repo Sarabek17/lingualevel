@@ -1,0 +1,212 @@
+{
+  "book": 6,
+  "lesson": 4,
+  "title": "Let's Take a Vacation",
+  "title_uz": "Kelinglar, ta'tilga chiqaylik",
+  "skill": "mixed",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Let's Take a Vacation — Kelinglar, ta'tilga chiqaylik\n\nBu darsda ta'til, tabiat va sayohat so'zlarini, gaplarni *and* va *but* bilan bog'lashni, hamda *Why?* savoliga *because* bilan javob berishni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — ta'til va tabiat: *mountain, ocean, lake, river, desert*\n- Grammar — *and / but* bilan gaplarni birlashtirish\n- Vocabulary — fotoapparat va suratga olish\n- Grammar — *Why ...? — Because ...*\n- Dialog — ta'til haqida savol-javob\n- Reading — alifbo tartibi, scanning, paragraf mavzusi"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Taking a vacation — Ta'tilga chiqish\n\n**Tabiat so'zlari:** mountain (tog'), ocean (okean), lake (ko'l), river (daryo), stream (soy), waterfall (sharshara), desert (cho'l), trees on a beach (sohildagi daraxtlar).\n\n**Uchta ta'til taklifi:**\n\n**Yellowstone National Park.** It's in Wyoming and also the states of Idaho and Montana. Walk in the mountains, swim in cold lakes, and fish in mountain streams and rivers. Have your lunch outside and take a rest under the tall trees. Camp overnight in a tent.\n\n**Hawaii.** Swim in the ocean and relax on the beach. Stay at a hotel resort and rest next to the pool. Go sightseeing and visit mountains, waterfalls, and streams. Take time this year to visit the United States' 50th state.\n\n**Washington D.C.** Check in at a hotel downtown, close to all the sights. The children will like sightseeing at the White House, the Capitol, and the Lincoln Memorial. See the city's many museums, listen to a concert, or go to the theater.\n\n**Foydali iboralar:** *take a vacation* — ta'tilga chiqmoq, *go sightseeing* — diqqatga sazovor joylarni tomosha qilmoq, *take a rest* — dam olmoq, *check in / check out* — mehmonxonaga joylashmoq / chiqib ketmoq, *stay overnight* — tunab qolmoq."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "vacation", "uz": "ta'til"},
+        {"en": "mountain", "uz": "tog'"},
+        {"en": "ocean", "uz": "okean"},
+        {"en": "lake", "uz": "ko'l"},
+        {"en": "tree", "uz": "daraxt"},
+        {"en": "hotel", "uz": "mehmonxona"},
+        {"en": "relax", "uz": "dam olmoq"},
+        {"en": "sightseeing", "uz": "sayohat-tomosha"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Combining sentences — and / but\n\n*and* va *but* bog'lovchilari ikkita gapni birlashtiradi. Bog'lovchidan oldin vergul qo'yiladi.\n\n**and** — o'xshash, qo'shimcha fikrlar uchun:\n- My vacation is next month. + I want to travel. → **My vacation is next month, and I want to travel.**\n- You can do a lot of things, **and** you can go sightseeing.\n\n**but** — qarama-qarshi fikrlar uchun:\n- I like the Navy now. + I didn't at first. → **I like the Navy now, but I didn't at first.**\n- Bruce bought a lot of postcards, **but** he never mailed them.\n\n**E-mail yozishmasidan:**\n\n**Sara → Bruce:** How do you like the Navy? Did you get the package I sent you? My vacation is next month, and I want to travel. I'd like to visit you, but I'm not sure that I will. I'm also thinking about going to Chicago.\n\n**Bruce → Sara:** Yes, I got the package of delicious cookies. Thank you. I'm sorry I didn't write, but I have a lot to do every day. At first, I didn't like the Navy, but I do now. Why do you want to go to Chicago?\n\n**Sara → Bruce:** I'm thinking about going to Chicago because my friend Martha lives there.\n\n**Bruce → Sara:** Bring Martha with you to California. This state has mountains, lakes, rivers, and the Pacific Ocean.\n\n**Sara → Bruce:** Martha would like to go with me. Can we visit you in 6 weeks? I don't have a long vacation. It's just 7 days.\n\n**Bruce → Sara:** Six weeks from now will be a good time. That will be after my final week of training. I can take a short vacation for 4 days."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "My vacation is next month, and I want to travel.",
+        "I like the Navy now, but I didn't at first.",
+        "We would like to go, but we don't have time.",
+        "Why did your brother travel to Hawaii?",
+        "Because he likes the ocean."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Taking pictures with a camera — Suratga olish\n\n**Sara → Bruce:** I made a reservation at the Hotel Royale this morning. We'll check in on the 3rd, and we'll check out on the 8th. Do you need anything?\n\n**Bruce → Sara:** Thanks, but you don't need to bring anything. Just be sure you have your **camera** and a few **rolls of film**. You'll want to take a lot of pictures.\n\n**Sara → Bruce:** I bought a camera today, and I **loaded** it with film. I went to see your parents, and I took some pictures of them. Your mother is happy **because** she got a letter from you **at last**. They **smiled** for the pictures, but they want to see you, too.\n\n**Kalit so'zlar:** a camera (fotoapparat), a roll of film (plyonka g'altagi), load (plyonka solmoq), take a picture (surat olmoq), smile (jilmaymoq).\n\n**To'g'ri javobni tanlang:**\n- I'm tired. I need to **rest**.\n- They stayed **overnight**.\n- He needed a **roll of film** for his camera.\n- My children were happy. They **smiled** all day long.\n- I'll **take a picture** with my camera."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Why-questions with because — Sabab so'rash\n\n*Why ...?* savoliga *Because ...* bilan javob beriladi.\n\n- **Why** did your brother travel to Hawaii? — **Because** he likes the ocean.\n- **Why** are you smiling? — Because I'm happy.\n- **Why** did your friend get a good score? — Because he studied.\n- **Why** is Tom upset? — Because his test grade was bad.\n\n**Sara haqida savollar:**\n- Why does Sara need a suitcase? — Because she'll travel to California.\n- Why is she going to California? — Because she wants to see Bruce.\n- Why did she buy a camera? — Because she wants to take pictures.\n- Why did she make a reservation? — Because she wants to stay at a hotel.\n- Why does she need a room for 2? — Because Martha will travel with her.\n\nO'zbekcha izoh: *because* — «chunki». Og'zaki nutqda javob faqat *Because ...* bilan boshlanishi ham mumkin."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask a partner about their last vacation: How was your vacation? Where did you go? Why did you go there? What did you do? Sherigingizdan ta'tili haqida so'rang; javoblarda because ishlating.",
+      "reference": "Mr. Jackson: How was your vacation? — Mr. Swenson: It was great. — Where did you go? — First to Lake Tahoe, and then to San Diego to see Bruce. — Why did you go to Lake Tahoe? — Because many people said that it was very nice. It really is a great place for a vacation."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Identifying the topic — Paragraf mavzusi\n\nParagrafni o'qib, uning mavzusini toping. Mavzu — butun paragrafni qamrab oluvchi qisqa ibora (juda keng ham, juda tor ham bo'lmasligi kerak).\n\n1. Diane works at a shoe store downtown. People buy their shoes from her. She sells small shoes, big shoes, and shoes in different colors. She talks to many people every day, and she helps them. Diane likes her work. → **Topic: Diane's work.**\n\n2. There are fifty states in the United States. Forty-eight of the states are between two very large oceans. The forty-ninth state is between Canada and Russia. The fiftieth state is in the Pacific Ocean. → **Topic: states in the US.**\n\n3. People do different things on their vacations. Some people from cities like to travel to the ocean, and some like to go to the mountains. Some people from small towns like to travel to big cities. → **Topic: vacations.**\n\nO'zbekcha izoh: javob variantlaridan biri odatda juda keng (*people*), biri juda tor (*big cities*) bo'ladi — o'rtachasini tanlang."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "VACATION", "uz": "ta'til"},
+        {"en": "MOUNTAIN", "uz": "tog'"},
+        {"en": "CAMERA", "uz": "fotoapparat"},
+        {"en": "OCEAN", "uz": "okean"},
+        {"en": "OVERNIGHT", "uz": "tunda, bir kechaga"},
+        {"en": "SMILE", "uz": "jilmaymoq"},
+        {"en": "RELAX", "uz": "dam olmoq"},
+        {"en": "BECAUSE", "uz": "chunki"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Ask your partner: Where do you want to take a vacation? What do you want to do there? Where do you want to stay? How long do you want to stay? Then write a short paragraph (4-6 sentences) about your partner's vacation plans. Use and, but, and because. Sherigingizning ta'til rejasi haqida qisqa paragraf yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "vacation", "translation": "ta'til", "transcription": "/veɪˈkeɪʃən/", "example": "My vacation is next month."},
+    {"term": "mountain", "translation": "tog'", "transcription": "/ˈmaʊntən/", "example": "Walk in the mountains."},
+    {"term": "ocean", "translation": "okean", "transcription": "/ˈoʊʃən/", "example": "Swim in the ocean and relax on the beach."},
+    {"term": "lake", "translation": "ko'l", "transcription": "/leɪk/", "example": "Swim in cold lakes."},
+    {"term": "tree", "translation": "daraxt", "transcription": "/triː/", "example": "Take a rest under the tall trees."},
+    {"term": "state", "translation": "shtat", "transcription": "/steɪt/", "example": "There are fifty states in the United States."},
+    {"term": "hotel", "translation": "mehmonxona", "transcription": "/hoʊˈtɛl/", "example": "Stay at the hotel downtown."},
+    {"term": "check in", "translation": "mehmonxonaga joylashmoq", "transcription": "/tʃɛk ɪn/", "example": "We'll check in on the 3rd."},
+    {"term": "check out", "translation": "mehmonxonadan chiqmoq", "transcription": "/tʃɛk aʊt/", "example": "We'll check out on the 8th."},
+    {"term": "sightseeing", "translation": "diqqatga sazovor joylarni tomosha qilish", "transcription": "/ˈsaɪtsiːɪŋ/", "example": "You can go sightseeing."},
+    {"term": "relax", "translation": "dam olmoq", "transcription": "/rɪˈlæks/", "example": "Relax on the beach."},
+    {"term": "rest", "translation": "dam olish; dam olmoq", "transcription": "/rɛst/", "example": "I'm tired. I need to rest."},
+    {"term": "stay", "translation": "qolmoq, turmoq", "transcription": "/steɪ/", "example": "Where do you like to stay overnight?"},
+    {"term": "overnight", "translation": "bir kechaga, tunab", "transcription": "/ˌoʊvərˈnaɪt/", "example": "Camp overnight in a tent."},
+    {"term": "camera", "translation": "fotoapparat", "transcription": "/ˈkæmərə/", "example": "Be sure you have your camera."},
+    {"term": "film", "translation": "plyonka", "transcription": "/fɪlm/", "example": "She got three rolls of film."},
+    {"term": "load", "translation": "solmoq, yuklamoq", "transcription": "/loʊd/", "example": "I loaded the camera with film."},
+    {"term": "smile", "translation": "jilmaymoq", "transcription": "/smaɪl/", "example": "They smiled for the pictures."},
+    {"term": "because", "translation": "chunki", "transcription": "/bɪˈkɔːz/", "example": "Because he likes the ocean."},
+    {"term": "but", "translation": "lekin", "transcription": "/bʌt/", "example": "I'd like to visit you, but I'm not sure."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct conjunction: \"We'd like to go to the movies, ___ we don't have time.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "and"},
+          {"id": "b", "text": "but"},
+          {"id": "c", "text": "because"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Qarama-qarshi fikrlar but bilan bog'lanadi.",
+      "topic_tag": "and_but"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with and or but.",
+      "payload": {
+        "text_template": "Some students come to class every day, ___ they do their homework.",
+        "blanks": [{"id": 1, "accepted": ["and"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ikkala fikr ham ijobiy va o'xshash — and ishlatiladi.",
+      "topic_tag": "and_but"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Why is Tom upset?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Because his test grade was bad."},
+          {"id": "b", "text": "Because his test grade was good."},
+          {"id": "c", "text": "Because he took a vacation."},
+          {"id": "d", "text": "Because he is smiling."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Upset — xafa. Sabab mantiqan salbiy bo'lishi kerak: yomon baho.",
+      "topic_tag": "because"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each question with its answer.",
+      "payload": {
+        "pairs": [
+          {"left": "Why does Sara need a suitcase?", "right": "Because she'll travel to California."},
+          {"left": "Why is she going to California?", "right": "Because she wants to see Bruce."},
+          {"left": "Why did she buy a camera?", "right": "Because she wants to take pictures."},
+          {"left": "Why did she make a reservation?", "right": "Because she wants to stay at a hotel."}
+        ]
+      },
+      "points": 1,
+      "explanation": "Har bir Why savoliga mos Because javobi tanlanadi.",
+      "topic_tag": "because"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Bruce liked the Navy from the very first day.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Bruce yozadi: \"At first, I didn't like the Navy, but I do now.\"",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "I"},
+          {"id": "w2", "text": "loaded"},
+          {"id": "w3", "text": "the camera"},
+          {"id": "w4", "text": "with"},
+          {"id": "w5", "text": "film."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "load ... with ... — nimadir bilan to'ldirmoq: load the camera with film.",
+      "topic_tag": "camera"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a hotel word.",
+      "payload": {
+        "text_template": "We'll ___ in on the 3rd, and we'll check ___ on the 8th.",
+        "blanks": [
+          {"id": 1, "accepted": ["check"], "case_sensitive": false},
+          {"id": 2, "accepted": ["out"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "check in — joylashmoq, check out — hisob-kitob qilib chiqmoq.",
+      "topic_tag": "hotel"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The topic of this paragraph is \"vacations\": \"People do different things on their vacations. Some people from cities like to travel to the ocean, and some like to go to the mountains.\"",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Paragraf odamlarning ta'tilda nima qilishi haqida — mavzu: vacations.",
+      "topic_tag": "reading_topic"
+    }
+  ]
+}

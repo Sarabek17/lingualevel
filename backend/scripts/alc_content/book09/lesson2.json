@@ -1,0 +1,235 @@
+{
+  "book": 9,
+  "lesson": 2,
+  "title": "What Happened?",
+  "title_uz": "Nima sodir bo'ldi?",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# What Happened?\n\nBu darsda yo'l-transport hodisasi haqida gapirishni, guvoh bo'lib voqeani tasvirlashni o'rganamiz. Grammatikada — **past progressive** (o'tgan davomli zamon), *tell/ask* bilan bilvosita buyruq va iltimoslar, hamda solishtirish iboralari.\n\nIn this lesson you will learn to:\n\n- ask and answer questions about a **traffic accident**\n- use the **past progressive**: *Betty was studying in the library last night.*\n- give indirect commands: *Ken told Mike to turn off the light.*\n- **compare** and **contrast**: *Our jackets are similar.*\n\n**Useful questions at the scene of an accident:**\n\n- What happened here?\n- What did you see?\n- Who is at fault?\n- Was your seat belt fastened?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Bike accident causes traffic jam\n\nGazeta maqolasini o'qing. Yangi so'zlarga e'tibor bering: *traffic jam* (tirbandlik), *rider* (velosipedchi), *fine* (jarima), *law* (qonun).\n\n**RCU News — Bike Accident Causes Traffic Jam**\n\nFor hours on Friday, all traffic came to a **stop** in downtown River City. Hundreds of River City University students were riding their **bicycles** in the university's Spring Cycling Marathon. Part of that 26-mile ride goes through downtown River City for eight blocks near the river. Because the **traffic** is usually **heavy** downtown, the police were stopping cars and trucks on many streets to let the cyclists go through.\n\nA problem started at 4:30 p.m. The first two dozen cyclists were **crossing** River Avenue at Union Station Street when a dog **ran** in front of them. The dog **caused** six **riders** to fall.\n\nSome riders who were **behind** the first six also fell when they tried to come to a fast stop. They did not want to hit the six cyclists who were on the ground. Then five cyclists in this second group were hit by cyclists **in back of** them.\n\nPolice officers and EMS soon arrived. The police stopped all traffic. EMS helped a total of 18 marathon riders. But six students had to go to the hospital. One student **broke** a leg, one broke an arm, and four had back and neck problems.\n\nThere was a very large **traffic jam** because both the cyclists and automobile traffic could not move. Traffic stopped for a total of four and a half hours.\n\nFinally, the police picked up the dog, found the owner, and gave him a **ticket** and a **fine**. The dog's owner broke the **law** because an animal may not be in the street without its owner.\n\n**Questions:** What happened to 18 bicycle riders? Who helped the cyclists who were hurt? What was the cause of the traffic jam? Who will get a ticket and a fine? Why?"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "accident", "uz": "baxtsiz hodisa"},
+        {"en": "traffic jam", "uz": "tirbandlik"},
+        {"en": "ticket", "uz": "jarima chiptasi"},
+        {"en": "fine", "uz": "jarima (pul)"},
+        {"en": "law", "uz": "qonun"},
+        {"en": "rider", "uz": "velosiped/mototsikl haydovchisi"},
+        {"en": "insurance", "uz": "sug'urta"},
+        {"en": "seat belt", "uz": "xavfsizlik kamari"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using the past progressive\n\n**was/were + V-ing** — o'tmishda ma'lum bir paytda davom etayotgan harakatni bildiradi. Ko'pincha *when* bilan qisqa harakat (simple past) bilan birga keladi.\n\n**Officer:** What happened here? Were you riding a bicycle with the other students?\n**Rider:** Yes, I was. About 12 of us **were crossing** River Avenue when a large black dog **ran** in front of us. He didn't **bother** me, but some of the other students were surprised and fell off their bikes.\n**Witness 1:** I saw the accident. I **wasn't riding** a bicycle, but I **was standing** near the place of the accident. I **was watching** the bike riders when a dog ran **across** the street.\n**Officer:** And you, sir? Where **were** you **standing** when the accident happened?\n**Witness 2:** Oh, I wasn't near this place. I **was driving** my car on a different street. I was in the traffic jam.\n\n**Shakllar:**\n\n- I / He / She / It **was** + verb-ing\n- You / We / They **were** + verb-ing\n- Question: **Were** you **riding** a bicycle?\n- Wh-question: When **were** you **riding** a bicycle?\n\n**Misollar:**\n\n- John **was playing** soccer when he broke his leg.\n- Lisa **was riding** her bike when she hurt her foot.\n- When you called, I **was cooking** dinner.\n- **What were** you **doing** last night at 7 p.m.? I tried to call.\n- I **was taking** a bath when the phone **rang**."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Reporting an automobile accident\n\nPolitsiyachi ikkala haydovchini tinglaydi. *At fault* — aybdor, *dent* — botiq (chuqurcha), *obey the law* — qonunga bo'ysunmoq.\n\n**Officer:** Please tell me what happened.\n**Driver 1:** I **was driving** north on Falls Avenue. I started to cross the intersection at Lake Street because the traffic light was green. Then that **careless** driver **ran** the red light and hit my car on the right side. See the **dent** here? Then my car crossed the road to the left and hit a **light pole**. I don't think that the accident was my **fault**.\n**Officer:** Thank you. Okay, now you can tell me what happened.\n**Driver 2:** I'm a **careful** driver and I **obey** the law. I was driving west on Lake Street, up this hill, without any problems. But when I arrived at the top of the hill, I was **facing** the sun, and it began to shine in my eyes. I didn't see the red light or the other car.\n**Officer:** I see. Now I'm going to write an accident report. You'll have to call your auto **insurance** companies tomorrow. Your insurance agents will tell you who was **at fault** after they read my report.\n\n**The officer's report:** Vehicle 1 was going **north** on Falls Avenue. Driver 1 was **crossing** the intersection with a green light when Vehicle 2 hit Vehicle 1 on the right door. Vehicle 1 then went **across** the road to the left and hit a **light pole**. Vehicle 2 was going **west** on Lake Street, which **crosses** Falls Avenue at the top of a hill. Because the sun was in Driver 2's eyes, the driver did not see the **traffic light** or the other car. Driver 2 **ran** the red light and hit Vehicle 1."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: What did you see?\n\nGuvoh, ikki haydovchi va bola voqeani o'z tilidan aytadi. *Buckle up* — kamarni taqmoq.\n\n**Officer:** Excuse me, miss, you witnessed the accident. What did you see?\n**Witness:** Well, the driver of the light blue car made a fast stop to miss a boy on a bike. His car was **in front of** that dark blue car. The dark blue car's driver didn't have time to stop. He hit the light blue car.\n**Officer:** Thank you. And you, sir, you were driving the light blue car. Tell me what happened.\n**Driver 1:** Yes, I was coming around that **curve** in the road. I didn't see the boy at first. I had to stop very fast to miss him. Then the dark blue car hit me.\n**Officer:** Was your **seat belt fastened**?\n**Driver 1:** Yes, sir. I wasn't hurt because I **buckled up**.\n**Officer:** How about you, sir? What happened here?\n**Driver 2:** Well, I hit that light blue car because I didn't have time to stop.\n**Officer:** Was your seat belt fastened?\n**Driver 2:** Uh, no, sir. I didn't buckle up.\n**Officer:** Do you have **insurance**?\n**Driver 2:** Yes, sir. I guess I need to call my agent.\n**Boy:** The light blue car came around the curve to my right, but I was looking straight ahead. I didn't see the car, but he stopped in time and didn't hit me. But I was surprised and fell off my bike."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "at fault", "uz": "aybdor"},
+        {"en": "careless", "uz": "beparvo"},
+        {"en": "careful", "uz": "ehtiyotkor"},
+        {"en": "obey", "uz": "bo'ysunmoq, rioya qilmoq"},
+        {"en": "fasten", "uz": "biriktirmoq, taqmoq"},
+        {"en": "curve", "uz": "burilish, egrilik"},
+        {"en": "dent", "uz": "botiq, urilgan iz"},
+        {"en": "happen", "uz": "sodir bo'lmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Indirect commands and requests with *tell* and *ask*\n\nBirovga topshiriqni uzatganda **tell/ask + someone + to + verb** qolipi ishlatiladi.\n\n**Colonel:** **Tell** Lt Jones **to bring** me the report at 10 this morning. Tell Capt Smith to give his briefing at 11. And tell my driver to pick me up at 5 o'clock.\n**Secretary:** Anything else?\n**Colonel:** Yes, please call Maj Dean and **ask** him **to meet** me for dinner tonight at 7.\n\n**Tell / Ask him to pick me up at 5 o'clock.**\n\n**Misollar:**\n\n**A:** The students are here to see you.\n**B:** Please **ask them to wait** just a minute.\n\n**A:** Do you need to talk to the insurance agent?\n**B:** Yes, **ask her to call** me at 10:00.\n\n**A:** Amn Hinks hurt his knee.\n**B:** **Tell Sgt Jones to drive** him to the hospital.\n\n**A:** That young man wants to open a checking account.\n**B:** Please **tell him to fill out** these forms.\n\n**Direct → indirect:**\n\n- \"Please open the windows, Sue.\" → **Ask** Jim **to open** them.\n- \"Clean the bathroom, Jack.\" → **Tell** Ted **to do** it."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reporting commands and requests\n\nBerilgan buyruq yoki iltimosni boshqa odamga yetkazish uchun **told / asked + someone + (not) to + verb** ishlatiladi.\n\n**Agent:** Please fill out these forms, but don't sign any of them right now.\n**Wife:** I didn't hear her. What did she ask us to do?\n**Husband:** She **asked us to fill out** these forms. She also **told us not to sign** them.\n\n**She told / asked us (not) to sign the forms.**\n\n**Safe driving tips reported:**\n\n- The officer **told me to keep** my automobile in good shape.\n- He **told us to fasten** our seat belts.\n- He **asked us to tell** passengers to buckle up.\n- He **told us not to use** a cell phone when we drive.\n- He **told us not to run** red lights.\n- He **told us to obey** the traffic laws.\n\n**More examples:**\n\n- Kay: \"Jim, will you please cut the grass today?\" → She **asked** Jim **to cut** the grass.\n- Luke: \"Take your umbrella, Bob.\" → He **told** Bob **to take** his umbrella.\n- Carol: \"Don't turn off the lights, Sue.\" → She **told** Sue **not to turn off** the lights.\n- Officer: \"Don't forget to buckle up, young man.\" → He **told** the young man **not to forget** to buckle up."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Comparing and contrasting\n\nO'xshashlik va farqni ifodalash uchun quyidagi qoliplar ishlatiladi.\n\n1. Your car is **like** my car. → Our cars are **alike**.\n2. Bill's job is **the same as** Ken's job. → Their jobs are **the same**.\n3. Jane's watch is **similar to** Amy's. → Their watches are **similar**.\n4. This dog is **different from** that dog. → The dogs are **different**.\n\n**His shirt is like / the same as / similar to / different from mine.**\n**Our shirts are alike / the same / similar / different.**\n\n**Misollar:**\n\n- We were both born on the fourth of September. Your birthday is **the same as** mine.\n- It rained all day yesterday. It's sunny today. Today's weather is **different from** yesterday's.\n- The last name of both the colonel and the major is Banks. Their last names are **the same**.\n- Peter's car is big and black. John's car is small and red. Their cars are **different**.\n- Wendy sells clothes in a big store. Tina sells shoes in another big store. Their jobs are **similar**.\n\n**Question and answer:**\n\n**A:** Is my cup similar to her cup?\n**B:** Yes, your cup is similar to hers.\n**A:** Are our cups the same?\n**B:** No, your cups are not the same."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The careless driver ran the red light.",
+        "Betty was studying in the library last night.",
+        "Ken told Mike to turn off the light.",
+        "I wasn't hurt because I buckled up.",
+        "Our jackets are similar.",
+        "That car hit the light pole."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic, main idea and title\n\nHar bir paragrafning **topic** (mavzusi), **main idea** (asosiy fikri) va **title** (sarlavhasi) bo'ladi. Avval matnni o'qing, keyin eng umumiy fikrni tanlang.\n\n**A.** The word *coffee* may come from an Arabic word. Today, people all over the world like coffee. They drink hot coffee and iced coffee. They might drink it for breakfast, lunch, or dinner. There are many different kinds of coffee. These all smell and taste delicious. A lot of people meet friends at restaurants or snack bars just to drink coffee and talk.\n\n- Topic: **coffee**\n- Main idea: **People in many countries like coffee.**\n\n**B.** Basketball is a sport that many boys and girls, and also men and women, like to play. It is not a very old game. Students in the state of Massachusetts played the first game in December, 1891. James Naismith wrote the rules for the game. At first, each side had nine players. In 1897, the number of players changed to five on each side. The game we play today is almost the same as it was one hundred years ago.\n\n- Topic: **basketball**\n- Main idea: **The basketball game we play today is almost the same as the game 100 years ago.**\n\n**C.** When you buy a car in Texas, you must also immediately buy insurance for it. Old or new car, you may not drive your vehicle without it. You must obey the law and have insurance that will pay for an accident when you cause one. Most people talk to an insurance agent to see how much insurance they need.\n\n- Best title: **Buying Auto Insurance in Texas**"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short paragraph (4-5 sentences) about an accident you saw or heard about. Use the past progressive for the background action and the simple past for what happened: \"I was driving north on Main Street when a dark blue car ran the red light.\" Ko'rgan yoki eshitgan biror hodisa haqida qisqa paragraf yozing; fon harakatni past progressive bilan, to'satdan bo'lgan voqeani simple past bilan bering."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs and prepare a role-play about a small auto accident. One of you is a newspaper reporter, the other is a driver in the accident. The reporter asks: What happened here? What did you hit? Who was at fault? What's the name of your insurance company? Juftlikda kichik avtohalokat haqida rol o'ynang: biringiz jurnalist, biringiz haydovchi.",
+      "reference": "Reporter: What happened here? / Driver: Another car hit mine when I was leaving a parking place. I was driving very slowly. / Reporter: What did you hit? / Driver: Nothing. The other car hit my left door. There are two big dents on it. / Reporter: Who was at fault? / Driver: The other driver was at fault because he wasn't looking at the road. / Reporter: What's the name of your insurance company? / Driver: Western Auto Insurance. My agent will read the police report tomorrow."
+    }
+  ],
+  "vocab": [
+    {"term": "accident", "translation": "baxtsiz hodisa, avariya", "transcription": "/ˈæksɪdənt/", "example": "There's a big accident on this street."},
+    {"term": "automobile", "translation": "avtomobil", "transcription": "/ˈɔːtəməbiːl/", "example": "Keep your automobile in good shape."},
+    {"term": "bicycle", "translation": "velosiped", "transcription": "/ˈbaɪsɪkl/", "example": "Were you riding a bicycle with the other students?"},
+    {"term": "traffic jam", "translation": "tirbandlik", "transcription": "/ˈtræfɪk dʒæm/", "example": "There was a very large traffic jam."},
+    {"term": "heavy traffic", "translation": "zich transport oqimi", "transcription": "/ˈhevi ˈtræfɪk/", "example": "Greg was late because he was in heavy traffic."},
+    {"term": "ticket", "translation": "jarima chiptasi", "transcription": "/ˈtɪkɪt/", "example": "I was driving very fast and I got a ticket."},
+    {"term": "fine", "translation": "jarima (pul)", "transcription": "/faɪn/", "example": "The police gave him a ticket and a fine."},
+    {"term": "law", "translation": "qonun", "transcription": "/lɔː/", "example": "We must obey the law when we drive."},
+    {"term": "insurance", "translation": "sug'urta", "transcription": "/ɪnˈʃʊrəns/", "example": "In the US, you must buy insurance to pay for auto accidents."},
+    {"term": "seat belt", "translation": "xavfsizlik kamari", "transcription": "/ˈsiːt belt/", "example": "Buckle your seat belt before you drive."},
+    {"term": "fasten", "translation": "biriktirmoq, taqmoq", "transcription": "/ˈfæsn/", "example": "Was your seat belt fastened?"},
+    {"term": "buckle up", "translation": "kamarni taqmoq", "transcription": "/ˈbʌkl ʌp/", "example": "I wasn't hurt because I buckled up."},
+    {"term": "at fault", "translation": "aybdor", "transcription": "/æt fɔːlt/", "example": "Who is at fault?"},
+    {"term": "careless", "translation": "beparvo, ehtiyotsiz", "transcription": "/ˈkerləs/", "example": "The careless driver ran the red light."},
+    {"term": "careful", "translation": "ehtiyotkor", "transcription": "/ˈkerfl/", "example": "I'm a careful driver and I obey the law."},
+    {"term": "obey", "translation": "rioya qilmoq, bo'ysunmoq", "transcription": "/oʊˈbeɪ/", "example": "The officer told us to obey the traffic laws."},
+    {"term": "curve", "translation": "burilish, egrilik", "transcription": "/kɜːrv/", "example": "Be careful. There's a curve in the road here."},
+    {"term": "dent", "translation": "botiq, urilgan iz", "transcription": "/dent/", "example": "See the dent on the right door?"},
+    {"term": "pole", "translation": "ustun, chiroq ustuni", "transcription": "/poʊl/", "example": "The driver hit the light pole with his car."},
+    {"term": "happen", "translation": "sodir bo'lmoq", "transcription": "/ˈhæpən/", "example": "What happened here?"},
+    {"term": "cross", "translation": "kesib o'tmoq", "transcription": "/krɔːs/", "example": "The cyclists were crossing River Avenue."},
+    {"term": "behind", "translation": "orqasida", "transcription": "/bɪˈhaɪnd/", "example": "Some riders who were behind the first six also fell."},
+    {"term": "similar to", "translation": "o'xshash", "transcription": "/ˈsɪmələr tuː/", "example": "Jane's watch is similar to Amy's."},
+    {"term": "different from", "translation": "farqli", "transcription": "/ˈdɪfrənt frəm/", "example": "This dog is different from that dog."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What was the cause of the traffic jam in River City?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "A dog ran in front of the cyclists and caused an accident."},
+          {"id": "b", "text": "A bank was moving to a new address."},
+          {"id": "c", "text": "The police closed the university."},
+          {"id": "d", "text": "It was raining very hard."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "It velosipedchilar oldiga yugurib chiqdi, oltita chavandoz yiqildi va shu sabab tirbandlik yuzaga keldi.",
+      "topic_tag": "accidents"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the past progressive.",
+      "payload": {
+        "text_template": "John ___ soccer when he broke his leg.",
+        "blanks": [{"id": 1, "accepted": ["was playing"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Past progressive: was/were + V-ing. Uzoq davom etgan harakat — was playing.",
+      "topic_tag": "past-progressive"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Driver 2 said that the sun was in his eyes, so he did not see the red light.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Ikkinchi haydovchi tepalikka chiqqanda quyoshga qarab ketayotgan edi va qizil chiroqni ko'rmadi.",
+      "topic_tag": "accidents"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Sgt Lee said: \"Amn Harris, clean the barracks.\" What did Sgt Lee tell Amn Harris?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He told him to clean the barracks."},
+          {"id": "b", "text": "He asked him cleaning the barracks."},
+          {"id": "c", "text": "He told him clean the barracks."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bilvosita buyruq: told + someone + TO + verb — told him to clean.",
+      "topic_tag": "tell-ask"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "law", "right": "strong rule"},
+          {"left": "rider", "right": "person using a bicycle"},
+          {"left": "fine", "right": "money you pay for breaking the law"},
+          {"left": "heavy traffic", "right": "lots of cars on the road"},
+          {"left": "behind", "right": "in back of"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsdagi yo'l harakati lug'atidan: qonun, chavandoz, jarima, zich transport, orqada.",
+      "topic_tag": "traffic-vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Compare the two things.",
+      "payload": {
+        "text_template": "We were both born on September 4. Your birthday is the same ___ mine.",
+        "blanks": [{"id": 1, "accepted": ["as"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "\"The same as\" — bir xil degani; \"as\" bo'lagi tushib qolmaydi.",
+      "topic_tag": "comparing"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The"},
+          {"id": "w2", "text": "careless"},
+          {"id": "w3", "text": "driver"},
+          {"id": "w4", "text": "ran"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "red light"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "\"Run a red light\" — qizil chiroqda o'tib ketmoq. Sifat (careless) otdan oldin keladi.",
+      "topic_tag": "traffic-vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Peter's car is small and red, and John's car is big and black. Their cars are different."},
+          {"id": "b", "text": "Peter's car is small and red, and John's car is big and black. Their cars are the same."},
+          {"id": "c", "text": "Peter's car is small and red, and John's car is big and black. Their cars are alike."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Mashinalar rangi va o'lchami boshqa-boshqa, shuning uchun \"different\" to'g'ri.",
+      "topic_tag": "comparing"
+    }
+  ]
+}

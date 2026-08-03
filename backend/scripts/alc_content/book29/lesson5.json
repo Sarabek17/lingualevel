@@ -1,0 +1,534 @@
+{
+  "book": 29,
+  "lesson": 5,
+  "title": "Review Lesson",
+  "title_uz": "Takrorlash darsi",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review Lesson — Book 29\n\nBu 29-kitobning yakuniy takrorlash darsi. Unda 1-4 darslardagi barcha lug'at va grammatika\nqayta ko'rib chiqiladi.\n\n**Takrorlanadigan grammatika:**\n- Causatives — *make / have / get* va passiv causative\n- Time expressions va frequency — *When? How long? How often?*\n- Verb suffixes: *-en, -fy, -ify, -ize*; adjective suffixes: *-al, -ial*\n- Go + gerund; adjective + preposition combinations\n- Verb + object + to-infinitive; indirect (reported) speech\n- -ly adverbs; prepositions *by / with / without*; past modals\n\n**Takrorlanadigan funksiyalar:** chastotani so'rash, yoqish-yoqmaslikni aytish, birov aytgan gapni\nyetkazish, ish qanday bajarilganini aytish."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review: Expressions\n\nDialoglarni mos ibora bilan to'ldir:\n*take leave, by hand, take inventory, one after another, take charge, since then,\ncourse of action, take action, take it out on, in connection with*\n\n**S1:** Who's in command of this base?\n**S2:** I don't know. Col Rogers was supposed to **take charge** today, but he was suddenly replaced.\n\n**S1:** Where have you worked the last two years?\n**S2:** For the first six months I worked at the base, but **since then** I have worked at a public school.\n\n**S1:** What are you going to do during your mother's visit?\n**S2:** I'm going to **take leave**, and we're going to the coast.\n\n**S1:** Have you heard the term \"square root\" before?\n**S2:** Yes, I've heard it used **in connection with** math.\n\n**S1:** Did you have good luck fishing today?\n**S2:** Sure did. We were catching them **one after another** with our fishing poles.\n\n**S1:** Are you sure you want to go to college?\n**S2:** No, but I feel that I don't have any other **course of action**.\n\n**S1:** Aren't my pictures ready yet?\n**S2:** I'm sorry, sir. Our machine broke down, and we have to develop all the pictures **by hand**.\n\n**S1:** We have too many problems with our program.\n**S2:** I know. We need to **take action** to solve them."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review: Verbs\n\nDialoglarni mos fe'l bilan to'ldir:\n*brought about, stay up, get on with, take in, passed on, passed away, call in,\ndistinguish, evaluated, come out*\n\n**S1:** Which one of these caps is yours?\n**S2:** I don't know. I can't **distinguish** between them.\n\n**S1:** How long have you been without your mother?\n**S2:** She **passed away** about a year ago.\n\n**S1:** Can you understand this radio program in English?\n**S2:** No, I can't **take in** a word they're saying.\n\n**S1:** Do you know how to fix this computer?\n**S2:** No, I think we'd better **call in** a repairman from the computer company.\n\n**S1:** What did John do with those notes after he read them?\n**S2:** He **passed** them **on** to the next student.\n\n**S1:** How do they decide who is the best player on the team?\n**S2:** The players are **evaluated** on their skill and on their contribution to the team.\n\n**S1:** Do you get the newspaper delivered every day?\n**S2:** No, only on Wednesdays. That's when all the ads **come out**.\n\n**S1:** Boy, Don has really changed. He seems much more serious and hardworking now.\n**S2:** I know. I think his marriage has **brought about** the change in him."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "take inventory",
+          "uz": "inventarizatsiya o'tkazmoq"
+        },
+        {
+          "en": "take leave",
+          "uz": "ta'til olmoq"
+        },
+        {
+          "en": "take charge",
+          "uz": "boshqaruvni o'z qo'liga olmoq"
+        },
+        {
+          "en": "pass away",
+          "uz": "vafot etmoq"
+        },
+        {
+          "en": "call in",
+          "uz": "chaqirtirmoq"
+        },
+        {
+          "en": "take in",
+          "uz": "tushunib olmoq"
+        },
+        {
+          "en": "bring about",
+          "uz": "keltirib chiqarmoq"
+        },
+        {
+          "en": "distinguish",
+          "uz": "farqlamoq"
+        },
+        {
+          "en": "evaluate",
+          "uz": "baholamoq"
+        },
+        {
+          "en": "by hand",
+          "uz": "qo'lda"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review: Nouns\n\nDialoglarni mos ot bilan to'ldir:\n*relation, booth, balance, residents, integrity, outfit, strip, style, salary, networks*\n\n**S1:** I hear you're going to start working for the college.\n**S2:** Yeah, people say that they're a pretty good **outfit** to work for.\n\n**S1:** Have you heard that the President's coming to town next week?\n**S2:** Yes, and I'm sure all the major television **networks** will be here, too.\n\n**S1:** Do you think the governor will be re-elected?\n**S2:** I think so. He seems to be a man of **integrity**.\n\n**S1:** Where is George going to build his house?\n**S2:** He bought a **strip** of land along the coast.\n\n**S1:** Where's Mary? She said she'd meet us at the snack bar at noon.\n**S2:** There she is over there in the corner **booth**.\n\n**S1:** Joe seems to be doing well at his new job.\n**S2:** I'll say. His **salary** is twice what I make.\n\n**S1:** Someone said that there is a big fire at the explosives plant.\n**S2:** That's right. They're going to evacuate all the **residents** from that area.\n\n**S1:** Tom got fired last week. Do you think it was because he was late one day?\n**S2:** No, I don't think there's any **relation** between that and his dismissal."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review: Adjectives and adverbs\n\nDialoglarni mos so'z bilan to'ldir:\n*periodically, prime, repeatedly, trustworthy, brave, diseased, wild, intense, distinct, direct*\n\n**S1:** Fred said he would help me with my homework, but he never came.\n**S2:** That doesn't surprise me. He's not very **trustworthy**.\n\n**S1:** Is this bank a branch of a larger bank?\n**S2:** No, our name is similar to another bank in town, but we are a separate and **distinct** institution.\n\n**S1:** Look! The fire even melted this metal rod.\n**S2:** It must have been a very **intense** heat.\n\n**S1:** Why are there so many policemen at the stadium?\n**S2:** Because people sometimes go **wild** at the games.\n\n**S1:** Where does this city get its water supply?\n**S2:** Our **prime** source of water is Lake Michigan.\n\n**S1:** Why are you cutting that limb off of your tree?\n**S2:** Because this part is **diseased**, and I don't want it to infect the rest of the tree.\n\n**S1:** Does the General ever come to this base?\n**S2:** Yes, he comes here **periodically** to make routine inspections.\n\n**S1:** The newspaper says that a fireman saved a little girl's life yesterday.\n**S2:** Really? He must be a very **brave** man.\n\n### More review dialogs\n**S1:** Mary just got back from five months overseas, didn't she?\n**S2:** Yes, and I'll bet she has some interesting stories to **relate** about her experiences.\n\n**S1:** What did the plumber do when he came today?\n**S2:** He replaced the copper **tubing** beneath the sink with plastic.\n\n**S1:** Boy, Ted really gets angry easily, doesn't he?\n**S2:** Yeah, unfortunately that's a **trait** he got from his father.\n\n**S1:** I want a clock that I can read in the dark.\n**S2:** Most of our clocks have faces that **glow** in the dark, sir.\n\n**S1:** Am I supposed to weld these two pieces of metal together?\n**S2:** No, you're just supposed to put a **rivet** right here.\n\n**S1:** Do you have any more of these filters?\n**S2:** Not here, but there may be some in **stock** in our other store."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "inventory",
+          "uz": "inventarizatsiya"
+        },
+        {
+          "en": "salary",
+          "uz": "oylik maosh"
+        },
+        {
+          "en": "courage",
+          "uz": "jasorat"
+        },
+        {
+          "en": "integrity",
+          "uz": "halollik"
+        },
+        {
+          "en": "kidney",
+          "uz": "buyrak"
+        },
+        {
+          "en": "skeleton",
+          "uz": "skelet"
+        },
+        {
+          "en": "network",
+          "uz": "tarmoq"
+        },
+        {
+          "en": "wilderness",
+          "uz": "yovvoyi tabiat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Causatives\n\n*Make* va *have* dan keyin **to'siz infinitiv**, *get* dan keyin **to-infinitiv** keladi.\nPassiv causative'da **III shakl** (past participle) ishlatiladi.\n\nChoose the correct answer:\n1. He had his students ___ by an expert. -> **evaluated** *(passiv causative)*\n2. The Sgt has been making his men ___ for four hours every day. -> **drill** *(make + bare infinitive)*\n3. Allan should get Brad ___ his car. -> **to paint** *(get + to-infinitive)*\n4. Ralph makes Tony ___ the distance every time he runs. -> **measure**\n5. Carl had the food ___ for the party. -> **brought in** *(passiv)*\n6. Peter made his children ___ the backyard. -> **clean up**\n\n**Esda tut:**\n- We got our car **repaired**. (birov ta'mirladi)\n- I had my film **developed**. (birov qildi)\n- She got the mechanic **to adjust** the brakes. (mexanikni ko'ndirdi)"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: Reported speech and infinitives\n\n### Reported speech\nSavol va gaplarni yetkazishda fe'l o'tgan zamon shakliga o'tadi, olmoshlar o'zgaradi va\nsavolda so'z tartibi darak gapnikidek bo'ladi.\n\n- Tony: \"I'll never forget my first birthday party.\"\n  -> *He said he would never forget his first birthday party.*\n- Jim: \"Are we leaving this evening?\"\n  -> *He asked if/whether we were leaving that evening.*\n- Linda: \"Where's the nearest gas station?\"\n  -> *She asked me where the nearest gas station was.*\n- Sue: \"Mary has been gone for two days.\"\n  -> *She said Mary had been gone for two days.*\n- Capt Walker: \"Who's on guard duty tonight?\"\n  -> *He asked who was on guard duty that night.*\n- Bill: \"Have the children taken a bath yet?\"\n  -> *He asked whether the children had taken a bath yet.*\n\n### Verb + object + to-infinitive\n1. The general will permit **his men to go**.\n2. Our teacher advised **us to continue**.\n3. Sgt Jones forced **them not to talk**.\n4. The regulations require **the workers not to smoke**.\n5. A friend of the family invited **me to eat**.\n\nInkorda **not** infinitiv oldida turadi: *She reminded them not to leave.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: Verb forms and adjective + preposition\n\n### Go + gerund\n*Go* dan keyin mashg'ulot ifodalarida **-ing** shakli keladi, boshqa fe'llardan keyin esa\nto-infinitiv yoki gerund bo'lishi mumkin.\n\n1. Judy likes to **swim** in the summer.\n2. Kevin will have to go **jogging** in the evening.\n3. They have been going **dancing** every night.\n4. The pilots are going to **fly** over the city.\n5. I try to go **bicycling** every day.\n6. Tim prefers to **drive** in the desert.\n\n### Adjective + preposition\n1. Too much sugar is bad **for** you.\n2. The jury said that the prisoner was innocent **of** the charge.\n3. The players were happy **about** the game.\n4. I'm thirsty **for** a nice, cool glass of water.\n5. That man isn't afraid **of** anything.\n6. We were all glad **about** his promotion.\n7. Tom is good **at** soccer.\n8. They were exhausted **from** swimming all day."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "catalog",
+          "uz": "tovarlar ro'yxati"
+        },
+        {
+          "en": "tunnel",
+          "uz": "tunnel"
+        },
+        {
+          "en": "spine",
+          "uz": "umurtqa"
+        },
+        {
+          "en": "monitor",
+          "uz": "kuzatmoq"
+        },
+        {
+          "en": "reveal",
+          "uz": "oshkor qilmoq"
+        },
+        {
+          "en": "bundle",
+          "uz": "bog'lam"
+        },
+        {
+          "en": "flavor",
+          "uz": "ta'm"
+        },
+        {
+          "en": "morale",
+          "uz": "ruhiyat"
+        },
+        {
+          "en": "potential",
+          "uz": "salohiyat"
+        },
+        {
+          "en": "brave",
+          "uz": "jasur"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 4: Suffixes and past modals\n\n### Suffixes\nOtdan yoki sifatdan fe'l yasash: **-en, -fy, -ify, -ize**. Otdan sifat yasash: **-al, -ial**.\nSifatdan ravish yasash: **-ly**.\n\nCircle the correct word:\n1. It took us two days, but we **finally** got to our destination.\n2. My collar is too tight. I need to **loosen** it.\n3. It's going to be a **formal** dance.\n4. How can he **justify** his actions?\n5. We **typically** spend the winters in Florida.\n6. You have to turn the handle to **sharpen** your pencil.\n\nBoshqa misollar: They should **centralize** their government. — They need to **lengthen** their dresses.\n— Yesterday was just a **normal** Sunday afternoon. — She **finally** finished all of her homework.\n\n### Past modals\n1. I think Mark **must** have been the one who planned my surprise party because he's been very secretive lately.\n2. Alfred **may** not have taken the class before, but you'll have to ask him to be sure.\n3. Betty had an accident yesterday. I told her she **should** not have driven so fast.\n4. Ivan asked me for my opinion, but I really didn't know if he **ought to** have finished school or not.\n5. Mr. Smith **could** have managed the store for two more years but he decided to retire.\n6. No one is really sure how Al was injured, but they think he **might** have fallen from his horse.\n7. She **must** not have been the one who wrote him, because she's never even met him before.\n8. They can do what they want to, but I think they **ought to** sell their house right now."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 5: by / with / without and time expressions\n\n### Prepositions\n1. The burglar tried to enter the house **by** climbing through a window.\n2. Sam needs to tighten some bolts, so he can't fix the car **without** a wrench.\n3. She came across her keys **by** accident.\n4. The carpenter attached the wood to the wall **with** nails.\n5. We were finally able to reach him **by** telegram.\n6. I don't like sweet coffee, so I drink mine **without** sugar.\n7. You can't see it **without** a microscope.\n\n*burglar* = uyga o'g'irlik uchun bostirib kiruvchi\n\n### Time and frequency\nSavolga qarab javob turini tanla:\n- **When?** -> aniq vaqt: *tomorrow evening, on Saturday, at night, recently*\n- **How long?** -> davomiylik: *for two days, since Tuesday, for a month, one year*\n- **How often?** -> chastota: *daily, monthly, frequently, often, twice a day*\n\nNamunalar:\n- *How often do you exercise?* — **Daily.**\n- *How long have you been here?* — **Since Tuesday.**\n- *When did they arrive?* — **Tomorrow evening** bo'lmaydi; o'tgan zamon uchun **yesterday** to'g'ri.\n- *How often does he travel?* — **Frequently.**"
+    },
+    {
+      "type": "text",
+      "md": "## Functions review\n\nHar bir dialogda eng mantiqiy javobni tanla.\n\n**A:** When does the game start?\n**B:** It starts **around 7 o'clock**. *(When? — aniq vaqt)*\n\n**A:** Would you like to have some of our pizza?\n**B:** Thanks, but **I don't care for pizza**. *(yoqmaslikni ifodalash)*\n\n**A:** How did you dig this big hole?\n**B:** We dug it **with shovels**. *(instrument — with)*\n\n**Billy:** When do you want to go to lunch?\n**S1:** What did Billy say?\n**S2:** He asked when **we wanted** to go to lunch. *(reported question)*\n\n**A:** How often do you go to the movies?\n**B:** **About twice a week.** *(How often? — chastota)*\n\n**A:** What kind of movies do you like?\n**B:** **I like historical ones.** *(likes)*\n\n**A:** How does she travel?\n**B:** **She travels with friends** — yoki vositani aytmoqchi bo'lsang: *She travels by car.*"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short report (8-10 sentences) about a change at your workplace or school. Say who took charge, what course of action was chosen, what was implemented, and how people reacted. Use at least one causative (have/get something done), one reported-speech sentence, and one past modal. Bu topshiriqda ish joyingdagi yoki maktabdagi o'zgarish haqida yozasan; causative, o'zlashtirma gap va past modal albatta bo'lsin."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner and review all four lessons. Take turns: (1) ask a 'How often ...?' question, (2) ask what someone said and report it, (3) ask 'How ...?' and answer with by / with / an -ly adverb, (4) say what you like and dislike doing. Sherigingiz bilan to'rt xil vazifani navbatma-navbat bajaring; har bir javobda shu darslardagi yangi so'zlardan kamida bittasini ishlating.",
+      "reference": "A: How often does the general come to this base? B: He comes here periodically to make routine inspections. — A: What did the commandant say? B: He said the new materials would be implemented that fall. — A: How did you develop the pictures? B: We had to develop them all by hand because the machine broke down. — A: What do you like to do on weekends? B: I like to go fishing, but I don't care for shopping."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "take inventory",
+      "translation": "inventarizatsiya o'tkazmoq",
+      "transcription": "/teɪk ˈɪnvəntɔːri/",
+      "example": "How often does the manager take inventory?"
+    },
+    {
+      "term": "take charge",
+      "translation": "boshqaruvni o'z qo'liga olmoq",
+      "transcription": "/teɪk tʃɑːrdʒ/",
+      "example": "Col Rogers was supposed to take charge today, but he was suddenly replaced."
+    },
+    {
+      "term": "take leave",
+      "translation": "ta'til olmoq",
+      "transcription": "/teɪk liːv/",
+      "example": "I'm going to take leave, and we're going to the coast."
+    },
+    {
+      "term": "course of action",
+      "translation": "harakat rejasi",
+      "transcription": "/kɔːrs əv ˈækʃn/",
+      "example": "I feel that I don't have any other course of action."
+    },
+    {
+      "term": "by hand",
+      "translation": "qo'lda, qo'l kuchi bilan",
+      "transcription": "/baɪ hænd/",
+      "example": "We have to develop all the pictures by hand."
+    },
+    {
+      "term": "pass away",
+      "translation": "vafot etmoq",
+      "transcription": "/pæs əˈweɪ/",
+      "example": "She passed away about a year ago."
+    },
+    {
+      "term": "take in",
+      "translation": "tushunib olmoq, o'zlashtirmoq",
+      "transcription": "/teɪk ɪn/",
+      "example": "I can't take in a word they're saying."
+    },
+    {
+      "term": "call in",
+      "translation": "chaqirtirmoq",
+      "transcription": "/kɔːl ɪn/",
+      "example": "We'd better call in a repairman from the computer company."
+    },
+    {
+      "term": "bring about",
+      "translation": "keltirib chiqarmoq",
+      "transcription": "/brɪŋ əˈbaʊt/",
+      "example": "I think his marriage has brought about the change in him."
+    },
+    {
+      "term": "distinguish",
+      "translation": "farqlamoq",
+      "transcription": "/dɪˈstɪŋɡwɪʃ/",
+      "example": "I can't distinguish between them."
+    },
+    {
+      "term": "evaluate",
+      "translation": "baholamoq",
+      "transcription": "/ɪˈvæljueɪt/",
+      "example": "The players are evaluated on their skill."
+    },
+    {
+      "term": "outfit",
+      "translation": "tashkilot, bo'linma",
+      "transcription": "/ˈaʊtfɪt/",
+      "example": "People say that they're a pretty good outfit to work for."
+    },
+    {
+      "term": "integrity",
+      "translation": "halollik, poklik",
+      "transcription": "/ɪnˈteɡrəti/",
+      "example": "He seems to be a man of integrity."
+    },
+    {
+      "term": "strip",
+      "translation": "tasma, uzun tor bo'lak",
+      "transcription": "/strɪp/",
+      "example": "He bought a strip of land along the coast."
+    },
+    {
+      "term": "residents",
+      "translation": "aholi, shu yerda yashovchilar",
+      "transcription": "/ˈrezɪdənts/",
+      "example": "They're going to evacuate all the residents from that area."
+    },
+    {
+      "term": "trustworthy",
+      "translation": "ishonchli",
+      "transcription": "/ˈtrʌstwɜːrði/",
+      "example": "He never came; he's not very trustworthy."
+    },
+    {
+      "term": "distinct",
+      "translation": "alohida, aniq ajralib turadigan",
+      "transcription": "/dɪˈstɪŋkt/",
+      "example": "We are a separate and distinct institution."
+    },
+    {
+      "term": "intense",
+      "translation": "kuchli, shiddatli",
+      "transcription": "/ɪnˈtens/",
+      "example": "It must have been a very intense heat."
+    },
+    {
+      "term": "prime",
+      "translation": "asosiy, bosh",
+      "transcription": "/praɪm/",
+      "example": "Our prime source of water is Lake Michigan."
+    },
+    {
+      "term": "periodically",
+      "translation": "vaqti-vaqti bilan",
+      "transcription": "/ˌpɪriˈɑːdɪkli/",
+      "example": "He comes here periodically to make routine inspections."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "He had his students ___ by an expert.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "to evaluate"
+          },
+          {
+            "id": "b",
+            "text": "to be evaluated"
+          },
+          {
+            "id": "c",
+            "text": "evaluated"
+          }
+        ],
+        "correct_option_ids": [
+          "c"
+        ]
+      },
+      "points": 1,
+      "explanation": "Passiv causative: have + object + past participle (III shakl). 'By an expert' qismi ishni kim bajarganini ko'rsatadi.",
+      "topic_tag": "causatives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Sue: \"I am going to run tonight.\" — Joe: What did Sue say? — Tom: She said ___ to run tonight.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "I was going"
+          },
+          {
+            "id": "b",
+            "text": "I am going"
+          },
+          {
+            "id": "c",
+            "text": "is she going"
+          },
+          {
+            "id": "d",
+            "text": "she was going"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "O'zlashtirma gapda olmosh (I -> she) va fe'l (am -> was) o'zgaradi.",
+      "topic_tag": "indirect-speech"
+    },
+    {
+      "type": "true_false",
+      "prompt": "'They need to length___ their dresses' is completed with the suffix -en: lengthen.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. 'Length' otiga -en qo'shilib 'lengthen' (uzaytirmoq) fe'li yasaladi.",
+      "topic_tag": "suffixes"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with 'by', 'with' or 'without'.",
+      "payload": {
+        "text_template": "The burglar tried to enter the house ___ climbing through a window, and you can't see the germs ___ a microscope.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "by"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "without"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Gerund bilan vosita 'by' orqali; asbob bo'lmaganda 'without' ishlatiladi.",
+      "topic_tag": "by-with"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct past modal.",
+      "payload": {
+        "text_template": "Betty had an accident yesterday. I told her she ___ not have driven so fast.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "should"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "'Shouldn't have + III shakl' — qilmaslik kerak edi degan ma'noni beradi.",
+      "topic_tag": "past-modals"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each expression with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "take charge",
+            "right": "boshqaruvni qo'lga olmoq"
+          },
+          {
+            "left": "take leave",
+            "right": "ta'til olmoq"
+          },
+          {
+            "left": "pass away",
+            "right": "vafot etmoq"
+          },
+          {
+            "left": "by hand",
+            "right": "qo'lda"
+          },
+          {
+            "left": "since then",
+            "right": "o'shandan beri"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu iboralar 29-kitobning to'rtta darsidan olingan asosiy ifodalar.",
+      "topic_tag": "expressions"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "She"
+          },
+          {
+            "id": "w2",
+            "text": "reminded"
+          },
+          {
+            "id": "w3",
+            "text": "them"
+          },
+          {
+            "id": "w4",
+            "text": "not"
+          },
+          {
+            "id": "w5",
+            "text": "to"
+          },
+          {
+            "id": "w6",
+            "text": "leave"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "Verb + object + to-infinitive qurilmasida inkor 'not' to-infinitiv oldida turadi.",
+      "topic_tag": "to-infinitive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mary really likes to go ___ early in the morning.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "walk"
+          },
+          {
+            "id": "b",
+            "text": "to walk"
+          },
+          {
+            "id": "c",
+            "text": "to walking"
+          },
+          {
+            "id": "d",
+            "text": "walking"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Go' dan keyin mashg'ulot ifodalarida gerund keladi: go walking, go jogging, go dancing.",
+      "topic_tag": "go-gerund"
+    }
+  ]
+}

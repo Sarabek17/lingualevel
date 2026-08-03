@@ -1,0 +1,244 @@
+{
+  "book": 8,
+  "lesson": 2,
+  "title": "Let's Get in Shape!",
+  "title_uz": "Keling, sportga kirishaylik!",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Let's Get in Shape!\n\nBu darsda sport va sog'lom turmush tarzi haqida gapirishni, *verb + to + verb* qolipini, sifatlar va ularning antonimlarini hamda egalik olmoshlarini (*mine, yours, hers*) o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **exercise** and getting **in shape**\n- use verbs with *to*: **want to**, **need to**, **forget to**, **remember to**\n- use **adjectives** and their **opposites**\n- clarify ownership with **possessive pronouns**\n- find the **topic** and the **main idea** of a paragraph\n\n**Useful phrases:**\n\n- I need to buy some new shoes.\n- Do you want to go to the store together?\n- Sure. Don't forget to bring some money!\n- Is this Mary's? — No, it's not. It's **ours**.\n- My coffee's delicious. How's **yours**? — **Mine's** awful."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: We're out of shape!\n\n**In shape** — sport formasida, **out of shape** — formadan chiqqan. Amerikada bo'y *feet/inches* da, vazn *pounds* da o'lchanadi.\n\n**John:** Look at what this scale says. I'm 6 feet tall, and I weigh 200 pounds. I'm overweight!\n**Mary:** Well, I'm 5 feet 6 inches tall, and I weigh 139 pounds. I'm not overweight, but I am always very tired at the end of the day. I'm not in good shape.\n**John:** I'm really **out of shape**.\n**Mary:** What can we do to **get in shape**?\n**John:** We need to **exercise**. Maybe we can go to the **gym**.\n\n**What can John and Mary do to get in shape?**\n\n- walk the dog\n- play tennis\n- play soccer\n- work out at the gymnasium\n\n**What can they do at the gym?**\n\n- They can do **push-ups**.\n- They can do **sit-ups**.\n- They can lift weights.\n- They can walk on the treadmill.\n- They can use the bicycle.\n- They can climb stairs."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Getting in shape\n\nJohn va Mary haftalik mashg'ulot jadvali tuzishdi. *Workout* — mashg'ulot, *free time* — bo'sh vaqt.\n\nJohn and Mary are happy. They finished their first week's **workout**. They **had a good time**. Exercise is work, but it can be **fun**, too.\n\n**Mary's workout:** do sit-ups, do push-ups, lift weights, walk on the treadmill, run, swim.\n\n**Example:** They can lift weights together on Tuesday and Thursday.\n\n**Forget to / remember to:**\n\n**John:** It's time to go to the gym.\n**Mary:** I think we **forgot** something.\n**John:** What did we forget?\n**Mary:** I'm not sure. I can't **remember**! Oh, yes. I know. I forgot to **shut** the windows, and it's going to rain!\n**John:** It's all right. I remembered to shut them.\n**Mary:** What time is it now? I don't want to be late.\n**John:** Let me check. Oh, no!\n**Mary:** What?\n**John:** I forgot my watch!\n\n**More examples:**\n\n- Did I forget **to lock** the door this morning?\n- Please shut the door when you leave.\n- Remember **to brush** your teeth every day.\n- I always remember **to call** my mother on her birthday.\n\n**Tips for getting in shape:**\n\n1. Go to a **gym** near your home.\n2. **Try to** exercise three days a week.\n3. Start slowly! The first day, **work out** for only five to eight minutes.\n4. **Exercise** with a friend. Exercise is more **fun** together.\n5. Select an exercise you like. You can play tennis, **soccer**, or basketball.\n6. Try not to have more than three days between workouts, or you will **get out of shape**."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "exercise", "uz": "mashq qilmoq"},
+        {"en": "gym", "uz": "sport zali"},
+        {"en": "workout", "uz": "mashg'ulot"},
+        {"en": "push-up", "uz": "yotib turish (qo'lda)"},
+        {"en": "sit-up", "uz": "qorin mashqi"},
+        {"en": "free time", "uz": "bo'sh vaqt"},
+        {"en": "healthy", "uz": "sog'lom"},
+        {"en": "in good shape", "uz": "sport formasida"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Verb + to + base verb\n\nBa'zi fe'llardan keyin *to + fe'lning boshlang'ich shakli* keladi. Bu qolipni yodlab oling.\n\n**Ray wants to buy shoes**\n\n**Joe:** Hi, Ray. Where are you going?\n**Ray:** To the BX. I want **to buy** some new shoes. Mine are old.\n**Joe:** Really? I'm going there, too. I need **to buy** some new tennis shoes.\n**Ray:** Do you play tennis?\n**Joe:** I'm learning **to play**. Let's just say, I'm trying **to play**. Do you play tennis?\n**Ray:** Yes, I started **to play** when I was a child.\n**Joe:** Wow! You are a good player!\n**Ray:** I'm okay. Do you want **to take** lessons with me?\n**Joe:** Of course! Do you want **to teach** me?\n**Ray:** Sure, no problem. Meet me at 9:00 tomorrow morning on the tennis court.\n**Joe:** Great!\n**Ray:** Oh, and don't forget **to bring** lots of tennis balls.\n\n**Pattern:** *begin, forget, learn, like, need, remember, start, try, want* + **to** + base verb\n\n- Bob likes **to swim**.\n- We tried **to call** you last night.\n- Mary wants **to learn** Chinese.\n- Mark remembered **to ask** him.\n- Don't forget **to salute**.\n- He learned **to pronounce** it.\n- I'm beginning **to like** this.\n- We need **to review** tonight.\n\n**Questions:** Do you want **to learn** a new language? Did you learn **to read** before you were 5 years old?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "forget", "uz": "unutmoq"},
+        {"en": "remember", "uz": "eslamoq, esda tutmoq"},
+        {"en": "try", "uz": "harakat qilmoq"},
+        {"en": "shut", "uz": "yopmoq"},
+        {"en": "hit", "uz": "urmoq, tegmoq"},
+        {"en": "miss", "uz": "tegizolmaslik, o'tkazib yubormoq"},
+        {"en": "work out", "uz": "mashq qilmoq"},
+        {"en": "have fun", "uz": "zavqlanmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Identifying the topic and the main idea\n\n**Topic** — matn nima haqida (bir-ikki so'z). **Main idea** — matnning asosiy fikri (butun gap). Har abzasni o'qing va asosiy fikrni toping.\n\n**1.** It was Paul's birthday. He met his family at a restaurant. They had a delicious meal. After the meal, they had cake. Each person in his family gave him something. It was a nice time for everyone.\n\n*Topic:* Paul's birthday. *Main idea:* Paul and his family had a good time on his birthday.\n\n**2.** Every day, Greg goes to the gym on the base. He puts on his gym clothes and begins to exercise. First, he does sit-ups. Then, he does push-ups. After these exercises, he goes outside and runs around the gym eight or ten times. Then, he goes back inside, and he takes a shower and gets dressed.\n\n*Topic:* Greg's daily exercise. *Main idea:* Greg exercises each day.\n\n**3.** Do you want to be healthy? Exercise helps you get in shape. Go to the gym after work or school. Walk three miles a day. After you exercise for a few weeks, you will be in better shape.\n\n*Topic:* Exercise and health. *Main idea:* Exercise is important for a healthy body."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Adjectives and their opposites\n\nSifatlar va ularning zid ma'nolari. Matnlarda ikkala sifat ham uchraydi.\n\n- **beautiful** — **ugly**: My child is beautiful. Most mothers think that about their children. But there's one time I can say my child is ugly. That's when she is angry.\n- **easy** — **difficult**: The teacher said, \"This will be an easy test.\" Seven people took the test. Two thought it was easy, one cried because of it, and four more didn't have time to finish. I think it was a difficult test!\n- **terrific** — **awful**: What a terrific tennis player you are! You never miss a ball. I'm an awful player. I miss a lot of balls.\n- **important** — **unimportant**: Some people are a little overweight, and that is a small, unimportant problem. Other people are very, very overweight. That's a big, important problem.\n- **healthy** — **sick**: Old people usually get sick often. Young people are usually healthy.\n- **exciting** — **boring**: I think basketball is exciting to watch, but golf is a boring sport to watch on TV.\n\n**Adjective + noun:** sifat otdan oldin keladi.\n\n- Jan has a job. It is exciting. → Jan has an **exciting job**.\n- Mrs. Smith is a cook. Her food is terrific. → Mrs. Smith is a **terrific cook**.\n- San Francisco is a city in California. It is beautiful. → San Francisco is a **beautiful city**.\n- The students have a test tomorrow. It is important. → The students have an **important test** tomorrow."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "beautiful", "uz": "chiroyli"},
+        {"en": "difficult", "uz": "qiyin"},
+        {"en": "exciting", "uz": "qiziqarli, hayajonli"},
+        {"en": "boring", "uz": "zerikarli"},
+        {"en": "healthy", "uz": "sog'lom"},
+        {"en": "important", "uz": "muhim"},
+        {"en": "terrific", "uz": "ajoyib"},
+        {"en": "interesting", "uz": "qiziq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Possessive pronouns\n\nEgalik olmoshlari otni takrorlamaslik uchun ishlatiladi: *It's my ball* → *It's **mine***.\n\n- It's **my** ball. → It's **mine**.\n- It's **your** ball. → It's **yours**.\n- It's **his** ball. → It's **his**.\n- It's **her** ball. → It's **hers**.\n- It's **our** ball. → It's **ours**.\n- It's **their** ball. → It's **theirs**.\n\n*Diqqat:* **its** egalik olmoshi sifatida ishlatilmaydi. Uning o'rniga *It's the dog's* deyiladi.\n\n**Questions and answers:**\n\n**Teacher:** Whose suitcase is it?\n**Student:** It's Mike's. It's **his**.\n\n**Teacher:** Whose bowl is it?\n**Student:** It's Duke's. It's **the dog's**.\n\n**Change the sentences:**\n\n- My car is blue. → **Mine** is blue.\n- That's the Smiths' car. → That's **theirs**.\n- Our house is over there. → **Ours** is over there.\n- Her coat is dirty. → **Hers** is dirty.\n\n**In a text:**\n\nMy wife and I exercise every day at the gym. We don't do **our** exercises together. Our schedules are different. My wife works out with **her** sister, and I work out with **my** friend, Jack. **His** workout is different from **mine**. My wife likes to do push-ups and sit-ups, too, but we do **ours** at different times. She does **hers** first, and then she swims. I do **mine** later."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: How's your coffee?\n\nEgalik olmoshlari kundalik suhbatda qanday ishlatilishiga e'tibor bering.\n\n**Before class...**\n\n**Sally:** How's the coffee here?\n**Jane:** **Mine's** fine.\n**Bob:** Really? **Mine's** awful!\n**Sally:** Why's that?\n**Bob:** It's cold and weak.\n**Sally:** I'm sorry. That's too bad. Just leave it. We need to get to class.\n\n**After class...**\n\n**Tom:** How was your class?\n**Bob:** It was okay for me, but Jane didn't like it.\n**Tom:** What's the problem?\n**Jane:** I don't know.\n**Bob:** She won't say. I think the problem is the teacher. She doesn't make the class very exciting.\n**Jane:** I'm bored.\n**Bob:** Well, I'm not, but my English isn't as good as **yours**.\n\n**In the teacher's room...**\n\n**Teacher 1:** Tell me about your two new students.\n**Teacher 2:** Well, Bob works hard, but Jane is lazy. He studies all the time, but she is always talking to her friends.\n**Teacher 1:** Who does better on the tests?\n**Teacher 2:** Jane does, but I can't understand why!\n**Teacher 1:** I think your class is very easy for her. She's bored."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences\n\nGapni o'qing va undan kelib chiqadigan to'g'ri xulosani toping.\n\n1. This morning, Ed ate a very big breakfast. → **He was very hungry.**\n2. On the first day, the Whites drove for seven hours and then stopped at a hotel for the night. → **They're taking a trip.**\n3. Stan has to study English 4 hours every night. → **His English class is difficult.**\n4. Greg's learning Spanish from Ms. Rivas. → **Ms. Rivas is a teacher.**\n5. Fred packed a small suitcase. → **He went on a trip.**\n6. Mary gets in her car and drives to the hospital five days a week. → **She works at the hospital.**\n7. Sharon took some letters to the post office. → **She wanted to mail them.**\n8. Frank is trying to get in shape. → **He works out at the gym every day.**\n9. Fred and his friends are having a party, and everyone is laughing. → **Everyone is having fun.**\n10. Betty asked Jane, \"What time is it?\" → **Betty isn't wearing a watch.**"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask your partner what he or she has fun doing in free time (dancing, shopping, watching TV, listening to music, being with friends). Then tell the class 3-4 sentences about your partner. Sherigingizdan bo'sh vaqtida nima qilishni yoqtirishini so'rang va u haqida 3-4 gap ayting.",
+      "reference": "My partner has fun listening to music and being with his friends. He doesn't like doing homework. On Saturdays he wants to play soccer with his brother. He goes to the gym twice a week because he wants to get in shape."
+    },
+    {
+      "type": "writing",
+      "prompt": "Put these sentences in order and write them as one paragraph: (1) Karen said, \"Okay, Jane. Your house or mine?\" (2) Jane and Karen are in the same Spanish class. (3) Jane said, \"Karen, let's study for the test together.\" (4) Jane said, \"At your house, Karen. We studied for the last test at mine.\" Gaplarni to'g'ri tartibda joylashtirib abzats yozing; qo'shtirnoq va vergullarga e'tibor bering."
+    }
+  ],
+  "vocab": [
+    {"term": "exercise", "translation": "mashq, mashq qilmoq", "transcription": "/ˈeksərsaɪz/", "example": "We need to exercise. Maybe we can go to the gym."},
+    {"term": "gymnasium (gym)", "translation": "sport zali", "transcription": "/dʒɪmˈneɪziəm/", "example": "Go to a gym near your home."},
+    {"term": "workout", "translation": "mashg'ulot", "transcription": "/ˈwɜːrkaʊt/", "example": "They finished their first week's workout."},
+    {"term": "work out", "translation": "mashq qilmoq", "transcription": "/ˌwɜːrk ˈaʊt/", "example": "When can they work out together?"},
+    {"term": "push-up", "translation": "yotib turish mashqi", "transcription": "/ˈpʊʃʌp/", "example": "They can do push-ups at the gym."},
+    {"term": "sit-up", "translation": "qorin mashqi", "transcription": "/ˈsɪtʌp/", "example": "First, he does sit-ups."},
+    {"term": "in good shape", "translation": "sport formasida", "transcription": "/ɪn ɡʊd ʃeɪp/", "example": "I'm not in good shape."},
+    {"term": "out of shape", "translation": "formadan chiqqan", "transcription": "/aʊt əv ʃeɪp/", "example": "I'm really out of shape."},
+    {"term": "free time", "translation": "bo'sh vaqt", "transcription": "/friː taɪm/", "example": "What do you have fun doing in your free time?"},
+    {"term": "forget", "translation": "unutmoq", "transcription": "/fərˈɡet/", "example": "Don't forget to bring some money!"},
+    {"term": "remember", "translation": "eslamoq, esda tutmoq", "transcription": "/rɪˈmembər/", "example": "I remembered to shut the windows."},
+    {"term": "shut", "translation": "yopmoq", "transcription": "/ʃʌt/", "example": "Please shut the door when you leave."},
+    {"term": "try", "translation": "harakat qilmoq", "transcription": "/traɪ/", "example": "Try to exercise three days a week."},
+    {"term": "hit", "translation": "urmoq, tegizmoq", "transcription": "/hɪt/", "example": "You never miss a ball; you always hit it."},
+    {"term": "miss", "translation": "tegizolmaslik", "transcription": "/mɪs/", "example": "I'm an awful player. I miss a lot of balls."},
+    {"term": "healthy", "translation": "sog'lom", "transcription": "/ˈhelθi/", "example": "Young people are usually healthy."},
+    {"term": "beautiful", "translation": "chiroyli", "transcription": "/ˈbjuːtɪfəl/", "example": "San Francisco is a beautiful city."},
+    {"term": "boring", "translation": "zerikarli", "transcription": "/ˈbɔːrɪŋ/", "example": "Golf is a boring sport to watch on TV."},
+    {"term": "exciting", "translation": "qiziqarli, hayajonli", "transcription": "/ɪkˈsaɪtɪŋ/", "example": "Basketball is exciting to watch."},
+    {"term": "difficult", "translation": "qiyin", "transcription": "/ˈdɪfɪkəlt/", "example": "I think it was a difficult test!"},
+    {"term": "important", "translation": "muhim", "transcription": "/ɪmˈpɔːrtənt/", "example": "The students have an important test tomorrow."},
+    {"term": "terrific", "translation": "ajoyib", "transcription": "/təˈrɪfɪk/", "example": "What a terrific tennis player you are!"},
+    {"term": "mine", "translation": "meniki", "transcription": "/maɪn/", "example": "My coffee's delicious. Mine's fine."},
+    {"term": "yours", "translation": "seniki, sizniki", "transcription": "/jʊrz/", "example": "How's yours?"},
+    {"term": "hers", "translation": "uniki (ayol)", "transcription": "/hɜːrz/", "example": "She does hers first, and I do mine later."},
+    {"term": "ours", "translation": "bizniki", "transcription": "/aʊərz/", "example": "It's not Mary's. It's ours."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I want buy some new shoes."},
+          {"id": "b", "text": "I want to buy some new shoes."},
+          {"id": "c", "text": "I want to buying some new shoes."},
+          {"id": "d", "text": "I want buying some new shoes."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "want, need, forget, remember, try kabi fe'llardan keyin \"to + fe'lning boshlang'ich shakli\" keladi.",
+      "topic_tag": "verb-to-verb"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a possessive pronoun.",
+      "payload": {
+        "text_template": "This isn't my coffee. My coffee is hot. ___ is cold.",
+        "blanks": [{"id": 1, "accepted": ["Yours", "yours", "Hers", "hers", "His", "his", "Theirs", "theirs"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Egalik olmoshi otni takrorlamaydi: yours / hers / his / theirs.",
+      "topic_tag": "possessive-pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each adjective with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "beautiful", "right": "ugly"},
+          {"left": "easy", "right": "difficult"},
+          {"left": "healthy", "right": "sick"},
+          {"left": "exciting", "right": "boring"},
+          {"left": "terrific", "right": "awful"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bular darsdagi zid ma'noli sifat juftliklari.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You can say \"It's its\" to show that something belongs to a dog.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "\"its\" egalik olmoshi sifatida ishlatilmaydi. To'g'risi: It's the dog's.",
+      "topic_tag": "possessive-pronouns"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "I"},
+          {"id": "w2", "text": "forgot"},
+          {"id": "w3", "text": "to"},
+          {"id": "w4", "text": "lock"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "door"},
+          {"id": "w7", "text": "last night"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "forget + to + fe'l qolipi: I forgot to lock the door last night.",
+      "topic_tag": "verb-to-verb"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Every day, Greg goes to the gym. He does sit-ups and push-ups, then he runs around the gym. What is the main idea?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Greg is in good shape."},
+          {"id": "b", "text": "Greg exercises each day."},
+          {"id": "c", "text": "Greg starts to exercise slowly."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Abzasning asosiy fikri — Greg har kuni mashq qiladi.",
+      "topic_tag": "main-idea"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct adjective + noun order.",
+      "payload": {
+        "text_template": "Jan has a job. It is exciting. → Jan has an ___ ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["exciting"], "case_sensitive": false},
+          {"id": 2, "accepted": ["job"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Inglizchada sifat otdan oldin keladi: an exciting job.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Frank is trying to get in shape. What can you infer?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He drives a beautiful new car."},
+          {"id": "b", "text": "He always eats at the mess hall."},
+          {"id": "c", "text": "He works out at the gym every day."},
+          {"id": "d", "text": "He sees the doctor every week."}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Sport formasiga kirishga harakat qilayotgan odam muntazam mashq qiladi.",
+      "topic_tag": "inferences"
+    }
+  ]
+}

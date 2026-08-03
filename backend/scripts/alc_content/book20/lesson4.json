@@ -1,0 +1,518 @@
+{
+  "book": 20,
+  "lesson": 4,
+  "title": "Automotive systems: Part II",
+  "title_uz": "Avtomobil tizimlari: 2-qism",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Automotive systems: Part II\n\nBu darsda avtomobilning sovitish va moylash tizimlarini o'rganamiz hamda ishlatilgan\navtomobil sotib olishni o'rganamiz. Grammatikada maqsad bildiruvchi bog'lovchilar\n(*so that, because, in order to, for the purpose of*), *as much / as many ... as*\ntenglashtirish va *less / least, more / most, fewer / fewest* darajalari beriladi.\n\nIn this lesson you will learn to:\n\n- explain how the **cooling system** and the **lubrication system** work\n- inspect and describe a **used car** before buying it\n- express **reason and purpose**: *I joined the military **so that** I could have a good career.*\n- compare equal amounts: *This glass holds **as much** water **as** that glass.*\n- use quantifier comparatives: *I have little time, Helen has **less** time, and Jack has\n  **the least**.*"
+    },
+    {
+      "type": "text",
+      "md": "## The cooling system\n\n**Learning objectives:**\n\n- Explain the purpose of the cooling system.\n- Name the components of the cooling system.\n- Explain the function of coolant.\n\nWe have learned that internal combustion engines produce power by burning fuel inside of\ncylinders. Combustion creates a large amount of heat, which must be removed so that the\nengine doesn't **overheat**, or get too hot. One way heat is removed is through the cooling\nsystem.\n\nThe cooling system uses a **liquid** called **coolant** to remove heat from the engine.\nCoolant is usually a mixture of **antifreeze** and water. This liquid **circulates** through\nthe engine, removing heat from the hot metal of the engine as it passes through.\n\nThe antifreeze-water mixture then goes through a **thermostat**, which **regulates**, or\ncontrols, the direction the coolant takes. If the temperature of the coolant is low enough\n(usually below 185°F), it continues to circulate in the engine. If the temperature of the\ncoolant is too high, the thermostat opens, and the coolant is sent into the **radiator**.\nThe radiator removes heat from the coolant as the coolant moves through it. Afterwards, the\ncoolant is directed back into the engine, and the process is repeated.\n\n### True or false?\n\n1. If an engine gets too hot, it overheats. — **True.**\n2. The thermostat controls the direction of the coolant. — **True.**\n3. The cooling system uses a liquid to cool the thermostat. — **False.** It cools the engine.\n4. Antifreeze is a mixture of coolant and water. — **False.** *Coolant* is a mixture of\n   antifreeze and water.\n5. Coolant enters the radiator only if its temperature is low. — **False.** It enters the\n   radiator when the temperature is too high."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "coolant",
+          "uz": "sovutuvchi suyuqlik (antifriz)"
+        },
+        {
+          "en": "antifreeze",
+          "uz": "antifriz"
+        },
+        {
+          "en": "thermostat",
+          "uz": "termostat"
+        },
+        {
+          "en": "radiator",
+          "uz": "radiator"
+        },
+        {
+          "en": "overheat",
+          "uz": "qizib ketmoq"
+        },
+        {
+          "en": "circulate",
+          "uz": "aylanib yurmoq"
+        },
+        {
+          "en": "friction",
+          "uz": "ishqalanish"
+        },
+        {
+          "en": "lubricate",
+          "uz": "moylamoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Introducing purpose with *so that*\n\n**So (that)** ikki gapni bog'laydi: birinchi gap **harakatni**, ikkinchisi shu harakatning\n**sababi va kutilgan natijasini** ko'rsatadi. *That* so'zi tushirib qoldirilishi mumkin.\n\n- I'm going to pack warm clothes **so that** I won't get cold in Alaska.\n- Sandra saved $5,000 **so that** she could buy a new house.\n- People watch the news **so that** they know what's happening in the world.\n\nIkkinchi gapda ko'pincha modal fe'l (*can, could, will, would*) keladi.\n\nMatch the action with its reason:\n\n- Jen wants to become a doctor **so that** she'll be able to help people.\n- Clean the equipment regularly **so** it works properly.\n- Karen went to sleep early **so that** she wouldn't feel too tired today.\n- Colin started working out **so** he'd be in shape to play soccer.\n- I need to mail your letter **so that** it gets to you on time.\n- Robert works three jobs **so that** he can support his family.\n\n## Why did you join the military?\n\nSabab va maqsadni to'rt xil bog'lovchi bilan ifodalash mumkin:\n\n- I joined the military **so that** I could have a good career. — *so (that)* + subject +\n  modal + verb\n- I joined the military **because / since** I wanted to travel. — *because / since* +\n  subject + verb\n- I joined the military **in order to** get a college education. — *(in order) to* +\n  infinitive\n- I joined the military **for the purpose of** becoming more disciplined. — *for the\n  purpose of* + gerund\n\nDiscussion questions:\n\n1. Why do some countries have daylight saving time?\n2. Why should you eat a good breakfast every morning?\n3. Why is it a good idea to save some money each month?\n4. Why is it a bad idea to drive for ten hours without a break?\n5. Why should you take time to relax every day?"
+    },
+    {
+      "type": "text",
+      "md": "## The lubrication system\n\n**Learning objectives:**\n\n- Name the three functions of the lubrication system.\n- Explain what friction is.\n\nOne of the most important systems in an engine is the lubrication system. This system is\nresponsible for supplying oil to all moving parts of the engine. It has three main purposes.\n\n**First, the lubrication system reduces friction.** Friction is caused when two **surfaces**\n**rub** together, or touch each other, while moving. One example of this is the movement of\nthe piston in the cylinder. Engine oil **lubricates** the piston as it moves inside of the\ncylinder. Lubrication reduces **wear and tear** on the parts and allows them to last longer\nand work better.\n\n**The second purpose of the lubrication system is to help cool the engine.** As the oil\ncirculates through the engine, heat is transmitted from the engine to the oil. The hot oil\nthen goes to the oil pan, which is a storage area specifically designed to let the oil cool\noff.\n\n**The third purpose of the lubrication system is to clean the engine.** The oil picks up\nany dirt or other material as it circulates through the engine. The oil then passes through\na filter before it returns to the engine.\n\nEngine oil gradually becomes too dirty to lubricate the engine properly. Therefore, it\nshould be checked frequently and replaced every 3,000 miles. An engine which is not\nlubricated properly can become seriously damaged and may need to be completely taken apart,\ncleaned, and **rebuilt**.\n\n### Match the beginnings and endings\n\n- Rebuilding an engine means **taking it apart and putting it back together again**.\n- Lubrication is important **because it reduces friction**.\n- The piston rubs against **the inside surface of the cylinder**.\n- Everyday use of an engine **produces normal wear and tear**.\n- The lubrication system **has three main functions**.\n- Friction is created when **two surfaces rub together**."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "malfunction",
+          "uz": "nosozlik"
+        },
+        {
+          "en": "defective",
+          "uz": "nuqsonli, ishlamaydigan"
+        },
+        {
+          "en": "worn out",
+          "uz": "eskirgan, yeyilgan"
+        },
+        {
+          "en": "overhaul",
+          "uz": "kapital ta'mir"
+        },
+        {
+          "en": "estimate",
+          "uz": "taxminiy baho, smeta"
+        },
+        {
+          "en": "exterior",
+          "uz": "tashqi qismi"
+        },
+        {
+          "en": "interior",
+          "uz": "ichki qismi"
+        },
+        {
+          "en": "maintenance",
+          "uz": "texnik xizmat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Country homes can cost as much as city homes.\n\nIkki narsaning miqdori **teng** bo'lsa, **as much / as many ... as** ishlatiladi.\nTeng bo'lmasa, kichigi birinchi bo'lib inkor fe'l bilan beriladi.\n\n*New Homes Magazine* — advice from agent Brian Hill:\n\nI live in the city while Sam lives in the country. Though I don't own **as much** land\n**as** Sam owns, he doesn't have **as many** transportation choices **as** I do. There\naren't **as many** rooms in my home **as** in Sam's, although my city apartment cost **as\nmuch as** Sam's country house did. Being in an apartment, I don't enjoy **as much** privacy\n**as** Sam because his house is in the middle of a forest. But Sam doesn't have **as many**\nfriendly neighbors close by **as** I do.\n\nSam can't choose from **as many** types of entertainment **as** I can. I can go to concerts,\nplays, movie theaters, museums, restaurants, and parks. Sam can fish in his small lake and\nsee hundreds of stars at night. I can't see **as many** stars from my house **as** Sam.\n\nEven though our homes are different, Sam likes his country house **as much as** I like my\ncity apartment.\n\n### Pattern\n\n- subject + verb + **as** + **much** (+ noncount noun) + **as** + noun/pronoun\n- subject + verb + **as** + **many** (+ count noun) + **as** + noun/pronoun\n\nMore examples:\n\n- Both Jacob and Ty can speak three languages. Ty **can speak as many** languages **as**\n  Jacob can.\n- Ashley owns four cats. Emma owns two cats. Emma **doesn't own as many** cats **as** Ashley.\n- Seattle has heavy fog every day. San Francisco has heavy fog every day as well. Seattle\n  **has as much** fog **as** San Francisco."
+    },
+    {
+      "type": "text",
+      "md": "## Buying a used car\n\nIf you're thinking about buying a used car, you're making the right decision. You can find\na used car that's in great shape for a great price. Besides that, you can also save money\non insurance by driving a used car. However, it's important to take a close look at any\nused car before you consider buying it. Here are six things you need to consider.\n\n**1. The exterior.** Look over the outside of the car carefully. See if there are any dents,\nscratches or other **defects**. Although small dents and scratches may not be major\nproblems, they can be used in order to bargain with the seller. Walk around the car and look\nfor any differences in the color of the car's paint, which could indicate that the car had\nbeen in an accident and was repaired and repainted.\n\n**2. The tires.** Examine the tires carefully. **Worn out** tires could indicate that the\nwheels are not straight and need to be **aligned**.\n\n**3. The interior.** The condition of the inside can tell you a lot about the general\ncondition of the car. **Have a look at** the seats, especially the driver's seat. If it\nseems worn out, it probably means the car was driven a lot. Check the **odometer** to see\nhow many miles the car has. Also, make sure all of the seat belts work.\n\n**4. The engine.** Even if you aren't a licensed mechanic, it's still very **useful** to\nlook at the engine. First, **take a look at** the oil and transmission **fluid**. If they're\nclear, it usually means that the car has been **serviced** regularly. If the oil hasn't been\nchanged regularly, the engine might need a complete **overhaul**, which can be very\nexpensive. Also, see if the engine is generally clean, especially the battery. A clean\nengine can indicate that the car has received the proper **maintenance**. Make sure that all\nof the **pipes** and hoses are securely connected.\n\n**5. The test drive.** Driving allows you to find out if there are any major\n**malfunctions** with the car. For the purpose of the test drive, you don't need to drive\nvery far: a short trip is usually enough. When you first turn the car on, it should start\nright away. **Step on the gas**, and listen for any strange sounds or noises. Put the car in\nreverse, and then move the gear shift lever to drive. If the car doesn't change gears\nsmoothly, it could mean that the transmission is **defective**. Drive the car, and check the\nbrakes by stopping suddenly in a safe place.\n\n**6. The mechanic.** If possible, you should take the car to a licensed mechanic for a quick\ninspection. Most mechanics will **look** your car **over** for a small fee, and they will be\nable to give you an **estimate** of the cost of any repairs.\n\n### Words with similar meanings\n\n- **exterior** = outside part\n- **used** = not new\n- **defective** = not working properly\n- **useful** = helpful\n- **fluid** = liquid\n- **look over** = examine quickly"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "coolant",
+          "uz": "sovutuvchi suyuqlik"
+        },
+        {
+          "en": "thermostat",
+          "uz": "termostat"
+        },
+        {
+          "en": "friction",
+          "uz": "ishqalanish"
+        },
+        {
+          "en": "surface",
+          "uz": "sirt, yuza"
+        },
+        {
+          "en": "interior",
+          "uz": "ichki qismi"
+        },
+        {
+          "en": "exterior",
+          "uz": "tashqi qismi"
+        },
+        {
+          "en": "overhaul",
+          "uz": "kapital ta'mir"
+        },
+        {
+          "en": "odometer",
+          "uz": "yo'l o'lchagich"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Which country consumes the most soda?\n\nMiqdor bildiruvchi so'zlarning qiyosiy va orttirma darajalari:\n\n**Noncount nouns** (sanalmaydigan)\n\n- little → **less (than)** → **the least (of all)**\n- much → **more (than)** → **the most (of all)**\n\n**Count nouns** (sanaladigan)\n\n- few → **fewer (than)** → **the fewest (of all)**\n- many → **more (than)** → **the most (of all)**\n\nMisollar:\n\n- When I drive to work, I take the streets with **the least** traffic of all.\n- The midnight bus usually has **the fewest** passengers of the day.\n- **More** people voted in the election this year than last year.\n- Your cookie recipe uses **less** sugar than mine does.\n- Ben has ten military coins, Sam has 25, and Greg has 42. Greg has **the most**.\n- Leslie eats **fewer** vegetables than Sarah.\n\n## Irregular adverbs of degree: He played very little.\n\nRavish sifatida ham *much* va *little* noto'g'ri darajalanadi:\n\n- much → **more (than)** → **the most**\n- little → **less (than)** → **the least**\n\n**Reporter:** Coach Brown, your starting quarterback, Josh Davis, hasn't played **much**\nthis season. In fact, he's played **less** than your third string quarterback, Scott Grady.\nWhat happened?\n**Coach:** The problem is that Davis was injured a lot early in the season. Our second\nstring, Andy Beck, has ended up playing **the most** this season and has done a great job.\nBut Davis is back on his feet now and eager to play **more**.\n**Reporter:** So, tell me, who'll start this week's game?\n**Coach:** Well, even though Davis has started **the least** this season, he'll start in\nthis week's game.\n\nEslatma: *much* asosan inkor va so'roq gaplarda ishlatiladi (*I don't have much time*),\ntasdiq gaplarda uning o'rniga *a lot* keladi. *Little* ko'pincha *very* bilan qo'llanadi\n(*I have very little time*)."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I joined the military so that I could travel.",
+        "The thermostat regulates the flow of coolant.",
+        "Lubrication reduces friction between two surfaces.",
+        "Emma doesn't own as many cats as Ashley.",
+        "The midnight bus has the fewest passengers.",
+        "Take a look at the transmission fluid."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Look at the used car advertisements below and discuss with a partner: would you buy each\ncar? Why or why not? Use *so that, because, in order to, for the purpose of* and the\nvocabulary of this lesson.\n\n1. Toyota Corolla, 2001. Only 17,000 miles! Slight damage to exterior paint. $9,000.\n2. 1995 Audi S4, $7,500 or best offer. Needs transmission work. Otherwise runs great.\n3. Buick LeSabre. $5,999. 10 years old, 120,000 miles. Engine recently rebuilt and\n   completely overhauled.\n4. 2006 Ford Pickup. 66,000 miles. Complete maintenance records available. New spark plugs,\n   fuel and air filters, no major malfunctions. Tires just aligned. $10,000.\n5. 1992 Chevy van. 165,000 miles. Needs new radiator, clutch, thermostat, and distributor.\n   $2,000.\n\nSherigingiz bilan har bir mashinani muhokama qiling va sababini tushuntiring.",
+      "reference": "**A:** Would you buy the 1992 Chevy van?\n**B:** No, I wouldn't. It needs a new radiator, clutch, thermostat, and distributor, so the\nrepairs would cost as much as the van does. I'd rather buy the Ford pickup because it has\ncomplete maintenance records and no major malfunctions.\n**A:** But the pickup costs $10,000. That's the most expensive one on the list.\n**B:** That's true, but I'd pay more in order to get a car that has been serviced regularly.\nI don't want to spend money on a complete overhaul later."
+    },
+    {
+      "type": "writing",
+      "prompt": "**Taking notes.** Read the text about Maya Angelou, make a time line of the key years, and\nthen write a short summary (5-6 sentences).\n\nMaya Angelou is an American writer, speaker, actress, and participant in the Civil Rights\nMovement. She was born in St. Louis, Missouri, in 1928. In 1943, she graduated from high\nschool and also became a single mother later that year. During the next eight years, she\nworked as a cook and a waitress to support herself and her child. In 1959, after moving to\nNew York, she began working with Civil Rights activists such as Dr. Martin Luther King Jr.\nDuring the next ten years she began to develop as a writer, and in 1969 she wrote *I Know\nWhy the Caged Bird Sings*, a book about the problems she'd had as a child. She then wrote\nfive more books about her life and many more poems. In 1993, when Bill Clinton became\nPresident of the US, Maya read her poem \"On the Pulse of Morning\" to honor him.\n\nYillar (1928, 1943, 1959, 1969, 1993) va ularga tegishli voqealarni yozing, so'ng shu\nqaydlar asosida qisqa xulosa tuzing."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "coolant",
+      "translation": "sovutuvchi suyuqlik",
+      "transcription": "/ˈkuːlənt/",
+      "example": "The cooling system uses a liquid called coolant to remove heat."
+    },
+    {
+      "term": "antifreeze",
+      "translation": "antifriz",
+      "transcription": "/ˈæntifriːz/",
+      "example": "Coolant is usually a mixture of antifreeze and water."
+    },
+    {
+      "term": "thermostat",
+      "translation": "termostat",
+      "transcription": "/ˈθɜːrməstæt/",
+      "example": "The thermostat regulates the direction the coolant takes."
+    },
+    {
+      "term": "overheat",
+      "translation": "qizib ketmoq",
+      "transcription": "/ˌoʊvərˈhiːt/",
+      "example": "Heat must be removed so that the engine doesn't overheat."
+    },
+    {
+      "term": "circulate",
+      "translation": "aylanib yurmoq",
+      "transcription": "/ˈsɜːrkjəleɪt/",
+      "example": "This liquid circulates through the engine."
+    },
+    {
+      "term": "regulate",
+      "translation": "boshqarmoq, tartibga solmoq",
+      "transcription": "/ˈreɡjuleɪt/",
+      "example": "The cooling system regulates the temperature of the engine."
+    },
+    {
+      "term": "friction",
+      "translation": "ishqalanish",
+      "transcription": "/ˈfrɪkʃn/",
+      "example": "Friction is caused when two surfaces rub together."
+    },
+    {
+      "term": "lubricate",
+      "translation": "moylamoq",
+      "transcription": "/ˈluːbrɪkeɪt/",
+      "example": "The mechanic needs to use some oil in order to lubricate the wheels."
+    },
+    {
+      "term": "surface",
+      "translation": "sirt, yuza",
+      "transcription": "/ˈsɜːrfɪs/",
+      "example": "The piston rubs against the inside surface of the cylinder."
+    },
+    {
+      "term": "wear and tear",
+      "translation": "eskirish, yeyilish",
+      "transcription": "/ˌwer ənd ˈter/",
+      "example": "Everyday use of an engine produces normal wear and tear."
+    },
+    {
+      "term": "rebuild",
+      "translation": "qayta yig'moq, tiklamoq",
+      "transcription": "/ˌriːˈbɪld/",
+      "example": "The engine may need to be taken apart, cleaned, and rebuilt."
+    },
+    {
+      "term": "maintenance",
+      "translation": "texnik xizmat",
+      "transcription": "/ˈmeɪntənəns/",
+      "example": "A clean engine can indicate that the car has received proper maintenance."
+    },
+    {
+      "term": "malfunction",
+      "translation": "nosozlik; buzilmoq",
+      "transcription": "/mælˈfʌŋkʃn/",
+      "example": "My car isn't running properly. There must be a malfunction somewhere."
+    },
+    {
+      "term": "defective",
+      "translation": "nuqsonli, ishlamaydigan",
+      "transcription": "/dɪˈfektɪv/",
+      "example": "I bought this watch yesterday, but it isn't working. It must be defective."
+    },
+    {
+      "term": "worn out",
+      "translation": "eskirgan, yeyilgan",
+      "transcription": "/ˌwɔːrn ˈaʊt/",
+      "example": "My old work shoes are getting worn out."
+    },
+    {
+      "term": "overhaul",
+      "translation": "kapital ta'mir",
+      "transcription": "/ˈoʊvərhɔːl/",
+      "example": "Now the engine needs a complete overhaul."
+    },
+    {
+      "term": "estimate",
+      "translation": "taxminiy baho, smeta",
+      "transcription": "/ˈestɪmət/",
+      "example": "They will be able to give you an estimate of the cost of any repairs."
+    },
+    {
+      "term": "exterior",
+      "translation": "tashqi qism",
+      "transcription": "/ɪkˈstɪriər/",
+      "example": "Look over the exterior of the car carefully."
+    },
+    {
+      "term": "interior",
+      "translation": "ichki qism",
+      "transcription": "/ɪnˈtɪriər/",
+      "example": "We need to vacuum the interior of the car."
+    },
+    {
+      "term": "in order to",
+      "translation": "...maqsadida, ...uchun",
+      "transcription": "/ɪn ˈɔːrdər tu/",
+      "example": "I joined the military in order to get a college education."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What liquid is used to cool the engine of a car?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "friction"
+          },
+          {
+            "id": "b",
+            "text": "coolant"
+          },
+          {
+            "id": "c",
+            "text": "gasoline"
+          },
+          {
+            "id": "d",
+            "text": "lubrication"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Coolant — antifriz va suv aralashmasi, u dvigateldan issiqlikni olib chiqadi.",
+      "topic_tag": "cooling-system"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What reduces normal wear and tear?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "lubrication"
+          },
+          {
+            "id": "b",
+            "text": "the thermostat"
+          },
+          {
+            "id": "c",
+            "text": "friction"
+          },
+          {
+            "id": "d",
+            "text": "the coolant"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Moylash ishqalanishni kamaytiradi, shu sababli detallar kamroq yeyiladi.",
+      "topic_tag": "lubrication-system"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Antifreeze is a mixture of coolant and water.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Aksincha: coolant — antifriz va suv aralashmasi.",
+      "topic_tag": "cooling-system"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence expressing purpose.",
+      "payload": {
+        "text_template": "Sandra saved $5,000 so ___ she ___ buy a new house.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "that"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "could",
+              "can"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "so (that) + ega + modal fe'l: harakatning maqsadini bildiradi.",
+      "topic_tag": "purpose-so-that"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words and phrases with similar meanings.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "exterior",
+            "right": "outside part"
+          },
+          {
+            "left": "used",
+            "right": "not new"
+          },
+          {
+            "left": "defective",
+            "right": "not working properly"
+          },
+          {
+            "left": "useful",
+            "right": "helpful"
+          },
+          {
+            "left": "fluid",
+            "right": "liquid"
+          },
+          {
+            "left": "look over",
+            "right": "examine quickly"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar 'Buying a used car' bo'limidagi lug'at mashqidan olingan.",
+      "topic_tag": "used-car-vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the parts in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "don't own"
+          },
+          {
+            "id": "w3",
+            "text": "as much land as"
+          },
+          {
+            "id": "w4",
+            "text": "Sam"
+          },
+          {
+            "id": "w5",
+            "text": "owns"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Teng bo'lmagan miqdorda kichigi birinchi bo'lib inkor fe'l bilan beriladi: don't own as much ... as.",
+      "topic_tag": "as-much-as"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which part of the engine regulates the flow of coolant?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "the oil pan"
+          },
+          {
+            "id": "b",
+            "text": "the coolant"
+          },
+          {
+            "id": "c",
+            "text": "the cylinder"
+          },
+          {
+            "id": "d",
+            "text": "the thermostat"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "Termostat sovutuvchi suyuqlikning qayerga borishini boshqaradi.",
+      "topic_tag": "cooling-system"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a word from the lesson.",
+      "payload": {
+        "text_template": "Mary hasn't changed the oil in her car for three years. Now the engine needs a complete ___.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "overhaul"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Overhaul — dvigatelni to'liq qismlarga ajratib, tozalab qayta yig'ish, ya'ni kapital ta'mir.",
+      "topic_tag": "used-car-vocabulary"
+    }
+  ]
+}

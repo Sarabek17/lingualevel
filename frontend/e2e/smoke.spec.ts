@@ -15,14 +15,14 @@ test('kursant login qiladi va o‘quv yo‘liga kiradi', async ({ page }) => {
 
   // O'quv yo'li (kurslar) sahifasi
   await page.goto('/courses');
-  const course = page.getByText('Beginner English (Demo)').first();
+  const course = page.getByText(/ALC A1 - Boshlang/).first();
   await expect(course).toBeVisible();
 
   // Kursga kiramiz -> o'quv yo'li sahifasi
   await course.click();
   await expect(page).toHaveURL(/\/learn\/[0-9a-f-]+$/);
-  // Birinchi dars tuguni ko'rinadi (ochiq)
-  await expect(page.getByText('Hello & Goodbye')).toBeVisible();
+  // ALC Book 1 birinchi darsi ko'rinadi (ochiq)
+  await expect(page.getByText('The Classroom')).toBeVisible();
 });
 
 const SPEAKING_LESSON_ID = process.env.SPEAKING_LESSON_ID ?? '';

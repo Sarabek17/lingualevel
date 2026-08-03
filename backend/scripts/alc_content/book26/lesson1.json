@@ -1,0 +1,524 @@
+{
+  "book": 26,
+  "lesson": 1,
+  "title": "Smoking Is Not Permitted",
+  "title_uz": "Chekishga ruxsat berilmaydi",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Smoking Is Not Permitted\n\nIn this lesson you will learn how to ask for permission and how to give or deny it, how to use **be allowed to** and **be permitted to**, how to review all the progressive tenses, and how to change certain verbs into nouns with the suffix **-y**.\n\n**Bu darsda:** ruxsat so'rash hamda ruxsat berish/rad etish iboralari, *be allowed to / be permitted to* qurilmasi, davomli (progressive) zamonlar takrori va *-y* qo'shimchasi yordamida fe'ldan ot yasash o'rganiladi.\n\n### Language function\nAsking for and giving or denying permission.\n\n- **A:** Are we allowed to smoke in this building?\n- **B:** No, I'm afraid not. You'll have to go outside if you want to smoke."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: No Smoking Allowed in This Building!\n\nLt Clove is studying lab maintenance. His instructor is Capt Ross. On his breaks between classes, the lieutenant usually hurries out to have a cigarette, but today he is late in taking his break. Unaware of the regulation that **forbids** smoking inside government buildings, he lights up his cigarette in the hallway. Capt Ross sees him do this and asks him to step outside.\n\n**Capt Ross:** Lt Clove, I want to speak to you **concerning** your smoking. Do you know that you aren't allowed to smoke inside?\n**Lt Clove:** No, sir, I wasn't aware of that. Is it a regulation?\n**Capt Ross:** Yes. If you want to smoke, you must smoke outside the building, and **dispose of** your ashes and butts in the metal waste can. Didn't you see the \"NO SMOKING\" signs on the walls? They're all over the place.\n**Lt Clove:** No, sir. This is all strange to me. In my country, you can smoke **practically** anywhere.\n**Capt Ross:** Not here. Most non-smokers can't **bear** the smoke. Some even get sick. I think it's good to protect people's health.\n**Lt Clove:** Well, sir, I'm glad you **brought up** this subject. I'll make a **mental** note of it, and smoke outside from now on.\n\n**Izoh:** *forbid* — taqiqlamoq, *dispose of* — tashlab yubormoq, *bear* — chidamoq, *bring up* — (mavzuni) ko'tarmoq, *concerning* — ...ga oid, *practically* — deyarli."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: I've Gotten Behind in My Projects\n\nDear Palka,\n\nI've been in the U.S. a few weeks now and wanted to write you **in regard to** my time here. My course has been changed. **In place of** general electronics, I'm studying lab maintenance. My instructor is Capt Ross. Sometimes he has special duties, so another instructor **substitutes** for him.\n\nThe course is difficult, but **practical** — it will be very useful when I return home. Because it's difficult, I've gotten behind in my work. I've **fallen behind** in two projects, and so now they're late. I hope next week I can **catch up** on them and not be behind anymore.\n\nThis is an **ideal** assignment for me. In addition to my monthly **income**, I get **allowances** for food and living quarters. This extra money is very helpful. I like the people here, and most of the customs here are similar to ours, but one is very strange. Smoking isn't permitted inside the buildings, so everyone must smoke outside.\n\nPlease say \"hello\" to everyone there. I'll see you in a few months.\n\nYour friend,\nLt Clove\n\n**Izoh:** *in regard to* = *concerning* — ...haqida; *in place of* — ...o'rniga; *fall behind / get behind* — orqada qolmoq; *catch up on* — qarzni yopmoq, yetib olmoq; *income* — daromad; *allowance* — qo'shimcha to'lov, nafaqa."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "forbid",
+          "uz": "taqiqlamoq"
+        },
+        {
+          "en": "dispose of",
+          "uz": "yo'q qilmoq, tashlab yubormoq"
+        },
+        {
+          "en": "bear",
+          "uz": "chidamoq, dosh bermoq"
+        },
+        {
+          "en": "bring up",
+          "uz": "mavzuni ko'tarmoq; tarbiyalamoq"
+        },
+        {
+          "en": "substitute",
+          "uz": "o'rnini bosmoq"
+        },
+        {
+          "en": "fall behind",
+          "uz": "orqada qolmoq"
+        },
+        {
+          "en": "catch up",
+          "uz": "yetib olmoq, qarzni yopmoq"
+        },
+        {
+          "en": "income",
+          "uz": "daromad"
+        },
+        {
+          "en": "allowance",
+          "uz": "qo'shimcha to'lov, nafaqa"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: What Does the Letter Pertain To?\n\n**Lt Molin:** Good morning, Lt Clove. You look upset today. Is something bothering you?\n**Lt Clove:** I just got a letter from my grandfather. My grandmother's in the hospital. The letter **implies** that her condition is serious.\n**Lt Molin:** I'm sorry to hear that. She'll probably **overcome** her illness and recover completely, though.\n**Lt Clove:** Well, grandfather says that with **ample** rest and care her chances of recovery are good. They're going to **transfer** her to a private hospital where she'll get expert care.\n**Lt Molin:** Well, that's good news. Are you and she close?\n**Lt Clove:** Yes. She's like a mother to me. She and grandfather **brought** me **up**. I've lived with them since I was three years old.\n**Lt Molin:** Then call your grandfather. Why sit and wait for another letter if you can find out in an **instant** how she is?\n**Lt Clove:** You're right. I don't need to **go ahead** and worry myself to death waiting for news when all my questions could be answered **instantly**.\n\n**Izoh:** *imply* — ochiq aytmasdan ishora qilmoq; *overcome* — yengmoq; *ample* — yetarli, mo'l; *transfer* — boshqa joyga ko'chirmoq; *in an instant / instantly* — bir zumda."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: First, Refer to Your Auto Mechanics Reference Guide\n\nCapt Ross enjoys old, classic cars. In fact, he owns an old 1957 classic, which he has **hung on to** for years. He's hung on to it for so long because it was his first car, given to him by his father when he first learned to drive.\n\nLike most classic cars, Capt Ross' classic needs repairs from time to time. Today, he is replacing the ignition wires that **activate** the starter. His engine won't start because these wires have worn out. And when he finishes that, he'll check the brakes. Last week, when he needed to make an **abrupt** stop, the brakes didn't grab as fast as they should have. After that, he will probably need to add some steering fluid. The wheel doesn't move easily when he tries to **steer** the car, and it's very difficult to drive. And last, he will check the gas tank for leaks. The **capacity** of the tank is 20 gallons, yet he has to fill up almost every other day, so something is definitely wrong.\n\nCapt Ross is no expert on car maintenance. He often has to **refer** to his owner's manual and his car maintenance book for information and assistance in repairing his car. He doesn't mind. Capt Ross enjoys reading anything that **pertains** to classic cars. Both books have become valuable **references**.\n\nAfter making his repairs, Capt Ross is very careful about cleaning up the garage. And he always makes sure to **put away** his tools and his references so that he will always be able to find them when he needs them.\n\n**Izoh:** *hang on to* — saqlab qolmoq; *activate* — ishga tushirmoq; *abrupt* — keskin, to'satdan; *steer* — rulda boshqarmoq; *capacity* — sig'im; *refer to* — murojaat qilmoq; *pertain to* — ...ga taalluqli bo'lmoq; *put away* — joyiga qo'ymoq."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "imply",
+          "uz": "ishora qilmoq"
+        },
+        {
+          "en": "overcome",
+          "uz": "yengmoq, bartaraf etmoq"
+        },
+        {
+          "en": "ample",
+          "uz": "yetarli, mo'l"
+        },
+        {
+          "en": "transfer",
+          "uz": "ko'chirmoq, o'tkazmoq"
+        },
+        {
+          "en": "instantly",
+          "uz": "bir zumda"
+        },
+        {
+          "en": "activate",
+          "uz": "ishga tushirmoq"
+        },
+        {
+          "en": "abrupt",
+          "uz": "keskin, to'satdan"
+        },
+        {
+          "en": "capacity",
+          "uz": "sig'im, imkoniyat"
+        },
+        {
+          "en": "refer",
+          "uz": "murojaat qilmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Be Allowed To / Be Permitted To\n\nThe expressions **be allowed to** and **be permitted to** are used to indicate permission.\n\n**SUBJECT + BE + allowed to / permitted to + VERB**\n\n- They will each **be permitted to** bring 2 suitcases.\n- The students **are allowed to** use these computers.\n- You **are not allowed to** take pictures in this building.\n- I **was not permitted to** talk to the reporters.\n- **Are** we **allowed to** refer to our notes during the test?\n- **Will** he **be permitted to** play in the game this week?\n\nCompare the two ways of saying the same idea:\n\n1. Capt Ross let us leave early this afternoon. → We **were allowed to** leave early this afternoon.\n2. Can the students write in these books? → **Are** the students **permitted to** write in these books?\n3. Dr. Smith won't let Ed check out of the hospital. → Ed **won't be allowed to** check out of the hospital.\n4. Joe's father let him borrow the car yesterday. → Joe **was permitted to** borrow the car yesterday.\n\n**Izoh:** Bu qurilmada *be* fe'li zamonga qarab o'zgaradi (am/is/are, was/were, will be), asosiy fe'l esa hamisha o'zgarmagan (infinitiv) shaklda qoladi. Inkor: *be not allowed/permitted to*."
+    },
+    {
+      "type": "text",
+      "md": "## Function: Let's Ask for Permission\n\n### Asking permission\n- Can...? / Could...? / May...?\n- Are we allowed...? / Are we permitted...?\n- Is it okay if...? / Would you mind if...? / Do you mind if...?\n- I wonder if I could...?\n\n### Giving permission\n- Sure, go ahead. / Sure, (it's) okay. / Sure, no problem.\n- Yes, of course. / Yes, you can. / Certainly.\n- No, I don't mind at all.\n\n### Denying permission\n- Sorry. / Sorry, I can't. / Sorry, it's not allowed.\n- I'm afraid not. / I'm sorry, but... / Please don't. / I wish you wouldn't.\n\nRead these dialogs.\n\n**S1:** Can I hang on to this language cassette a little longer?\n**S2:** Of course. I won't need it until next week.\n\n**S1:** Are we allowed to smoke in this building?\n**S2:** No, I'm afraid not. You'll have to go outside if you want to smoke.\n\n**S1:** Are we permitted to eat during class?\n**S2:** Sorry, neither eating nor drinking is permitted during class.\n\n**S1:** Would you mind if I made a couple of stops on our way home this afternoon?\n**S2:** Sure, no problem. Do whatever you have to; I've got plenty of time.\n\n**S1:** Do you mind if I open this window?\n**S2:** I wish you wouldn't. I'm cold.\n\n**Izoh:** *Do/Would you mind if...?* savoliga ijobiy javob **inkor** shaklda bo'ladi: *No, I don't mind at all* — \"Yo'q, menga xalaqit bermaydi\", ya'ni \"Mayli\"."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "forbid",
+          "uz": "taqiqlamoq"
+        },
+        {
+          "en": "income",
+          "uz": "daromad"
+        },
+        {
+          "en": "ideal",
+          "uz": "ideal, juda mos"
+        },
+        {
+          "en": "ample",
+          "uz": "yetarli, mo'l"
+        },
+        {
+          "en": "refer",
+          "uz": "murojaat qilmoq"
+        },
+        {
+          "en": "abrupt",
+          "uz": "keskin"
+        },
+        {
+          "en": "capacity",
+          "uz": "sig'im"
+        },
+        {
+          "en": "transfer",
+          "uz": "ko'chirmoq"
+        },
+        {
+          "en": "mental",
+          "uz": "aqliy, fikriy"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking Skill: Pronoun and Possessive Adjective Reduction\n\nListen carefully to the pronunciation of some of the pronouns and possessive adjectives. Notice what happens to the sounds of **h**, **th**, and **ou**. If the pronoun or possessive adjective is unemphasized, these sounds seem to disappear or become weak when we speak quickly or informally. This is called **reduction**.\n\n- Have him call me back. → Have 'im call me back.\n- Did he understand the message? → Did 'e understand the message?\n- Look at the size of his teeth. → Look at the size of 'is teeth.\n- Have you seen them lately? → Have ya' seen 'em lately?\n- I need to know her name. → I need to know 'er name.\n\nPractice these short dialogs.\n\n**S1:** Did you give him his money?\n**S2:** Yes, I gave it to him.\n\n**S1:** Please, give her the keys.\n**S2:** Okay, I'll give them to her.\n\n**S1:** What'd she tell you about me?\n**S2:** Only that you're her brother.\n\n**Izoh:** Amerikaliklar tez gapirganda *him → 'im*, *her → 'er*, *them → 'em*, *you → ya'* kabi qisqartmalarni ishlatadi. Yozuvda to'liq shakl saqlanadi, faqat talaffuz o'zgaradi."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Review of the Progressive Tenses\n\n**Present progressive** — an action taking place at or close to the time of speaking; an action lasting an extended period; a planned future action.\n- We **are reviewing** progressives.\n- His family **is living** in California.\n- They**'re leaving** Florida tomorrow.\n\n**Past progressive** — an action in progress at some past time.\n- At this time last year, I **was living** in Ohio.\n- I **was studying** when you called.\n\n**Future progressive** — an action that will be in progress in a future time period.\n- I**'ll be working** on this assignment for the next week.\n- He**'ll be doing** some work for us in May.\n\n**Present perfect progressive** — an action that began in the past and has just recently stopped, or is still happening.\n- I**'ve been watching** TV.\n- Tom**'s been talking** on the phone for over two hours.\n- She**'s been playing** piano since she was a small child.\n\n**Past perfect progressive** — an action in progress at a past time that continued until something else interrupted it.\n- They **had been playing** with matches when the fire broke out.\n- He **had been smoking** for 25 years when he finally quit.\n\n**Izoh:** Davomli zamonlar harakatning *jarayonda* ekanini ko'rsatadi. Perfect progressive shakllari esa harakat qancha *davom etganini* ta'kidlaydi (*for two hours*, *since 1990*)."
+    },
+    {
+      "type": "text",
+      "md": "## Reading Skill: An Essential Modern Machine\n\nSkim the text quickly and try to answer the questions before you read every word.\n\nOne of the most technologically advanced machines of modern times is the computer. The computer is an electronic machine that not only can calculate numbers but can also control other machines. Computers today are used to manage businesses, play games, turn lights off and on, and even to control the direction and function of vehicles in space. In fact, there isn't much that today's computers can't do.\n\nMost of today's computers have five basic components: Input, Control, Processing, Storage, and Output. The **Input Unit** is used to \"feed\" data (information) into the computer. The **Control Unit** oversees all processing, ensuring that the programs (instructions) run successfully and that the data is correctly managed. The **Central Processing Unit (CPU)** processes the data, converting it into a usable format. The **Storage Unit**, often called memory, is then used to store the processed data so that it will be available when needed. The **Output Unit** is used for data retrieval, providing the user with the processed data on request.\n\nModern American life could not exist without the computer. It has become an essential and integral part of our lives today.\n\nQuestions to skim for:\n1. What is the \"essential modern machine\" referred to in the reading?\n2. Name two jobs that it can be used to do.\n3. How many components does a computer have?\n4. What is the function of the Control Unit?\n5. Which unit can provide users with usable data on request?\n\n**Izoh:** *Skimming* — matnni boshdan-oyoq o'qimasdan, kerakli javobni tez topish uchun ko'z yugurtirib chiqish usuli."
+    },
+    {
+      "type": "text",
+      "md": "## Reading Skill: Answer from the Outline\n\nRead the outline, then answer the comprehension questions from it.\n\n**The Air Force Radar Repairman**\n\n**A. Common characteristics**\n1. Understands and enjoys electronics\n2. Interested in learning how complex electrical systems work\n3. Able to keep electrical systems working efficiently\n\n**B. Job skills / training**\n1. Ability to read technical orders\n2. Familiarity with and ability to read circuits and diagrams\n3. Good trouble-shooting technique\n\n**C. Duties / responsibilities**\n1. Maintenance of finely tuned complex electrical systems\n2. Keeping the radar systems operating at top performance levels\n\n**D. Rewards of the job**\n1. Job satisfaction knowing you play an essential part in the military air traffic system\n2. Personal pride from the knowledge that air crews rely on you and your expertise\n\nSample questions: Who would most likely become an AF radar repairman? Which skill is important to him? Do AF radar repairmen experience any job satisfaction?\n\n**Izoh:** Reja (outline) — matnning suyagi. Katta harflar (A, B, C) asosiy mavzularni, raqamlar esa ularni qo'llab-quvvatlovchi tafsilotlarni bildiradi."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The Suffix -y (Verb to Noun)\n\nThe meaning of certain verbs may be changed to express \"an act or action of\" by adding the suffix **-y**. When this happens, the **-y** suffix changes the verb into a noun. Pay special attention to verbs that end in a silent **e**: the **e** is dropped before the suffix is added.\n\n- discover → **discovery**\n- recover → **recovery**\n- deliver → **delivery**\n- inquire → **inquiry**\n- assemble → **assembly**\n- photograph → **photography**\n\nCompare the verb and the noun in these sentences.\n\n1. The men **discovered** gold in the mountains. / Their **discovery** will make them rich.\n2. Children usually **recover** quickly from an illness. / In fact, a quick **recovery** is expected for children.\n3. A postman **delivers** the mail to my house every day. / Home mail **delivery** is very convenient.\n4. Sgt Green **inquired** about our party the day after it took place. / His **inquiry** was too late.\n\n**Izoh:** *-y* qo'shimchasi fe'lni otga aylantiradi va \"harakatning o'zi, natijasi\" ma'nosini beradi. Oxiri jim *e* bilan tugagan fe'llarda *e* tushib qoladi: *inquire → inquiry*."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "You are not allowed to smoke inside.",
+        "Are we permitted to eat during class?",
+        "He was not allowed to talk to the reporters.",
+        "I have fallen behind in two projects.",
+        "The letter implies that her condition is serious.",
+        "Please put away your tools and references."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Writing 1 — Read and outline: Read the text about aerobic exercise and take notes on it, completing a topic outline (A, B, C with numbered supporting details). Aerobic exercise is any physical exercise in which the body's respiratory and circulatory functions are improved through increased oxygen intake. Popular forms include walking, jogging, swimming, bicycling, racquetball, tennis and aerobic dance. Basic guidelines: exercise at least three times a week for a minimum of 20 minutes, include a 5-minute warm-up and a 5-minute cool-down, and check your pulse rate every 10 minutes. Writing 2 — Free association: your instructor writes a subject on the board; suggest as many related topics as you can, choose one, narrow it, write a topic sentence and supporting details, then write a paragraph using transition words (therefore, as a result, because, besides, but, however, first, then, finally). Bu topshiriqda avval matndan reja (outline) tuzasiz, so'ng bitta mavzuni tanlab, bog'lovchi so'zlardan foydalanib bir xatboshi yozasiz."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play asking for permission. One student asks permission to do the cue, the other gives or denies permission and adds a reason. Cues: close the door or window (affirmative), smoke (negative), move to a different room (affirmative), leave the base (negative), dispose of the reports (affirmative), keep the book (negative). Vary the roles: a student and a teacher, two friends, two strangers, a worker and a coworker. Sherikingiz bilan navbatma-navbat ruxsat so'rang va javobga albatta sabab qo'shing.",
+      "reference": "S1: Excuse me, sir. Is it okay if I close the window? It's very cold in here.\nS2: Sure, go ahead. I'm cold too.\nS1: Could I please keep this book until Friday? I haven't finished the last chapter.\nS2: I'm afraid not. Another student is waiting for it, so please bring it back tomorrow.\nS1: Do you mind if I smoke here?\nS2: I wish you wouldn't. Smoking isn't permitted inside the building, but you can smoke outside."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English — Sit / Set\n\nThe verbs **sit** and **set** are often confused because they look and sound similar.\n\n**sit** — \"to rest upon the lower part of the body, as on a chair; to be seated.\" It does **not** take an object.\n- Whenever I go shopping, I always have to **sit** and rest my feet.\n- The boys were tired from running, so they **sat** under a tree to rest.\n- By the time the movie ended, we had been **sitting** for three hours.\n\n**set** — \"to put in a specified position or place.\" It **always** takes an object.\n- Jan forgot to **set** your pencil back on your desk.\n- I can't remember where I **set** my books yesterday.\n- Who has **set** the thermostat at 50 degrees?\n\n### Idiom: in the doghouse\nTo be \"in the doghouse\" means to be in disgrace or disfavor because of something wrong or bad that the person has done.\n- John's wife is angry at him because he forgot her birthday. He's **in the doghouse** now.\n- The boss wanted my report this morning, but I haven't finished it yet. I'm **in the doghouse**.\n\n**Izoh:** *sit* — o'tirmoq (o'zi), *set* — qo'ymoq (biror narsani). *In the doghouse* — \"qora ro'yxatda\", aybdor holatda."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "forbid",
+      "translation": "taqiqlamoq",
+      "transcription": "/fərˈbɪd/",
+      "example": "The regulation forbids smoking inside government buildings."
+    },
+    {
+      "term": "dispose of",
+      "translation": "yo'q qilmoq, tashlab yubormoq",
+      "transcription": "/dɪˈspoʊz əv/",
+      "example": "Dispose of your ashes and butts in the metal waste can."
+    },
+    {
+      "term": "bear",
+      "translation": "chidamoq, dosh bermoq",
+      "transcription": "/ber/",
+      "example": "Most non-smokers can't bear the smoke."
+    },
+    {
+      "term": "bring up",
+      "translation": "mavzuni ko'tarmoq; tarbiyalamoq",
+      "transcription": "/ˌbrɪŋ ˈʌp/",
+      "example": "I'm glad you brought up this subject."
+    },
+    {
+      "term": "practically",
+      "translation": "deyarli; amaliy jihatdan",
+      "transcription": "/ˈpræktɪkli/",
+      "example": "In my country, you can smoke practically anywhere."
+    },
+    {
+      "term": "substitute",
+      "translation": "o'rnini bosmoq",
+      "transcription": "/ˈsʌbstɪtuːt/",
+      "example": "Another teacher will substitute when the regular teacher is sick."
+    },
+    {
+      "term": "catch up",
+      "translation": "yetib olmoq, qarzni yopmoq",
+      "transcription": "/ˌkætʃ ˈʌp/",
+      "example": "I hope next week I can catch up on my projects."
+    },
+    {
+      "term": "fall behind",
+      "translation": "orqada qolmoq",
+      "transcription": "/ˌfɔːl bɪˈhaɪnd/",
+      "example": "I've fallen behind in two projects, so now they're late."
+    },
+    {
+      "term": "ideal",
+      "translation": "ideal, juda mos",
+      "transcription": "/aɪˈdiːl/",
+      "example": "The sun's shining and the wind's blowing. It's ideal weather for sailing."
+    },
+    {
+      "term": "income",
+      "translation": "daromad",
+      "transcription": "/ˈɪnkʌm/",
+      "example": "A secretary's monthly income ranges from $550 to $1300."
+    },
+    {
+      "term": "allowance",
+      "translation": "qo'shimcha to'lov, nafaqa",
+      "transcription": "/əˈlaʊəns/",
+      "example": "You usually get an allowance for living quarters when you study in another country."
+    },
+    {
+      "term": "imply",
+      "translation": "ishora qilmoq, nazarda tutmoq",
+      "transcription": "/ɪmˈplaɪ/",
+      "example": "The letter implies that her condition is serious."
+    },
+    {
+      "term": "overcome",
+      "translation": "yengmoq, bartaraf etmoq",
+      "transcription": "/ˌoʊvərˈkʌm/",
+      "example": "Tom has overcome many obstacles to complete his college education."
+    },
+    {
+      "term": "ample",
+      "translation": "yetarli, mo'l",
+      "transcription": "/ˈæmpl/",
+      "example": "Be sure you take ample supplies with you on your fishing trip."
+    },
+    {
+      "term": "transfer",
+      "translation": "ko'chirmoq, o'tkazmoq",
+      "transcription": "/trænsˈfɜːr/",
+      "example": "They're going to transfer her to a private hospital."
+    },
+    {
+      "term": "instantly",
+      "translation": "bir zumda, shu zahoti",
+      "transcription": "/ˈɪnstəntli/",
+      "example": "All my questions could be answered instantly."
+    },
+    {
+      "term": "refer",
+      "translation": "murojaat qilmoq, qaramoq",
+      "transcription": "/rɪˈfɜːr/",
+      "example": "If you don't know how to load your weapon, refer to your handbook."
+    },
+    {
+      "term": "capacity",
+      "translation": "sig'im; imkoniyat",
+      "transcription": "/kəˈpæsəti/",
+      "example": "The capacity of the tank is 20 gallons."
+    },
+    {
+      "term": "abrupt",
+      "translation": "keskin, to'satdan bo'ladigan",
+      "transcription": "/əˈbrʌpt/",
+      "example": "Janice made an abrupt turn to avoid having an accident."
+    },
+    {
+      "term": "activate",
+      "translation": "ishga tushirmoq, faollashtirmoq",
+      "transcription": "/ˈæktɪveɪt/",
+      "example": "In case of war, the government will activate some military reserve units."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Why did Capt Ross ask Lt Clove to step outside?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Because a regulation forbids smoking inside government buildings"
+          },
+          {
+            "id": "b",
+            "text": "Because the classroom was too crowded"
+          },
+          {
+            "id": "c",
+            "text": "Because Lt Clove was late for his break"
+          },
+          {
+            "id": "d",
+            "text": "Because Lt Clove had lost his reference book"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Dialogda Capt Ross hukumat binolari ichida chekish taqiqlanganini (*a regulation that forbids smoking*) aytadi.",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Lt Clove is studying lab maintenance in place of general electronics.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Xatda: \"In place of general electronics, I'm studying lab maintenance\" — kursi almashtirilgan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct permission structure.",
+      "payload": {
+        "text_template": "You are not ___ to take pictures in this building.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "allowed",
+              "permitted"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Be allowed to* va *be permitted to* — ikkalasi ham ruxsatni bildiradi, shuning uchun ikkala javob ham to'g'ri.",
+      "topic_tag": "be_allowed_to"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which noun is formed from the verb *inquire* with the suffix -y?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "inquirey"
+          },
+          {
+            "id": "b",
+            "text": "inquiry"
+          },
+          {
+            "id": "c",
+            "text": "inquirance"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Jim *e* bilan tugagan fe'llarda *e* tushib qoladi: inquire → inquiry (xuddi shunday: assemble → assembly).",
+      "topic_tag": "suffix_y"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "ample",
+            "right": "yetarli, mo'l"
+          },
+          {
+            "left": "abrupt",
+            "right": "keskin, to'satdan"
+          },
+          {
+            "left": "capacity",
+            "right": "sig'im"
+          },
+          {
+            "left": "imply",
+            "right": "ishora qilmoq"
+          },
+          {
+            "left": "overcome",
+            "right": "yengmoq"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning lug'at bo'limlarida uchradi: *ample rest*, *an abrupt stop*, *the capacity of the tank*, *the letter implies*, *overcome her illness*.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a question asking for permission.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Are"
+          },
+          {
+            "id": "w2",
+            "text": "we"
+          },
+          {
+            "id": "w3",
+            "text": "allowed"
+          },
+          {
+            "id": "w4",
+            "text": "to"
+          },
+          {
+            "id": "w5",
+            "text": "smoke"
+          },
+          {
+            "id": "w6",
+            "text": "inside"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "Savol shaklida *be* fe'li oldinga chiqadi: Are we allowed to smoke inside?",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the reading, the Storage Unit of a computer is often called memory.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Matnda: \"The Storage Unit, often called memory, is then used to store the processed data\".",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct progressive form.",
+      "payload": {
+        "text_template": "He had ___ smoking for 25 years when he finally quit.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "been"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Past perfect progressive: *had been + V-ing*. Bu shakl o'tmishdagi boshqa voqeagacha davom etgan harakatni ko'rsatadi.",
+      "topic_tag": "progressives"
+    }
+  ]
+}

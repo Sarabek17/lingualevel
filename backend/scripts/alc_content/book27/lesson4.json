@@ -1,0 +1,242 @@
+{
+  "book": 27,
+  "lesson": 4,
+  "title": "High Voltage",
+  "title_uz": "Yuqori kuchlanish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# High Voltage\n\nBu darsda **shart** (condition) ifodalashni o'rganamiz: sodir bo'lishi mumkin bo'lgan voqea (eventuality) va bajarilishi shart bo'lgan talab (provisionality). Lug'at mavzusi — **elektr va magnit kuchlari**, fan darsidagi tajribalar va mashhur olimlar.\n\n**Darsda nimalar bor:**\n\n- **Function:** Expressing condition — eventuality and provisionality\n- **Grammar:** adverb clauses of condition (*if, in case, in the event that, unless, if...not, provided/providing that*); reciprocal pronouns — *each other* va *one another*; adverb clauses of cause/reason (*because, since, now that*)\n- **Skills:** Taking notes and rewriting them in complete sentences; identifying the connectives and the summary; writing a 30-60 word composition; reducing auxiliaries\n\n**Asosiy strukturalar:**\n\n- **In case of** rain, the ceremony will be held in the gym.\n- I'm not going **unless** it stops raining.\n- You can borrow my book **provided that** you return it tomorrow.\n- They looked at **each other**. / They looked at **one another**.\n- **Now that** the storms have moved out, we can turn the computers on again."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\n**Verbs (fe'llar)**\n\n- be in on — ishtirok etmoq, ichida bo'lmoq\n- check up on — tekshirib turmoq, nazorat qilmoq\n- coil — o'ramoq, halqa qilib o'ramoq\n- cut off — uzib qo'ymoq, to'xtatmoq\n- drift — oqib yurmoq, sekin tarqalmoq\n- extinguish — o'chirmoq (olovni)\n- repel — itarmoq, qaytarmoq\n- stick to — sodiq qolmoq, oxirigacha bajarmoq\n- surge — to'lqin bo'lib oqmoq; keskin ko'tarilish\n\n**Nouns (otlar)**\n\n- acid — kislota\n- background — ma'lumot, kelib chiqish; fon\n- bar — to'sin, tayoq (metall)\n- beam — nur\n- breakdown — buzilish, ishdan chiqish\n- century — asr\n- electrode — elektrod\n- electron — elektron\n- electronics — elektronika\n- flashlight — qo'l fonari\n- magnet — magnit\n- pole — qutb; ustun\n- rod — sterjen, tayoqcha\n- static — statik elektr, shitirlash\n- volt / voltage — volt / kuchlanish\n\n**Other (sifat va iboralar)**\n\n- magnetic — magnitli\n- negative / positive — manfiy / musbat\n- primitive — oddiy, ibtidoiy\n- each other / one another — bir-birini\n- in case / in case of — agar sodir bo'lsa\n- in the event (that) — sodir bo'lgan taqdirda\n- provided / providing (that) — shart bilan, agar"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Science class\n\nI really like science, especially since we have a new teacher. In fact, since Dr. Hall arrived, there has been a **surge** of interest in this class. Everyone wants to have Dr. Hall for a teacher. As **background**, you have to understand what used to happen in that class. Generally, we would just **stick to** the book, reading page after page. Then the teacher would give a dull lecture. It was very boring.\n\nDr. Hall is very funny. Once, when someone asked him how old he was, he told us that he felt like he was at least a **century** old. He sure has a lot of energy for someone that's 100 years old!\n\nHe makes class very interesting. His first lecture to us was about safety. We learned what to do **in case of** fire. Did you know that you can't always use water to put out a fire? We learned that there are different ways to **extinguish** one, depending on the type.\n\nDr. Hall also reminded us to be very careful when handling **acid**. He told us about a student who was careless in mixing some water and acid. The student got some of the liquid on his hands and it burned him quite badly.\n\nI told him about one experiment that, although it didn't turn out to be anything serious, was a disaster. A mixture of the wrong chemicals produced a horrible smelling gas that **drifted** throughout the classroom and then out into the hall. It caused everyone to **surge** out of the room coughing and with eyes burning.\n\nDr. Hall is very careful to **check up on** each of us when we are doing an experiment. **Providing that** we all follow his directions carefully, nothing disastrous should happen again.\n\n### Can you complete these sentences?\n\n1. Almost a **century** ago, my great-grandparents came to this country.\n2. Jack felt a **surge** of excitement as he reached the top of the mountain.\n3. The sergeant came to the classroom to **check up on** some of the students.\n4. There was a slight breeze, and the leaves **drifted** slowly to the ground.\n5. Bob was cooking chicken on the barbecue when it caught fire. He threw water on the flames to **extinguish** them.\n6. Do you know anything about Jack's **background**?\n7. Long ago, men tried to use **acid** to turn metal into gold.\n8. We can have the party at my house **provided that** everyone helps to clean up.\n9. **In case of** rain, the picnic will be held in the gymnasium.\n10. Paul never **sticks to** anything. He loses interest quickly."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "century", "uz": "asr (100 yil)"},
+        {"en": "extinguish", "uz": "o'chirmoq (olovni)"},
+        {"en": "acid", "uz": "kislota"},
+        {"en": "surge", "uz": "keskin ko'tarilish"},
+        {"en": "drift", "uz": "sekin oqib tarqalmoq"},
+        {"en": "background", "uz": "ma'lumot, kelib chiqish"},
+        {"en": "check up on", "uz": "tekshirib turmoq"},
+        {"en": "stick to", "uz": "sodiq qolmoq, davom ettirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Some classroom experiments\n\nWe had been reading about electricity. Dr. Hall told us that many kinds of material can be electrified. First he took a glass **rod** (which looked like a short, thin **pole**) and a hard rubber rod and tied them to a wooden **bar**. Then he rubbed the glass rod with a piece of silk cloth and the rubber rod with a piece of wool. It was amazing! The two rods swung towards **each other**.\n\nDr. Hall then talked to us about **electronics**, which is the study of the movement of **electrons** — tiny particles that revolve around an atom and carry a **negative** electrical charge. When rubbed with the silk cloth, the glass rod had lost electrons and had a **positive** charge. The rubber rod had acquired an excess of electrons and now had a negative charge. Since opposite electrical charges attract each other, the two rods naturally swung towards each other. **In the event that** both rods were glass or rubber, they would have like charges and would **repel one another**. Each rod would push the other away.\n\nDr. Hall said he would do another experiment, **provided that** he had a volunteer. Mark raised his hand right away. He loves to **be in on** everything. Dr. Hall gave him a large rubber comb and told him to quickly comb through his hair. Everyone started laughing because Mark's hair was standing straight up on his head. Then we heard the **static**, a cracking kind of noise made by the electricity.\n\nDr. Hall told us that electric current can be produced by chemical action or by a generator. For current that is produced by chemical action, two different metals used as **electrodes** are placed in an acid solution. An electrode is a kind of conductor through which electrical current enters and leaves a substance.\n\nA dry cell is the source of chemical action for a **flashlight**. The chemical action causes the current to flow through the circuit which includes the fine wire that is heated to produce a **beam** of light.\n\n### What did he do?\n\n1. What did Dr. Hall use to demonstrate how things can be electrified? — He used a glass rod and a hard rubber rod.\n2. Did the two rods swing away from each other? — No, they swung towards each other.\n3. What small particle carries a negative electrical charge? — The electron does.\n4. When the glass rod lost electrons, what kind of charge did it have? — It had a positive charge.\n5. Will a positive charge attract another positive charge? — No, like charges repel one another.\n6. On what condition would Dr. Hall perform a second experiment? — Provided that he had a volunteer.\n7. What is produced when the fine wire in a flashlight bulb is heated? — A beam of light is produced."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Some famous scientists\n\nDuring Dr. Hall's next class he talked about some of the men who had made important discoveries about electricity. He told us about an Italian man named Volta. The **volt**, which is a unit of measurement of electrical force, was named after him. **Voltage** refers to the force that causes the electricity to flow. Dr. Hall said it is like water in a pipe: the water will just stand there unless a pump is used to move it. Similarly, a battery or other source of power causes electricity to flow.\n\nA Danish scientist, Hans C. Oersted, discovered that there is a relationship between electricity and **magnetic** force. A **magnet**, or bar of iron, has the ability to attract or pick up pieces of metal. This is similar to the way opposite electrical charges attract each other. The magnetic field around a magnet is strongest around the ends, or **poles**, of a magnet. (The ends of the earth's axis are also known as poles — the North Pole and the South Pole.)\n\nMichael Faraday, an English scientist, proved that just as electricity could produce a magnetic effect, a magnet could produce an electrical effect. His work provided the basis for the generator. Generators turn mechanical energy into electrical energy. A loop of wire that can be turned, placed between the poles of a magnet, is an example of a **primitive** generator.\n\nWhen the magnetic lines of force are cut by the wire, electric current is produced in the wire. In a generator, there is a wire conductor **coiled** around a core of iron. Some type of energy — water, steam, nuclear power — is then used to turn the coiled wire. Modern electric generators use strong magnets to produce electrical current in large coils of wire.\n\nModern society is very dependent on electric generators. **In case** there is a **breakdown** in the power supply, emergency generators can provide the necessary electricity. If the power is **cut off** for any reason, portable generators also can supply electricity to those on medical life support machines.\n\n### Is it a, b, or c?\n\n1. We used a small **magnet** to hold the picture on the refrigerator.\n2. A stone is an example of a **primitive** weapon.\n3. There were sparks shooting from the wires as 40 thousand **volts** of electricity surged through them.\n4. After Mr. Peters watered the garden, he **coiled** the hose and put it next to the garage.\n5. I gave Paul a key to the house **in case** he gets home before I do.\n6. Do any people live at the North **Pole**?\n7. The company **cut off** the Baileys' water because they hadn't paid their bill for 6 months.\n8. If you use a 3-volt battery instead of a 1 1/2-volt battery, you double the **voltage**.\n9. This disease causes a **breakdown** in the body's nervous system.\n10. **Magnetic** force is used to keep a refrigerator door closed."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "magnet", "uz": "magnit"},
+        {"en": "voltage", "uz": "kuchlanish"},
+        {"en": "electron", "uz": "elektron"},
+        {"en": "electrode", "uz": "elektrod"},
+        {"en": "flashlight", "uz": "qo'l fonari"},
+        {"en": "breakdown", "uz": "buzilish, ishdan chiqish"},
+        {"en": "coil", "uz": "o'ramoq"},
+        {"en": "repel", "uz": "itarmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: If, in the event that, and in case\n\n1. **In case**, **in the event (that)** va **if** — shart ergash gapini kirituvchi bog'lovchilar. Ular sodir bo'lishi **mumkin** bo'lgan voqeani bildiradi.\n2. Shart ergash gap bosh gapdan oldin ham, keyin ham kelishi mumkin, lekin urg'u o'zgaradi — muhim ma'lumot odatda oldinda keladi.\n   - **If you don't lend me a dollar**, I can't buy the book.\n   - I can't buy the book **if you don't lend me a dollar**.\n3. Ko'p hollarda `in case` va `in the event (that)` bir xil ma'noda:\n   - Bring your keys **in case** the door is locked.\n   - Bring your keys **in the event** the door is locked.\n4. Ba'zan uchalasi ham almashinadi:\n   - **In case** you see Mary, will you give her this note?\n   - **In the event** you see Mary, will you give her this note?\n   - **If** you see Mary, will you give her this note?\n5. **Diqqat:** `in case` va `if` doim almashinmaydi. Masalan: *He bought an extra key in case he lost his.*\n6. Shart ergash gapida hozirgi yoki o'tgan zamon shakli ishlatiladi. Kelasi zamon **hozirgi zamon** shakli bilan beriladi — `will` ishlatilmaydi.\n\n### Read these sentences\n\n1. Are you taking a jacket in case it's cold by the lake?\n2. If anyone finds a pair of glasses, please turn them in to the lab office.\n3. In the event that anyone needs to get in touch with me this afternoon, I'll be at the downtown office.\n4. If you're not hungry now, we can eat dinner later.\n5. I'm going to sit in the last row in case I have to leave early.\n\n### Complete the sentences\n\n- Paul might miss his flight home. -> Paul is making reservations for two different flights **in case he misses his flight home**.\n- The clerk might ask to see your ID. -> Have your ID ready **in the event that the clerk asks to see it**.\n- Ann might become ill while traveling overseas. -> She is going to buy insurance **in case she becomes ill**.\n- Tim might want to take some pictures. -> Tim's going to take his camera **in the event that he wants to take some pictures**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Unless is similar to if...not\n\n**Unless** va **if...not** — inkor shartni bildiradi. Ko'p kontekstlarda ma'nolari bir xil, faqat kichik strukturaviy o'zgartirish kerak.\n\n- I'm not going **unless** it stops raining.\n- I'm not going **if** it **doesn't** stop raining.\n\n### Complete the sentences\n\n1. You can't get on the plane **unless** you have a boarding pass. (= if you don't have a boarding pass)\n2. **If you don't** study, you may fail the test. (= unless you study)\n3. Ted will never get ahead at his job **unless** he learns how to manage his time.\n4. You'd better hurry **if you don't** want to miss your bus.\n5. Grandfather can't hear you **unless** you shout.\n\n### Say it either way\n\n- Don't buy it. (fit) -> **Unless it fits**, don't buy it. / **If it doesn't fit**, don't buy it.\n- They won't cancel the game. (rain) -> They won't cancel the game **unless it rains**. / They won't cancel the game **if it doesn't rain**.\n- You'll fail. (turn in the assignment) -> **Unless you turn in the assignment**, you'll fail. / **If you don't turn in the assignment**, you'll fail.\n- He's going to have an accident. (brakes fixed) -> He's going to have an accident **unless he gets his brakes fixed**.\n\n## Grammar: Provided (that), providing (that)\n\nBu iboralar **talab, majburiy shart**ni kirituvchi ergash gapni boshlaydi (provisionality).\n\n- You can borrow my book **provided / providing (that)** you return it tomorrow.\n- You can borrow my book **if** you return it tomorrow.\n\nMa'nosi: kitobni olishing mumkin, **lekin faqat** ertaga qaytarsang.\n\n### These are requirements\n\n1. We'll return your deposit **provided that** the apartment is in good condition when you leave.\n2. John won't buy a new television **unless** he has enough money after he pays his bills.\n3. **Providing that** you're home by 11:30, you may go to the movies with your friends.\n4. You should pass the test **provided that** you study hard during the week.\n5. The children may go out to play **provided that** they've finished their homework."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Each other and one another\n\n**Each other** va **one another** — o'zaro munosabatni bildiruvchi olmoshlar (reciprocal pronouns). O'zbekcha: *bir-birini, bir-biriga*.\n\nDave looked at Marsha. Marsha looked at Dave. -> They looked at **each other**. / They looked at **one another**.\n\n### Dialogs\n\n**A:** How long have you two known each other?\n**B:** We've known one another for 10 years.\n\n**A:** Please place all of the books on top of one another.\n**B:** Sure, there should be room for all of them if we put them on top of each other.\n\n**A:** Why don't Dave and Marsha speak to each other?\n**B:** They had an argument two weeks ago, and they haven't spoken to one another since then.\n\n**A:** The two teachers taught each other's classes for 6 months.\n**B:** That must have been interesting working with one another's students.\n\n### Say it another way\n\n- Jane doesn't see her sister very often. -> Jane and her sister don't see **each other** very often.\n- Mark sends Bob a birthday card every year and Bob does the same. -> Mark and Bob send **each other** birthday cards every year.\n- Paul wears his brother's socks and his brother wears his. -> Paul and his brother wear **one another's** socks.\n\n### Each other or each one?\n\nDiqqat: **each other** = bir-birini; **each one** = har biri (alohida). **One another** = bir-birini; **another one** = yana bittasi.\n\nMark and I live in the same barracks and attend the same class. We enjoy studying with **each other**. Next week our friend Pat will join our class. That will mean **another one** from the same barracks. When you work in a group, it helps to know **one another** and to be able to contact **each other** easily. Every night, **each one** of us has a different assignment, so we don't have much time to help **one another**. When we work in groups, **each one** of us takes a separate part of the project. After each has completed his research, we compare notes with **one another** and compile a final report."
+    },
+    {
+      "type": "text",
+      "md": "## Function: Eventuality and provisionality\n\n### Eventuality — sodir bo'lishi mumkin bo'lgan voqea\n\nNatijaga ta'sir qiladigan ehtimoliy voqea haqida gapirganda quyidagilarni ishlatamiz: **if, in the event (that), in the event of, in case of, in case**.\n\n*Taklifnomadan:* THE SENIOR CLASS OF SOUTHERN HIGH SCHOOL INVITES YOU TO ATTEND THEIR GRADUATION — Sunday, June 19, 2 o'clock, Pinewood Park. **In the event of rain** the ceremony will be held in the gym.\n\nQuyidagilar bir xil ma'noni beradi:\n\n- **In case of** rain, the ceremony will be held in the gym.\n- **In the event of** rain, the ceremony will be held in the gym.\n- **In the event (that)** it rains, the ceremony will be held in the gym.\n- **In case** it rains, the ceremony will be held in the gym.\n\nDiqqat: `in case of` va `in the event of` dan keyin **ot** keladi; `in case` va `in the event (that)` dan keyin esa **gap** keladi.\n\n**A:** What should I say in case someone calls while you're out?\n**B:** If anyone calls, just take a message and I'll call them back later.\n\n**A:** What should you do in case you have a flat tire?\n**B:** In the event of a flat tire, it's important to slow down gradually and pull completely off the road.\n\n**A:** You have something for emergency lighting in case the power goes out, don't you?\n**B:** Yes, I keep some candles and flashlights to use in the event the power fails.\n\n### Provisionality — bajarilishi shart bo'lgan talab\n\nBiror ish bajarilishidan oldin qanday shart bajarilishi kerakligini aytish uchun: **if, provided (that), providing (that)**.\n\n- **Provided (that)** it doesn't rain, the ceremony will be held in Pinewood Park.\n\n**A:** Can you go to the movies tonight?\n**B:** Yes, provided that I finish my homework.\n\n**A:** Can a magnet really lift a car?\n**B:** It sure can, providing that it's large enough.\n\n### Provided or in case?\n\n1. You should keep your receipt **in case** you need to return the camera.\n2. Everyone must be ready to leave **in case** there is flooding in this area.\n3. The rods will swing towards each other **provided** they have opposite charges.\n4. I brought this book to show Bob **in case** he doesn't believe my answer.\n5. They are going to build new dorms **provided** they have sufficient funds.\n6. The disease won't spread **provided** we isolate the patients.\n7. You'll get along well with the Captain **provided that** you don't gripe about all the work.\n8. Bring some scissors **in case** we have to trim the pictures."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Reductions\n\nGaplarni tez o'qing va yordamchi fe'llarning qisqargan tovushiga e'tibor bering.\n\n1. Bob **must have** left early, too. (\"musta\")\n2. He **could have** gone with me. (\"coulda\")\n3. I **would have** lent you the money if **you'd have** asked me. (\"woulda\", \"you'da\")\n4. I **don't know** his name; do you? (\"dunno\")\n5. Tom's **going to give me** a ride to class. (\"gonna gimme\")\n\n### Can you say it like a native speaker?\n\n**A:** Would you like to see a movie? (\"Wouldja\")\n**B:** Sure, what do you want to see? (\"whadaya\")\n\n**A:** Did you ask him to stay? (\"Dija\")\n**B:** Yes, but he has to leave now. (\"hasta\")\n\n**A:** Where have you been? (\"wherv\")\n**B:** I have been shopping. (\"Iben\")"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Expressing cause and reason with because, since and now that\n\nSabab-natija gapida ikkita qism bo'ladi: biri **sababni**, ikkinchisi **natijani** bildiradi. **Because**, **since** va **now that** bog'lovchilari sabab ergash gapini kirituvchi bo'lib xizmat qiladi. Ergash gap bosh gapdan oldin ham, keyin ham kelishi mumkin — ma'no o'zgarmaydi, faqat urg'u o'zgaradi.\n\n- **Because** there were thunderstorms in the area, we had to turn off the computers.\n- **Since** the computers were turned off, we decided to go out for lunch.\n- **Now that** the storms have moved out of the area, we can turn the computers on again.\n\n### Read the sentences\n\n1. The doctor isn't here because he had an emergency at the hospital.\n2. Because he left work early, he missed the party.\n3. Since Friday is a holiday, the quiz will be on Thursday.\n4. Since you are going to the library, can you check out a book for me?\n5. Now that my orders have been changed, I can take another course.\n6. Carl looks much better now that he's trimmed his hair.\n7. You'll have more career opportunities now that you know how to speak English.\n\n### Can you put these ideas together?\n\n- (because) There were too many clouds in the sky. I couldn't see the plane. -> **Because there were too many clouds in the sky, I couldn't see the plane.**\n- (since) The television still doesn't work. Mark refuses to pay the repair bill. -> **Since the television still doesn't work, Mark refuses to pay the repair bill.**\n- (now that) I have new glasses. I can see everything clearly. -> **Now that I have new glasses, I can see everything clearly.**\n- (because) Ann won't be able to play tennis. She broke her arm. -> **Ann won't be able to play tennis because she broke her arm.**\n- (since) I've already finished mine. I can help you with your assignment. -> **Since I've already finished mine, I can help you with your assignment.**"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The two rods swung towards each other.",
+        "Like charges repel one another.",
+        "In case of rain the picnic will be cancelled.",
+        "A magnet can attract pieces of metal.",
+        "We can go swimming now that we have a pool.",
+        "You may borrow my book provided you return it."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short composition of 30-60 words. First choose a subject (for example: a century), then suggest several topics related to it (100 years ago in my country; the international language 100 years from now; the world economy 100 years from now). Narrow your topic, write one topic sentence, and then add 3-4 supporting sentences. Namuna mavzu gapi: 'Because of predicted world economic conditions, I believe Chinese will be the international language 100 years from now.' Kamida bitta sabab ergash gapi (because / since / now that) va bitta shart ergash gapi (if / provided that / unless) ishlating."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask and answer questions about what you would do in these situations. Use a conditional clause in every answer: you lost your ID card; you smelled smoke in the building; you were out on a boat and a thunderstorm came up; you lost your wallet; you burned your hand on the barbecue; you had a flat tire while driving; you started to feel dizzy in class; you found a wallet with a lot of money but no identification. Har bir javobda `in the event that`, `in case`, `if`, `unless` yoki `provided that` iboralaridan foydalaning.",
+      "reference": "A: What would you do in the event that you lost your passport? B: If I lost my passport, I'd report it to the proper authorities. A: What should you do in case you smell smoke in the building? B: In the event of a fire, you should leave the building immediately and never use the elevator. A: What will you do if you have a flat tire on the highway? B: Unless I can change it myself, I'll call a garage. A: Will you go on the boat trip? B: Yes, provided that the weather is good."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English\n\n### in back of vs. in the back of\n\n**In back of** — biror narsaning orqasida (tashqarida). **In the back of** — biror narsaning ichki orqa qismida.\n\n1. The truck was **in back of** the bus. (Yuk mashinasi avtobusning orqasida turibdi.)\n2. The truck driver ran into **the back** (part) **of** the bus. (Avtobusning orqa qismiga urildi.)\n\n### Idiom: blow one's cool\n\n**Ma'nosi:** o'zini tuta olmay jahli chiqmoq, asabiylashib ketmoq.\n\n1. No matter what Tom says to me, I'm going to remain calm and not blow my cool.\n2. It's impossible to discuss anything with Mary. She always blows her cool if she disagrees.\n3. Bill blew his cool this afternoon when the boss told him he'd have to work until midnight."
+    }
+  ],
+  "vocab": [
+    {"term": "surge", "translation": "keskin ko'tarilish; to'lqin bo'lib oqmoq", "transcription": "/sɜːrdʒ/", "example": "Since Dr. Hall arrived, there has been a surge of interest in this class."},
+    {"term": "background", "translation": "ma'lumot, kelib chiqish; fon", "transcription": "/ˈbækɡraʊnd/", "example": "Do you know anything about Jack's background?"},
+    {"term": "century", "translation": "asr, yuz yil", "transcription": "/ˈsentʃəri/", "example": "Almost a century ago, my great-grandparents came to this country."},
+    {"term": "extinguish", "translation": "o'chirmoq (olovni)", "transcription": "/ɪkˈstɪŋɡwɪʃ/", "example": "There are different ways to extinguish a fire, depending on the type."},
+    {"term": "acid", "translation": "kislota", "transcription": "/ˈæsɪd/", "example": "Dr. Hall reminded us to be very careful when handling acid."},
+    {"term": "drift", "translation": "sekin oqib tarqalmoq", "transcription": "/drɪft/", "example": "A horrible smelling gas drifted throughout the classroom."},
+    {"term": "check up on", "translation": "tekshirib turmoq, nazorat qilmoq", "transcription": "/ˌtʃek ˈʌp ɑːn/", "example": "Dr. Hall is very careful to check up on each of us during an experiment."},
+    {"term": "stick to", "translation": "sodiq qolmoq, oxirigacha bajarmoq", "transcription": "/ˈstɪk tuː/", "example": "Paul never sticks to anything. He loses interest quickly."},
+    {"term": "electron", "translation": "elektron", "transcription": "/ɪˈlektrɑːn/", "example": "Electrons are tiny particles that carry a negative electrical charge."},
+    {"term": "electrode", "translation": "elektrod", "transcription": "/ɪˈlektroʊd/", "example": "Two different metals used as electrodes are placed in an acid solution."},
+    {"term": "repel", "translation": "itarmoq, qaytarmoq", "transcription": "/rɪˈpel/", "example": "Two rods with like charges would repel one another."},
+    {"term": "rod", "translation": "sterjen, tayoqcha", "transcription": "/rɑːd/", "example": "He took a glass rod and a hard rubber rod and tied them to a wooden bar."},
+    {"term": "static", "translation": "statik elektr, shitirlash", "transcription": "/ˈstætɪk/", "example": "Then we heard the static, a cracking noise made by the electricity."},
+    {"term": "flashlight", "translation": "qo'l fonari", "transcription": "/ˈflæʃlaɪt/", "example": "A dry cell is the source of chemical action for a flashlight."},
+    {"term": "beam", "translation": "nur", "transcription": "/biːm/", "example": "The fine wire is heated to produce a beam of light."},
+    {"term": "volt", "translation": "volt (elektr kuchi birligi)", "transcription": "/voʊlt/", "example": "Forty thousand volts of electricity surged through the wires."},
+    {"term": "voltage", "translation": "kuchlanish", "transcription": "/ˈvoʊltɪdʒ/", "example": "Voltage refers to the force that causes the electricity to flow."},
+    {"term": "magnet", "translation": "magnit", "transcription": "/ˈmæɡnət/", "example": "We used a small magnet to hold the picture on the refrigerator."},
+    {"term": "pole", "translation": "qutb; ustun", "transcription": "/poʊl/", "example": "The magnetic field is strongest around the poles of a magnet."},
+    {"term": "primitive", "translation": "oddiy, ibtidoiy", "transcription": "/ˈprɪmətɪv/", "example": "A loop of wire between the poles of a magnet is a primitive generator."},
+    {"term": "coil", "translation": "o'ramoq; g'altak", "transcription": "/kɔɪl/", "example": "In a generator there is a wire conductor coiled around a core of iron."},
+    {"term": "breakdown", "translation": "buzilish, ishdan chiqish", "transcription": "/ˈbreɪkdaʊn/", "example": "In case there is a breakdown in the power supply, emergency generators can help."},
+    {"term": "cut off", "translation": "uzib qo'ymoq, to'xtatmoq", "transcription": "/ˌkʌt ˈɔːf/", "example": "The company cut off the Baileys' water because they hadn't paid their bill."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "I gave Paul a key to the house ___ he gets home before I do.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "in case of"},
+          {"id": "b", "text": "unless"},
+          {"id": "c", "text": "in case"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "`in case` dan keyin to'liq gap keladi; `in case of` dan keyin esa faqat ot keladi (in case of rain). `unless` inkor shartni bildiradi va bu yerda ma'noga to'g'ri kelmaydi.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In a conditional clause with 'if' or 'in case', we use 'will' to show future time.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Shart ergash gapida kelasi zamon **hozirgi zamon** shakli bilan beriladi: *If it rains, the party will be held indoors* — `will` faqat bosh gapda.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with 'unless': 'I'm not going if it doesn't stop raining.'",
+      "payload": {
+        "text_template": "I'm not going ___ it stops raining.",
+        "blanks": [{"id": 1, "accepted": ["unless"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`unless` = `if...not`. `unless` dan keyin fe'l tasdiq shaklda keladi: unless it stops raining.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a reciprocal pronoun (two words).",
+      "payload": {
+        "text_template": "Dave looked at Marsha and Marsha looked at Dave. They looked at ___ ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["each"], "case_sensitive": false},
+          {"id": 2, "accepted": ["other"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "O'zaro munosabat `each other` yoki `one another` olmoshi bilan beriladi: They looked at each other.",
+      "topic_tag": "reciprocal_pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each science word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "voltage", "right": "the force that causes electricity to flow"},
+          {"left": "electron", "right": "a tiny particle with a negative charge"},
+          {"left": "electrode", "right": "a conductor through which current enters a substance"},
+          {"left": "magnet", "right": "a bar of iron that can attract metal"},
+          {"left": "breakdown", "right": "a failure of a machine or system"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar 'Some classroom experiments' va 'Some famous scientists' matnlaridan olingan.",
+      "topic_tag": "electricity"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The disease won't spread ___ we isolate the patients.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "in case"},
+          {"id": "b", "text": "provided"},
+          {"id": "c", "text": "in the event of"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Bu yerda majburiy shart (provisionality) ifodalanmoqda: kasallik tarqalmaydi — faqat bemorlarni ajratsak. Shuning uchun `provided (that)`.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence about cause and reason.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Now"},
+          {"id": "w2", "text": "that"},
+          {"id": "w3", "text": "I"},
+          {"id": "w4", "text": "have"},
+          {"id": "w5", "text": "new"},
+          {"id": "w6", "text": "glasses,"},
+          {"id": "w7", "text": "I can see clearly"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "`now that` sabab ergash gapini boshlaydi: Now that I have new glasses, I can see clearly.",
+      "topic_tag": "cause_reason"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Two rods with the same electrical charge attract each other.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Bir xil zaryadlar bir-birini itaradi (repel one another); faqat qarama-qarshi zaryadlar bir-birini tortadi.",
+      "topic_tag": "electricity"
+    }
+  ]
+}

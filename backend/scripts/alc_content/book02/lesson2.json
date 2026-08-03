@@ -1,0 +1,225 @@
+{
+  "book": 2,
+  "lesson": 2,
+  "title": "Whose Office Is This?",
+  "title_uz": "Bu kimning ofisi?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Whose Office Is This? — Bu kimning ofisi?\n\nBu darsda harbiy baza binolari nomlarini, *Where* (qayerda) va *Whose* (kimning) savollarini, *our / your / their* egalik so'zlarini hamda 1000 va undan katta raqamlarni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Dialogs — yo'l va ma'lumot so'rash\n- Vocabulary — harbiy baza va undagi binolar\n- Pronunciation — /s/ va /z/ tovushlarini farqlash, so'z urg'usi\n- Reading — jadvalni (schedule) o'qish\n- Grammar — *Where...?* savollari, *our/your/their*, *Whose...?* savollari\n- Numbers — 1,000 va undan yuqori"
+    },
+    {
+      "type": "text",
+      "md": "## New Vocabulary — Yangi so'zlar\n\nBu darsning so'zlari asosan harbiy baza bilan bog'liq.\n\n**Nouns (otlar):**\n- Air Force, base, barracks\n- building, office, room, bed\n- bus, bus stop\n- dining hall / mess hall, snack bar, commissary, Base Exchange (BX)\n- hospital, dispensary, library\n- schedule, bulletin board, question, answer\n\n**Verbs (fe'llar):** answer, ask, belong to\n\n**Other words (boshqa so'zlar):** at, big, small, inside, outside, our, your, their, thousand, where, whose\n\n**Useful phrases:** *Excuse me, please. Thank you, sir.*"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 2, nev vocabulary.mp3",
+      "transcript": "Lesson 2, new vocabulary. Nouns: Air Force, answer, barracks, base, Base Exchange, BX, bed, building, bulletin board, bus, bus stop, commissary, dining hall, dispensary, hospital, library, mess hall, office, question, room, schedule, snack bar. Verbs: answer, ask, belong to. Other words: at, big, inside, our, outside, small, their, thousand, where, whose, your."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for Directions and Information — Yo'l va ma'lumot so'rash\n\nBiror joyni so'rashda *Excuse me, please. Where's...?* deyiladi. Dialoglarni o'qing.\n\n**Pvt Doe:** Excuse me, please. Where's the hospital?\n**Sgt Jones:** Dispensary or hospital?\n**Pvt Doe:** The hospital, sir.\n**Sgt Jones:** Are you sick?\n**Pvt Doe:** Yes, I'm very sick.\n**Sgt Jones:** Go to Building 898. The hospital is there.\n**Pvt Doe:** Thank you, sir.\n\n**Frank:** Where is my class?\n**Nancy:** Look at the schedule.\n**Frank:** Where is the schedule?\n**Nancy:** It's on the bulletin board.\n**Frank:** Where's the bulletin board?\n**Nancy:** It's in Room 219 on the wall.\n**Frank:** Inside or outside the room?\n**Nancy:** It's inside Room 219."
+    },
+    {
+      "type": "audio",
+      "file": "page 27, dialogs.mp3",
+      "transcript": "Pvt Doe: Excuse me, please. Where's the hospital? Sgt Jones: Dispensary or hospital? Pvt Doe: The hospital, sir. Sgt Jones: Are you sick? Pvt Doe: Yes, I'm very sick. Sgt Jones: Go to Building 898. The hospital is there. Pvt Doe: Thank you, sir. Frank: Where is my class? Nancy: Look at the schedule. Frank: Where is the schedule? Nancy: It's on the bulletin board. Frank: Where's the bulletin board? Nancy: It's in Room 219 on the wall. Frank: Inside or outside the room? Nancy: It's inside Room 219."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask for directions politely. Bir joyni muloyimlik bilan so'rang: \"Excuse me, please. Where's...?\" iborasidan foydalaning.",
+      "reference": "Excuse me, please. Where's the library? — Go to Building 24. The library is there. — Thank you, sir."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A Military Base — Harbiy baza\n\nMatnni o'qing va yangi so'zlarni toping.\n\n- The airplane is on an **Air Force base**. This is a gate at Lackland AFB.\n- These are **barracks**. These buildings are big. Men and women are in the barracks.\n- This is a **room** in the barracks. The room is small. The woman is on her **bed** in her room.\n- These are **office buildings**. They are very big. This man is in his **office**. A computer is on his desk in his office.\n- This is a **bus**. It's a big bus. Forty-eight people are on the bus.\n- This is a **bus stop**. Men and women are outside at the bus stop. Ten people are at the bus stop."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "base", "uz": "harbiy baza"},
+        {"en": "barracks", "uz": "kazarma"},
+        {"en": "building", "uz": "bino"},
+        {"en": "office", "uz": "ofis, ishxona"},
+        {"en": "bus stop", "uz": "avtobus bekati"},
+        {"en": "room", "uz": "xona"},
+        {"en": "bed", "uz": "karavot"},
+        {"en": "library", "uz": "kutubxona"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: /s/ and /z/ — /s/ va /z/ tovushlarini farqlash\n\nTinglang: qaysi tovushni eshitasiz — /s/ yoki /z/?\n\n- /z/: *Wednesday, Zook, isn't, Ms., zero, Zack, please, those*\n- /s/ ko'plik qo'shimchasi: *books, tapes, maps, students, consonants, cuffs, mechanics* — oxiri /f/, /k/, /p/, /t/ tovushlari bilan tugagan so'zlarga /s/ qo'shiladi.\n- /z/ ko'plik qo'shimchasi: *labs, words, dialogs, vowels, names, pens, doors, gloves, days, windows* — oxiri /b/, /d/, /g/, /l/, /m/, /n/, /r/, /v/ va unlilar bilan tugagan so'zlarga /z/ qo'shiladi."
+    },
+    {
+      "type": "audio",
+      "file": "page 30, pronunciation.mp3",
+      "transcript": "Distinguishing the sounds /s/ and /z/. Listen to these words: Wednesday, Zook, isn't, Ms., zero, Zack, please, those. Repeat these singular and plural words: book, books; tape, tapes; map, maps; student, students; consonant, consonants; cuff, cuffs; mechanic, mechanics; lab, labs; word, words; dialog, dialogs; vowel, vowels; name, names; pen, pens; door, doors; glove, gloves; day, days; window, windows."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Buildings on a Military Base — Bazadagi binolar\n\nHar bino nima uchun kerakligini o'qing.\n\n- This is a **dining hall**. Military names for the dining hall are *mess hall* and *chow hall*.\n- This is a **snack bar**. Food and drinks (hot or cold) are at the snack bar.\n- This is the **commissary**. We buy food at the commissary.\n- This is the **Base Exchange (BX)**. We buy pens, notebooks, CD players, and TVs at the BX. Army posts have a PX, and Navy bases have an NEX.\n- This is a **hospital**. Doctors are at the hospital.\n- This is a **dispensary**. You go to the dispensary for first aid and medicine.\n- This is a **library**. Books, magazines, and newspapers are in the library.\n- This is the **Operations Building**. Go to the Ops Building for information and help."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with *Where* — *Qayerda?* savollari\n\nJoyni so'rash uchun **Where + is/are + ega** ishlatiladi. *Where + is = Where's*.\n\n- Where **is** the map? — It's on the wall.\n- Where **are** the doctors? — They're at the hospital.\n- Where's your book? — It's under my chair.\n- Where's the commissary? — It's on the base.\n- Where are the men? — They're at the mess hall.\n\n**Joy iboralari:**\n- **in** the box, in the library, in the lab, in the classroom\n- **on** the board, on the wall, on the table, on the base\n- **under** the table, under the desk, under the chair\n- **at** the dining hall, at the BX, at the commissary, at the hospital"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "hospital", "uz": "kasalxona"},
+        {"en": "commissary", "uz": "oziq-ovqat do'koni (bazada)"},
+        {"en": "schedule", "uz": "jadval"},
+        {"en": "dispensary", "uz": "tibbiyot punkti"},
+        {"en": "barracks", "uz": "kazarma"},
+        {"en": "question", "uz": "savol"},
+        {"en": "answer", "uz": "javob"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Primary Word Stress — Asosiy so'z urg'usi\n\nHar so'zda bitta kuchli (urg'uli) bo'g'in bor:\n\n- Urg'u birinchi bo'g'inda: *AN-swer, OF-fice, SCHED-ule, BAR-racks, QUES-tion, HOS-pi-tal, LI-brar-y, COM-mis-sar-y*\n- Urg'u ikkinchi bo'g'inda: *be-LONG, in-SIDE, out-SIDE, A-MER-i-can, dis-PEN-sa-ry*\n\n**Qo'shma otlar** ikki so'zdan iborat, urg'u birinchi so'zda: *AIR Force, BUS stop, CLASS-room, NOTE-book, WEEK-end, TAPE recorder, BUL-letin board, HOME-work, DIN-ing hall, MESS hall, SNACK bar*."
+    },
+    {
+      "type": "audio",
+      "file": "page 38, pronunciation.mp3",
+      "transcript": "Identifying primary word stress. Write the words in the correct column for their stress pattern: answer, belong, office, inside, schedule, outside, barracks, question. Listen to these words: hospital, commissary, library, television, American, dispensary. Listen and repeat these compound nouns: Air Force, bus stop, classroom, notebook, weekend, tape recorder, bulletin board, homework, dining hall, mess hall, chow hall, snack bar. Primary stress is on the first word."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning a Schedule — Jadvalni o'qish\n\nTalabalar jadvalini ko'rib chiqing. Vaqtlar harbiy formatda (0630 = 6:30 ertalab).\n\n**STUDENT SCHEDULE:**\n- 0430–0530 — Physical Training (PT)\n- 0630–0715 — Mess Hall\n- 0730–0820 — Classroom\n- 0830–0915 — Lab 5\n- 0935–1030 — Classroom\n- 1040–1130 — Library\n- 1130–1230 — Mess Hall\n- 1235–1340 — Classroom\n- 1350–1440 — Lab 32\n\n*We're in the mess hall at 0630. We're in class at 0730. Lab is at 0830 and 1350. This schedule is on the bulletin board in the classroom.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Possessive Adjectives — *our, your, their*\n\n- **our** — bizning: *This is our classroom.*\n- **your** — sizning: *The flag belongs to you. Please draw your flag.*\n- **their** — ularning: *That's their flag. It belongs to the man and the boy.*\n\n**Misollar:**\n- This is **our** classroom. / That is **your** car. / That is **their** son.\n- These are **our** books. / Those are **your** pencils. / Those are **their** shoes.\n- What is this? — That's your lunch.\n- What are those? — Those are their boxes."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with *Whose* — *Kimniki?* savollari\n\nEgalikni so'rash uchun gap boshiga **Whose + ot** qo'yiladi.\n\n- This is an office. → **Whose office is this?** — It's Jennifer's office.\n- This is the barracks. → Whose barracks is this? — It's the sergeant's barracks.\n- This is a classroom. → Whose classroom is this? — It's **our** classroom.\n- This is a pen. → Whose pen is it? — It's **my** pen.\n- These are books. → Whose books are these? — They are **their** books.\n- I'm a teacher. → Whose teacher are you? — I'm **your** teacher."
+    },
+    {
+      "type": "text",
+      "md": "## Numbers: 1,000 and Above — 1000 va undan yuqori raqamlar\n\n- 1,000 — one **thousand**\n- 10,000 — ten thousand\n- 100,000 — one hundred thousand\n- 1,000,000 — one **million**\n\n**Misollar:**\n- 6,789 — six thousand, seven hundred and eighty-nine\n- 56,789 — fifty-six thousand, seven hundred and eighty-nine\n- 456,789 — four hundred fifty-six thousand, seven hundred and eighty-nine\n- 3,456,789 — three million, four hundred fifty-six thousand, seven hundred and eighty-nine"
+    },
+    {
+      "type": "audio",
+      "file": "page 46, numbers.mp3",
+      "transcript": "The numbers 1,000 and above. One, ten, one hundred, one thousand, ten thousand, one hundred thousand, one million. Listen and repeat: nine; eighty-nine; seven hundred and eighty-nine; six thousand, seven hundred and eighty-nine; fifty-six thousand, seven hundred and eighty-nine; four hundred fifty-six thousand, seven hundred and eighty-nine; three million, four hundred fifty-six thousand, seven hundred and eighty-nine."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write your own daily schedule with times and places (5-6 lines). When are your classes? When is lunch? O'z kunlik jadvalingizni vaqtlari bilan yozing. Masalan: 0730 - Classroom. 1130 - Lunch."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The hospital is on the base.",
+        "The schedule is on the bulletin board.",
+        "Ten people are at the bus stop.",
+        "We buy food at the commissary.",
+        "Books and magazines are in the library."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "EE-7, ex A.mp3",
+      "transcript": "End-of-lesson listening exercise. Listen to the questions and answers about location and possession: Where's Joe? He's at the mess hall. Whose classroom is this? It's our classroom. Where is the schedule? It's on the bulletin board."
+    }
+  ],
+  "vocab": [
+    {"term": "base", "translation": "harbiy baza", "transcription": "/beɪs/", "example": "The airplane is on an Air Force base."},
+    {"term": "barracks", "translation": "kazarma", "transcription": "/ˈbærəks/", "example": "Men and women are in the barracks."},
+    {"term": "building", "translation": "bino", "transcription": "/ˈbɪldɪŋ/", "example": "Go to Building 898."},
+    {"term": "office", "translation": "ofis, ishxona", "transcription": "/ˈɔːfɪs/", "example": "Whose office is this?"},
+    {"term": "room", "translation": "xona", "transcription": "/ruːm/", "example": "The room is small."},
+    {"term": "bed", "translation": "karavot", "transcription": "/bed/", "example": "The woman is on her bed."},
+    {"term": "bus", "translation": "avtobus", "transcription": "/bʌs/", "example": "Forty-eight people are on the bus."},
+    {"term": "bus stop", "translation": "avtobus bekati", "transcription": "/ˈbʌs stɑːp/", "example": "Ten people are at the bus stop."},
+    {"term": "dining hall", "translation": "oshxona (mess hall)", "transcription": "/ˈdaɪnɪŋ hɔːl/", "example": "Let's go to the dining hall."},
+    {"term": "snack bar", "translation": "bufet, gazakxona", "transcription": "/ˈsnæk bɑːr/", "example": "Food and drinks are at the snack bar."},
+    {"term": "commissary", "translation": "oziq-ovqat do'koni (bazada)", "transcription": "/ˈkɑːməseri/", "example": "We buy food at the commissary."},
+    {"term": "hospital", "translation": "kasalxona", "transcription": "/ˈhɑːspɪtl/", "example": "Doctors are at the hospital."},
+    {"term": "dispensary", "translation": "tibbiyot punkti", "transcription": "/dɪˈspensəri/", "example": "You go to the dispensary for medicine."},
+    {"term": "library", "translation": "kutubxona", "transcription": "/ˈlaɪbreri/", "example": "Books and magazines are in the library."},
+    {"term": "schedule", "translation": "jadval", "transcription": "/ˈskedʒuːl/", "example": "Look at the schedule."},
+    {"term": "bulletin board", "translation": "e'lonlar taxtasi", "transcription": "/ˈbʊlətɪn bɔːrd/", "example": "The schedule is on the bulletin board."},
+    {"term": "question", "translation": "savol", "transcription": "/ˈkwestʃən/", "example": "Let's ask a question."},
+    {"term": "answer", "translation": "javob; javob bermoq", "transcription": "/ˈænsər/", "example": "Read the questions and answers."},
+    {"term": "belong to", "translation": "tegishli bo'lmoq", "transcription": "/bɪˈlɔːŋ tuː/", "example": "The flag belongs to you."},
+    {"term": "thousand", "translation": "ming", "transcription": "/ˈθaʊznd/", "example": "1,000 is one thousand."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Whose book is that?",
+      "payload": {"options": [{"id": "a", "text": "That's my book."}, {"id": "b", "text": "That's me book."}, {"id": "c", "text": "That's a book."}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "\"Whose\" (kimniki) savoliga egalik so'zi bilan javob beriladi: my book.",
+      "topic_tag": "possession"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence.",
+      "payload": {"text_template": "We buy food at the ___.", "blanks": [{"id": 1, "accepted": ["commissary"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Bazada oziq-ovqat commissary'dan sotib olinadi.",
+      "topic_tag": "base-vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You go to the dispensary for first aid and medicine.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: dispensary — birinchi yordam va dori-darmon olinadigan joy.",
+      "topic_tag": "base-vocabulary"
+    },
+    {
+      "type": "matching",
+      "prompt": "Where are these people and things? Match.",
+      "payload": {"pairs": [{"left": "doctors", "right": "at the hospital"}, {"left": "books", "right": "in the library"}, {"left": "cooks", "right": "at the dining hall"}, {"left": "the bus", "right": "at the bus stop"}]},
+      "points": 1,
+      "explanation": "Shifokorlar kasalxonada, kitoblar kutubxonada, oshpazlar oshxonada, avtobus bekatda.",
+      "topic_tag": "location"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {"items": [{"id": "w1", "text": "Whose"}, {"id": "w2", "text": "office"}, {"id": "w3", "text": "is"}, {"id": "w4", "text": "this?"}], "correct_order": ["w1", "w2", "w3", "w4"]},
+      "points": 1,
+      "explanation": "Whose + ot gap boshiga qo'yiladi: Whose office is this?",
+      "topic_tag": "possession"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question.",
+      "payload": {"text_template": "Where ___ the doctors? — They're at the hospital.", "blanks": [{"id": 1, "accepted": ["are"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "\"The doctors\" ko'plikda, shuning uchun \"are\" ishlatiladi.",
+      "topic_tag": "where-questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "four hundred and seventy thousand = ?",
+      "payload": {"options": [{"id": "a", "text": "417,000"}, {"id": "b", "text": "400,070"}, {"id": "c", "text": "470,000"}, {"id": "d", "text": "407,000"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "Four hundred and seventy thousand = 470,000.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Let's go to the mess hall. Which word means the same as \"mess hall\"?",
+      "payload": {"options": [{"id": "a", "text": "library"}, {"id": "b", "text": "dining hall"}, {"id": "c", "text": "commissary"}, {"id": "d", "text": "lab"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Mess hall va chow hall — dining hall (oshxona)ning harbiy nomlari.",
+      "topic_tag": "base-vocabulary"
+    }
+  ]
+}

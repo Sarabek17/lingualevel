@@ -1,0 +1,247 @@
+{
+  "book": 24,
+  "lesson": 2,
+  "title": "Aircraft",
+  "title_uz": "Havo kemalari",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Aircraft\n\nBu dars aviatsiyaga bag'ishlangan: samolyot turlari, uning qismlari, kabinadagi asboblar va uchuvchilar ishlatadigan nazorat ro'yxatlari. Grammatikada uchta muhim mavzu bor — *subjunctive* (It's important that ...), *tag questions* va gerundiyning gapdagi uchta o'rni.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** Types of aircraft, The instrument panel, The importance of checklists, Interview with a retired pilot\n- **Grammar:** It's important that the government increase taxes; Tag questions; Gerunds in three sentence positions\n- **Reading:** Main idea and supporting information, Skimming a text\n- **Writing:** Writing a sentence outline\n- **Dialogs:** Inquiring about and expressing concern and fear\n\n**Grammar structures:**\n\n- It's mandatory that you **be** on time.\n- Jeff has a brother, **doesn't he**?\n- **Camping** is a lot of fun. / It's a lot of fun **camping**.\n- Janice thought about **taking** a vacation."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Types of aircraft\n\nHarbiy aviatsiyada har bir samolyot o'z vazifasiga ega. Quyidagi jadval ma'lumotlarini o'qing va har bir tavsifga mos samolyot turini toping.\n\n**Transport aircraft** — crew: 5 people; wing to wing: 132 ft 7 in; max. weight: 155,000 lb; max. speed: 374 m.p.h.\nTransports equipment, vehicles, and military personnel.\n\n**Fighter aircraft** — crew: 1 person; wing to wing: 36 ft; max. weight: 50,000 lb; max. speed: supersonic.\nMakes skillful maneuvers to engage enemies in combat.\n\n**Bomber aircraft** — crew: 2 people; wing to wing: 172 ft; max. weight: 336,500 lb; max. speed: high subsonic.\nApproaches enemy targets undetected and destroys them.\n\n**Tanker aircraft** — crew: 4 people; wing to wing: 130 ft 10 in; max. weight: 322,500 lb; max. speed: 530 m.p.h.\nRefuels aircraft in mid-air.\n\n*supersonic* = greater than the speed of sound; *high subsonic* = just below the speed of sound.\n\n### Parts of an aircraft\n\n- **wing** — qanot\n- **tail** — dum qismi\n- **fuselage** — korpus (fyuzelyaj)\n- **cockpit** — uchuvchilar kabinasi\n- **windscreen** — old oyna\n- **propeller / prop** — parrak (vint)\n- **turbine** — turbina\n- **flap** — zakrilok; *lowered to affect air pressure around the wing*\n- **landing gear** — shassi\n\n### Sentences from the book\n\n1. Planes usually take off from and land on a **runway**.\n2. A **missile** was fired from the plane and hit its target.\n3. Keep away from the plane's **propeller** when the engines are running. Its blades are very dangerous when they are turning.\n4. Orville and Wilbur Wright flew the first **aircraft** in the year 1903.\n5. In order to become a pilot, cadets study a plane's different **maneuvers** in the air.\n6. The pilot radioed from the **cockpit** that his plane had been shot."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "aircraft", "uz": "havo kemasi, samolyot"},
+        {"en": "cockpit", "uz": "uchuvchilar kabinasi"},
+        {"en": "runway", "uz": "uchish-qo'nish yo'lagi"},
+        {"en": "wing", "uz": "qanot"},
+        {"en": "tail", "uz": "dum qismi"},
+        {"en": "propeller", "uz": "parrak, vint"},
+        {"en": "missile", "uz": "raketa"},
+        {"en": "maneuver", "uz": "manyovr, harakat"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: It's important that the government increase taxes\n\nKuchli fikr yoki maslahat bildirish uchun **It's + muhimlik sifati + that** qurilishi ishlatiladi. THAT ergash gapida fe'l **bare infinitive** (asos shakl) da qoladi — hatto `he`, `she`, `it` uchun ham `-s` qo'shilmaydi va `be` o'zgarmaydi.\n\n**Struktura:** It's + *adjective of importance* + (that) + subject + (not) + **bare infinitive** + other words\n\n**Muhimlik sifatlari:** better, critical, essential, important, mandatory, necessary, required, urgent\n\n### Eye on Government\n\n**Monica:** It's important that the government **increase** taxes. Many programs don't have enough money to be effective.\n**Kevin:** I disagree. It's essential that our lawmakers **be** cautious and not increase taxes. We need to start saving money.\n**Darian:** In my opinion, it's better that the government **maintain** the current level of taxes and see if the situation improves.\n**Karen:** Well, I think it's necessary that the government **eliminate** taxes. We are taxed too much, and the money is usually spent incorrectly.\n\n### Ko'proq misollar\n\n- It's mandatory that the pilot **get** his eyes checked regularly.\n- It's required that the guard **inspect** the interior of all vehicles.\n- It's better that he **be** reassigned immediately.\n- It's important that you **not bend** the envelope. It contains photos.\n- It's urgent that the president **appoint** new advisors.\n- It's necessary that she **not eat** 12 hours before the medical exam.\n- It's critical that military personnel **follow** all safety procedures.\n- It's urgent that he **begin** to study for the test."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Main idea and supporting information\n\nHar bir matnning **asosiy fikri** (main idea) va uni qo'llab-quvvatlovchi **tafsilotlari** (supporting information) bo'ladi. Quyidagi matnni o'qing va asosiy fikrni toping.\n\n### Buy Our Product!\n\nAdvertisements (ads) affect our daily lives whether we want them to or not. We hear, see, and read ads nearly all day, every day. Companies put ads everywhere because they want to persuade us to buy their products. Companies use three kinds of advertisements to sell their products: the bandwagon, the testimonial, and the plain folks ad.\n\nThe **bandwagon** is one type of advertisement. It says that everyone has bought the product and are very happy. Then it suggests that we should buy it so that we could be happy, too.\n\nAnother kind of advertisement is the **testimonial**. This type often shows a celebrity telling us that he or she uses the product because it is the best. People who like that person are likely to trust the product to be of good quality.\n\nA third type of advertisement is called the **plain folks ad**. In this ad, ordinary people (*plain folks*) tell us they use this great product and try to convince us, as similar ordinary people, to buy the product. The people in the ad are supposed to represent people we know, such as neighbors and friends. We should be able to trust what they say.\n\n**Key words:** *bandwagon* — ommaviy fikr yoki moda; *testimonial* — mashhur odamning tavsiyasi; *plain folks* — oddiy odamlar."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The instrument panel\n\nUchuvchi kabinasidagi asboblar paneli haqida. Yangi so'zlar: `switch`, `lever`, `instrument`, `velocity`, `altimeter`, `compass`, `attitude indicator`.\n\n### The most noticeable feature\n\nWhen you first step inside the cockpit of a large aircraft, you'll immediately notice several things: the seats for the pilot and copilot, the windscreen, emergency equipment including an oxygen mask and a first aid kit, and the instrument panel. The instrument panel is what attracts the most attention with its complex system of switches, levers, and instruments.\n\nThe panel's switches turn aircraft systems on and off, such as the switches that power the engines and propel the aircraft forwards. Levers are used to maneuver the different parts of the aircraft; for example, a lever lowers the landing gear. Instruments measure the conditions that pilots must be aware of, such as the vertical velocity indicator which shows how fast an aircraft is climbing upwards or diving downwards. Pilots have to cross-check these instruments continuously throughout their flight. This means that they compare the data from one instrument with that of another to get the most precise information possible about the state of the aircraft.\n\n### Three example instruments\n\nSome instruments are used by pilots to navigate the plane to its destination. Three examples of this type of instrument are the **attitude indicator**, the **altimeter**, and the **compass**. The attitude indicator shows how level the plane's position is with the surface of the earth. The altimeter indicates at what altitude the plane is flying. The compass, with its needle pointing north, ensures pilots that they are flying in the right direction. These three instruments help pilots keep track of their position and direction even without the assistance of daylight or good weather.\n\nAlthough the instrument panel may appear confusing to someone who has never been inside a cockpit, pilots are completely familiar with the location of each instrument and how every switch and lever works. It is critical that a pilot know how to read the instruments correctly, turn on and off the appropriate switches, and raise or lower the levers at precisely the right time so that he can safely navigate the aircraft.\n\n### Verbs and definitions\n\n- to **dive** — to go downwards suddenly\n- to **ensure** — to make certain\n- to **propel** — to push forward\n- to **maneuver** — to move skillfully\n- to **navigate** — to plan and guide a route of travel\n- to **keep track of** — to stay informed\n- to **cross-check** — to compare data or information\n\n**Prefix co-** — *together with*: copilot, coworkers, co-signed, co-operate, co-owner."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "COCKPIT", "uz": "uchuvchilar kabinasi"},
+        {"en": "RUNWAY", "uz": "uchish-qo'nish yo'lagi"},
+        {"en": "COMPASS", "uz": "kompas"},
+        {"en": "TURBINE", "uz": "turbina"},
+        {"en": "AVIATION", "uz": "aviatsiya"},
+        {"en": "VELOCITY", "uz": "tezlik"},
+        {"en": "DISASTER", "uz": "falokat"},
+        {"en": "PRECISE", "uz": "aniq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Skimming a text\n\nMatnni tez ko'zdan kechiring va asosiy faktlarni aniqlang.\n\n### Major General Jeanne Holm\n\nMajor General Jeanne Holm was a US military servicewoman whose career started at a time when the US Air Force wanted to eliminate female airmen altogether. Though there were negative attitudes towards servicewomen, she accomplished many 'firsts' and succeeded in increasing opportunities for women in all US military branches.\n\nShe was the first woman to attend the Air Command and Staff College at Maxwell Air Force Base, the first woman in the US Air Force to be promoted to brigadier general, and the first female major general in the entire US military.\n\nBecause she strongly believed that the US would benefit greatly by allowing women to serve in all roles in the military, she worked hard to remove laws and policies which limited women's careers in the military. Due to her efforts, servicewomen were allowed to have overseas assignments, trained for jobs that only men could do before, offered better assignments, and given the same benefits that servicemen were given.\n\nIn addition, Major General Holm called for women to be allowed to participate in military officer training programs such as the Reserve Officer Training Corps (ROTC), located at civilian universities. She also fought for women to be accepted into US military academies.\n\nBecause of Major General Holm's tireless efforts and many successes, female recruitment into the military more than doubled."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: You're ready for a tag question quiz, aren't you?\n\n**Tag question** — gap oxiriga qo'shiladigan qisqa savol. Qoida oddiy: **tasdiq gap -> inkor tag**, **inkor gap -> tasdiq tag**.\n\n- (+) You've been studying, **haven't you**?\n- (-) He's not lying, **is he**?\n\n### Namunalar\n\n1. You haven't seen my keys anywhere, **have you**?\n2. There won't be a storm tonight, **will there**?\n3. They speak English really fast, **don't they**?\n4. That's not your cell phone, **is it**?\n5. You didn't like the movie, **did you**?\n6. You have a cold, **don't you**?\n7. I'm very late for class, **aren't I**?\n\n### Maxsus qoidalar\n\n- Ega `anything, something, nothing, everything` bo'lsa, tagdagi ega — **it**.\n- Ega `anyone, somebody, no one, everybody` bo'lsa, tagdagi ega — **they**.\n- Fe'l guruhining birinchi qismi BE shakli bo'lsa (*be able to swim, am watching*), tagda ham **BE** ishlatiladi.\n- Fe'l guruhi `used to` yoki `have to` bilan boshlansa, tagda **DO** shakli ishlatiladi.\n\n**Misollar:** Nothing interesting happened yesterday, **did it**? / Ms. Sayers is unable to attend the wedding, **is she**? / No one told Mark about the party, **did they**? / Frank used to work here, **didn't he**? / Everybody has to come to work tomorrow, **don't they**?\n\n### Intonatsiya\n\n- **Rising intonation** — so'rovchi javobga ishonchi yo'q.\n- **Falling intonation** — so'rovchi javobni biladi va tinglovchidan tasdiq kutadi."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The importance of checklists\n\nPilots use checklists as a precaution against the many things that could go wrong during a flight. There are normal checklists (preflight, starting engines, landing, etc.) and emergency procedure checklists (e.g., for an engine failure, a fuel leak, smoke in the cockpit).\n\nPilots keep their checklists with them by using a piece of equipment called a \"knee board.\" The knee board is a device which contains checklists and other important papers. During a bumpy flight, loose objects will roll around the cockpit, but the knee board is fastened to the pilot's leg, so the pilot won't lose track of his checklists when he needs them.\n\nAlthough the steps on a checklist are designed to help pilots avoid an accident, sadly, accidents still occur. When they do, other types of checklists are extremely important tools used to find out what happened.\n\nIn the US Air Force, a panel, called an Accident Investigation Board, consisting of officers and technical advisors, meets a short time after an accident to determine the possible causes. The panel follows official checklists to be sure to consider all influences, events, policies, and procedures that led up to the accident. One checklist has action steps that the panel must follow. As each step is completed the panel members can **cross off** the step. Another checklist is a predetermined list of accident causes which are possible for any aircraft. As panel members gather information, they can **cross out** the causes that are not possible for the accident they are investigating. Finally, the panel's official report must include specific information required by another special checklist. Checklists used by both pilots and accident investigation panels provide critical procedures which help pilots fly more safely.\n\n### Accident investigation: action steps\n\n1. Observe the damaged aircraft.\n2. Question crew members.\n3. Talk with the crew's families.\n4. Check the maintenance records.\n5. Go over crew members' records.\n6. Check the accuracy of instruments.\n7. Obtain weather conditions data.\n8. Examine aircraft parts."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Gerunds in three sentence positions\n\nGerundiy gapda uch xil o'rinda kelishi mumkin: **predlogdan keyin**, **ega o'rnida** va **it + BE + sifat/ot birikmasi** dan keyin.\n\n**Dee:** Thank you **for calling** ABC Computers. How can I help you today?\n**Carl:** I'm thinking **about getting** a new computer. But **buying** a computer is such a major decision for me. **Choosing** the best one seems really difficult.\n**Dee:** Yes, it can be difficult **figuring out** which computer is best for you. At ABC Computers, our job is to match customers with the computer that best meets their needs. It would be my pleasure **helping** you do this.\n\n### Uch pozitsiya\n\n1. **preposition + gerund:** Thank you for **calling** ABC Computers. / Sam has a fear **of flying**. / Mike apologized **for being** late. / I am not accustomed **to getting** up so early.\n2. **gerund = subject:** **Buying** a computer is such a major decision. / **Swimming** at the city pool is one way to keep cool in the summer. / **Being** in the military means you must always be combat ready. / Not **smoking** keeps your lungs healthy.\n3. **it + BE + adjective/noun phrase + gerund:** It can be difficult **figuring out** which computer is best. / It was fun **playing** games when I was a child. / It was exciting **watching** our team win the football game. / It's not a good idea **riding** a bicycle without a helmet."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "altimeter", "uz": "balandlik o'lchagich"},
+        {"en": "compass", "uz": "kompas"},
+        {"en": "velocity", "uz": "tezlik"},
+        {"en": "precaution", "uz": "ehtiyot chorasi"},
+        {"en": "disaster", "uz": "falokat"},
+        {"en": "attitude", "uz": "munosabat, kayfiyat"},
+        {"en": "concentrate", "uz": "diqqatni jamlamoq"},
+        {"en": "ignore", "uz": "e'tibor bermaslik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Interview with a retired pilot\n\nLt Col Henry Fortinberry flew the F-4 and F-16.\n\n**Q:** What got you interested in aviation?\n**A:** During basic training, I remember sitting outside in freezing cold weather and watching an aircraft demonstration. My only thought was, \"Those pilots don't look as cold as I feel.\" Not long after that, there was a request for volunteers to enter the flight program. I volunteered, and that's how I started my aviation career.\n\n**Q:** Can you describe your first solo flight?\n**A:** Well, I actually don't remember that flight. All I can say is that pilots hope their first flight is uneventful and that everything goes right.\n\n**Q:** When things go wrong, how should a pilot respond?\n**A:** A pilot's first responsibility is to control the aircraft. The pilot has to concentrate on keeping the plane level and ignore the fact that parts may be falling off the airplane. If he's unable to do this, that's when things can really end up in disaster.\n\n**Q:** Were you ever afraid while flying an aircraft?\n**A:** One thing that every pilot fears is making a night landing on an aircraft carrier because there are so many things that could go wrong. For example, you could fly too low when preparing for a landing and risk crashing into the ship.\n\n**Q:** Do you have any advice for future pilots?\n**A:** Keep a good attitude even when everything seems to be going wrong. A good attitude can go a long way.\n\n### Rewriting practice\n\n- Tony is interested in **aviation**.\n- I really hope that everything **goes right**.\n- You really have to **concentrate** when you take a test.\n- Don't **ignore** the safety rules.\n- I **fear** flying on an airplane.\n- Debbie has such a good **attitude** about life.\n- The hurricane was **a disaster** for the city."
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Writing a sentence outline\n\n**Sentence outline** — matnning asosiy fikri va uni qo'llab-quvvatlovchi gaplar ro'yxati. Quyidagi matnni o'qing va rejaga qarang.\n\n### A Natural Process\n\nA natural emotion that all people are born with is fear, and it can be, in some situations, very good for us. Extreme fear makes our bodies go through a process known as *fight or flight*, which enables us to either fight the danger or escape from it.\n\nAs we get ready for fight or flight, organs and systems in our body make adjustments. Our heart starts to beat faster. This increased rate means more blood is sent to our larger muscles and to our brain. As a result, we become for a time physically stronger, and we can think better and more quickly. We begin to breathe faster, too, which sends more oxygen to our major organs. The pupils in our eyes enlarge, which allows us to see better. Our skin starts to sweat, which keeps our body cool. Our digestive and urinary systems slow down to help us concentrate only on what we are doing.\n\nThese natural physical effects of fear help us to live through life-threatening situations. And that is a good thing.\n\n### Sentence outline\n\n**MAIN IDEA:** The fight or flight process enables our body to prepare for danger.\n\n1. Our heart starts to beat faster.\n   - More blood is sent to our larger muscles and to our brain.\n   - We become physically stronger, and we can think better and more quickly.\n2. We begin to breathe faster, which sends more oxygen to our major organs.\n3. The pupils in our eyes enlarge, which allows us to see better.\n4. Our skin starts to sweat and keeps our body cool.\n5. Our digestive and urinary systems slow down so we can concentrate only on what we are doing."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a sentence outline for the text 'Buy Our Product!'. Start with the MAIN IDEA, then list the three types of advertisement (I, II, III) and write one or two supporting sentences (A, B) under each one. Reja to'liq gaplardan iborat bo'lsin, alohida so'zlardan emas."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Inquiring about and expressing concern and fear\n\nTashvish (*concern*) va qo'rquv (*fear*) haqida gapirishni o'rganamiz. E'tibor bering: *worried about + ot/gerundiy*, *afraid of + ot/gerundiy*, *have a fear of + ot/gerundiy*.\n\n**Mike:** Greg, you look tired today. Are you worried about something?\n**Greg:** Yes, I'm concerned about my car. I've been having trouble starting it. I think a mechanic should look at it, but I can't afford expensive car repairs.\n\n**Anna:** Robin, the TV news said there's a severe thunderstorm coming. It makes me feel nervous because I'm afraid of lightning. When I was a child lightning struck my house and started the house on fire. It was really scary.\n**Robin:** I'll bet it was. I don't like storms either. I've had a fear of flooding ever since my parents' house got flooded when I was a teenager. I'm also afraid to drive during a thunderstorm because of all the rain.\n\n### Foydali iboralar\n\n**Concerns — I'm concerned / worried about ...**\n\n- not graduating\n- the future\n- my family / my career / my health\n- crime\n- earning enough money\n- my children's education\n\n**Fears — I'm afraid of ... / I have a fear of ...**\n\n- heights\n- flying\n- dogs / snakes\n- failure\n- tunnels\n- doctors and hospitals\n- speaking in public"
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, talk about one concern and one fear that you have. Ask your partner: 'What are you worried about?' and 'What are you afraid of?' Then discuss what people can do about their concerns and fears. Javoblarda `I'm concerned about ...`, `I'm afraid of ...`, `I have a fear of ...` iboralarini va gerundiyni ishlating.",
+      "reference": "A: You look tired today. Are you worried about something? B: Yes, I'm concerned about my English test. I'm afraid I won't pass it. A: What are you afraid of? B: I have a fear of speaking in public, so the oral part is very difficult for me. A: It's important that you practice every day. Talking with a partner really helps."
+    }
+  ],
+  "vocab": [
+    {"term": "aircraft", "translation": "havo kemasi, samolyot", "transcription": "/ˈerkræft/", "example": "Orville and Wilbur Wright flew the first aircraft in the year 1903."},
+    {"term": "aviation", "translation": "aviatsiya", "transcription": "/ˌeɪviˈeɪʃn/", "example": "I volunteered, and that's how I started my aviation career."},
+    {"term": "cockpit", "translation": "uchuvchilar kabinasi", "transcription": "/ˈkɑːkpɪt/", "example": "The pilot radioed from the cockpit that his plane had been shot."},
+    {"term": "runway", "translation": "uchish-qo'nish yo'lagi", "transcription": "/ˈrʌnweɪ/", "example": "Planes usually take off from and land on a runway."},
+    {"term": "propeller", "translation": "parrak, vint", "transcription": "/prəˈpelər/", "example": "Keep away from the plane's propeller when the engines are running."},
+    {"term": "missile", "translation": "raketa", "transcription": "/ˈmɪsl/", "example": "A missile was fired from the plane and hit its target."},
+    {"term": "altimeter", "translation": "balandlik o'lchagich (altimetr)", "transcription": "/ælˈtɪmɪtər/", "example": "The altimeter indicates at what altitude the plane is flying."},
+    {"term": "compass", "translation": "kompas", "transcription": "/ˈkʌmpəs/", "example": "The compass, with its needle pointing north, ensures pilots that they are flying in the right direction."},
+    {"term": "velocity", "translation": "tezlik", "transcription": "/vəˈlɑːsəti/", "example": "The vertical velocity indicator shows how fast an aircraft is climbing or diving."},
+    {"term": "panel", "translation": "panel; komissiya", "transcription": "/ˈpænl/", "example": "The instrument panel attracts the most attention with its complex system of switches and levers."},
+    {"term": "precaution", "translation": "ehtiyot chorasi", "transcription": "/prɪˈkɔːʃn/", "example": "Pilots use checklists as a precaution against the many things that could go wrong."},
+    {"term": "disaster", "translation": "falokat, ofat", "transcription": "/dɪˈzæstər/", "example": "If he's unable to do this, that's when things can really end up in disaster."},
+    {"term": "attitude", "translation": "munosabat; (samolyotning) holati", "transcription": "/ˈætɪtuːd/", "example": "Keep a good attitude even when everything seems to be going wrong."},
+    {"term": "maneuver", "translation": "manyovr; mohirona harakatlanmoq", "transcription": "/məˈnuːvər/", "example": "Levers are used to maneuver the different parts of the aircraft."},
+    {"term": "navigate", "translation": "yo'l boshqarmoq, yo'nalishni belgilamoq", "transcription": "/ˈnævɪɡeɪt/", "example": "Some instruments are used by pilots to navigate the plane to its destination."},
+    {"term": "propel", "translation": "oldinga itarmoq", "transcription": "/prəˈpel/", "example": "The switches power the engines and propel the aircraft forwards."},
+    {"term": "ensure", "translation": "ishonch hosil qilmoq, kafolatlamoq", "transcription": "/ɪnˈʃʊr/", "example": "The compass ensures pilots that they are flying in the right direction."},
+    {"term": "concentrate", "translation": "diqqatni jamlamoq", "transcription": "/ˈkɑːnsntreɪt/", "example": "The pilot has to concentrate on keeping the plane level."},
+    {"term": "ignore", "translation": "e'tibor bermaslik, mensimaslik", "transcription": "/ɪɡˈnɔːr/", "example": "Don't ignore the safety rules."},
+    {"term": "precise", "translation": "aniq, ravshan", "transcription": "/prɪˈsaɪs/", "example": "Pilots cross-check instruments to get the most precise information possible."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which instrument shows at what altitude the plane is flying?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the compass"},
+          {"id": "b", "text": "the altimeter"},
+          {"id": "c", "text": "the attitude indicator"},
+          {"id": "d", "text": "the vertical velocity indicator"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Altimeter — balandlikni ko'rsatadi. Compass yo'nalishni, attitude indicator esa samolyotning yer sathiga nisbatan holatini ko'rsatadi.",
+      "topic_tag": "instrument_panel"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the bare infinitive: It's mandatory that the pilot ___ his eyes checked regularly.",
+      "payload": {
+        "text_template": "It's mandatory that the pilot ___ his eyes checked regularly.",
+        "blanks": [{"id": 1, "accepted": ["get"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`It's mandatory that ...` qurilishida THAT ergash gapida fe'l asos shaklda qoladi: `get`, `gets` emas.",
+      "topic_tag": "subjunctive"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the tag question: You have a cold, ___?",
+      "payload": {
+        "text_template": "You have a cold, ___?",
+        "blanks": [{"id": 1, "accepted": ["don't you", "dont you"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Tasdiq gapdan keyin inkor tag keladi. `have` bu yerda asosiy fe'l bo'lgani uchun DO yordamchi fe'li ishlatiladi: don't you?",
+      "topic_tag": "tag_questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct tag question: No one told Mark about the party, ___?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "did they"},
+          {"id": "b", "text": "didn't they"},
+          {"id": "c", "text": "did it"},
+          {"id": "d", "text": "was he"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "`no one`, `everybody`, `somebody` kabi egalar bilan tagda `they` ishlatiladi. Gap inkor bo'lgani uchun tag tasdiq: did they?",
+      "topic_tag": "tag_questions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Major General Jeanne Holm made her career in the US Army.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. U AQSh Harbiy havo kuchlarida (US Air Force) xizmat qilgan va Havo kuchlarida brigada generali unvonini olgan birinchi ayol bo'lgan.",
+      "topic_tag": "reading_skimming"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each verb with its definition.",
+      "payload": {
+        "pairs": [
+          {"left": "to dive", "right": "to go downwards suddenly"},
+          {"left": "to ensure", "right": "to make certain"},
+          {"left": "to propel", "right": "to push forward"},
+          {"left": "to navigate", "right": "to plan and guide a route of travel"},
+          {"left": "to cross-check", "right": "to compare data or information"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu fe'llar 'The instrument panel' bo'limidagi mashqdan olingan va aviatsiyada doimiy ishlatiladi.",
+      "topic_tag": "aviation_verbs"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a sentence with a gerund in subject position.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Buying"},
+          {"id": "w2", "text": "a"},
+          {"id": "w3", "text": "computer"},
+          {"id": "w4", "text": "is"},
+          {"id": "w5", "text": "a"},
+          {"id": "w6", "text": "major"},
+          {"id": "w7", "text": "decision"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Gerundiy ega o'rnida kelganda gap `-ing` shakli bilan boshlanadi va kesim birlikda bo'ladi: Buying a computer **is** ...",
+      "topic_tag": "gerunds"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "According to the text about checklists, what can panel members do with the action steps that have been completed?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "They can cross off the completed steps."},
+          {"id": "b", "text": "They can ignore the whole checklist."},
+          {"id": "c", "text": "They must write a new checklist for each aircraft."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bajarilgan qadamlar `cross off` qilinadi; imkonsiz sabablar esa ro'yxatdan `cross out` qilinadi.",
+      "topic_tag": "checklists"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "book": 22,
+  "lesson": 1,
+  "title": "Heroes",
+  "title_uz": "Qahramonlar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Heroes\n\n*Bu darsda oddiy odamlarning qahramonlik ishlari haqida o'qiymiz. Yangi so'zlar favqulodda vaziyatlar, birinchi yordam va yordam so'rash mavzusiga bag'ishlangan.*\n\n## What makes a hero?\n\nA hero is not always a soldier or a famous person. Very often a hero is an ordinary person who acts bravely when someone else is in trouble.\n\nThink about these questions and discuss them with a partner:\n\n- What does it mean to be a hero?\n- Do you have a personal hero? Who is it, and why?\n- Have you ever helped someone in an emergency?\n\n**In this lesson you will learn how to:**\n\n- talk about accidents, injuries and emergencies;\n- use **as if** and **as though** to say what may be true;\n- ask **yes/no** questions correctly;\n- request and offer assistance politely.\n\n*Eslatma: \"hero\" — qahramon; \"emergency\" — favqulodda vaziyat.*"
+    },
+    {
+      "type": "text",
+      "md": "## American Life Magazine: Personal Heroes\n\n*Jurnal o'quvchilari o'z qahramonlari haqida yozgan ikkita xat. O'qiyotganda yangi so'zlarga e'tibor bering.*\n\nWhat does it mean to be a hero? We asked readers to send in their stories of people who responded bravely in difficult situations, and we found that the word *hero* often means different things to different people. Here are a few stories about people who can be considered heroes.\n\n### A cousin who saved a life\n\nMy cousin, Captain Mark Lewis, saved my son's life, and I want to thank him. Last summer, our family had a barbecue to celebrate Mark's return from active duty overseas. I was busy grilling the food and didn't notice when my son, Bobby, began to **choke**. Bobby had **swallowed** something that got stuck in his throat. Mark immediately noticed that there was a problem. He put his arms around Bobby and pressed hard below his ribs. That forced the **object** out, and Bobby began to **breathe** normally again. I am so thankful to my cousin for his quick actions that day. If there were an award for hero of the year, I would certainly **nominate** him. My cousin Mark is not only a military hero, but also my personal hero.\n\n*— Kevin Darcy, Burlington, VT*\n\n### A neighbor who stayed calm\n\nThe person I think is a true hero is my neighbor, Nora Banks. I was driving home from the base one afternoon, and I stopped to make a left turn. As I was turning, a car came from nowhere and **crashed** into me. I hit my head on the steering wheel and immediately **passed out**. Nora saw the **crash** and ran out of her house to help. Neither I nor the other driver was **conscious**, and I had a deep cut on my head. Nora was able to stop the bleeding. She called 911, and an **ambulance** was there **within** five minutes to take the driver of the other vehicle and me to the emergency room. The other driver had only **minor** injuries and got well quickly. I had more **critical** injuries that required a longer stay at the hospital. Luckily, we are both doing well today thanks to Nora's ability to stay calm in an emergency.\n\n*— Tony Dyers, Ocean City, NJ*"
+    },
+    {
+      "type": "text",
+      "md": "## Word focus: emergencies\n\n*Quyidagi so'zlarni ta'riflari bilan yodlang — ular butun dars davomida uchraydi.*\n\n- **to choke** — to have something stuck in your throat\n- **to nominate** — to choose someone for a position or an award\n- **minor** — not serious\n- **object** — a thing that can be seen or touched\n- **critical** — extremely serious\n- **to crash** — to hit with force\n- **conscious** — awake and able to think\n- **to pass out** — to become unconscious; to faint\n- **within** — before a period of time ends\n- **ambulance** — a vehicle that takes sick or injured people to a hospital\n\n### Practice\n\nComplete each sentence with the correct word:\n\n1. The runner **passed out** from lack of water during the race.\n2. Two candidates were **nominated** for the supervisor position.\n3. Make sure you chew your food well before you **swallow** it.\n4. The city's population will increase 50% **within** 20 years.\n5. People cannot **breathe** under water without special equipment.\n6. The flight recorder from the plane **crash** hasn't been found yet.\n7. There is a problem with your car, but don't worry. It's only a **minor** one.\n8. Drivers must pull over when an **ambulance** with flashing lights is trying to get through traffic."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        { "en": "ambulance", "uz": "tez yordam mashinasi" },
+        { "en": "choke", "uz": "bo'g'ilmoq" },
+        { "en": "conscious", "uz": "hushida bo'lmoq" },
+        { "en": "crash", "uz": "to'qnashuv" },
+        { "en": "critical", "uz": "o'ta jiddiy" },
+        { "en": "minor", "uz": "kichik, jiddiy emas" },
+        { "en": "nominate", "uz": "nomzod qilib ko'rsatmoq" },
+        { "en": "swallow", "uz": "yutmoq" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Interviewing a classmate\n\n*Intervyu — suhbat. Quyida SPC Timothy Villareal bilan bo'lgan suhbat savollari va javoblari berilgan.*\n\n**Interviewer:** Where did you grow up, Timothy?\n**Timothy:** I'm from Saginaw, Michigan.\n\n**Interviewer:** How many brothers and sisters do you have?\n**Timothy:** I have two brothers, Mike and Dwayne.\n\n**Interviewer:** Did you play sports as a child?\n**Timothy:** Yes, I did a lot: baseball, basketball, running, and swimming. I also liked to go camping.\n\n**Interviewer:** What did you want to be when you grew up?\n**Timothy:** A professional baseball player.\n\n**Interviewer:** Did you go on summer vacations?\n**Timothy:** We used to go to the beach in Florida and Mackinac Island in Michigan.\n\n**Interviewer:** What do you miss about being a child?\n**Timothy:** I loved having all that energy. And the freedom! You could do whatever you wanted with no schedule or responsibilities."
+    },
+    {
+      "type": "writing",
+      "prompt": "Prepare to interview a classmate. First choose one topic: family, future plans, occupation, military life, or education. Then write five questions about that topic. Ask your partner each question and take notes. Finally, use your notes to write a short presentation that begins: \"Hello, I'd like to tell you about ...\"\n\nO'zbekcha: Bitta mavzuni tanlang va shu mavzu bo'yicha beshta savol yozing. Sherigingizdan so'rab, javoblarini yozib oling va qisqa taqdimot matnini tayyorlang."
+    },
+    {
+      "type": "text",
+      "md": "## American Life Magazine: Heroes in Action\n\n*Yana ikkita hikoya. Birinchisida hasharot chaqishi, ikkinchisida o'g'rilik haqida gap boradi.*\n\n### A friend who did not give up\n\nThe person that I think of as my personal hero is my best friend, Meg Ferguson. Last Sunday, we were hiking in the forest, and I was bitten by some kind of **insect**. Later, the area on my leg where the insect had bitten me became very red, and I got a **slight** headache. I told Meg it was nothing to worry about, but she became very **concerned**. She said I looked as though I was going to **faint**. I kept telling her I was fine, but my symptoms got worse and worse. She insisted on taking me to the hospital to have the bite checked **at once**. Later, I found out that it could have been fatal if I hadn't received medical attention so quickly.\n\n*— Jenna Scholes, Manchester, NH*\n\n### A stranger who chased a thief\n\nMy hero is Major Jason Garcia. Jason **gave me a hand** when I really needed it the most. Two months ago, I was visiting Boston on vacation. After a wonderful day of sightseeing and shopping, I was walking back to my hotel when a strange man **approached** me with a knife in his hand. Before I knew what was happening, the man had **stolen** my camera and bags. I **shouted** for help. Major Garcia heard me from across the street. He chased the **guy** for six blocks until the thief finally dropped my **stuff**. The police never caught that man, but I'm thankful to Major Garcia for helping someone he didn't even know. If Jason ever needs a **favor**, he can **call on** me first.\n\n*— Linda Evans, Sebastian Beach, FL*\n\n### Who ... ? (Jenna or Linda)\n\n1. tried to catch a thief? — *Linda's hero, Major Garcia*\n2. is probably allergic to bug bites? — *Jenna*\n3. rushed someone to the hospital? — *Meg, Jenna's friend*\n4. was threatened with a weapon? — *Linda*\n5. was hiking in the forest? — *Jenna*\n6. had her camera stolen? — *Linda*"
+    },
+    {
+      "type": "text",
+      "md": "## Useful synonyms\n\n*Kursivdagi so'zlar o'rniga shu darsdagi so'zlarni qo'ying.*\n\n1. You look **as if / as though** you want to say something.\n2. Lily married a **guy** from Los Angeles.\n3. The drill sergeant **shouted at** the trainees.\n4. There is a **slight** chance of rain next week.\n5. I need to move this couch. Could you **give me a hand**?\n6. The police told us to leave **at once**.\n7. I **faint** anytime I see blood. (= I pass out)\n\n### Short answers with new words\n\n**Q:** Are spiders a kind of insect?\n**A:** No. They have eight legs, not six.\n\n**Q:** Can you do me a favor?\n**A:** Sure, how can I help?\n\n**Q:** Did you prepare your tax forms by yourself?\n**A:** No, I had to call on a professional to do it.\n\n**Q:** What crimes did he commit?\n**A:** He stole some money and a car.\n\n**Q:** How will I know when to get off the bus?\n**A:** The driver will say the street name as he approaches the bus stop.\n\n**Q:** Does Jean speak English well?\n**A:** Yes, she makes only a few slight mistakes."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        { "en": "AMBULANCE", "uz": "tez yordam mashinasi" },
+        { "en": "INSECT", "uz": "hasharot" },
+        { "en": "SNAKE", "uz": "ilon" },
+        { "en": "POISON", "uz": "zahar" },
+        { "en": "SHOUT", "uz": "baqirmoq" },
+        { "en": "FAINT", "uz": "hushidan ketmoq" },
+        { "en": "BREATHE", "uz": "nafas olmoq" },
+        { "en": "OBJECT", "uz": "buyum" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: identifying the correct pronoun referent\n\n*Olmosh (pronoun) matndagi qaysi so'zga ishora qilayotganini aniqlash — o'qish ko'nikmasining muhim qismi.*\n\n### Text 1\n\nFirst aid kits can help you respond to most minor emergencies. **They** should include treatment items, such as bandages, tape, and common medicines.\n\n> **they** = *first aid kits*\n\n### Text 2\n\nThe main sign of heatstroke is a very high body temperature. **It** is especially dangerous for young children. Special steps should be taken if **they** seem confused, feel dizzy, or experience headaches while outside in very hot weather.\n\n> **It** = *heatstroke*\n> **they** = *young children*\n\n### Text 3\n\nMost small cuts do not require emergency medical attention, and many minor **ones** will usually stop bleeding on their own. If a cut doesn't stop bleeding, put pressure on **it**, using a clean cloth or bandage.\n\n> **ones** = *cuts*\n> **it** = *the cut*\n\n*Maslahat: olmoshdan oldingi gapdagi eng yaqin mos otni qidiring va ma'no jihatdan tekshiring.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: It looks as if the teacher isn't feeling well.\n\n*Biz **as if** va **as though** iboralarini biror narsa haqidagi taxminimizni bildirish uchun ishlatamiz. Ikkalasi ham bir xil ma'noda ishlatiladi.*\n\n### Structure\n\n> clause + **as if / as though** + clause\n\n- He looks **as if** he isn't feeling well.\n- He sounds **as though** he has a sore throat.\n- This cake tastes **as if** it isn't completely baked.\n- I feel **as though** I need to take a break.\n- It smells **as if** something is burning.\n\nThese sentences usually begin with a sense verb: **look, sound, taste, feel, smell, seem, appear**.\n\n### Practice: make sentences\n\n1. Your engine sounds **as if** there is a problem with the fan.\n2. It smells **as though** someone is cooking something good.\n3. Abdul looks **as if** he is very unhappy.\n4. It seems **as though** it is going to rain very soon.\n\n### Complete with your own words\n\n1. This iced tea is too sweet to drink. → It tastes as if **there is too much sugar in it**.\n2. Pedro can see black smoke coming from his neighbor's window. → It appears as though **there is a fire in the house**.\n3. Donald can't keep his eyes open, and he keeps yawning. → Donald looks as if **he needs to sleep**.\n4. I have only ten minutes to finish the test, and I still have 30 questions. → It seems as though **I am not going to finish on time**.\n5. Mike said his mother was in a car accident. → Mike sounds as if **he is very worried**."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He looks as if he isn't feeling well.",
+        "It smells as though something is burning.",
+        "I feel as though I need a break.",
+        "The other driver had only minor injuries.",
+        "Could you please give me a hand?",
+        "An ambulance arrived within five minutes."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Hiking safety bulletin\n\n**Flat Rock National Park — Safety First on the Hiking Trails!**\n\n*PARK SAFETY CONCERNS EVERYONE*\n\n### Snakes\n\nIn most cases, **snakes** are not a danger to people, but you should know which ones are dangerous in order to protect yourself. One **particular** snake to look out for is the rattlesnake, which can be found in many areas of the park. The bite of this snake can cause **major** health problems and even be fatal. If you run into any snake while hiking, the best thing to do is to leave it alone. Never try to pick a snake up! If you are bitten by a snake, get medical treatment immediately.\n\n### Poisonous plants\n\nFlat Rock Park is also home to many types of **poisonous** plants. Some plants produce a **poison** which can cause a person's skin to become red and swollen. Other plants are poisonous if they are eaten and could cause an upset stomach, dizziness, or even death. Hikers should learn what the leaves of these plants look like so that they can avoid them.\n\n> Be safe! Always check and recheck the area around you while hiking!\n\n### Word study: the prefix re-\n\n*re-* means *again*: **recheck** = check again.\n\n- If those batteries don't have any power, you can **recharge** them.\n- If you want to stay in the military, you'll have to **reenlist**.\n- The university didn't accept Paul, so he's going to **reapply** next year.\n- Kelly saves plastic bags, because she can always **reuse** them later.\n- The teacher told the student to **rewrite** the homework assignment.\n- I have to **reinstall** the software because the program isn't working.\n\n### Discuss with a partner\n\nWhat should you do if ...\n\n1. you see someone choking?\n2. someone has fallen and is not conscious?\n3. a child accidentally swallows a poisonous substance?\n4. you are bitten by a poisonous snake?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: review of yes/no questions\n\n*Ha/yo'q savollarida so'z tartibi qat'iy. Ikkita asosiy model bor.*\n\n### Model 1 — most verbs (auxiliary first)\n\n> **auxiliary + subject + main verb + other words**\n\n- **Does** the box's label **say** where it's from?\n- **Should** I **shake** it?\n- **Have** you **weighed** the box?\n- **Can't** we **open** it now?\n\n### Model 2 — BE verbs\n\n> **BE + subject + other words**\n\n- **Is** it breakable?\n- **Were** you in the military before 2000?\n\n### Find and fix the mistakes\n\n1. ~~Like you listening to country music?~~ → **Do you like listening to country music?**\n2. ~~Was you in the military before 2000?~~ → **Were you in the military before 2000?**\n3. ~~You have ever swam in the ocean?~~ → **Have you ever swum in the ocean?**\n4. ~~Don't you can play the piano?~~ → **Can't you play the piano?**\n5. ~~Your home was built before 1900?~~ → **Was your home built before 1900?**\n6. ~~Are able you to run 26 miles?~~ → **Are you able to run 26 miles?**\n\n### From a thought to a question\n\n- I wonder if you've ever met anyone famous. → **Have you ever met anyone famous?**\n- I wonder if the lieutenant was promoted to captain. → **Was the lieutenant promoted to captain?**\n- I wonder if we'll get on the plane and depart soon. → **Will we get on the plane and depart soon?**\n- I wonder if you used to play sports when you were a child. → **Did you use to play sports when you were a child?**\n- I wonder if the new computers have been installed. → **Have the new computers been installed?**\n- I wonder if new recruits have to wear a uniform on their first day. → **Do new recruits have to wear a uniform on their first day?**"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Mountain Search and Rescue\n\n*Quyidagi matnda qo'shimcha so'zlar qavs ichida berilgan — ular matnni to'ldiradi.*\n\nMountain Search and Rescue (MSR) is a US group that is working to save lives through rescue and education. It's a volunteer organization which is made up of professionals **who** have been trained in mountain search and rescue (SAR) operations. MSR has more than 100 members, and last year **the** team volunteered more than 10,000 hours for SAR and training.\n\nThe members participate **in** missions to find and assist people who are lost or hurt in the mountains. They also offer training on mountain safety **to** people who are interested. MSR operates under the authority of local governments, which **are** legally responsible for search and rescue in their areas. MSR's services are provided free of charge, **so** it relies on money contributed by the public.\n\nAnyone who has **an** interest in the outdoors and giving a hand to others can volunteer to join Mountain Search and Rescue.\n\n*Yangi so'zlar: rescue — qutqaruv; volunteer — ko'ngilli; rely on — tayanmoq; free of charge — bepul.*"
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Could you give me a hand?\n\n*Yordam so'rash va yordam taklif qilish — kundalik muloqotning eng foydali qismi.*\n\n**Irving:** Excuse me. Could you help me with something?\n**Eric:** Of course. What can I do for you?\n**Irving:** Well, I seem to be lost. Can you tell me where Parker Square is?\n**Eric:** No problem. Let me give you some directions. Walk three blocks north, and turn left on 2nd Avenue. Go ahead five blocks and it's on your left.\n**Irving:** Great. Thanks so much for your help.\n\n### Asking for help\n\n- Excuse me, but ...\n- Could you please ...?\n- Sorry to bother you, but ...\n- I was wondering if ...\n- Can you lend me a hand with ...?\n- Give me a hand with ...\n- Help me with ...\n\n### Offering help\n\n- May I help you?\n- Can I ...?\n- Would you like me to ...?\n- How can I help you?\n- What can I do for you?\n- Let me ...\n- Do you need a hand?\n\n*Eslatma: \"Could you ...?\" — \"Can you ...?\" dan ko'ra xushmuomalaroq.*"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with your partner. Student A has a problem (a lost wallet, a heavy box, a broken car, an injured leg) and asks for help politely. Student B offers help and suggests a solution. Then change roles.\n\nO'zbekcha: Sherigingiz bilan rol o'ynang — biringiz yordam so'raysiz, ikkinchingiz yordam taklif qilasiz. Darsdagi iboralardan foydalaning.",
+      "reference": "A: Excuse me, sorry to bother you, but could you please give me a hand? I think I lost my wallet.\nB: Of course. What can I do for you?\nA: I was wondering if you could help me look for it. I was sitting on that bench a few minutes ago.\nB: No problem. Let me check under the bench. Is this it?\nA: Yes, that's mine! Thanks so much for your help.\nB: You're welcome. I'm glad I could help."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: changes in word stress determined by context\n\n*Ba'zi so'zlarda urg'u gapdagi o'rniga qarab o'zgaradi. Odatda so'z yolg'iz turganda urg'u oxirgi bo'g'inda, ot oldidan sifat bo'lib kelganda esa birinchi bo'g'inda bo'ladi.*\n\n### Usual stress vs. stress in a sentence\n\n- down**TOWN** → Take the **DOWN**town bus.\n- fif**TEEN** → She's been teaching for fif**TEEN** years.\n\n### Listen and repeat\n\n**A:** Are you staying over**NIGHT**?\n**B:** Yes. It's an **O**vernight trip.\n\n**A:** Is their pool in**DOORS**?\n**B:** Yes. It's an **IN**door pool.\n\n**A:** Is the police station down**TOWN**?\n**B:** Yes. To get there, you can take the **DOWN**town bus.\n\n### Mark the stress yourself\n\n**A:** Do you work up**STAIRS**?\n**B:** Yes, I have an **UP**stairs office.\n\n**A:** Is Jones Street one-**WAY**?\n**B:** Yes, it's a **ONE**-way street.\n\n**A:** Does Elizabeth like working over**SEAS**?\n**B:** No, she doesn't. She hates **O**verseas work.\n\n**A:** Will the party be out**DOORS**?\n**B:** Yes. Don't you love **OUT**door parties?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: review of simple present and present progressive\n\n*Simple present — odatiy harakat yoki umumiy fakt. Present progressive — hozir davom etayotgan harakat.*\n\n### An e-mail from follow-on training\n\n**From:** Alex DeLuca\n**To:** All Friends and Family\n**Subject:** Hi from FOT\n\nHello, Friends and Family!\n\nI **am writing** this e-mail so that everyone can keep up with my life here at my follow-on training. To be honest, it's very difficult training. I'**m attending** a special course that'**s called** Pathfinder School which **teaches** us to locate, establish, and operate military aircraft drop and landing areas. I **do** at least 3 hours of PT per day, and the course **requires** us to complete a minimum of 3 parachute jumps in order to graduate. I usually **study** after class each day, but right now my roommate **is talking** to me, and I can't get anything done! As you can imagine, I'**m** really tired. I'll write more tomorrow. Here are some photos.\n\n*— Alex*\n\n### Verbs from the text\n\n- **Simple present:** is, teaches, do, requires, study, are\n- **Present progressive:** am writing, am attending, is talking\n\n### Interview practice\n\n**Peter:** Welcome back to our TV show. I **am** your host, Peter Gentry, and today we **are talking** with Mindi Johns, who represents We Lend a Hand, an organization that **provides** free support to military personnel 365 days a year.\n**Mindi:** Thanks so much, Peter. It **is** wonderful to have this opportunity to talk about the work we **are doing** at the moment.\n**Peter:** What **are** your organization's current projects, Mindi?\n**Mindi:** Well, when a military member in our city **goes** on a mission away from home, our organization's volunteers **assist** his or her family by providing free yard work and small home repairs. Presently, we **are setting up** a new program that would also provide pet care services, so owners won't have to worry about their pets while they **are going** on short military assignments.\n**Peter:** Mindi, your wonderful program **is making** life easier for a lot of military families. Thanks for speaking with us today.\n**Mindi:** Thanks for inviting me, Peter!\n\n### Discuss with a partner\n\n1. What types of activities do you do every day?\n2. What do you think your friends are doing right now?\n3. What are the responsibilities of your job?\n4. What are you currently studying?"
+    },
+    {
+      "type": "writing",
+      "prompt": "Prepare an interview for a homework assignment. Choose one topic: family, job, travel, hobbies, or childhood. Write five yes/no and information questions about the topic. Then interview someone outside of class, take notes on the answers, and write a short report of what you learned.\n\nO'zbekcha: Sinfdan tashqaridagi bir kishidan intervyu olish uchun beshta savol yozing. Javoblarni yozib oling va qisqa hisobot tayyorlang."
+    }
+  ],
+  "vocab": [
+    { "term": "ambulance", "translation": "tez yordam mashinasi", "transcription": "/ˈæmbjələns/", "example": "An ambulance was there within five minutes." },
+    { "term": "approach", "translation": "yaqinlashmoq", "transcription": "/əˈproʊtʃ/", "example": "A strange man approached me with a knife in his hand." },
+    { "term": "breathe", "translation": "nafas olmoq", "transcription": "/briːð/", "example": "Bobby began to breathe normally again." },
+    { "term": "choke", "translation": "bo'g'ilmoq (tomoqqa narsa tiqilishi)", "transcription": "/tʃoʊk/", "example": "My son began to choke during the barbecue." },
+    { "term": "conscious", "translation": "hushida, ongli", "transcription": "/ˈkɑːnʃəs/", "example": "Neither I nor the other driver was conscious." },
+    { "term": "crash", "translation": "to'qnashuv; to'qnashmoq", "transcription": "/kræʃ/", "example": "Nora saw the crash and ran out of her house to help." },
+    { "term": "critical", "translation": "o'ta jiddiy, xavfli", "transcription": "/ˈkrɪtɪkl/", "example": "I had critical injuries that required a long stay at the hospital." },
+    { "term": "faint", "translation": "hushidan ketmoq", "transcription": "/feɪnt/", "example": "She said I looked as though I was going to faint." },
+    { "term": "favor", "translation": "yaxshilik, xizmat", "transcription": "/ˈfeɪvər/", "example": "If Jason ever needs a favor, he can call on me first." },
+    { "term": "insect", "translation": "hasharot", "transcription": "/ˈɪnsekt/", "example": "I was bitten by some kind of insect while hiking." },
+    { "term": "major", "translation": "jiddiy, katta", "transcription": "/ˈmeɪdʒər/", "example": "The bite of this snake can cause major health problems." },
+    { "term": "minor", "translation": "kichik, jiddiy bo'lmagan", "transcription": "/ˈmaɪnər/", "example": "The other driver had only minor injuries." },
+    { "term": "nominate", "translation": "nomzod qilib ko'rsatmoq", "transcription": "/ˈnɑːmɪneɪt/", "example": "I would certainly nominate him for hero of the year." },
+    { "term": "object", "translation": "buyum, narsa", "transcription": "/ˈɑːbdʒekt/", "example": "That forced the object out of the boy's throat." },
+    { "term": "poisonous", "translation": "zaharli", "transcription": "/ˈpɔɪzənəs/", "example": "The park is home to many types of poisonous plants." },
+    { "term": "shout", "translation": "baqirmoq", "transcription": "/ʃaʊt/", "example": "I shouted for help when the man took my bags." },
+    { "term": "slight", "translation": "arzimas, ozgina", "transcription": "/slaɪt/", "example": "There is a slight chance of rain next week." },
+    { "term": "snake", "translation": "ilon", "transcription": "/sneɪk/", "example": "If you run into a snake while hiking, leave it alone." },
+    { "term": "steal", "translation": "o'g'irlamoq", "transcription": "/stiːl/", "example": "The man had stolen my camera and bags." },
+    { "term": "swallow", "translation": "yutmoq", "transcription": "/ˈswɑːloʊ/", "example": "Chew your food well before you swallow it." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "In the first story, what did Captain Mark Lewis do when Bobby began to choke?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "He put his arms around Bobby and pressed hard below his ribs." },
+          { "id": "b", "text": "He called an ambulance and waited outside." },
+          { "id": "c", "text": "He gave Bobby a glass of water." },
+          { "id": "d", "text": "He drove Bobby to the emergency room." }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Matnda aytilishicha, Mark Bobbyni quchoqlab, qovurg'alari ostidan qattiq bosgan va tiqilib qolgan narsa chiqib ketgan.",
+      "topic_tag": "reading-heroes"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Nora Banks called 911, and an ambulance arrived within five minutes.",
+      "payload": { "answer": true },
+      "points": 1,
+      "explanation": "To'g'ri. Tony Dyers hikoyasida Nora 911 ga qo'ng'iroq qilgan va tez yordam besh daqiqa ichida yetib kelgan.",
+      "topic_tag": "reading-heroes"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with as if or as though.",
+      "payload": {
+        "text_template": "It smells ___ something is burning in the kitchen.",
+        "blanks": [
+          { "id": 1, "accepted": ["as if", "as though"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "\"as if\" va \"as though\" bir xil ma'noda ishlatiladi — taxminni bildiradi.",
+      "topic_tag": "grammar-as-if"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          { "left": "to choke", "right": "to have something stuck in your throat" },
+          { "left": "to nominate", "right": "to choose someone for a position" },
+          { "left": "minor", "right": "not serious" },
+          { "left": "critical", "right": "extremely serious" },
+          { "left": "conscious", "right": "awake and able to think" }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar darsdagi lug'at mashqidan olingan.",
+      "topic_tag": "vocabulary-emergencies"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "Abdul" },
+          { "id": "w2", "text": "looks" },
+          { "id": "w3", "text": "as" },
+          { "id": "w4", "text": "if" },
+          { "id": "w5", "text": "he" },
+          { "id": "w6", "text": "is" },
+          { "id": "w7", "text": "unhappy" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Tuzilma: ega + sezgi fe'li (look) + as if + to'liq gap.",
+      "topic_tag": "grammar-as-if"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"First aid kits can help you respond to most minor emergencies. They should include treatment items, such as bandages and tape.\" The pronoun they refers to:",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "emergencies" },
+          { "id": "b", "text": "first aid kits" },
+          { "id": "c", "text": "medicines" }
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "\"They\" birinchi gapdagi ega — \"first aid kits\" ga ishora qiladi, chunki aynan aptechkalar ichida bint va boshqa vositalar bo'ladi.",
+      "topic_tag": "reading-pronoun-referent"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a word from the lesson.",
+      "payload": {
+        "text_template": "Drivers must pull over when an ___ with flashing lights is trying to get through traffic.",
+        "blanks": [
+          { "id": 1, "accepted": ["ambulance"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "\"ambulance\" — tez yordam mashinasi; haydovchilar unga yo'l berishi kerak.",
+      "topic_tag": "vocabulary-emergencies"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which yes/no question is correct?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "Do you like listening to country music?" },
+          { "id": "b", "text": "Like you listening to country music?" },
+          { "id": "c", "text": "You are like listening to country music?" },
+          { "id": "d", "text": "Does you like listening to country music?" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ha/yo'q savolida tartib: yordamchi fe'l (Do) + ega (you) + asosiy fe'l (like).",
+      "topic_tag": "grammar-yes-no-questions"
+    }
+  ]
+}

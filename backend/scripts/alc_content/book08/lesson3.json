@@ -1,0 +1,238 @@
+{
+  "book": 8,
+  "lesson": 3,
+  "title": "Using the Phone",
+  "title_uz": "Telefondan foydalanish",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Using the Phone\n\nBu darsda telefonda gaplashish, telefon kitobidan raqam topish, taqqoslash darajalari (*more / less*, *the most / the least*) va *may / might* modal fe'llarini o'rganamiz.\n\nIn this lesson you will learn to:\n\n- ask for and give help using a **telephone**\n- make questions with **whom**\n- use the comparative and superlative with **more / less** and **the most / the least**\n- talk about possibility with **may** and **might**\n\n**Useful phrases:**\n\n- Is there a public phone here?\n- How do I call the operator? — Dial the number 0 to get the operator.\n- How can I get a phone number? — You can find phone numbers in the phone book or dial 1411.\n- How do I make a long distance call? — Look in the Help Pages of the phone book."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A long distance phone call\n\n**Long distance call** — shaharlararo yoki xalqaro qo'ng'iroq. Agar liniya band bo'lsa, *The line is busy* deyiladi.\n\nIt was Saturday morning and Jim wanted to make a **long distance** call to his friend, Lee, in Korea. Jim made the first call early in the morning, but Lee's **line was busy**.\n\nAbout an hour later, Jim made the second call. The line was busy again. Jim waited a few minutes and called for the third time. The line was still busy. Jim thought Lee's phone **might not** be working.\n\nJim waited until evening and tried to call his friend again. At last, the phone **rang**. A **person** answered, but it wasn't Lee. It was Lee's wife. Before they could start a **conversation**, Jim heard his doorbell ring. Jim said, \"Just a minute, please.\" Then he answered the door. Whom did he see? It was Lee. Lee was smiling. He said, \"I tried to call you this morning, but your phone was always busy.\"\n\n**Useful telephone phrases:**\n\n- Just a minute. I'll get him.\n- The line is busy.\n- I'm trying to make a long distance call to Japan.\n- It doesn't ring.\n- The phone is ringing. Can you answer it?\n- I don't have time to have a conversation now."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: American phone books\n\nAmerikada ikkita telefon kitobi bor: **Yellow Pages** (tashkilotlar) va **White Pages** (odamlar). Ismlar familiya bo'yicha alifbo tartibida joylashadi.\n\n**Lee:** Say, Jim. I'd like to call my friend Scott. Can you show me how to use a pay phone?\n**Jim:** Sure. There's a **public phone** down the street.\n**Lee:** Is a public phone like a **pay phone**?\n**Jim:** Yes, usually.\n\n*At the pay phone...*\n\n**Jim:** Do you have your friend's phone number?\n**Lee:** Oh, no. I forgot it.\n**Jim:** No problem. We can **find** it. First, you'll find important information in the Help Pages. They are the first pages in the phone book.\n**Lee:** Why are there two phone books?\n**Jim:** Because they have different information. You can find the phone numbers of businesses like stores, **factories**, doctors' offices, and schools in the Yellow Pages.\n**Lee:** Can I find the phone numbers for hotels, restaurants, banks, and taxis in the Yellow Pages, too?\n**Jim:** That's right. Now, let's look for your friend's phone number in the White Pages. They have people's phone numbers and addresses. You'll find the names in alphabetical order by last name.\n**Lee:** Let me see. Scott's last name is Jones. Here's his number. It's 201-555-1247."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Using a pay phone\n\nTaksofondan foydalanish tartibi. **Area code** — shahar kodi, **change** — mayda pul, **slot** — tanga tashlanadigan tirqish.\n\n**Jim:** Scott's number is 201-555-1247. You just need to dial the last seven numbers to make a **local** call. You don't need to dial 201. That's the **area code** for our city. You only need the area code for long distance calls.\n**Lee:** Okay, what do we do now?\n**Jim:** First, you'll need some **change**. Next, pick up the receiver and listen for the dial tone. Then, **deposit** the **coins** in the **slot**. After that, dial the number.\n**Lee:** Is a local call **expensive**?\n**Jim:** No, it's **cheap**. You usually pay just 50 cents.\n**Lee:** Sometimes I don't have any change. How can I pay for a call without change?\n**Jim:** You can use a calling card. Just be sure to **hang up** the phone when you finish.\n\n**Steps to get a number from the operator at a pay phone:**\n\n1. Be sure you have change.\n2. Pick up the receiver.\n3. Deposit coins in the slot.\n4. Listen for the dial tone.\n5. Dial 0.\n6. Ask the operator for the phone number you need.\n7. Listen to the number and write it down.\n8. Hang up.\n\n**Word meanings:**\n\n- **coins** — pennies, dimes, quarters, etc.\n- **pay phone** — a public phone\n- **busy** — a person is using the phone\n- **0** — the number of the operator\n- **factory** — people make things in this building\n- **local call** — a call inside your city\n- **long distance call** — a call outside your city or country"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "operator", "uz": "telefonchi, operator"},
+        {"en": "coin", "uz": "tanga"},
+        {"en": "slot", "uz": "tirqish (tanga uchun)"},
+        {"en": "busy", "uz": "band"},
+        {"en": "cheap", "uz": "arzon"},
+        {"en": "expensive", "uz": "qimmat"},
+        {"en": "factory", "uz": "zavod, fabrika"},
+        {"en": "change", "uz": "mayda pul, qaytim"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Making questions with Whom\n\n**Whom** — *who* olmoshining to'ldiruvchi shakli. Predlogdan keyin doim *whom* ishlatiladi. So'zlashuvda amerikaliklar odatda *who* deyishadi.\n\n**On the telephone...**\n\n**Lee:** Hello. To **whom** am I speaking?\n**Susie:** This is Susie Jones.\n**Lee:** Hi, Susie. This is Lee Kim.\n**Susie:** Hello, Mr. Kim. **Who** do you want to speak to?\n**Lee:** I'd like to speak to your father, please.\n\n**Three ways to ask the same question:**\n\n1. **Who** did Capt Carter give it to? / **Whom** did Capt Carter give it to? / **To whom** did Capt Carter give it?\n2. Who did you make that for? / Whom did you make that for? / **For whom** did you make that?\n3. Who does she study with? / Whom does she study with? / **With whom** does she study?\n4. Who did you get the present from? / **From whom** did you get the present?\n\n**Short answers:**\n\n- Whom do you know here? — You. / Him. / Them.\n- Who did he give it to? — To me. / To her. / To us.\n- For whom does she work? — For me. / For him. / For us.\n- Who do you exercise with? — With her. / With him. / With them."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reviewing the comparative and superlative\n\nQisqa sifatlarga **-er** (taqqoslash) va **-est** (orttirma) qo'shimchalari qo'shiladi. Imlo qoidalariga e'tibor bering.\n\n**Many short adjectives:** add -er / add -est\n\n- narrow → narrower (than) → the narrowest\n- fast → faster (than) → the fastest\n- tall → taller (than) → the tallest\n\n**Words that end in silent -e:** drop the -e, then add -er / -est\n\n- late → later → the latest\n- nice → nicer → the nicest\n- large → larger → the largest\n\n**One-syllable consonant-vowel-consonant words:** double the consonant, then add -er / -est\n\n- hot → hotter → the hottest\n- wet → wetter → the wettest\n\n**Words that end in -y:** change y to i, then add -er / -est\n\n- heavy → heavier → the heaviest\n- healthy → healthier → the healthiest\n- easy → easier → the easiest\n\n**Two irregular adjectives:**\n\n- good → better → the best\n- bad → worse → the worst\n\n**Example:** I'm taller than you, and he's shorter than you."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Comparing with more / less and the most / the least\n\nUzun sifatlar (2-3 bo'g'inli) bilan **-er** ishlatilmaydi. Ularning oldiga **more** yoki **less**, orttirma darajada **the most** yoki **the least** qo'yiladi.\n\n*more / less + adjective + than:* beautiful, delicious, different, difficult, exciting, expensive, important, interesting, terrific, awful, upset\n\n- A long distance call is **more expensive than** a local call.\n- A local call is **less expensive than** a long distance call.\n- Is a big city **more exciting than** a town?\n- Is a town **less exciting than** a big city?\n- Chicago is **windier than** Dallas. / Dallas is **less windy than** Chicago.\n\n*the most / the least + adjective:*\n\n- Spring is **the most beautiful** season of the year.\n- Winter is **the least beautiful** season of the year.\n- Do you think Arabic is **the most difficult** language?\n- Do you think Spanish is **the least difficult** language?\n- My morning class is **the easiest** one of all.\n- My afternoon class is **the least interesting** one of all.\n\n**Practice questions:**\n\n- Do you think cake is more delicious than ice cream?\n- Was the book more interesting than the movie?\n- Do you think Paris is the most beautiful city in the world?\n- Which exercise is the most difficult one to do?"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "operator", "uz": "operator"},
+        {"en": "conversation", "uz": "suhbat"},
+        {"en": "expensive", "uz": "qimmat"},
+        {"en": "cheap", "uz": "arzon"},
+        {"en": "local", "uz": "mahalliy"},
+        {"en": "person", "uz": "odam"},
+        {"en": "deposit", "uz": "tashlamoq, qo'ymoq"},
+        {"en": "factory", "uz": "zavod"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Sentences with may and might\n\n**May** va **might** ehtimolni bildiradi — gapiruvchi 100% ishonchi yo'q.\n\n**Lee:** Hey, there's a problem here!\n**Scott:** What is it?\n**Lee:** I can't make a call on this phone.\n**Scott:** Well, the phone **might not** be working.\n**Lee:** Then why do I get a dial tone?\n**Scott:** I don't know. You **may** need to put in more money.\n**Lee:** Hmm. You **might** be right. Do you have a quarter?\n**Scott:** Let me see. I **may not** have a quarter, but here are some other coins.\n\n**Form:** subject + may / might (+ not) + base verb\n\n1. I'm tired. I **may go** to bed early tonight.\n2. Look at all the dark clouds in the sky. I think it **might rain**.\n3. He doesn't answer his phone. He **might not be** at home.\n4. The movie starts soon. We **may not have** time to eat dinner first.\n5. I want to talk to my sister in New York. I **might call** her tonight.\n\n**Questions and answers:**\n\n- Where's Col Williams? — He **might be** at lunch.\n- When can he see me? — He **may have** time after lunch.\n- Can I see him tomorrow? — He **might not be** here then.\n- Where is the key? — It **might be** in the lock.\n- Is it going to rain? — It **might not**. It's not cloudy.\n- Will I need a sweater? — You **may not**. I think it's warm."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The line was busy again.",
+        "Deposit the coins in the slot.",
+        "Dial zero to get the operator.",
+        "A local call is less expensive.",
+        "He might not be at home.",
+        "To whom am I speaking?"
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Can you help me, please?\n\nTelefon bilan bog'liq yordam so'rash suhbatlari.\n\n**Dialog 1**\n\n**Mary:** May I use your phone?\n**Jane:** Sorry. I don't have it with me.\n**Mary:** Where can I find a public phone?\n**Jane:** I think there's one outside.\n**Mary:** Oh no. I don't have any change.\n**Jane:** I can give you some money.\n**Mary:** Thanks! I'll pay you back.\n**Jane:** No problem.\n\n**Dialog 2**\n\n**Jeff:** I want to make a call to Japan, but I need some help.\n**Gary:** You can call the operator for help.\n**Jeff:** How do I call the operator?\n**Gary:** Just dial zero. The operator will answer.\n**Jeff:** Do I have to pay to speak with the operator?\n**Gary:** Yes, but it's not expensive. It's the same as a local call."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences and doing math\n\n**Making inferences** — gapdan mantiqiy xulosa chiqarish.\n\n1. The line is busy. → **Someone is talking.**\n2. Jan took some medicine and went to bed. → **She's sick.**\n3. Dan sent me a postcard. → **He's on vacation.**\n4. Capt Smith cashed a check. → **He needed some money.**\n5. Oh no, I didn't bring my umbrella! → **It's raining outside.**\n6. Maj Moore hung up the phone. → **She finished her call.**\n\n**Doing math** — matematik amallarni inglizcha aytish.\n\n- **add** 19 **and** 17 → 19 + 17 = 36\n- **divide** the total **by** 6 → 36 : 6 = 6\n- **subtract** 12 **from** the answer\n- **multiply** the total **by** 15\n\n**Example task:** Here are seven numbers: 13, 12, 25, 1, 37, 9, and 42. Add the seven numbers, multiply the total by 15, subtract 12 from the answer, then divide the answer by 3."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. Situation: a hotel guest wants to make a long distance call but doesn't know what it costs. The guest asks the clerk for help and asks about cheap calls. Then change roles. Sherigingiz bilan mehmonxonadagi suhbatni o'ynang: mehmon shaharlararo qo'ng'iroq narxini so'raydi, xodim tushuntiradi.",
+      "reference": "Guest: Excuse me. I want to make a long distance call to my family. How much does it cost? — Clerk: A call from your room is expensive. It may be cheaper to use the pay phone in the lobby or a calling card. — Guest: How do I call the operator? — Clerk: Just dial zero. The operator will help you."
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite this text with correct capital letters, periods, commas, and quotation marks: sunday evening lee made a long distance call to his family his wife answered the phone lee said hi how are you how are the children she said lee it's terrific to hear from you then lee's son and daughter picked up the phone they talked for about fifteen minutes. Matnni to'g'ri tinish belgilari va bosh harflar bilan qayta yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "call", "translation": "qo'ng'iroq, qo'ng'iroq qilmoq", "transcription": "/kɔːl/", "example": "Jim made a long distance call to Korea."},
+    {"term": "pay phone", "translation": "taksofon", "transcription": "/ˈpeɪ foʊn/", "example": "Can you show me how to use a pay phone?"},
+    {"term": "public phone", "translation": "ommaviy telefon", "transcription": "/ˈpʌblɪk foʊn/", "example": "There's a public phone down the street."},
+    {"term": "operator", "translation": "operator, telefonchi", "transcription": "/ˈɑːpəreɪtər/", "example": "Dial zero to get the operator."},
+    {"term": "area code", "translation": "shahar kodi", "transcription": "/ˈeriə koʊd/", "example": "You only need the area code for long distance calls."},
+    {"term": "coin", "translation": "tanga", "transcription": "/kɔɪn/", "example": "Deposit the coins in the slot."},
+    {"term": "change", "translation": "mayda pul, qaytim", "transcription": "/tʃeɪndʒ/", "example": "First, you'll need some change."},
+    {"term": "slot", "translation": "tirqish", "transcription": "/slɑːt/", "example": "Where do I put the money? Deposit it in the slot."},
+    {"term": "deposit", "translation": "solmoq, tashlamoq", "transcription": "/dɪˈpɑːzɪt/", "example": "Deposit the coins in the slot."},
+    {"term": "hang up", "translation": "go'shakni qo'ymoq", "transcription": "/ˌhæŋ ˈʌp/", "example": "Be sure to hang up the phone when you finish."},
+    {"term": "ring", "translation": "jiringlamoq", "transcription": "/rɪŋ/", "example": "At last, the phone rang."},
+    {"term": "busy", "translation": "band", "transcription": "/ˈbɪzi/", "example": "I tried to call you, but your line was busy."},
+    {"term": "conversation", "translation": "suhbat", "transcription": "/ˌkɑːnvərˈseɪʃən/", "example": "When two people speak to each other, they are having a conversation."},
+    {"term": "local", "translation": "mahalliy", "transcription": "/ˈloʊkəl/", "example": "A local call is a call inside your city."},
+    {"term": "long distance", "translation": "shaharlararo", "transcription": "/ˌlɔːŋ ˈdɪstəns/", "example": "How do I make a long distance call?"},
+    {"term": "cheap", "translation": "arzon", "transcription": "/tʃiːp/", "example": "A local call is cheap."},
+    {"term": "expensive", "translation": "qimmat", "transcription": "/ɪkˈspensɪv/", "example": "A long distance call is more expensive than a local call."},
+    {"term": "factory", "translation": "zavod, fabrika", "transcription": "/ˈfæktəri/", "example": "People make things in a factory."},
+    {"term": "person", "translation": "odam, shaxs", "transcription": "/ˈpɜːrsən/", "example": "A person answered, but it wasn't Lee."},
+    {"term": "may", "translation": "-sa kerak, ehtimol", "transcription": "/meɪ/", "example": "You may need to put in more money."},
+    {"term": "might", "translation": "bo'lishi mumkin", "transcription": "/maɪt/", "example": "The phone might not be working."},
+    {"term": "whom", "translation": "kimga, kimni", "transcription": "/huːm/", "example": "To whom am I speaking?"},
+    {"term": "less", "translation": "kamroq", "transcription": "/les/", "example": "A local call is less expensive."},
+    {"term": "the least", "translation": "eng kam", "transcription": "/ðə liːst/", "example": "Winter is the least beautiful season of the year."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "You want to speak to the operator from a pay phone. What do you dial?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "1411"},
+          {"id": "b", "text": "0"},
+          {"id": "c", "text": "911"},
+          {"id": "d", "text": "the area code"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Operator bilan bog'lanish uchun 0 raqami teriladi.",
+      "topic_tag": "telephone"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You need to dial the area code when you make a local call.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Shahar kodi faqat shaharlararo (long distance) qo'ng'iroqlar uchun kerak.",
+      "topic_tag": "telephone"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the comparative form.",
+      "payload": {
+        "text_template": "A long distance call is ___ expensive than a local call.",
+        "blanks": [{"id": 1, "accepted": ["more"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Uzun sifatlarda taqqoslash \"more + adjective + than\" bilan yasaladi.",
+      "topic_tag": "comparative"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Winter is the leastest beautiful season."},
+          {"id": "b", "text": "Winter is less beautifulest season."},
+          {"id": "c", "text": "Winter is the least beautiful season of the year."}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Orttirma daraja: the least + sifat (o'zgarmagan holda).",
+      "topic_tag": "superlative"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with may or might.",
+      "payload": {
+        "text_template": "Look at all the dark clouds in the sky. I think it ___ rain.",
+        "blanks": [{"id": 1, "accepted": ["might", "may"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Aniq bilmagan holatda ehtimol may yoki might bilan ifodalanadi; ikkalasi ham to'g'ri.",
+      "topic_tag": "may-might"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "coins", "right": "pennies, dimes, and quarters"},
+          {"left": "busy", "right": "a person is using the phone"},
+          {"left": "local call", "right": "a call inside your city"},
+          {"left": "factory", "right": "people make things in this building"},
+          {"left": "pay phone", "right": "a public phone"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Telefon mavzusidagi asosiy so'zlarning ma'nolari.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a polite telephone question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "To"},
+          {"id": "w2", "text": "whom"},
+          {"id": "w3", "text": "am"},
+          {"id": "w4", "text": "I"},
+          {"id": "w5", "text": "speaking"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Rasmiy savolda predlog whom dan oldin keladi: To whom am I speaking?",
+      "topic_tag": "whom"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Maj Moore hung up the phone. What can you infer?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "She wants to call her friend."},
+          {"id": "b", "text": "She finished her call."},
+          {"id": "c", "text": "She's making a local call."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "\"Hang up\" — go'shakni qo'yish, ya'ni suhbat tugagan.",
+      "topic_tag": "inferences"
+    }
+  ]
+}

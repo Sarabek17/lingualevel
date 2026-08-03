@@ -1,0 +1,518 @@
+{
+  "book": 16,
+  "lesson": 3,
+  "title": "Let's Go to the Theater",
+  "title_uz": "Keling, teatrga boramiz",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Let's Go to the Theater\n\nBu darsda teatr, kino va musiqa haqida gaplashamiz. Grammatikada afzallikni bildirish (*would rather*, *prefer*) va *enough* qolipini o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **entertainment**: plays, musicals, comedies, dramas, concerts, and operas\n- talk about **music**, musicians, and musical instruments\n- use **would rather**: *I'd rather see a comedy than a drama.*\n- use **prefer**: *I prefer swimming to jogging.*\n- use **enough**: *Paul didn't study enough to pass the test.*\n- **ask and talk about preferences**\n- make **inferences** when you read"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: All kinds of entertainment\n\nShahar gazetasining ko'ngilochar sahifasi. Qaysi tadbirga borishni tanlang va nima uchun ekanini tushuntiring.\n\n**THE DAILY TIMES — Entertainment Page**\n\n**CITY ORCHESTRA**\nTonight the orchestra performs selections from Mozart's *Don Giovanni* and Tchaikovsky's *Swan Lake*.\nCurtain goes up at 8 p.m. Buy tickets online or at the box office.\n\n**ENTERTAINING MR. SLOANE** — a play by Joe Orton\nOne night only! Saturday at 7:30, 5th Street Theater, New York.\n\n**THE WEDDING SINGER** — a new musical\nNow playing at The Downtown Theater, New York City. Mon-Sat at 8, Sun at 2.\n\n**Useful words:** a *play* (pyesa), a *musical* (myuzikl), an *opera*, a *ballet*, a *concert*, an *orchestra*, the *box office* (kassa), the *curtain goes up* (parda ko'tariladi = spektakl boshlanadi)."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Local actress in town this weekend\n\nBarbara Blair is a local actress who has performed in movies, on TV programs, and on the stage in plays. In her short career, she has already won many awards for her performances.\n\nBlair acted in her first movie, *Return of the Red Death*, in 1999. She won the Best Movie Actress Award for playing a dead woman who came back to life in that very scary movie. Two years later, she received television's annual Best Actress Award. Furthermore, the New York Actors' Club awarded her the 2007 Woman of the Year Award because she had been performing many different jobs without pay in the city to help poor students go to college.\n\nThe actress prefers performing on stage to acting in movies. Movies may pay better, but she would rather perform in front of people. \"When I'm on stage,\" she says, \"I can make a connection with the people in the audience, especially with those who are sitting in the first two rows.\" Often her husband, actor Robert Blair, is in the first row with their two children.\n\nThe actors are both in town this weekend. They'll be performing in the same play, *Who's at the Door?*, at the Carver Theater downtown beginning Saturday night.\n\n**Match the word with its meaning**\n\n- **actress** — a woman actor\n- **play** — a story performed by actors on a stage\n- **theater** — plays are performed in this building\n- **stage** — the area in the theater where actors perform\n- **row** — a line of seats in a theater or stadium\n- **scary** — frightening\n- **to perform** — to act on stage, TV, or in movies; to do a job or duty\n- **furthermore** — in addition; besides\n- **to prefer** — to like one thing instead of or more than another\n- **award** — something a person receives for doing a good job"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Acting couple will perform together on stage\n\nActor Robert Blair has performed in plays and musicals on stage in theaters across the country. His many talents include singing, dancing, and acting. His last role was the humorous Dr. Donothing in the comedy *The Only Horse in Town*. He often performs serious roles in dramas, but his preference is comedies because he likes to use humor to make the audience laugh.\n\nBlair also uses his talent off stage to record books. Right now, he's recording a short story, an adventure about a boy who secretly travels to several countries on a ship.\n\nBlair's next stage performance will be in the drama *Who's at the Door?* with his wife, actress Barbara Blair. Robert will play the role of a man who is afraid to leave his apartment. Barbara plays his kind neighbor who helps him and gradually becomes his friend.\n\nRobert and Barbara Blair have never acted together in the same play. Neither actor has ever had the opportunity before. Their jobs have always taken them to different parts of the country. The two actors love their careers, but they dislike working in different cities. Robert hates being away from Barbara and their children, and she feels likewise about them. The couple looks forward to working close to home for the next two months.\n\n**Who ...?** (Barbara, Robert, or neither)\n\n- has won many awards? — *Barbara*\n- has recorded books? — *Robert*\n- has performed on TV shows? — *Barbara*\n- prefers acting in comedies? — *Robert*\n- prefers performing in movies to plays? — *neither*\n- will perform in a play this weekend? — *both of them*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {
+          "en": "actress",
+          "uz": "aktrisa"
+        },
+        {
+          "en": "theater",
+          "uz": "teatr"
+        },
+        {
+          "en": "stage",
+          "uz": "sahna"
+        },
+        {
+          "en": "comedy",
+          "uz": "komediya"
+        },
+        {
+          "en": "drama",
+          "uz": "drama"
+        },
+        {
+          "en": "orchestra",
+          "uz": "orkestr"
+        },
+        {
+          "en": "violin",
+          "uz": "skripka"
+        },
+        {
+          "en": "talent",
+          "uz": "iste'dod"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Which city would you rather visit?\n\n**Would rather** — \"afzal ko'raman\" degani. Undan keyin fe'lning asosiy shakli keladi, ikkinchi tanlov esa **than** bilan qo'shiladi.\n\n**Subject + would rather + base verb (+ than + choice 2)**\n\n- I**'d rather** eat chicken **than** beef.\n- Which city **would you rather** visit, Paris or London?\n- **Would you rather** walk in a park **or** jog on a track?\n- They**'d rather** stay home **than** go out.\n\nIkkala tanlovda fe'l bir xil bo'lsa, uni takrorlash shart emas: *I'd rather visit Paris than London.*\n\nQisqa javoblar: *I'd rather not.* · *Either is fine.* · *Neither.*\n\n**Model dialog**\n\n**Jim:** Hi, Sam. What should we do tonight? Would you rather go to the movies or watch a movie on TV?\n**Sam:** Neither. I'd rather watch the basketball game on TV. What would you rather do?\n**Jim:** There's a new action movie showing in the theaters. I really want to see it.\n**Sam:** Sorry, but I'd rather not. The game is between two great teams.\n**Jim:** That's okay. Maybe we can see the movie tomorrow.\n**Sam:** Sure. Would you rather see it in the afternoon or at night?\n**Jim:** Either is fine, but it's more expensive at night, I think."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: All about music — a radio talk show\n\nRadio ko'rsatuvidagi suhbat. Musiqa asboblari va musiqa turlari nomlariga e'tibor bering.\n\n**James:** Good afternoon, listeners. This is James Ladd with *Music Talk*. Our guest today is a young musician. Twenty-year-old Emma Flynn has just joined the city's orchestra, where she will play first violin. Emma, you certainly play the violin very well. Do you play any other musical instruments?\n**Emma:** Yes, I also play the piano. I've played both since I was very young. I used to practice either the violin or the piano every day. Now I'll be spending more time on the violin rather than the piano.\n**James:** How many hours do you practice each instrument now?\n**Emma:** I practice the violin about six hours every day with the orchestra. Then I practice a couple of hours at home, too. I've quit practicing the piano except for a little on the weekends. I practice just enough to keep my fingers in shape.\n**James:** I understand that you have a very special violin.\n**Emma:** Yes, it's an antique violin which was made in 1716. My father played it in many concerts around the world until he retired three years ago. I'm lucky to have it.\n**James:** What type of music will you be playing with the orchestra?\n**Emma:** I'll be playing classical music, of course. We'll perform a variety of symphonies and pieces of music from famous ballets and operas.\n**James:** Do you ever play modern music?\n**Emma:** Not with the orchestra. But I like to play all kinds of modern music. I used to be in a band with two friends when I was in high school. One played the guitar and sang, the other played the drums, and I was on the piano.\n**James:** Is there any kind of music you dislike?\n**Emma:** The only type I can't stand is music that sends bad messages to young people. Some songs can make kids think it's okay to act terribly. That bad behavior can hurt their performance in school and get them into trouble.\n**James:** Thank you for joining us today, Emma. Her first performance will be this Saturday evening at 7 p.m."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "musician",
+          "uz": "musiqachi"
+        },
+        {
+          "en": "musical instrument",
+          "uz": "musiqa asbobi"
+        },
+        {
+          "en": "concert",
+          "uz": "konsert"
+        },
+        {
+          "en": "symphony",
+          "uz": "simfoniya"
+        },
+        {
+          "en": "opera",
+          "uz": "opera"
+        },
+        {
+          "en": "classical music",
+          "uz": "klassik musiqa"
+        },
+        {
+          "en": "antique",
+          "uz": "antiqa, qadimiy"
+        },
+        {
+          "en": "can't stand",
+          "uz": "chiday olmaslik"
+        },
+        {
+          "en": "to quit",
+          "uz": "tashlamoq, to'xtatmoq"
+        },
+        {
+          "en": "performance",
+          "uz": "chiqish, namoyish"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Which do you prefer?\n\n**Prefer** fe'lidan keyin ot, gerundiy (*-ing*) yoki *to*-infinitiv kelishi mumkin. Ikkinchi tanlov **to** yoki **rather than** bilan qo'shiladi.\n\n**Subject + prefer(s) + ... + to / rather than + ...**\n\n- I prefer meat **to** vegetables. *(ot + to + ot)*\n- I prefer a drama **rather than** an adventure. *(ot + rather than + ot)*\n- I prefer fishing **to** playing soccer. *(gerundiy + to + gerundiy)*\n- I prefer staying in my room **rather than** going out. *(gerundiy + rather than + gerundiy)*\n- I prefer **to watch** a play **rather than act** in one. *(to-infinitiv + rather than + toʻsiz infinitiv)*\n\n*To* dan keyin har doim ot yoki gerundiy keladi, hech qachon oddiy fe'l emas:\n- I prefer eating rice **to eating** bread. (emas: ~~to eat bread~~)\n- We prefer to take an airplane **rather than drive** our car.\n\nJavob berayotganda *rather than* yoki *to* ni takrorlash shart emas:\n- **Which do you prefer, chocolate or vanilla ice cream?** — *I prefer chocolate.* / *Neither. I prefer strawberry.*"
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Asking and talking about preferences\n\nAfzallik haqida savol berish va javob berishning turli yo'llari. Ularni juftlikda mashq qiling.\n\n**Possible questions**\n\n- Do you prefer hunting to fishing?\n- Do you prefer to hunt rather than fish?\n- Which do you prefer, hunting or fishing?\n- Would you rather hunt or fish?\n- Which would you rather do, hunt or fish?\n\n**Possible answers**\n\n- Yes, I do. / No, I prefer fishing.\n- No, I prefer to fish.\n- I prefer fishing to hunting.\n- I'd rather hunt than fish.\n- Either one is fine. I like both.\n- Neither. I'd rather play soccer."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Are you tough enough to be a Marine?\n\n**Enough** so'zi sifat va ravishlardan **keyin** keladi (otlardan esa oldin). Ko'pincha undan keyin *to*-infinitiv qo'shiladi.\n\n**Subject + verb + adjective / adverb + enough (+ to-infinitive)**\n\n- Matt is strong **enough to become** a Marine.\n- Matt didn't train hard **enough**.\n- Paul didn't study **enough to pass** the test.\n- Are you feeling well **enough to go**?\n- Did the nurse speak loudly **enough** for you to understand?\n\n**Questions and answers**\n\n- When is Al going to join the army? — *Next year, when he's old enough.*\n- Did Bill get to the airport on time? — *No, he didn't leave early enough.*\n- Do you want to go swimming? — *Yes, if the water's warm enough.*\n- Did Jane pass her driving test? — *Yes, she drove carefully enough.*\n\n**More examples**\n\n- I'm sure that Ken runs fast enough to win the foot race.\n- The cadet didn't run fast enough to pass the PT test.\n- Is Jason old enough to drive a car?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences\n\n**Inference** — matnda to'g'ridan-to'g'ri yozilmagan, lekin mazmundan kelib chiqadigan xulosa. Matndagi ma'lumotni o'z bilimingiz bilan qo'shsangiz, xulosa chiqadi.\n\n*Information in the text + knowledge from your life = an inference about the text*\n\n**Example text**\n\nTom and Ellen went to an opera last night. They sat in a middle row of the theater. They could clearly hear the orchestra and the singing. They could easily see all parts of the stage. They really enjoyed the performance.\n\n**Which inference can we make?** — *Tom and Ellen had good seats.*\n\n**Practice**\n\n1. The first thing Martha will do is send out the invitations a week before. Then she needs to buy some chocolate, sugar, and other things to make the cake. The day before, she will bake the cake and wrap the gift. Finally, she will make some snacks, decorate the room, and put the cake and the gift on the table.\n→ *Martha's planning a birthday party.*\n\n2. Many people give blood three times a year. Giving blood is a quick process which takes only ten minutes from start to finish. The person who gives the blood needs only to sit in a chair while a nurse draws the blood. Afterwards, the person rests and is given a snack.\n→ *Giving blood is pretty easy.*\n\n3. The children are now setting their alarm clocks for early morning wake-ups and are going to bed earlier than usual. There is no more time for late night movies or playing with friends until dark. It's now time to be serious and to start thinking more and playing less.\n→ *The passage is describing going back to school.*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "humorous",
+          "uz": "kulgili"
+        },
+        {
+          "en": "serious",
+          "uz": "jiddiy"
+        },
+        {
+          "en": "scary",
+          "uz": "qo'rqinchli"
+        },
+        {
+          "en": "modern",
+          "uz": "zamonaviy"
+        },
+        {
+          "en": "award",
+          "uz": "mukofot"
+        },
+        {
+          "en": "role",
+          "uz": "rol"
+        },
+        {
+          "en": "row",
+          "uz": "qator (o'rindiqlar)"
+        },
+        {
+          "en": "furthermore",
+          "uz": "bundan tashqari"
+        },
+        {
+          "en": "likewise",
+          "uz": "xuddi shunday"
+        },
+        {
+          "en": "adventure",
+          "uz": "sarguzasht"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Ask and answer questions about your preferences in entertainment. Use *Which do you prefer ...?*, *Would you rather ...?*, *I prefer ... to ...*, *I'd rather ... than ...*, *Either* and *Neither*.\n\nIdeas: comedies or dramas · an opera, a musical, or a ballet · listening to music or playing an instrument · reading a book or watching a movie · a concert or a soccer match.\n\nAlso answer: Have you ever had a role in a play or performed in public? Name a famous performer you would like to meet — what talent does that person have?\n\nJuftlikda ko'ngilochar tadbirlar bo'yicha afzalliklaringiz haqida suhbatlashing.",
+      "reference": "**A:** Which would you rather see, an opera, a musical, or a ballet?\n**B:** I'd rather see a musical than an opera, because I prefer modern music to classical music. And you?\n**A:** Neither, actually. I prefer going to the theater to watching a movie, but my favorite type is comedy — I like humorous stories.\n**B:** Do you prefer acting rather than watching?\n**A:** I prefer to watch a play rather than act in one. I don't have enough talent to perform on stage!\n**B:** I can't stand scary movies, but I love adventure films. Furthermore, I'd rather sit in the first row so I can see everything."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "actress",
+      "translation": "aktrisa",
+      "transcription": "/ˈæktrəs/",
+      "example": "Barbara Blair is a local actress who has performed in movies and on the stage."
+    },
+    {
+      "term": "actor",
+      "translation": "aktyor",
+      "transcription": "/ˈæktər/",
+      "example": "The two actors love their careers."
+    },
+    {
+      "term": "theater",
+      "translation": "teatr",
+      "transcription": "/ˈθiːətər/",
+      "example": "Plays are performed in this building; it's the city theater."
+    },
+    {
+      "term": "stage",
+      "translation": "sahna",
+      "transcription": "/steɪdʒ/",
+      "example": "When I'm on stage, I can make a connection with the audience."
+    },
+    {
+      "term": "role",
+      "translation": "rol",
+      "transcription": "/roʊl/",
+      "example": "Robert will play the role of a man who is afraid to leave his apartment."
+    },
+    {
+      "term": "performance",
+      "translation": "chiqish, namoyish",
+      "transcription": "/pərˈfɔːrməns/",
+      "example": "Donna's job performance is very good. She'll get a promotion soon."
+    },
+    {
+      "term": "perform",
+      "translation": "chiqish qilmoq; (vazifani) bajarmoq",
+      "transcription": "/pərˈfɔːrm/",
+      "example": "Captain Brown performs his duties well."
+    },
+    {
+      "term": "award",
+      "translation": "mukofot; mukofotlamoq",
+      "transcription": "/əˈwɔːrd/",
+      "example": "Carol will certainly get an award for her wonderful performance in the play."
+    },
+    {
+      "term": "talent",
+      "translation": "iste'dod, qobiliyat",
+      "transcription": "/ˈtælənt/",
+      "example": "Stephanie has a talent for learning languages."
+    },
+    {
+      "term": "comedy",
+      "translation": "komediya",
+      "transcription": "/ˈkɑːmədi/",
+      "example": "My favorite TV show is a comedy."
+    },
+    {
+      "term": "drama",
+      "translation": "drama",
+      "transcription": "/ˈdrɑːmə/",
+      "example": "He often performs serious roles in dramas."
+    },
+    {
+      "term": "musical",
+      "translation": "myuzikl; musiqiy",
+      "transcription": "/ˈmjuːzɪkl/",
+      "example": "The last time I saw Robert on stage, he was singing and dancing in a musical."
+    },
+    {
+      "term": "opera",
+      "translation": "opera",
+      "transcription": "/ˈɑːprə/",
+      "example": "Many say that Caruso was the greatest opera singer in history."
+    },
+    {
+      "term": "orchestra",
+      "translation": "orkestr",
+      "transcription": "/ˈɔːrkɪstrə/",
+      "example": "The Vienna Symphony Orchestra has about 95 musicians."
+    },
+    {
+      "term": "musician",
+      "translation": "musiqachi",
+      "transcription": "/mjuˈzɪʃn/",
+      "example": "Betty sings and plays the violin. She's a talented musician."
+    },
+    {
+      "term": "violin",
+      "translation": "skripka",
+      "transcription": "/ˌvaɪəˈlɪn/",
+      "example": "Emma has just joined the orchestra, where she will play first violin."
+    },
+    {
+      "term": "antique",
+      "translation": "antiqa, qadimiy (buyum)",
+      "transcription": "/ænˈtiːk/",
+      "example": "It's an antique violin which was made in 1716."
+    },
+    {
+      "term": "scary",
+      "translation": "qo'rqinchli",
+      "transcription": "/ˈskeri/",
+      "example": "I always have bad dreams after I watch scary movies."
+    },
+    {
+      "term": "prefer",
+      "translation": "afzal ko'rmoq",
+      "transcription": "/prɪˈfɜːr/",
+      "example": "The actress prefers performing on stage to acting in movies."
+    },
+    {
+      "term": "can't stand",
+      "translation": "chiday olmaslik, yomon ko'rmoq",
+      "transcription": "/ˌkænt ˈstænd/",
+      "example": "Loud music gives some people headaches. They can't stand it."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the article, what does Barbara Blair prefer?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "She prefers performing on stage to acting in movies."
+          },
+          {
+            "id": "b",
+            "text": "She prefers acting in movies because they pay better."
+          },
+          {
+            "id": "c",
+            "text": "She prefers recording books to acting."
+          },
+          {
+            "id": "d",
+            "text": "She prefers watching plays to performing in them."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Matnda: \"The actress prefers performing on stage to acting in movies.\" Kinoda yaxshiroq to'lashadi, lekin u odamlar oldida chiqishni yoqtiradi.",
+      "topic_tag": "entertainment"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Emma Flynn plays two musical instruments: the violin and the piano.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri: \"Yes, I also play the piano. I've played both since I was very young.\"",
+      "topic_tag": "music"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with WOULD RATHER structure. (Men dramadan ko'ra komediyani afzal ko'raman.)",
+      "payload": {
+        "text_template": "I'd rather see a comedy ___ a drama.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "than"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Would rather* dan keyin ikkinchi tanlov **than** bilan qo'shiladi: *I'd rather see a comedy than a drama.*",
+      "topic_tag": "would rather"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each theater word with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "actress",
+            "right": "a woman actor"
+          },
+          {
+            "left": "stage",
+            "right": "the area in the theater where actors perform"
+          },
+          {
+            "left": "row",
+            "right": "a line of seats in a theater or stadium"
+          },
+          {
+            "left": "award",
+            "right": "something a person receives for doing a good job"
+          },
+          {
+            "left": "furthermore",
+            "right": "in addition; besides"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar \"Local actress in town this weekend\" maqolasidan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a correct sentence with PREFER.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "prefer"
+          },
+          {
+            "id": "w3",
+            "text": "swimming"
+          },
+          {
+            "id": "w4",
+            "text": "to"
+          },
+          {
+            "id": "w5",
+            "text": "jogging"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Qolip: prefer + gerundiy + **to** + gerundiy. *To* dan keyin -ing shakli keladi.",
+      "topic_tag": "prefer"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"I strongly dislike that type of music.\" Which phrase has the same meaning?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "I can't stand that type of music."
+          },
+          {
+            "id": "b",
+            "text": "I'd rather listen to that type of music."
+          },
+          {
+            "id": "c",
+            "text": "I have a talent for that type of music."
+          },
+          {
+            "id": "d",
+            "text": "I feel likewise about that type of music."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Can't stand* = qattiq yoqtirmaslik, chiday olmaslik.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with ENOUGH in the correct place. (Pol testdan o'tish uchun yetarli darajada o'qimadi.)",
+      "payload": {
+        "text_template": "Paul didn't study ___ to pass the test.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "enough"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Enough* fe'l va ravishdan keyin turadi, keyin esa *to*-infinitiv keladi.",
+      "topic_tag": "enough"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Emma's violin was made in 1716. What kind of violin is it?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "An antique violin."
+          },
+          {
+            "id": "b",
+            "text": "A modern violin."
+          },
+          {
+            "id": "c",
+            "text": "A classical concert."
+          },
+          {
+            "id": "d",
+            "text": "A humorous instrument."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Antique* — juda eski va qimmatli buyum. 1716-yilda yasalgan skripka — antiqa buyum.",
+      "topic_tag": "music"
+    }
+  ]
+}

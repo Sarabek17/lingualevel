@@ -201,8 +201,32 @@ backend/
 └── scripts/
     ├── create_admin.py          # birinchi admin yaratish
     ├── seed_demo.py             # demo kontent (dev uchun)
+    ├── seed_alc.py              # ALC darsliklaridan asosiy kontent importi
+    ├── alc_content/             # bookNN/lessonN.json — tayyorlangan darslar
     └── check_offline.py         # buildda tashqi URL qidiradi (CDN qochqinlari)
 ```
+
+### ALC kontent importi (`scripts/seed_alc.py`)
+
+Klient bergan 30 ta ALC (American Language Course) darsligi platformaning asosiy
+o'quv kontenti. Manba `alc_content/bookNN/lessonN.json` fayllarida — har dars
+sarlavha, bo'limlar (`text` markdown / `audio` / `game` / `writing` / `speaking`),
+lug'at va test savollari bilan.
+
+- **Daraja taqsimoti** (klient talabi): Books 1-6 = A1, 7-12 = A2, 13-18 = B1,
+  19-24 = B2, 25-30 = C1. Har kitob = bitta modul, har dars = bitta Lesson;
+  5-dars (Review) = `is_checkpoint` (o'tmasdan keyingi modul ochilmaydi).
+- **Audio**: `ALC_MEDIA_DIR` (standart `/app/alc_media`, compose'da bind mount)
+  papkasidagi mp3 fayllar `MediaService` orqali media volume'ga yoziladi va
+  audio bo'limga biriktiriladi. Papka bo'sh bo'lsa import ogohlantirish bilan
+  audiosiz davom etadi.
+- **Idempotent**: mavjud kitob moduli o'tkazib yuboriladi; `--replace` bayrog'i
+  eski modulni (va darslarini) soft-delete qilib qaytadan yozadi.
+- Import oldidan **validator** ishlaydi: bo'lim/o'yin/savol payload formatlari,
+  crossword uchun so'z uzunligi, audio fayl mavjudligi. Xato bo'lsa import
+  umuman boshlanmaydi (yarim holat bo'lmasligi uchun).
+
+Ishga tushirish: `python -m scripts.seed_alc [--books 1-30] [--replace] [--validate-only]`
 
 ### Backend qat'iy qoidalari
 

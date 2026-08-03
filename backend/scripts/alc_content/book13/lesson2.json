@@ -1,0 +1,237 @@
+{
+  "book": 13,
+  "lesson": 2,
+  "title": "Materials People Use",
+  "title_uz": "Odamlar ishlatadigan materiallar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Materials People Use\n\nBu darsda materiallar (metall, shisha, plastmassa, charm, jun, ipak, oltin, kumush) va ularni qayta ishlash (*recycling*) haqida gaplashamiz. Grammatikada esa muloyim tarzda ruxsat so'rashni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- name **materials**: metal, glass, plastic, rubber, leather, wool, cotton, silk, gold, silver\n- talk about **recycling** at a base and at home\n- **count** noncount materials: *a piece of paper*, *a sheet of glass*, *a pound of metal*\n- use nouns as modifiers (**compound nouns**): *a baseball glove*, *a leather belt*\n- politely ask for, give, and deny **permission**: *Could I ...? May I ...? Do you mind if I ...?*\n- review the **modals**: may, might, could, can, be able to"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Materials Lackland Air Force Base recycles\n\nLackland — Texas shtatidagi katta harbiy baza. U yerdagi qayta ishlash markazi haqida o'qing.\n\nLackland Air Force Base is a large military base in San Antonio, Texas. The Lackland Recycling Center does an important job for people living and working on base. The thousands of people who work and live there use many different **materials** every day. After people use these materials, they **throw them away** or recycle them.\n\nThe base collects hundreds of pounds of different materials that people **throw out**. The Recycling Center divides the recyclable materials by type, washes them, and then sells them to civilian companies. It collects materials like paper, **glass**, **plastic**, **metal**, **rubber**, **rock**, and **stone**.\n\nThe largest amount of material recycled by the center is cardboard. Boxes are made of cardboard, which is a very heavy, strong paper that is usually brown in color. Almost everything that Lackland buys comes in a box. That is why more than half the material Lackland recycles is cardboard.\n\nThe materials civilian companies buy most often are recycled paper, glass and plastic bottles, empty metal cans, old rubber tires, and newspaper. These companies take the items and use them to make other things. For example, **iron**, which is a strong, hard metal, is used by factories to make machine parts.\n\nThe center can't sell some materials because civilian companies can't use them. Ammunition, which is made of metal, is one of them. The Recycling Center cuts it into very small pieces. Then, this metal is used to make ammunition again.\n\n**Guess the material:**\n\n1. People use this material to write on. Today, factories sometimes make it from recycled newspapers and old clothes. (*paper*)\n2. It's light and strong. It can be hard or soft. When you heat it, you can easily change its shape. (*plastic*)\n3. This is a hard material that you can see through. Bottles made of it are frequently clear, green, or brown. (*glass*)\n4. Car tires are usually made of this material. (*rubber*)\n5. This material is made from the skin of animals. We use it to make purses, wallets, shoes, and belts. (*leather*)"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "gold", "uz": "oltin"},
+        {"en": "silver", "uz": "kumush"},
+        {"en": "iron", "uz": "temir"},
+        {"en": "glass", "uz": "shisha"},
+        {"en": "leather", "uz": "charm"},
+        {"en": "wool", "uz": "jun"},
+        {"en": "cotton", "uz": "paxta mato"},
+        {"en": "rubber", "uz": "rezina"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How to count materials\n\nKo'pchilik materiallar **noncount** (sanalmaydigan) otlardir. Ularni sanash uchun oldiga o'lchov so'zi, idish yoki shakl nomi qo'yiladi.\n\n- **a pound of** paper / plastic / metal\n- **a piece of** metal / glass / paper / plastic / wood\n- **a sheet of** paper / plastic / glass\n\n**Jim:** Can I borrow some paper from you?\n**Anne:** I don't think I brought much paper. Let me check to see how many **sheets of paper** I have. I'm sorry, but I left my big notebook at home. I have only a few **pieces of** white paper with me. I also have several pieces of blue paper, but I doubt that you want that color.\n**Jim:** I don't need much, just some for writing down new information. If you don't mind, you can just give me two sheets of blue paper. I'd really appreciate it.\n**Anne:** No problem, I'll use the blue ones. You can have these two pieces of white paper. I have to leave early today because I have an appointment.\n**Jim:** Thanks a lot. I guess I **owe** you a few sheets of paper now. I'll **pay** you **back** the next time we have class."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Recycling at home\n\nUyda qayta ishlash qanday tashkil etiladi? Matnni o'qing va ajratilgan phrasal verb'larga e'tibor bering.\n\nWhen people want to recycle paper, plastic, glass, and metal at home, they have to collect the materials they have used. They put the bottles, cans, and newspaper into plastic bins or cardboard boxes. Sometimes they write the name of the material on the outside of the bin. Then everyone in the family knows where to put their recycling.\n\nIn some towns and cities, people have to deliver the materials to a recycling center. In other places, people can **put out** their recycling in front of their houses, and the city's recycling truck will **pick** it **up**. Once a week, they carry out their bins and put them next to the street. On that day, a collection truck drives **past** to **take away** the recycling. Every week, people repeat these steps and **do them over** again. First, they collect recycling materials. Then, they divide them by type. Finally, they put out their bins or boxes.\n\nSometimes people forget to put their bins out. If the sound of the truck **wakes** them **up** and they're quick, they can still put out the things they need to **throw away**. But if they're late, the truck driver won't see any bins, and he'll drive past and not stop.\n\n**Foydali iboralar:** throw away = throw out (tashlamoq) · put out (tashqariga qo'ymoq) · pick up (olib ketmoq, ko'tarmoq) · wake up (uyg'otmoq) · do over (qaytadan qilmoq) · take away (olib ketmoq)"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using nouns as modifiers (compound nouns)\n\nBirinchi ot ikkinchisini aniqlaydi: *baseball* + *a glove* = **a baseball glove**. Birinchi ot doim BIRLIKDA bo'ladi.\n\nJim plays baseball. He's a **baseball player**. He plays the game on a large field. Part of the field is in the shape of a diamond. Each corner of the **baseball diamond** has a base.\n\nJim always wears a **baseball cap** when he plays. When it's his turn to hit the ball, he uses a bat made of wood. Some players use **baseball bats** made of metal, but Jim likes wood. When his team is catching instead of hitting, he uses a large **baseball glove** made of leather to catch the ball.\n\nBir necha otni birga ishlatish mumkin: *a **leather baseball glove***, *a **plastic salad fork***.\n\n**Ko'proq misollar:**\n\n- The store next door sells shoes. It's a **shoe store**.\n- Cindy takes classes at night. She takes **night classes**.\n- The machine in the hall makes ice. It's an **ice machine**.\n- Henry has an ache in his stomach. He has a **stomachache**.\n- This paper gives you the news. Read the **newspaper**.\n- bus + stop = **bus stop** · credit + card = **credit card** · train + station = **train station** · library + book = **library book** · dining + room = **dining room**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "bracelet", "uz": "bilaguzuk"},
+        {"en": "necklace", "uz": "bo'yinga taqiladigan zeb"},
+        {"en": "diamond", "uz": "olmos"},
+        {"en": "silver", "uz": "kumush"},
+        {"en": "copper", "uz": "mis"},
+        {"en": "jewelry", "uz": "zargarlik buyumlari"},
+        {"en": "earrings", "uz": "sirg'alar"},
+        {"en": "chain", "uz": "zanjir"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Shopping for jewelry with only $75 to spend\n\nLeytenant Barnes onasiga tug'ilgan kun sovg'asi izlamoqda. Zargarlik do'konidagi suhbatni o'qing.\n\n**Lt Barnes:** Good afternoon, ma'am. You have some beautiful **bracelets** in your store window. Could I see them?\n**Clerk:** You certainly may. Our bracelets are made of **gold**, **silver**, or **copper**.\n**Lt Barnes:** My mother's very **fond of** gold. She likes to wear it a lot. Could you show me the gold bracelets? I plan to give her **jewelry** for her birthday.\n**Clerk:** Take a look at this one. It's a **chain** with ten **diamonds**. We also have a matching **necklace**. If your mother likes to wear **rings** on her fingers, we have a ring to go with it as well.\n**Lt Barnes:** Diamonds are so expensive. Do you have anything else? I saw in the newspaper today that you're having a sale.\n**Clerk:** That's right, we are. How much do you want to spend?\n**Lt Barnes:** Only about $75.\n**Clerk:** Well, then, **allow** me to offer a solution. The beautiful pair of gold **earrings** that you saw in the newspaper costs just $59. If your mother's fond of gold, she'll surely wear them often.\n**Lt Barnes:** They're beautiful. I'll take them. Could you put the earrings in a box and tie it up with some gold string? I'm going away to visit my mother today.\n**Clerk:** Certainly, sir. I'd be happy to make a pretty package for you.\n\n**Eslab qoling:**\n\n- A **diamond** is the hardest natural material we can find in the earth.\n- **Silver** is a shiny gray metal; **gold** is a shiny yellow metal that is very expensive.\n- Glass **stones** in jewelry are man-made and not natural materials."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A man-made material that's easy to care for\n\nAdam va Emily ko'ylak reklamasini muhokama qilmoqda. Tabiiy (*natural*) va sun'iy (*man-made*) materiallarni solishtiring.\n\n**Adam:** Honey, can you come here to take a look at this Smith Brothers' advertisement? It's for a shirt with a matching **silk** tie. I really like the way they look together.\n**Emily:** Yes, it looks nice, but the shirt's not 100% **cotton**. It's a **man-made** material that's 65% cotton, 30% **polyester**, and 5% **nylon**. I don't think you'll like it.\n**Adam:** Oh, but I'm sure I will. This kind of material is really easy to care for. My friends at work have it. They say that you just wash it in cold water and hang it up to dry. You can wear it again in less than an hour. It's perfect for trips and vacations.\n**Emily:** If that's true, a wash-and-wear shirt would be good to have. Right now, you have only cotton and **wool** shirts. I like them because they're made of **natural** materials. But this shirt might be a good choice for the summer.\n**Adam:** I think I'll go to the store and buy it during their summer sale. I need to get a brown **leather** belt, too. Did you know that I have a little extra money? Tim paid me back the $75 he **owed** me.\n**Emily:** I'm sure you **appreciate** getting your money back. Do you mind if I come to the store with you?\n\n**Natural materials:** cotton, wool, silk, leather, stone, gold, silver, iron\n\n**Man-made materials:** polyester, nylon, plastic, glass"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *could* to politely ask permission\n\nRuxsat so'rashda **could**, **may** va **can** bir xil ishlatiladi, lekin *could* eng muloyimi.\n\n**Lt Tran:** Could I please borrow your dictionary tonight?\n**Lt Como:** Sure, you can have it until tomorrow morning.\n\n**Students:** Ms. Pim, could we leave ten minutes early today, please?\n**Teacher:** I'm sorry. You can't. We have too much work to do before class ends.\n\n**Savol shakllari:**\n\n- **Could** I (please) borrow your dictionary?\n- **May** I see some identification?\n- **Can** we leave early today, please?\n\n**HA javoblar:** Yes, you can. · Certainly. · Of course. · Sure.\n\n**YO'Q javoblar:** No, you can't. · I'm sorry. You can't. · Sorry, but ...\n\nYO'Q javobga odatda sabab qo'shiladi:\n\n- Could I use your pen, please? — I'm sorry. You can't. It doesn't work.\n- May we smoke here? — No, you can't. Please go outside.\n- Could we visit you tonight? — I'm sorry, but I won't be home."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: More ways of asking permission\n\nRuxsat so'rashning boshqa yo'llari: *Do you mind if I ...?* va *Is it okay if I ...?*\n\n**Mr. Wilson:** Do you mind if I smoke?\n**Ms. Lopez:** No, I don't mind. But you can't smoke inside this building.\n**Mr. Wilson:** Is it okay if I smoke outside?\n**Ms. Lopez:** Yes, it's okay. But you may only smoke 25 feet away from the building.\n**Mr. Wilson:** Thanks. Where can I put out my cigarette?\n**Ms. Lopez:** There's a sign outside that says to put cigarettes out in the **ashtrays**.\n\n**Diqqat:** *Do you mind if I ...?* savoliga **No, I don't mind** javobi RUXSAT berilgani anglatadi.\n\n**Boshqa misollar:**\n\n- Do you mind if I bring my friend to your party? — No, I don't mind. Please bring him.\n- Could I please drink my coffee in the classroom? — I'm sorry. You can't. Food and drinks stay outside.\n- Is it okay if we take pictures of the graduation? — Yes, of course.\n- Is it okay if I open the window? — Please, don't. There's too much noise outside."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "material", "uz": "material, xomashyo"},
+        {"en": "plastic", "uz": "plastmassa"},
+        {"en": "natural", "uz": "tabiiy"},
+        {"en": "polyester", "uz": "polyester"},
+        {"en": "leather", "uz": "charm"},
+        {"en": "diamond", "uz": "olmos"},
+        {"en": "rubber", "uz": "rezina"},
+        {"en": "metal", "uz": "metall"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Modal review\n\nModal fe'llarning to'rt asosiy vazifasi:\n\n**1. 50% ehtimol — may, might, could**\n\n- I **may** stay late at the office tonight if I have too much work to do.\n- They **might not** come with us if they arrive late.\n- It **could** rain tonight. Look at those clouds!\n\n**2. Hozirgi qobiliyat — can, be able to**\n\n- She **can** swim two miles, but she can't do it quickly.\n- He **is able to** speak French.\n\n**3. O'tgan zamon qobiliyati — could, be able to**\n\n- Sam **couldn't** come to the party yesterday.\n- He **was able to** run six miles yesterday.\n\n**4. Ruxsat — may, can, could**\n\n- **May** I borrow your pen?\n- **Can** we smoke in here?\n- **Could** I use your phone?\n\n**Ma'nodosh gaplar:**\n\n- May I sit here? = Is it okay if I sit next to you?\n- Can I borrow your pen, please? = Do you mind if I use it?\n- I couldn't hear the teacher. = I wasn't able to hear her.\n- I may go. I don't know. = I might go.\n- I might not pass the test. = I could fail the test."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short summary (2-3 sentences) of this paragraph: \"Steel is a metal that people use every day. It's a man-made material that is made of iron plus smaller amounts of one or more other metals. Steel is harder and stronger than iron, factories can make it into different shapes, and it doesn't easily rust. Steel is used to make vehicles and machines, and it's also in refrigerators, stoves, washing machines, knives, forks, and spoons.\" Yaxshi summary asosiy fikrni beradi, sizning fikringizni ko'rsatmaydi va juda qisqa bo'ladi."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. Situation: you are a mechanic and you need to leave work three hours early to pick up a relative at the airport. Ask your boss for permission with *Could I ...?*, *May I ...?* or *Is it okay if I ...?* Your partner (the boss) gives or denies permission and explains why. Sherigingiz bilan rol o'ynang: biri ruxsat so'raydi, ikkinchisi ruxsat beradi yoki rad etib sababini tushuntiradi.",
+      "reference": "Mechanic: Excuse me, sir. Could I please leave three hours early today? I have to go to the airport to pick up a relative who doesn't speak English. Boss: I'm sorry, but you can't. Several mechanics didn't report for work this morning, and the customers are in a hurry to get their cars back. Is it okay if you leave one hour early instead? Mechanic: Yes, that's okay. Thank you. I really appreciate it."
+    }
+  ],
+  "vocab": [
+    {"term": "material", "translation": "material, xomashyo", "transcription": "/məˈtɪriəl/", "example": "The base collects hundreds of pounds of different materials."},
+    {"term": "metal", "translation": "metall", "transcription": "/ˈmetl/", "example": "Empty metal cans can be recycled."},
+    {"term": "iron", "translation": "temir", "transcription": "/ˈaɪərn/", "example": "Iron is a strong, hard metal used to make machine parts."},
+    {"term": "copper", "translation": "mis", "transcription": "/ˈkɑːpər/", "example": "Our bracelets are made of gold, silver, or copper."},
+    {"term": "gold", "translation": "oltin", "transcription": "/ɡoʊld/", "example": "My mother is very fond of gold."},
+    {"term": "silver", "translation": "kumush", "transcription": "/ˈsɪlvər/", "example": "Silver is a shiny gray metal that jewelry can be made of."},
+    {"term": "plastic", "translation": "plastmassa", "transcription": "/ˈplæstɪk/", "example": "They put the bottles into plastic bins."},
+    {"term": "rubber", "translation": "rezina", "transcription": "/ˈrʌbər/", "example": "Car tires are usually made of rubber."},
+    {"term": "glass", "translation": "shisha", "transcription": "/ɡlæs/", "example": "Windows are usually made of clear glass."},
+    {"term": "leather", "translation": "charm", "transcription": "/ˈleðər/", "example": "I need to get a brown leather belt."},
+    {"term": "wool", "translation": "jun", "transcription": "/wʊl/", "example": "In cold climates, people wear sweaters made of wool."},
+    {"term": "cotton", "translation": "paxta mato", "transcription": "/ˈkɑːtn/", "example": "The shirt is 65% cotton, 30% polyester, and 5% nylon."},
+    {"term": "silk", "translation": "ipak", "transcription": "/sɪlk/", "example": "Many beautiful ties are made of silk."},
+    {"term": "stone", "translation": "tosh; qimmatbaho tosh", "transcription": "/stoʊn/", "example": "Glass stones in jewelry are man-made."},
+    {"term": "jewelry", "translation": "zargarlik buyumlari", "transcription": "/ˈdʒuːəlri/", "example": "I plan to give her jewelry for her birthday."},
+    {"term": "bracelet", "translation": "bilaguzuk", "transcription": "/ˈbreɪslət/", "example": "Women wear bracelets around their wrists."},
+    {"term": "necklace", "translation": "bo'yinga taqiladigan zeb, marjon", "transcription": "/ˈnekləs/", "example": "We also have a matching necklace."},
+    {"term": "diamond", "translation": "olmos", "transcription": "/ˈdaɪəmənd/", "example": "It's a chain with ten diamonds."},
+    {"term": "man-made", "translation": "sun'iy, inson yasagan", "transcription": "/ˌmænˈmeɪd/", "example": "Polyester and nylon are man-made materials."},
+    {"term": "natural", "translation": "tabiiy", "transcription": "/ˈnætʃrəl/", "example": "Cotton and wool are natural materials."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which material does Lackland Air Force Base recycle the most?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "cardboard"},
+          {"id": "b", "text": "glass bottles"},
+          {"id": "c", "text": "old rubber tires"},
+          {"id": "d", "text": "ammunition"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bazaga keladigan hamma narsa quti (cardboard) ichida keladi, shuning uchun qayta ishlanadigan materialning yarmidan ko'pi karton.",
+      "topic_tag": "recycling"
+    },
+    {
+      "type": "true_false",
+      "prompt": "*Throw away* means the same as *throw out*.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "throw away va throw out — bir xil ma'no: axlatga tashlamoq.",
+      "topic_tag": "phrasal-verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the polite request.",
+      "payload": {
+        "text_template": "___ I leave early today? — Yes, you can.",
+        "blanks": [{"id": 1, "accepted": ["Could", "May", "Can"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ruxsat so'rashda Could / May / Can ishlatiladi; Could eng muloyimi.",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each description with the right word.",
+      "payload": {
+        "pairs": [
+          {"left": "the hardest natural material we can find in the earth", "right": "diamond"},
+          {"left": "a piece of jewelry a person wears around the wrist", "right": "bracelet"},
+          {"left": "a shiny gray metal that jewelry can be made of", "right": "silver"},
+          {"left": "a shiny yellow metal that is very expensive", "right": "gold"},
+          {"left": "a material made from the skin of animals", "right": "leather"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Materiallar va zargarlik buyumlari nomlarini ta'riflari bilan solishtiring.",
+      "topic_tag": "materials"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to ask permission.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Could"},
+          {"id": "w2", "text": "I"},
+          {"id": "w3", "text": "borrow"},
+          {"id": "w4", "text": "the"},
+          {"id": "w5", "text": "car"},
+          {"id": "w6", "text": "tonight?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Ruxsat so'rash tartibi: Could + I + fe'l + qolgan qismi.",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"Is it okay if I smoke?\" Which answer denies permission politely?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Sorry, but you can't smoke in the building."},
+          {"id": "b", "text": "Yes, it's okay."},
+          {"id": "c", "text": "No, I don't mind."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Rad etganda odatda sabab qo'shiladi: Sorry, but ... . \"No, I don't mind\" esa aslida ruxsat berish demakdir.",
+      "topic_tag": "permission"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank. (Sanalmaydigan materialni sanash uchun o'lchov so'zi kerak.)",
+      "payload": {
+        "text_template": "I have only a few ___ of white paper with me.",
+        "blanks": [{"id": 1, "accepted": ["pieces", "sheets"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "paper — noncount ot, shuning uchun a piece of / a sheet of paper deyiladi.",
+      "topic_tag": "count-materials"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Jim uses a large glove made of leather to catch the ball. What do we call it?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a leather baseball glove"},
+          {"id": "b", "text": "a baseball leather glove"},
+          {"id": "c", "text": "a glove leather baseball"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Material nomi eng oldinda turadi: a leather baseball glove. Aniqlovchi otlar doim birlikda bo'ladi.",
+      "topic_tag": "compound-nouns"
+    }
+  ]
+}

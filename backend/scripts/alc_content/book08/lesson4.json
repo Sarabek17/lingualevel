@@ -1,0 +1,245 @@
+{
+  "book": 8,
+  "lesson": 4,
+  "title": "Leave a Message",
+  "title_uz": "Xabar qoldiring",
+  "skill": "speaking",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Leave a Message\n\nBu darsda telefonda kimnidir so'rash, xabar qoldirish, kvartira ijaraga olish haqida gaplashish, *tell* bilan buyruq gaplar tuzish va vaqtni (soatdan oldin/keyin) aytishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- make and respond to requests to speak to someone on the phone\n- leave and take a **message**\n- rent an **apartment**: rent, deposit, manager\n- use **tell** in imperative sentences\n- say the time **before** and **after** the hour\n- use time phrases: **until, till, from, to**\n\n**Useful phrases:**\n\n- May I speak to Tom? — Hold on, please.\n- Can you hold the line? — He's not here at the moment.\n- Can I take a message? — I want to leave a message.\n- Can he call you back? — He'll return your call tomorrow."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Can you hold, please?\n\n**Hold the line / hold on** — telefonni qo'ymay kutib turing. **At the moment** — hozir.\n\n*In the morning...*\n\n**Secretary:** Sunnyside Apartments.\n**LtCol Day:** Hi. I'm calling about the **apartment** you have **for rent**.\n**Secretary:** I'll get the **manager**. Can you **hold** the line?\n**LtCol Day:** Sure.\n**Secretary:** I'm sorry. He's not here **at the moment**. He'll **be back** at 1 p.m. Can you **call back** later?\n**LtCol Day:** Yes. Thank you.\n\n*Later that day...*\n\n**Secretary:** Hello. Sunnyside Apartments.\n**LtCol Day:** Hi. I need to rent an apartment. I called earlier about the apartment you have.\n**Secretary:** Oh, yes. **Hold on** a moment.\n**Manager:** Hello. I **manage** these apartments. Would you like to see one today?\n**LtCol Day:** No, thanks. I can't today. Can I **wait until** tomorrow?\n**Manager:** Yes. Any time tomorrow is fine. I'll be here all day."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: I'd like to rent an apartment\n\nKvartira ijarasi: **rent** — ijara haqi, **deposit** — garov puli, **basement** — yerto'la, **residence** — turar joy.\n\n*The next day on the phone...*\n\n**LtCol Day:** Hi. Is the apartment manager there?\n**Manager:** Speaking. What can I do for you?\n**LtCol Day:** I spoke with you yesterday about the apartment for rent. Can I see it today?\n**Manager:** Yes. When can you be here?\n**LtCol Day:** I can leave here in just a moment. I can be there in about thirty minutes.\n**Manager:** Okay. I'll **wait for** you.\n\n*At the apartment building...*\n\n**Manager:** What **kind of** apartment are you **looking for**?\n**LtCol Day:** One with two **bedrooms**, but not very expensive.\n**Manager:** I have a fine **residence** for you. It's one of our nicest apartments. The living room is very sunny. And some apartments have a **garden** for flowers or vegetables. You can see it from your **dining room** window.\n\n*In the apartment...*\n\n**LtCol Day:** It's beautiful, but the second bedroom is very small. It won't **hold** all my things.\n**Manager:** Well, each apartment also has a big room in the **basement**. And there's a gym for exercising in the basement.\n**LtCol Day:** Good. How much is the **rent**?\n**Manager:** The rent for this apartment is $675.\n**LtCol Day:** Do you need a **deposit**?\n**Manager:** Yes. The deposit is also $675. You pay it before you move in.\n**LtCol Day:** Okay. I'll think about the apartment tonight. I'll tell you tomorrow.\n**Manager:** That's fine. Call any time tomorrow and leave a message on my **answering machine**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "apartment", "uz": "kvartira"},
+        {"en": "rent", "uz": "ijara haqi"},
+        {"en": "deposit", "uz": "garov puli"},
+        {"en": "manager", "uz": "boshqaruvchi"},
+        {"en": "basement", "uz": "yerto'la"},
+        {"en": "bedroom", "uz": "yotoqxona"},
+        {"en": "dining room", "uz": "ovqatlanish xonasi"},
+        {"en": "garden", "uz": "bog', gulzor"},
+        {"en": "message", "uz": "xabar"},
+        {"en": "moment", "uz": "lahza, daqiqa"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: What kind of ... ?\n\n**Kind of** — turi, qanaqa. Savol: *What kind of ... ?*\n\n- What kind of airplane is that? — A military jet.\n- What kind of thermometer do you need? — Fahrenheit.\n- What kind of fruit do you like to eat? — Bananas.\n- What kind of change does it take? — Nickels and dimes.\n- What kind of apartment will you rent? — One with 1 bedroom.\n- What kind of sport do you play? — Soccer.\n- What kind of weather will we have? — Cold and rainy.\n- What kind of vehicle do you drive? — A truck.\n- What kind of phone call did you make? — Long distance.\n\n**Choose the best word:**\n\n1. I must go now. I cannot **wait**.\n2. I'd like to **rent** an apartment with three bedrooms.\n3. I can't find my keys. I'm **looking** for them now.\n4. Mr. Willis **manages** a furniture factory.\n5. The manager's not here now. She'll **be back** after lunch.\n6. Your friend Jack called you this morning. He wants you to **call him back**.\n7. What's in your hand? What are you **holding**?\n8. Please **wait for** me. I'll go with you in a minute."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using tell in imperative sentences\n\nBoshqa odamga xabar yetkazishni so'rashda **Tell + kishi + (that) + gap** qolipi ishlatiladi. Inkor shakli: **Don't tell ...**\n\n**Form:** Tell **me / him / her / us / them / Tom / the teacher** (that) you are fine.\n**Negative:** Don't tell me / him / her / us / them (that) the plane departed.\n\n**Examples from the office:**\n\n**Sgt Jones:** Sir, Captain Johnson is on line one.\n**Col Irving:** **Tell him that** I'll call him back this afternoon.\n\n**Vicky:** Did Cheryl tell you about her problem?\n**Tina:** No, and please **don't tell her** I know about it.\n\n**Lt Kline:** Sir, your wife is waiting on line two.\n**Maj Bush:** I'm busy now. **Tell her** I'll return her call in about an hour.\n\n**Ms. Moore:** Mr. Butler, Ms. Peters is waiting to see you.\n**Mr. Butler:** **Don't tell her that** I'm here. **Tell her that** I just left.\n\n**Practice:**\n\n- Dinner is ready. (children) → **Tell the children that dinner is ready.**\n- Sam doesn't feel well. (the teacher) → **Tell the teacher that Sam doesn't feel well.**\n- I heard their conversation. (don't / them) → **Don't tell them that I heard their conversation.**\n- Her husband called about an hour ago. (Karen) → **Tell Karen that her husband called about an hour ago.**\n- I'll pick him up at a quarter till eight. (Sergeant Kennedy) → **Tell Sergeant Kennedy that I'll pick him up at a quarter till eight.**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Saying time before and after the hour\n\nSoatdan oldingi vaqt uchun **till / to / until**, keyingi vaqt uchun **after / past** ishlatiladi.\n\n**Before the hour (soatgacha):**\n\n1. It's five **till** four. (3:55)\n2. It's five minutes till four.\n3. It's 20 minutes **until** six. (5:40)\n4. It's 20 **to** six.\n5. It's ten to two. (1:50)\n6. It's a quarter **till** nine. (8:45)\n\n**After the hour (soatdan keyin):**\n\n1. It's five **past** four. (4:05)\n2. It's five minutes **after** four.\n3. It's 20 minutes past six. (6:20)\n4. It's 20 after six.\n5. It's **half past** nine. (9:30)\n6. It's a **quarter after** nine. (9:15)\n\n*Diqqat:* faqat *It's half past five* yoki *It's five thirty* deyiladi. *Half after* hech qachon ishlatilmaydi.\n\n**Military time → written time:**\n\n- 1040 → It's twenty till eleven.\n- 1525 → It's twenty-five past three.\n- 2115 → It's a quarter after nine.\n- 2355 → It's five till midnight.\n- 0705 → It's five after seven."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "hold on", "uz": "kutib turing"},
+        {"en": "call back", "uz": "qayta qo'ng'iroq qilmoq"},
+        {"en": "be back", "uz": "qaytib kelmoq"},
+        {"en": "wait for", "uz": "kutmoq"},
+        {"en": "look for", "uz": "izlamoq"},
+        {"en": "leave a message", "uz": "xabar qoldirmoq"},
+        {"en": "half past", "uz": "yarim (soat o'tib)"},
+        {"en": "a quarter after", "uz": "chorak o'tib"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Time phrases — until, till, from, to\n\n**Until / till** — biror vaqtgacha; **from ... to / until / till** — biror vaqtdan biror vaqtgacha.\n\n- Lisa studies math **until** five o'clock every day.\n- We'll be on vacation **till** Sunday, July 31st.\n- She watches TV **from** ten **to** ten thirty.\n- They're on vacation **from** Monday **until** Friday.\n- I exercise **from** 6:00 **to** 7:00.\n\n**David's schedule:** 8:00-11:15 classes, 11:15-12:00 lunch, 12:00-3:00 classes, 3:00-6:00 free time, 6:00-7:00 dinner, 7:00-9:00 study, 9:00-10:30 watch TV, 10:30-7:00 sleep.\n\n- David has classes **from 12:00 until 3:00** in the afternoon.\n- After class, David has free time **from 3:00 to 6:00**.\n- David studies **from 7:00 till 9:00** in the evening.\n- David sleeps **from 10:30 until 7:00** in the morning.\n\n**With negatives:** *won't / can't / didn't ... until / till*\n\n- When do you graduate? — **Not until** August.\n- Lt Jones didn't learn about his new job **until** June 5th.\n- He **won't** arrive at the new base **until** June 15th.\n- He **can't** move into the new apartment **until** the 20th.\n- His family **won't** arrive **until** the 27th."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Alexander Graham Bell and the first US telephone\n\nTelefonni ixtiro qilgan Aleksandr Grexem Bell haqidagi matnni o'qing.\n\nAlexander Graham Bell was born on March 3, 1847, in Edinburgh, Scotland. He went to school in London, England. Later, in 1871, he moved to the United States. He was a teacher and also an **inventor**. He made things. These were new things that people could use, and Alexander Graham Bell made them for the first time.\n\nBell was a teacher. He taught **deaf** people. These people could not hear. Because these people couldn't hear, they usually couldn't talk. Bell taught them how to use a new language. This language used the lips, tongue, and throat to make sounds. In 1872, Bell began a school for the deaf. Later, his school was part of Boston University. At that time, Bell was also a professor at Boston University.\n\nYears earlier, when Bell was just eighteen years old, he began to think about using electricity to send sounds. Then in 1874, he started to make a telephone. He worked hard on it for two years. On March 10, 1876, his invention worked. On that day, Bell used his telephone. He said to his friend, James Watson, \"Watson, come here! I want you.\" A year later, Bell started the Bell Telephone Company.\n\n**Main ideas:**\n\n- Paragraph 2: Bell taught deaf people a new language.\n- Paragraph 3: Bell made and spoke on the first telephone.\n\n**Guess the meaning from the context:**\n\n- Bell was **born** in Edinburgh. → came into the world\n- He taught **deaf** people. → people who couldn't hear\n- He wanted to use electricity to **send sounds**. → over a line\n\n**Bell's inventions in order:** Bell thought of and made many new things. In 1876, he made the first telephone in the US. Then, he started the first telephone company in the US. Later, in 1886, he began to work on a record player. After the record player, Bell worked on an early airplane. In 1917, Bell made a fast boat that could travel on top of water."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: May I take a message?\n\nTelefonga javob berish va xabar olish suhbatlari.\n\n**Dialog 1**\n\n**Irene:** Hello?\n**David:** Hello. May I speak with Mr. John Barry?\n**Irene:** I'm sorry, he's not here. **May I take a message?**\n**David:** Yes. Please tell him that David Smith called. My number is 555-3458.\n**Irene:** 5-5-5-3-4-5-8?\n**David:** That's right. Thanks.\n**Irene:** You're welcome. Goodbye.\n\n**Dialog 2**\n\n**Ken:** Hello?\n**Jane:** Hi. This is Jane. Is Ed home?\n**Ken:** Hi, Jane. Ed's not here right now. I'll tell him that you called.\n**Jane:** Okay. He has my number.\n**Ken:** Okay. Goodbye.\n\n**Dialog 3**\n\n**Customer:** Hello, may I speak with the manager?\n**Secretary:** I'll check. Can you **hold**, please? ... He's not here. Do you want to **leave a message**?\n**Customer:** Yes. This is Preston Jones. Can he **return my call**? My number is 555-4040.\n**Secretary:** I'll tell him, sir.\n\n**Dialog 4**\n\n**Mr. Green:** Hello. May I speak to Mr. Bowman?\n**Mrs. Lee:** What number are you calling?\n**Mr. Green:** 555-2225.\n**Mrs. Lee:** I'm sorry. You have the **wrong number**. This is 555-2224.\n**Mr. Green:** Oh, please excuse me.\n\n**A message form:** Date / Time / For / From / Phone # / Message — Called, Called you back, Will call again, Please call."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "answering machine", "uz": "avtojavob bergich"},
+        {"en": "residence", "uz": "turar joy"},
+        {"en": "kind of", "uz": "turi, qanaqa"},
+        {"en": "manage", "uz": "boshqarmoq"},
+        {"en": "hold", "uz": "ushlab turmoq, sig'dirmoq"},
+        {"en": "tell", "uz": "aytmoq, yetkazmoq"},
+        {"en": "until", "uz": "-gacha"},
+        {"en": "for rent", "uz": "ijaraga beriladi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences\n\nGapni o'qing va to'g'ri xulosani tanlang.\n\n1. Captain Smith put a deposit on an apartment. → **He wants to live there.**\n2. Mrs. Kessler is keeping dinner warm on the stove. → **It's not time to eat now.**\n3. Mr. Brown goes to the bank every day from 8:00 to 5:00. → **He works there.**\n4. \"I'd like a ticket to San Francisco.\" → **They're going to take a trip.**\n5. A person just came home and sat down without saying anything. → **A person felt very tired.**\n\n**Solving math problems in English:**\n\n- **add** 45 **to** 72\n- **subtract** 53 **from** your answer\n- **divide** the answer **by** 4\n- **multiply** the answer **by** 6"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play in groups of three, changing parts each time. Part A: You rented an apartment and need to move in tomorrow. Call your boss to ask for a vacation day. Part B: You are the secretary. The boss is not here. Take a message and get the caller's number. Part C: You are the boss. Call the worker back and say tomorrow is not a good day; find another day. Uch kishilik guruhda telefon suhbatini o'ynang: qo'ng'iroq qiluvchi, kotib (xabar oladi) va boshliq (qayta qo'ng'iroq qiladi).",
+      "reference": "A: Hello. May I speak to Mr. Carter, please? — B: I'm sorry, he's not here at the moment. May I take a message? — A: Yes. This is Sergeant Ali. I rented an apartment and I need a vacation day tomorrow. Can he call me back? My number is 555-7712. — B: I'll tell him, sir. ... C: Hello, Sergeant Ali. This is Mr. Carter. I got your message. Tomorrow isn't a good day. Can you wait until Friday?"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a telephone message for this call: the travel agent says the 10 a.m. flight tomorrow is now at 2:45 and calls Mr. Evans, who is having lunch. Fill in the form: Date, Time, For, From, Phone #, Message. Then rewrite this paragraph with correct punctuation: ron wanted to call his brother yesterday he picked up the receiver and dialed the number there wasnt a dial tone he thought his phone was not working then he saw a letter on the table he opened the letter and read it it said the phone is turned off until you pay your bill. Telefon xabari formasini to'ldiring va abzasni to'g'ri tinish belgilari bilan qayta yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "apartment", "translation": "kvartira", "transcription": "/əˈpɑːrtmənt/", "example": "I'm calling about the apartment you have for rent."},
+    {"term": "rent", "translation": "ijara haqi; ijaraga olmoq", "transcription": "/rent/", "example": "How much is the rent?"},
+    {"term": "deposit", "translation": "garov puli", "transcription": "/dɪˈpɑːzɪt/", "example": "The deposit is $675. You pay it before you move in."},
+    {"term": "manager", "translation": "boshqaruvchi", "transcription": "/ˈmænɪdʒər/", "example": "I'll get the manager."},
+    {"term": "manage", "translation": "boshqarmoq", "transcription": "/ˈmænɪdʒ/", "example": "I manage these apartments."},
+    {"term": "basement", "translation": "yerto'la", "transcription": "/ˈbeɪsmənt/", "example": "There's a gym for exercising in the basement."},
+    {"term": "bedroom", "translation": "yotoqxona", "transcription": "/ˈbedruːm/", "example": "I want an apartment with two bedrooms."},
+    {"term": "dining room", "translation": "ovqatlanish xonasi", "transcription": "/ˈdaɪnɪŋ ruːm/", "example": "You can see the garden from your dining room window."},
+    {"term": "garden", "translation": "bog', gulzor", "transcription": "/ˈɡɑːrdən/", "example": "Some apartments have a garden for flowers or vegetables."},
+    {"term": "residence", "translation": "turar joy", "transcription": "/ˈrezɪdəns/", "example": "I have a fine residence for you."},
+    {"term": "message", "translation": "xabar", "transcription": "/ˈmesɪdʒ/", "example": "May I take a message?"},
+    {"term": "answering machine", "translation": "avtojavob bergich", "transcription": "/ˈænsərɪŋ məˌʃiːn/", "example": "Leave a message on my answering machine."},
+    {"term": "moment", "translation": "lahza, daqiqa", "transcription": "/ˈmoʊmənt/", "example": "He's not here at the moment."},
+    {"term": "hold on", "translation": "kutib turmoq", "transcription": "/ˌhoʊld ˈɑːn/", "example": "Hold on a moment, please."},
+    {"term": "call back", "translation": "qayta qo'ng'iroq qilmoq", "transcription": "/ˌkɔːl ˈbæk/", "example": "Can you call back later?"},
+    {"term": "be back", "translation": "qaytib kelmoq", "transcription": "/bi ˈbæk/", "example": "He'll be back at 1 p.m."},
+    {"term": "wait for", "translation": "kutmoq", "transcription": "/ˈweɪt fɔːr/", "example": "Okay. I'll wait for you."},
+    {"term": "look for", "translation": "izlamoq", "transcription": "/ˈlʊk fɔːr/", "example": "What kind of apartment are you looking for?"},
+    {"term": "tell", "translation": "aytmoq, yetkazmoq", "transcription": "/tel/", "example": "Tell him that I'll call him back this afternoon."},
+    {"term": "kind (of)", "translation": "turi, xili", "transcription": "/kaɪnd əv/", "example": "What kind of fruit do you like to eat?"},
+    {"term": "half past", "translation": "yarim (soat o'tib)", "transcription": "/ˌhæf ˈpæst/", "example": "It's half past nine."},
+    {"term": "a quarter after", "translation": "chorak o'tib", "transcription": "/ə ˈkwɔːrtər ˈæftər/", "example": "It's a quarter after nine."},
+    {"term": "until", "translation": "-gacha", "transcription": "/ənˈtɪl/", "example": "Lisa studies math until five o'clock every day."},
+    {"term": "from ... to", "translation": "-dan -gacha", "transcription": "/frəm tuː/", "example": "I exercise from 6:00 to 7:00."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Someone calls and asks for your friend, but your friend is not at home. What do you say?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He's not here right now. May I take a message?"},
+          {"id": "b", "text": "He's not here right now. Goodbye."},
+          {"id": "c", "text": "Wrong number. Hang up, please."},
+          {"id": "d", "text": "Yes, he is. Hold the line."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Odobli javob: uy egasi yo'qligini aytib, xabar olishni taklif qilinadi.",
+      "topic_tag": "telephone-messages"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the imperative sentence with tell.",
+      "payload": {
+        "text_template": "Captain Johnson is on line one. ___ him that I'll call him back this afternoon.",
+        "blanks": [{"id": 1, "accepted": ["Tell", "tell"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Xabarni yetkazishni so'rashda: Tell + kishi + (that) + gap.",
+      "topic_tag": "tell-imperative"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "It is 8:45. How do you say the time?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It's a quarter after eight."},
+          {"id": "b", "text": "It's a quarter till nine."},
+          {"id": "c", "text": "It's half past eight."},
+          {"id": "d", "text": "It's half after nine."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "8:45 — to'qqizgacha chorak qoldi: a quarter till (to) nine.",
+      "topic_tag": "telling-time"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You can say \"It's half after five\" for 5:30.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Faqat \"half past five\" yoki \"five thirty\" deyiladi; \"half after\" ishlatilmaydi.",
+      "topic_tag": "telling-time"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct time phrase.",
+      "payload": {
+        "text_template": "They're on vacation ___ Monday to Friday.",
+        "blanks": [{"id": 1, "accepted": ["from"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Vaqt oralig'i: from ... to / until / till.",
+      "topic_tag": "time-phrases"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the apartment words with their meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "rent", "right": "the money you pay every month"},
+          {"left": "deposit", "right": "the money you pay before you move in"},
+          {"left": "manager", "right": "the person who manages the apartments"},
+          {"left": "basement", "right": "the room below a building"},
+          {"left": "garden", "right": "the place where flowers grow"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kvartira ijarasi bilan bog'liq asosiy so'zlar.",
+      "topic_tag": "apartment"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "In what year did Alexander Graham Bell's telephone first work?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "1847"},
+          {"id": "b", "text": "1871"},
+          {"id": "c", "text": "1876"},
+          {"id": "d", "text": "1917"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "1876-yil 10-martda Bellning telefoni ishladi; 1847 — tug'ilgan yili, 1871 — AQShga ko'chgan yili.",
+      "topic_tag": "reading-bell"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a polite telephone request.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "May"},
+          {"id": "w2", "text": "I"},
+          {"id": "w3", "text": "speak"},
+          {"id": "w4", "text": "to"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "manager"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Odobli iltimos: May I speak to ... ?",
+      "topic_tag": "telephone"
+    }
+  ]
+}

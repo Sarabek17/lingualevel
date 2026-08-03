@@ -1,0 +1,488 @@
+{
+  "book": 19,
+  "lesson": 2,
+  "title": "First Responders",
+  "title_uz": "Birinchi bo'lib yordamga yetib boruvchilar",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# First Responders\n\nBu darsda o't o'chiruvchilar, qutqaruvchilar va xavfsizlik mavzusida so'z boyligimizni kengaytiramiz. Grammatikada *have / make / get* qurilmasi, o'tmish haqidagi taxminlar (*perfect modals*) va *few / little* farqini o'rganamiz.\n\n**Language function:** express possibility and impossibility about past actions or conditions.\n\n**A:** Where are my keys?\n**B:** You may have left them at home.\n**A:** I couldn't have left them at home because I used them to drive to work. I must have dropped them in the parking lot.\n\n**Grammar structures**\n\n- Hannah could have left early.\n- Susan must have been sick.\n- Mrs. Lee made her son wash the dishes.\n- Nicole has little free time and few friends."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Everyday heroes\n\nO't o'chiruvchilarning ishi haqidagi matnni o'qing. Qalin so'zlar — darsning yangi lug'ati.\n\nWhile modern firefighters' main job is to put out fires, they perform many other public safety duties. Firefighters **respond** to automobile accidents, medical emergencies, and hazardous material spills. They help **search** for and **rescue** people from natural and man-made disasters. In addition, firefighters teach public fire safety education and **inspect** buildings to **prevent** fires.\n\nStaying prepared for the demanding job of firefighting takes a lot of work. Along with keeping their bodies fit, **trim**, and strong by exercising and lifting weights, firefighters are careful to eat healthy diets. To keep their abilities up-to-date and to prevent making **fatal** errors, they spend a lot of time training. Some learn special **methods** for putting out fires on airplanes and ships. Some take courses to become specialists and earn certificates; some go on to earn degrees in fire science at a college or university.\n\nFirefighters work as teams which are led by a fire chief. It takes **at least** ten years of experience, a bachelor's degree, and hundreds of training hours for a firefighter to become a chief. It's the responsibility of the fire chief to **insist on** safe methods and discipline, and to make sure that firefighters who are under his command keep their equipment in excellent condition, ready for immediate use. This equipment includes fire vehicles, special tools, fireproof coats and boots, and **helmets** for head protection.\n\nWhile city fire **departments** are responsible for their local districts, all fire departments in the United States have agreements to **assist** other districts. Specially trained firefighting teams are often asked for their **assistance** by other cities, other states, and even other countries.\n\nSeveral times a year, fire departments in cities and on military installations join with police departments, hospitals, and city officials to conduct joint disaster training. These drills allow officials to be sure that everyone knows how to do their jobs **according to** the emergency management chain of command and policies.\n\nFirefighting is an important and dangerous job. The men and women who do it are truly everyday heroes.\n\n**Check your understanding**\n\n- What is another word that means *to look for*? — **search**\n- Which adjective means *causing death*? — **fatal**\n- Which word means *a way to do something*? — **method**\n- What do firefighters use to protect their heads? — **helmets**\n- What is another word that means *to help someone*? — **assist**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: An interview with a hero\n\nReportyor Bob Gates cho'kib ketayotgan chaqaloqni qutqargan odam bilan suhbatlashadi.\n\n**Bob Gates:** Hello, I'm reporter Bob Gates. We're here at an apartment building where a local man named Mike Walters **rescued** a baby from a swimming pool. Mr. Walters, sir, can you tell us what happened?\n\n**Mike Walters:** Well, I was riding my bike past the pool when I saw the baby in the water. I got off my bike, took off my **helmet**, jumped in, and pulled him out. He didn't **respond** at first, so I used a rescue **method** that I had learned in school. I helped the baby the best I could, **according to** what I'd learned. He began to cough. Then some other people ran over to **assist** me. Later EMS took him to the hospital.\n\n**Gates:** Do you know how the baby got into the swimming pool?\n\n**Walters:** No, I don't, but you can see there's no fence around the pool.\n\n**Gates:** Thankfully, you saw the baby. The renters in this apartment building should **insist on** a fence around the pool to **prevent** something like this from happening again. Mr. Walters, you are a hero. Thanks for talking to us.\n\n*EMS = Emergency Medical Service*\n\n**Short conversations**\n\n**A:** How did Sue move that big desk?\n**B:** She asked for assistance.\n\n**A:** How can I avoid getting a flat tire?\n**B:** Inspect your tires often.\n\n**A:** Why do you exercise so often?\n**B:** I want to stay healthy and trim.\n\n**A:** How far is it to the airport?\n**B:** It's at least 15 miles.\n\n**A:** What caused the train accident?\n**B:** Someone made a fatal error."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "rescue",
+          "uz": "qutqarmoq"
+        },
+        {
+          "en": "assist",
+          "uz": "yordam bermoq"
+        },
+        {
+          "en": "inspect",
+          "uz": "tekshirmoq"
+        },
+        {
+          "en": "prevent",
+          "uz": "oldini olmoq"
+        },
+        {
+          "en": "helmet",
+          "uz": "kaska, dubulg'a"
+        },
+        {
+          "en": "method",
+          "uz": "usul"
+        },
+        {
+          "en": "fatal",
+          "uz": "halokatli"
+        },
+        {
+          "en": "search",
+          "uz": "qidirmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A deadly fire in Blue Lake\n\nGazeta maqolalarini o'qing. Bu yerda yangi so'zlar haqiqiy vaziyatda ishlatilgan.\n\n### Fire chief tells public: stay away from Metro Plastics\n\n*Wednesday, April 29, Blue Lake* — Thomas Horton, 25, a Metro Plastics employee, was killed and two firefighters were injured Tuesday in a fire that destroyed an **entire** building. Police have barricaded the streets around Metro Plastics. \"The fire is not completely out, and there may still be dangerous **chemicals** in the air. People should avoid the area,\" says Blue Lake Fire Chief Darrel Simon.\n\nThe two firefighters were injured when heavy smoke made it difficult to **get through to** Horton in the basement of the burning building. According to the police report, the firefighters **used up** the air in their air tanks before they could get out of the building. Other firefighters had to assist the three men. Horton was taken to Blue Lake Hospital where he later died of severe burns.\n\nA Metro Plastics spokesperson told police that Horton was working in a basement room where tanks of propane **fuel** and chlorine, a chemical which is commonly used to make plastic, had been **misplaced**. Horton was loading the tanks to **drop them off** elsewhere. Government regulations require that chlorine be handled only by specially trained workers.\n\n### Fatal fire was \"absolutely preventable,\" says fire chief\n\n*Thursday, April 30, Blue Lake* — Fire Chief Darrel Simon says Metro Plastics had failed a safety inspection just one week before the fire.\n\n\"The factory manager had **insisted** that there were no problems with where the propane fuel tanks and the chlorine tanks were kept,\" said Simon. But records show that fire inspectors had **run across** a basement room where tanks of both liquids were **arranged** too close together. Some were lying on their sides. Chlorine can be very dangerous if proper precautions aren't taken to **keep** it **away from** other materials. It doesn't burn, but it causes other materials, like propane, to burn. The inspectors also noted that the building did not have a \"fire diamond\" sign on the outside to warn of the hazardous materials inside.\n\n\"There were serious problems,\" said Chief Simon. \"Our inspectors had been told that all the tanks were empty. We weren't **convinced**, so we told Metro Plastics to have HAZMAT-trained workers clean up the room and move the tanks to a safer place. It appears that wasn't done according to regulations.\"\n\n**Inspector's recommendation**\n\nWhen your company **gets through with** the entire list of corrections, **arrange** with the fire department for another inspection within 15 days. **Otherwise**, your company will receive a fine and can be shut down until the problems are fixed.\n\n**The NFPA fire diamond**\n\nThe fire diamond is a warning sign that helps firefighters identify buildings or containers that hold dangerous materials. It has four sections:\n\n- **Blue** = health hazard\n- **Red** = ability to burn\n- **Yellow** = likelihood of explosion\n- **White** = special hazards (for example *W* = do not use water, *OX* = can cause or strengthen a fire)\n\nThe numbers run from 0 (no danger) to 4 (extreme danger)."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Prevent accidents during the summer\n\nYozgi xavfsizlik haqidagi axborotnoma. Yangi so'zlarni matn ichida uchratasiz.\n\n### Sleepiness and driving\n\nMany people drive long distances on their summer vacations. Driving for hours on straight roads with **few** intersections and **little** traffic can cause a driver to **drop off**. A National Highway Transportation Safety report found that drivers who fell asleep while driving caused nearly 25% of all car accidents last year.\n\nThe best way to avoid this danger is to break a long trip into stages. For example, stop for a break every few hours. If you're hungry, get a quick **bite** to eat instead of eating a large meal. Once you have driven 8-10 hours in one day, stop and get some sleep. After that, you can safely drive the **rest** of the way.\n\n### Dangerous dogs\n\nPeople and dogs spend more time outdoors in the summer, so there is more of a chance you will **run across** a dangerous dog. Dogs **bite** about 4.7 million people in the US each year, sending nearly 1000 people to the emergency room every day.\n\nHere are some suggestions for avoiding dog bites. First, don't surprise a dog you don't know by immediately touching it; **at least** let it come to you first and smell you. Second, don't bother a dog while it's sleeping, eating, chewing on a toy, or caring for its young. Finally, never leave children and dogs together without adult supervision.\n\n### Water safety\n\nSwimming and boating are popular activities in the summer. However, one of the dangers of enjoying the water is **drowning**. About nine drownings happen each day in the US. Following these rules can prevent this hazard.\n\n- Be sure everyone with you can swim or is wearing a life jacket.\n- An adult should always supervise children who are in or near the water.\n- Never use swimming toys **in place of** life jackets to keep people safe.\n- Never go swimming or boating alone.\n- Never drink alcohol before swimming or boating.\n\n**Word meanings**\n\n- **entire** — all of something\n- **fatal** — causing someone to die\n- **to get through with** — to finish\n- **absolutely** — completely\n- **to insist** — to demand or say strongly\n- **fuel** — a material used to produce power\n- **to misplace** — to put in the wrong location"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "entire",
+          "uz": "butun, to'liq"
+        },
+        {
+          "en": "fuel",
+          "uz": "yoqilg'i"
+        },
+        {
+          "en": "chemical",
+          "uz": "kimyoviy modda"
+        },
+        {
+          "en": "drown",
+          "uz": "suvga cho'kmoq"
+        },
+        {
+          "en": "bite",
+          "uz": "tishlamoq"
+        },
+        {
+          "en": "otherwise",
+          "uz": "aks holda"
+        },
+        {
+          "en": "assistance",
+          "uz": "yordam"
+        },
+        {
+          "en": "department",
+          "uz": "bo'lim, boshqarma"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I'm having them build a house for me\n\n*have*, *make* va *get* fe'llari boshqa odam biror ishni bajarishi haqida gapirganda ishlatiladi.\n\n- **have** — hire or instruct someone to do something (buyurtma bermoq, topshirmoq)\n- **make** — require or force someone to do something (majburlamoq)\n- **get** — persuade someone to do something (ko'ndirmoq)\n\n**Structure**\n\n- HAVE / MAKE + object + **bare infinitive**: *I am having Gold Star Homes **build** a new house.*\n- GET + object + **to-infinitive**: *You should get the company **to be** more careful.*\n\n**Dialog**\n\n**Sam:** Hi Jan, I haven't seen you in a while. What have you been doing?\n**Janet:** I'm having Gold Star Homes build a new house for me. It's not finished yet.\n**Sam:** That's great. How is everything going?\n**Janet:** Well, I spend a lot of time checking on the house. I already made the painters change the color of one room. They'd painted it the wrong color. And I'm going to make the builder replace the new oven because it already has a broken door.\n**Sam:** That's not good. You should get the company to be more careful.\n**Janet:** Maybe I'll stop paying until all the problems are fixed. That might persuade them.\n\n**More examples**\n\n1. The sergeant makes the recruits do push-ups when they make a mistake. *(force)*\n2. Col Kent had his secretary phone Col Donner. *(instruct)*\n3. How can I get my neighbors to make less noise? *(persuade)*\n4. Mrs. Barnes will have her cook prepare lunch for Dr. Forbes.\n5. I have gotten my landlord to reduce the rent.\n6. Mr. Darson had his favorite restaurant deliver pizzas for everyone."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Making guesses about what happened in the past\n\n*may have*, *might have* va *could have* — o'tmishdagi voqea haqida 50% dan kam ishonch bilan taxmin qilamiz.\n\n**Structure:** subject + modal + **have** + past participle\n\n- A tornado **might have blown** the car up there.\n- There **could have been** a flood.\n- A movie studio **may have placed** the car there for a movie scene.\n- They **could have used** special machines to lift it.\n\n**Irregular verbs to remember**\n\n- blow — blew — blown\n- come — came — come\n- leave — left — left\n- lose — lost — lost\n- strike — struck — struck\n- take — took — taken\n- wake — woke — woken\n- write — wrote — written\n\n**Examples in conversation**\n\n**Boss:** Why aren't our machines working properly?\n**Sam:** Well, boss, the power might have gone out last night. There was a terrible lightning storm. Lightning could have struck the factory.\n\n**Al:** Why was Joe late yesterday?\n**Jim:** He may have woken up late.\n**John:** Or his tire might have blown out."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Saying you're 95% sure about the past\n\n- **must have** + past participle — o'tmishda biror narsa sodir bo'lganiga 95% ishonasiz.\n- **couldn't have** + past participle — o'tmishda biror narsa mumkin emasligiga 95% ishonasiz.\n\n**Compare**\n\n- 95% sure it happened: *The movie producers **must have placed** the car there.*\n- 95% sure it was impossible: *There **couldn't have been** a flood since we've been having all this sunny weather.*\n- Less than 50% sure: *may have / might have / could have*\n\n**Situations and responses**\n\n- The grass was wet this morning. → It **must have rained** last night.\n- Al's phone was out of order yesterday. → He **couldn't have called** me.\n- Jenna started a great job last week. → She **couldn't have quit** already.\n- Sue and Joe aren't speaking to each other. → They **must have argued** about something.\n- A customer got really sick after he ate the grilled fish. → He **must have been** allergic to seafood.\n\n**More practice**\n\n1. Why is the dog all wet? — He must have jumped in the pool.\n2. Why is the room freezing? — Allen must have forgotten to close the window.\n3. Bobby is too young to drive. — You couldn't have seen him driving yesterday.\n4. Matt was broke last year. — He couldn't have afforded a new car at that time.\n5. Nina's working overseas. — You couldn't have seen her at the mall last night.\n6. Diane looks relaxed these days. — She must have gone on a long vacation.\n\n**Meaning check**\n\n- Maybe Ted took the money. → Ted **may** have taken the money.\n- It's impossible that Sherry took the money. → Sherry **couldn't** have taken the money.\n- I'm almost certain that Frank was responsible. → Frank **must** have been responsible.\n- I'm positive the team didn't win. → The team **couldn't** have won the game."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {
+          "en": "rescue",
+          "uz": "qutqarmoq"
+        },
+        {
+          "en": "helmet",
+          "uz": "kaska"
+        },
+        {
+          "en": "method",
+          "uz": "usul"
+        },
+        {
+          "en": "fatal",
+          "uz": "halokatli"
+        },
+        {
+          "en": "prevent",
+          "uz": "oldini olmoq"
+        },
+        {
+          "en": "respond",
+          "uz": "javob bermoq"
+        },
+        {
+          "en": "trim",
+          "uz": "tarang, sport shaklida"
+        },
+        {
+          "en": "inspect",
+          "uz": "tekshirmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Few and little — not many / not much\n\n- **A lot of / many** people like to watch soccer.\n- **A few** (= some) people play soccer well.\n- **Few** (= not many) people are soccer superstars.\n\n*few* (artiklsiz) — **not many / not enough**, sanaladigan otlar bilan.\n*little* (artiklsiz) — **not much / not enough**, sanalmaydigan otlar bilan.\n\n**Countable → few / a few**\n\n- Young people today have **few** reasons to complain.\n- Newly married couples have **few** arguments.\n- Most medicines just treat the symptoms of a sickness. **Few** treat the cause.\n\n**Uncountable → little / a little**\n\n- I have **little** time for sports. *(not enough)*\n- I have **a little** time for reading. *(some)*\n- I have **a lot of** time for family and friends. *(much)*\n- People in general now have **little** respect for working hard and saving.\n- Learning a foreign language takes a lot of time. Forgetting it takes **little**.\n\n**Remember:** Nicole has **little** free time and **few** friends."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Figuring out what happened in the past\n\nHar bir vaziyatni o'qing va *may have*, *might have*, *could have* bilan taxminlar ayting.\n\n**Example — Late one night**\nTom was driving in the countryside late at night when he suddenly drove off the road. What do you think happened?\n*He might have fallen asleep. An animal could have run across the road. He may have been driving too fast.*\n\n**1. Lost car**\nJill parked her car outside a shopping mall and went inside. When she finished shopping and walked outside, her car wasn't there. What do you think happened?\n\n**2. Happy waitress**\nA waitress was serving a man dinner at a restaurant. When the man left, the waitress was very happy. Why do you think she was happy when he left?\n\n**3. Sitting in the dark**\nJim was watching TV one night when all of a sudden the TV turned off by itself. What do you think happened?"
+    },
+    {
+      "type": "speaking",
+      "prompt": "You and your friends are going on a four-day camping trip in the woods. It will be very cold at night and warm in the daytime. There is room in your backpacks for only five more items. Choose five from this list and give your reasons: flashlight, mirror, knife, shovel, can opener, first aid kit, newspaper, compass, matches, toilet paper, camping stove. Guruhda muhokama qiling va tanlovingizni ingliz tilida asoslang.",
+      "reference": "We decided to take the first aid kit because someone could get hurt and we are far from any highway. We chose matches to make a fire, since it will be very cold at night. We also took a compass, because we could get lost in the woods, a knife for cutting food and rope, and a flashlight so we can see at night."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short narrative paragraph (5-7 sentences) about a day when something went wrong. Start with a clear main idea sentence, tell the story in order, and use transition words (first, then, after, when, because, finally). Boshida asosiy fikr gapi bo'lsin, so'ng voqealarni tartib bilan bog'lovchi so'zlar yordamida yozing."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "assistance",
+      "translation": "yordam",
+      "transcription": "/əˈsɪstəns/",
+      "example": "She asked for assistance to move the big desk."
+    },
+    {
+      "term": "assist",
+      "translation": "yordam bermoq",
+      "transcription": "/əˈsɪst/",
+      "example": "Other firefighters had to assist the three men."
+    },
+    {
+      "term": "chemical",
+      "translation": "kimyoviy modda",
+      "transcription": "/ˈkemɪkl/",
+      "example": "There may still be dangerous chemicals in the air."
+    },
+    {
+      "term": "department",
+      "translation": "bo'lim; boshqarma",
+      "transcription": "/dɪˈpɑːrtmənt/",
+      "example": "City fire departments are responsible for their local districts."
+    },
+    {
+      "term": "fuel",
+      "translation": "yoqilg'i",
+      "transcription": "/ˈfjuːəl/",
+      "example": "Tanks of propane fuel had been misplaced in the basement."
+    },
+    {
+      "term": "helmet",
+      "translation": "kaska, dubulg'a",
+      "transcription": "/ˈhelmɪt/",
+      "example": "Firefighters wear helmets for head protection."
+    },
+    {
+      "term": "method",
+      "translation": "usul",
+      "transcription": "/ˈmeθəd/",
+      "example": "I used a rescue method that I had learned in school."
+    },
+    {
+      "term": "bite",
+      "translation": "tishlamoq; tishlash, bir luqma",
+      "transcription": "/baɪt/",
+      "example": "Dogs bite about 4.7 million people in the US each year."
+    },
+    {
+      "term": "drown",
+      "translation": "suvga cho'kmoq",
+      "transcription": "/draʊn/",
+      "example": "Steve fell into the water and nearly drowned."
+    },
+    {
+      "term": "inspect",
+      "translation": "tekshirmoq, ko'zdan kechirmoq",
+      "transcription": "/ɪnˈspekt/",
+      "example": "Firefighters inspect buildings to prevent fires."
+    },
+    {
+      "term": "insist (on)",
+      "translation": "qat'iy talab qilmoq",
+      "transcription": "/ɪnˈsɪst/",
+      "example": "My boss insists that we wear jackets and ties to work."
+    },
+    {
+      "term": "prevent",
+      "translation": "oldini olmoq",
+      "transcription": "/prɪˈvent/",
+      "example": "Washing your hands will help prevent sickness."
+    },
+    {
+      "term": "rescue",
+      "translation": "qutqarmoq; qutqarish",
+      "transcription": "/ˈreskjuː/",
+      "example": "The fire departments had to rescue the driver from the flood."
+    },
+    {
+      "term": "respond",
+      "translation": "javob bermoq; choralar ko'rmoq",
+      "transcription": "/rɪˈspɑːnd/",
+      "example": "Firefighters respond to automobile accidents and medical emergencies."
+    },
+    {
+      "term": "search",
+      "translation": "qidirmoq; qidiruv",
+      "transcription": "/sɜːrtʃ/",
+      "example": "Can you help me find my ring? Sure, let's search for it."
+    },
+    {
+      "term": "trim",
+      "translation": "tarang, sport shaklidagi; qirqmoq",
+      "transcription": "/trɪm/",
+      "example": "I exercise because I want to stay healthy and trim."
+    },
+    {
+      "term": "entire",
+      "translation": "butun, to'liq",
+      "transcription": "/ɪnˈtaɪər/",
+      "example": "A fire destroyed an entire building."
+    },
+    {
+      "term": "fatal",
+      "translation": "halokatli, o'limga olib keladigan",
+      "transcription": "/ˈfeɪtl/",
+      "example": "Someone made a fatal error and the train crashed."
+    },
+    {
+      "term": "otherwise",
+      "translation": "aks holda",
+      "transcription": "/ˈʌðərwaɪz/",
+      "example": "It's raining, so take my umbrella; otherwise you'll get really wet."
+    },
+    {
+      "term": "at least",
+      "translation": "kamida; hech bo'lmaganda",
+      "transcription": "/ət ˈliːst/",
+      "example": "How far is it to the airport? It's at least 15 miles."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "I'm almost certain that Frank was responsible for the accident. Frank ___ have been responsible.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "must"
+          },
+          {
+            "id": "b",
+            "text": "might"
+          },
+          {
+            "id": "c",
+            "text": "couldn't"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "95% ishonch bildirilganda *must have* ishlatiladi.",
+      "topic_tag": "perfect modals"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the fire diamond text, chlorine burns very easily by itself.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Noto'g'ri. Matnda: 'It doesn't burn, but it causes other materials, like propane, to burn.'",
+      "topic_tag": "fire safety"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct form of the verb.",
+      "payload": {
+        "text_template": "Mrs. Lee made her son ___ the dishes.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "wash"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*make* + object + bare infinitive: *made her son wash*, *to* qo'shilmaydi.",
+      "topic_tag": "have make get"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "entire",
+            "right": "all of something"
+          },
+          {
+            "left": "fatal",
+            "right": "causing someone to die"
+          },
+          {
+            "left": "misplace",
+            "right": "to put in the wrong location"
+          },
+          {
+            "left": "fuel",
+            "right": "a material used to produce power"
+          },
+          {
+            "left": "absolutely",
+            "right": "completely"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar Blue Lake yong'ini haqidagi maqolada uchraydi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order. (Why is the dog all wet?)",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "He"
+          },
+          {
+            "id": "w2",
+            "text": "must"
+          },
+          {
+            "id": "w3",
+            "text": "have"
+          },
+          {
+            "id": "w4",
+            "text": "jumped"
+          },
+          {
+            "id": "w5",
+            "text": "in"
+          },
+          {
+            "id": "w6",
+            "text": "the"
+          },
+          {
+            "id": "w7",
+            "text": "pool"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7"
+        ]
+      },
+      "points": 1,
+      "explanation": "Perfect modal tuzilishi: subject + must + have + past participle.",
+      "topic_tag": "perfect modals"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Nicole has ___ free time and ___ friends.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "little / few"
+          },
+          {
+            "id": "b",
+            "text": "few / little"
+          },
+          {
+            "id": "c",
+            "text": "a little / a few"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*little* — sanalmaydigan ot (free time) bilan, *few* — sanaladigan ot (friends) bilan. Ikkalasi ham 'yetarli emas' ma'nosini beradi.",
+      "topic_tag": "few and little"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with one word from the lesson.",
+      "payload": {
+        "text_template": "Firefighters wear a ___ to protect their heads.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "helmet"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*helmet* — boshni himoya qiluvchi kaska.",
+      "topic_tag": "firefighting"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Metro Plastics had failed a safety inspection just one week before the fatal fire.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Fire Chief Darrel Simon aynan shunday deydi — kompaniya yong'indan bir hafta oldin tekshiruvdan o'ta olmagan edi.",
+      "topic_tag": "fire safety"
+    }
+  ]
+}

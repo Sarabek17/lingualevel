@@ -1,0 +1,467 @@
+{
+  "book": 20,
+  "lesson": 2,
+  "title": "Moving towards peace",
+  "title_uz": "Tinchlik sari",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Moving towards peace\n\nBu darsda xavfsizlik, harbiy holat va tinchlikni saqlash mavzulari bilan tanishamiz.\nGrammatikada hozirgi va o'tgan davomli majhul nisbat (*is being done / was being done*)\nhamda **else** bilan tuziladigan savollarni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **security**, **threats** and **force protection**\n- read about famous people of **peace and war**: Gandhi and Eisenhower\n- describe the work of **international peacekeeping forces**\n- use the **present / past progressive passive**: *The letter **is being written** right now.*\n- ask for additional information with **else**: *What **else** should we bring?*\n- write a **process paragraph**"
+    },
+    {
+      "type": "text",
+      "md": "## Military topics: Security — Force Protection Condition\n\nForce Protection Condition (**FPCON**) — bu AQSh harbiy bazalariga terroristik xavf\ndarajasini ko'rsatuvchi tizim. U xavfsizlik kuchlari har bir xavf darajasiga qanday\njavob berishi kerakligini belgilaydi. Beshta daraja bor.\n\n### NORMAL — green\n\n- There is no real threat of terrorist activity.\n- Use routine security, such as ID checks at base gates.\n\n### ALPHA — blue\n\n- There is a general threat of possible terrorist activity, but the threat is not\n  completely understood.\n- Notify personnel to be alert for unusual people taking photographs, asking questions\n  about operations, or carrying suitcases or other containers.\n- Check vehicles carefully from the outside.\n\n### BRAVO — yellow\n\n- A commander may have specific information about a possible attack.\n- There is an increased or more clearly understood terrorist threat.\n- Strictly inspect all ID cards.\n- Move unnecessary objects, such as vehicles, away from areas that could be attacked.\n- Alert all personnel when additional threat information becomes available.\n\n### CHARLIE — orange\n\n- Information indicates that terrorist action is likely.\n- Maintain all Alpha and Bravo steps.\n- Take steps to have the inside of all vehicles inspected.\n- Set up barricades to control traffic and make defenses better.\n- Guard the borders of the base.\n\n### DELTA — red\n\n- A terrorist attack has happened or is almost certain to happen against a specific\n  location.\n- Continue Alpha, Bravo, and Charlie steps.\n- Inspect all baggage coming in.\n\n**Announcement:** *Attention in the building! The base commander has been notified of a\npossible attack on the barracks in our area. The police are taking steps to tighten\nsecurity around the barracks and on the rest of the base to meet the threat. Go outside\nonly if absolutely necessary, and remain alert. Maintain FPCON Bravo until further\nnotice.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "security",
+          "uz": "xavfsizlik"
+        },
+        {
+          "en": "threat",
+          "uz": "tahdid"
+        },
+        {
+          "en": "attack",
+          "uz": "hujum"
+        },
+        {
+          "en": "border",
+          "uz": "chegara"
+        },
+        {
+          "en": "defense",
+          "uz": "mudofaa"
+        },
+        {
+          "en": "enemy",
+          "uz": "dushman"
+        },
+        {
+          "en": "ally",
+          "uz": "ittifoqchi"
+        },
+        {
+          "en": "freedom",
+          "uz": "erkinlik"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Classes are being offered.\n\n**Progressive passive** — ish hozir yoki o'tmishda *bajarilayotgan* paytini bildiradi.\nFormula: **be (am/is/are/was/were) + being + past participle**.\n\n*The Wilton Wingman* — base newspaper\n\n- A luncheon **is being organized** by the Wilton AFB Family Club for all Air Force\n  dependents.\n- Wes Brown said: \"The academy is a great experience. I**'m being trained** to work with\n  police dogs.\"\n- Free Spanish classes **are being offered** at the base Education Center.\n- The soccer game **was being played** when lightning came within five miles of the field.\n- Walker Bowling Center **is being used** for people who were evacuated from the coast.\n- The ten old TVs **were being used** for training purposes but are now **being replaced**\n  with new models.\n\n**Present progressive passive:** is / are + being + V3 — *Free classes **are being\noffered** this semester.*\n**Past progressive passive:** was / were + being + V3 — *Just as I entered the classroom,\nattendance **was being taken**.*\n\nDiqqat: majhul nisbatda ish **kim tomonidan** bajarilayotgani muhim emas; muhimi — ish\nkimga/nimaga qilinayotgani.\n\n- Active: *The Wilton Career Center **is giving away** ten used television sets.*\n- Passive: *Ten used television sets **are being given away** by the Wilton Career Center.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "A new bridge is being built on Highway 46.",
+        "These old computers aren't being repaired.",
+        "The employees aren't being told the bad news.",
+        "Barricades were being set up as the storm began.",
+        "The recruits are being taught to shoot.",
+        "Is the president being given a tour?"
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Man of peace / Man of war\n\n> *Freedom is not worth having if it does not include the freedom to make mistakes.*\n> — Mahatma Gandhi\n\nMohandas **Mahatma Gandhi** was an important leader of India during the late 1800s and\nearly 1900s. He strongly believed in nonviolence, which is a way to achieve political and\nsocial goals without using weapons or force.\n\nGandhi took a position as a lawyer in South Africa in 1893, and he worked to defend the\nrights of the Indian community there. However, he chose not to settle in South Africa, and\nhe returned to India in 1915. There he organized workers and helped them to fight against\nthe high taxes that were being collected by the foreign power which was in charge of the\ngovernment. He showed people how to avoid using violence while they gradually took over\ngovernment responsibilities for themselves.\n\nGandhi's life was far from easy. He spent many years in prison, and there were six attempts\non his life. Nevertheless, he continually engaged in working toward peace until his last\nday. His strong beliefs led India to independence, and he became an example for others\naround the world who want to obtain civil rights and freedom.\n\n> *In preparing for battle, I have always found that plans are useless, but planning is\n> indispensable.* — Dwight Eisenhower\n\n**Dwight Eisenhower** was one of the greatest military officers in US history. He succeeded\nin battle because he understood that the most important part of any soldier's equipment was\nhis motivation to fight.\n\nFrom the time he was a child in the early 1900s, Eisenhower developed this motivation. He\ngrew up in a poor family, and other children would laugh at his old clothes; he had to\nfight to earn respect. He was successful as a junior officer because he worked hard and\nmotivated his subordinates.\n\nAfter Pearl Harbor was attacked in 1941, Eisenhower, now a general, was called to Washington\nto help make plans for war. He later led the American forces and their allies in North\nAfrica and France. During the war, he worked to motivate Americans at home. He reminded\nthem that the soldiers needed to know that everyone at home was working to maintain the\nsoldiers' ability to fight. Eisenhower's example greatly helped the Allies to win World\nWar II.\n\n### Word study\n\n- **freedom** — the right to do what you want when you want to\n- **battle** — one fight between two nations or groups\n- **to maintain** — to keep in good condition\n- **to settle** — to move to a new area and make your home there\n- **ally** — a person or country who supports you\n- **nevertheless** — shunga qaramay, ammo shunday bo'lsa ham"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: International peacekeeping forces\n\nPeacekeepers are forces who are sent to maintain conditions of peace in areas that have\nexperienced war. They do this in many ways. For example, they assist ex-fighters in\nobserving the peace agreements they have entered into. This may include power-sharing\narrangements, support for elections, and guarding the borders between countries. The\npeacekeepers' job is very difficult because they must often put themselves between enemies.\n\nPeacekeepers are often members of the military, but they may also be civilian police\nofficers or other civilian personnel. While peacekeepers sometimes carry weapons, they do\nnot have to engage in combat. They must consider themselves guests in the country where\nthey're serving and remain **neutral**. This means they can't **take sides** with any of\nthe groups that have been fighting. Peacekeepers must always be **on alert** because they\nare asked to **take control of** situations that could quickly worsen and threaten an area\nwith violence and destruction. They also have to defend and protect property within their\nassigned area and make the people of both sides feel **secure**.\n\nPeacekeeping troops are usually **called up** by groups like the United Nations (UN) and\nthe North Atlantic Treaty Organization (NATO). The leaders of these groups must agree on\nthe need for peacekeepers and then **authorize** the peacekeeping force. The force takes a\nlot of time to organize because it is put together from personnel and equipment which are\nfurnished by several different countries. The peacekeepers' mission is partly **defined**\nby rules of engagement (ROE). These rules describe in detail when the peacekeepers may\nengage with their weapons and where they may go within the nation.\n\nSome people think that peacekeeping doesn't really work because it doesn't solve\nanything — but we must remember that it is not the job of peacekeepers to **settle** all\nthe problems of a country; their job is to bring some security to the situation and give\nleaders the chance to establish lasting peace."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "freedom",
+          "uz": "erkinlik"
+        },
+        {
+          "en": "security",
+          "uz": "xavfsizlik"
+        },
+        {
+          "en": "border",
+          "uz": "chegara"
+        },
+        {
+          "en": "battle",
+          "uz": "jang"
+        },
+        {
+          "en": "neutral",
+          "uz": "betaraf"
+        },
+        {
+          "en": "defend",
+          "uz": "himoya qilmoq"
+        },
+        {
+          "en": "notify",
+          "uz": "xabar bermoq"
+        },
+        {
+          "en": "combat",
+          "uz": "jangovar harakat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: What else do you plan on doing as president?\n\n**Else** so'zi savol so'zidan keyin kelib, \"yana, boshqa\" ma'nosini beradi.\n\nPress briefing with Mr. Webster, a candidate for president:\n\n**Reporter 1:** Mr. Webster, during our last press briefing, you talked about creating more\njobs for the middle class. **What else** do you plan on doing as president if you're elected?\n**Mr. W:** Well, I also plan on improving health care and tightening border security.\n**Reporter 2:** You've talked about improving health care by changing health insurance\nprograms. Please tell us **how else** you will improve health care.\n**Mr. W:** I will make health care more affordable by having the government help pay for\npeople's medical costs.\n**Reporter 3:** Besides the border in the south, **where else** does the country need\nprotection?\n**Mr. W:** Our border in the north needs additional forces.\n**Reporter 1:** Could you tell us **who else** you are considering for Vice President?\n**Mr. W:** Not at this time. Last question, please.\n**Reporter 3:** Your supporters say that you are extremely concerned about the economic\ncondition of our country. Is that true?\n**Mr. W:** Yes. **Why else** would I be in this election?\n\nSavol so'zi + else:\n\n- **who(m) else** = a person other than this one\n- **what else** = a thing or action other than this one\n- **when else** = a time other than this one\n- **where else** = a place other than this one\n- **why else** = a reason other than this one\n- **how else** = a way other than this one\n\nMisollar:\n\n- Paul goes to Las Vegas for business. Do you know **why else** he goes there?\n- I plan to go hunting in Alaska. Can you tell me **what else** there is to do there?\n- I invited Amy and her family. **Who else** do you think I should invite?"
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Process paragraphs\n\n**Process paragraph** — biror ishni qanday bajarish kerakligini bosqichma-bosqich\ntushuntiruvchi xatboshi. Uning tuzilishi:\n\n- has a clear main idea sentence\n- includes a complete list of steps in the process\n- contains transitional words to connect the steps (*first, then, next, after that,\n  at the same time, finally*)\n- has a concluding sentence which restates the main idea and adds no new information\n\n### Model: Checking in at the airport\n\nFollow these easy steps the next time you fly, and you will have no problems. First, call\nthe airline the night before your flight to confirm your flight time and see if there are\nany changes. Then, on the day of your flight, arrive at the airport as early as possible\nbecause it's difficult to know how long it will take to check in. As soon as you arrive,\nyou should check in and get your boarding pass. Don't forget that you must show some form\nof identification. At the same time you get your boarding pass, you can also check your\nluggage. After you do this, you must go through security control and enter the waiting\narea. The final thing you need to do is find your gate and wait to board your flight. You\nwill have a great airport experience if you use this simple advice."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Dialogs: *What else do you like to do?* Write one true answer for each item below, then\nturn each statement into a question with **else** and ask your partner. Ask for more\ninformation after every answer.\n\n1. One thing I like to do in my free time is ...\n2. One country I would like to visit is ...\n3. One way I like to relax is by ...\n4. One reason I'm studying English is ...\n\nSherigingiz bilan navbatma-navbat *else* bilan savol berib, javoblarni kengaytiring.",
+      "reference": "**A:** I like to work on my antique car in my free time.\n**B:** What else do you like to do in your free time?\n**A:** I also like to visit antique car websites online.\n**B:** One country I would like to visit is Japan.\n**A:** Where else would you like to go?\n**B:** I'd also like to visit Turkey, because my brother settled there last year."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a process paragraph (8-10 sentences) about a process you know well — for example,\n*how to prepare for a security inspection*, *how to renew an ID card*, or *how to travel\nby train*. Start with a clear main idea sentence, list the steps in order, connect them\nwith transitional words, and finish with a concluding sentence that restates the main idea.\n\nO'zingiz yaxshi biladigan jarayon haqida bosqichma-bosqich xatboshi yozing. Bosqichlarni\n*first, then, next, after that, finally* so'zlari bilan bog'lang va yakunda asosiy fikrni\ntakrorlang."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "security",
+      "translation": "xavfsizlik",
+      "transcription": "/sɪˈkjʊrəti/",
+      "example": "The police are taking steps to tighten security around the barracks."
+    },
+    {
+      "term": "threat",
+      "translation": "tahdid",
+      "transcription": "/θret/",
+      "example": "There is a general threat of possible terrorist activity."
+    },
+    {
+      "term": "attack",
+      "translation": "hujum; hujum qilmoq",
+      "transcription": "/əˈtæk/",
+      "example": "This base should always be prepared for a possible attack."
+    },
+    {
+      "term": "border",
+      "translation": "chegara",
+      "transcription": "/ˈbɔːrdər/",
+      "example": "Guard the borders of the base."
+    },
+    {
+      "term": "defense",
+      "translation": "mudofaa, himoya",
+      "transcription": "/dɪˈfens/",
+      "example": "To make defense of the base easier, the gates were closed."
+    },
+    {
+      "term": "defend",
+      "translation": "himoya qilmoq",
+      "transcription": "/dɪˈfend/",
+      "example": "Soldiers promise to defend their countries against all enemies."
+    },
+    {
+      "term": "enemy",
+      "translation": "dushman",
+      "transcription": "/ˈenəmi/",
+      "example": "Peacekeepers must often put themselves between enemies."
+    },
+    {
+      "term": "ally",
+      "translation": "ittifoqchi",
+      "transcription": "/ˈælaɪ/",
+      "example": "He led the American forces and their allies in North Africa."
+    },
+    {
+      "term": "battle",
+      "translation": "jang",
+      "transcription": "/ˈbætl/",
+      "example": "Even though we won some important battles, we still lost the war."
+    },
+    {
+      "term": "combat",
+      "translation": "jangovar harakat",
+      "transcription": "/ˈkɑːmbæt/",
+      "example": "Peacekeepers do not have to engage in combat."
+    },
+    {
+      "term": "freedom",
+      "translation": "erkinlik",
+      "transcription": "/ˈfriːdəm/",
+      "example": "His beliefs led India to independence and freedom."
+    },
+    {
+      "term": "peace",
+      "translation": "tinchlik",
+      "transcription": "/piːs/",
+      "example": "He continually engaged in working toward peace until his last day."
+    },
+    {
+      "term": "property",
+      "translation": "mulk",
+      "transcription": "/ˈprɑːpərti/",
+      "example": "The gym is not responsible for lost or stolen property."
+    },
+    {
+      "term": "member",
+      "translation": "a'zo",
+      "transcription": "/ˈmembər/",
+      "example": "Our science club has over one hundred members."
+    },
+    {
+      "term": "alert",
+      "translation": "hushyor; ogohlantirmoq",
+      "transcription": "/əˈlɜːrt/",
+      "example": "The base might be attacked, so all of the troops are on alert."
+    },
+    {
+      "term": "notify",
+      "translation": "xabar bermoq, ogohlantirmoq",
+      "transcription": "/ˈnoʊtɪfaɪ/",
+      "example": "Notify personnel to be alert for unusual people."
+    },
+    {
+      "term": "authorize",
+      "translation": "vakolat bermoq, ruxsat bermoq",
+      "transcription": "/ˈɔːθəraɪz/",
+      "example": "The commander authorized her assistant to make decisions."
+    },
+    {
+      "term": "maintain",
+      "translation": "saqlab turmoq, yaxshi holatda tutmoq",
+      "transcription": "/meɪnˈteɪn/",
+      "example": "Maintain FPCON Bravo until further notice."
+    },
+    {
+      "term": "neutral",
+      "translation": "betaraf",
+      "transcription": "/ˈnuːtrəl/",
+      "example": "I'm friends with both of them, so I try to remain neutral."
+    },
+    {
+      "term": "settle",
+      "translation": "hal qilmoq; joylashib qolmoq",
+      "transcription": "/ˈsetl/",
+      "example": "Many people from other countries have decided to settle in the US."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Soldiers promise to ___ their countries against all enemies.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "defend"
+          },
+          {
+            "id": "b",
+            "text": "engage"
+          },
+          {
+            "id": "c",
+            "text": "authorize"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "To defend = himoya qilmoq. Askarlar vatanni dushmanlardan himoya qilishga qasamyod qiladi.",
+      "topic_tag": "military-vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bob and Steve are always arguing. I'm friends with both of them, so I try to remain ___.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "alert"
+          },
+          {
+            "id": "b",
+            "text": "neutral"
+          },
+          {
+            "id": "c",
+            "text": "secure"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Neutral = betaraf, hech kimning tarafini olmaslik (to take sides).",
+      "topic_tag": "military-vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the text, peacekeepers must take sides with one of the groups that have been fighting.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Aksincha: tinchlikparvar kuchlar betaraf (neutral) qolishi va hech kimning tarafini olmasligi shart.",
+      "topic_tag": "peacekeeping"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the present progressive passive of 'teach'.",
+      "payload": {
+        "text_template": "The recruits ___ ___ taught how to fire their weapons today.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "are"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "being"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Hozirgi davomli majhul nisbat: are + being + V3 (taught).",
+      "topic_tag": "progressive-passive"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "freedom",
+            "right": "the right to do what you want when you want to"
+          },
+          {
+            "left": "to settle",
+            "right": "to move to a new area and make your home there"
+          },
+          {
+            "left": "to maintain",
+            "right": "to keep in good condition"
+          },
+          {
+            "left": "battle",
+            "right": "one fight between two nations or groups"
+          },
+          {
+            "left": "ally",
+            "right": "a person or country who supports you"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar darsdagi lug'at mashqidan olingan.",
+      "topic_tag": "definitions"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Unscramble the words to make a correct sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "A new bridge"
+          },
+          {
+            "id": "w2",
+            "text": "is"
+          },
+          {
+            "id": "w3",
+            "text": "being"
+          },
+          {
+            "id": "w4",
+            "text": "built"
+          },
+          {
+            "id": "w5",
+            "text": "on Highway 46"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Majhul nisbat tartibi: ega + is/are + being + V3 + qolgan bo'laklar.",
+      "topic_tag": "progressive-passive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which FPCON color shows that there is no real threat of terrorist activity?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "green"
+          },
+          {
+            "id": "b",
+            "text": "yellow"
+          },
+          {
+            "id": "c",
+            "text": "orange"
+          },
+          {
+            "id": "d",
+            "text": "red"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "FPCON NORMAL — yashil rang, ya'ni haqiqiy terroristik tahdid yo'q.",
+      "topic_tag": "force-protection"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question with the missing word.",
+      "payload": {
+        "text_template": "Paul goes to Las Vegas for business. Do you know why ___ he goes there?",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "else"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Savol so'zidan keyin 'else' qo'shilsa, 'yana boshqa qanday sabab?' ma'nosi chiqadi.",
+      "topic_tag": "question-word-else"
+    }
+  ]
+}

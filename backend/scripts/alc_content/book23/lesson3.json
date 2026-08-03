@@ -1,0 +1,235 @@
+{
+  "book": 23,
+  "lesson": 3,
+  "title": "Using Maps",
+  "title_uz": "Xaritadan foydalanish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Using Maps\n\nIn this lesson you will learn how to use a map and a compass, how to describe location with *-ern* and movement with *-ward(s)*, how to use prepositions of place and direction, and how to report what someone has been doing.\n\n**Bu darsda:** kompas va xaritadan foydalanish, orientirlash sporti, harbiy mashqlar uchun topografik xarita, *-ern/-ward* qo'shimchalari, o'rin va yo'nalish predloglari hamda hozirgi tugallangan davomli zamonni bilvosita nutqda yetkazish o'rganiladi.\n\n### Language function\nAsking for and giving locations and directions - joy va yo'nalish so'rash va ko'rsatish.\n\n- **A:** Could you tell me where Room 730 is located?\n- **B:** Yes. Take the middle elevator to the seventh floor and turn left when you get off. Room 730 is on the western side of the hotel.\n\n### Grammar structures\n- Jack is from a **northern** state.\n- There's a fire in the building **across from** the high school.\n- She told me she **had been working** on her computer when the electricity went out."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Different maps and using a compass\n\nXaritalar turlicha bo'ladi: siyosiy xarita, yo'l xaritasi, milliy bog' xaritasi, topografik xarita. Har birining o'z vazifasi bor va har birida **map key** (shartli belgilar) beriladi.\n\n### Using a compass\nA compass is an important tool that can be used to find direction in a variety of situations. The way it works is quite simple. It has a magnetic needle that turns to always point north. This needle can be used along with other markings on the compass to mark a particular **route** on a map or to find a **destination**.\n\nHere are the basics of how to use a compass with a map:\n\n1. First, orient the map to the ground so that north on the map matches north on the compass. To do this, place a compass **on top of** the map. Make sure the surface **beneath** the map is smooth first, or you won't get an exact reading.\n2. Then, turn the compass until the orienting **arrow** and orienting lines on the compass are parallel with the north/south lines on the map.\n3. After that, you can identify your exact location by matching what you see around you to the information on the map. For example, you might see a high mountain **opposite** a large lake. You could easily find those objects, which are called landmarks, on the map and use them as guides for direction.\n\n**Izoh:** *Route* - yo'l, marshrut; *destination* - boradigan manzil; *landmark* - mo'ljal (baland tog', ko'l, katta bino).\n\n### The compass rose\nnorth - northeast - east - southeast - south - southwest - west - northwest\n\n### Choose the best answer\n1. Your destination is **the place you are going**.\n2. In my class, I sit opposite **the teacher**.\n3. The arrow on the street sign tells you **which way to go**.\n4. Put the book on top of **the table**.\n5. I have to look beneath **the car to see if it's leaking oil**.\n6. Mike recommended the best route to **drive home**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "destination", "uz": "manzil, boradigan joy"},
+        {"en": "route", "uz": "yo'l, marshrut"},
+        {"en": "arrow", "uz": "strelka, ko'rsatkich"},
+        {"en": "beneath", "uz": "ostida"},
+        {"en": "opposite", "uz": "qarshisida"},
+        {"en": "on top of", "uz": "ustida"},
+        {"en": "northeast", "uz": "shimoli-sharq"},
+        {"en": "southwest", "uz": "janubi-g'arb"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Location and movement using -ern and -ward(s)\n\n**Weather report:** The weather forecast for the state of Alabama shows that cold air is pushing **downwards** from the **northern** states above it. This means the **northeastern** region of the state can expect cold temperatures all week. Near Montgomery, there are thunderstorms moving in an **eastward** direction at about 20 miles per hour.\n\n### The rule\n- north + **-ern** = **northern** (adjective) - the suffix *-ern* is used to talk about **location**.\n- north + **-ward(s)** = **northward(s)** (adjective/adverb) - the suffix *-ward(s)* is used to describe **movement** in space or time.\n\n**Izoh:** *-ern* joyni bildiradi (*a northern state* - shimoliy shtat), *-ward* esa harakat yo'nalishini bildiradi (*flying northward* - shimol tomon uchmoqda).\n\n### Location practice\n1. Mobile is the city in the **southwestern** corner of Alabama.\n2. Dothan is located in the **southeastern** corner.\n3. Huntsville is in the **northern** half of the state.\n4. Fort Rucker is in the **southern** half.\n5. Lake Lurleen is in the **western** part of the state.\n\n### Movement practice\n1. The commander placed the soldiers in the **forward** position.\n2. The city has been growing in all directions. City planners say that this **outward** expansion is almost too fast to manage.\n3. If you want to make the tennis ball bounce really high, move your arm in a **downward** motion as you hit the ball to the ground.\n4. When Sam lost his job and had to find another one which paid less money, he felt he was taking a **backward** step in his career.\n5. Our new house has a patio that faces **eastward** so we can see the sunrise every morning.\n6. The river flows **southward** to the sea.\n7. In the US, birds fly **southward** in the winter to get away from the cold weather.\n8. The hikers looked **upward** from the top of the mountain to see the stars in the sky."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A race against time - orienteering\n\nOrienteering is a sport in which participants find their way between locations in an unfamiliar area **by means of** a map and compass. This sport is popular **throughout** the world because it requires not only physical and map-reading skills, but also the ability to develop strategies, solve problems, and make quick decisions.\n\nAt the beginning of an orienteering course, a map that is marked with a starting point and a **destination** point is **distributed** to each participant. The orienteers race to their destination **by way of** control points that are circled on the map. **In the meantime**, judges are waiting at control points to check racers in.\n\nThe goal of the race is to find the quickest **route** between the control points. This is not easy because the shortest way is not always the quickest way. For example, there might be a deep river or high mountain to cross. In that case, each participant would have to decide the best **means** of moving **forward** in the direction of each control point without losing a lot of time.\n\nWhen a racer checks in at a control point, he or she collects a flag which is only available at that specific control point. The time of arrival at each control point is recorded on special score cards throughout the race, and the judges **go over** the results at the end of the race. The racer with the fastest times wins.\n\n**Izoh:** *Orienteering* - xarita va kompas yordamida noma'lum hududda yo'l topish sporti. *By means of* - ... yordamida; *by way of* - ... orqali; *in the meantime* - shu orada.\n\n### Rules of orienteering - true or false?\n1. The racers are given a map before the race. - **True**\n2. Participants need to check in at each control point. - **True**\n3. The shortest way must always be used. - **False**\n4. Racers have to collect flags along the course. - **True**\n5. Judges decide the winner by reviewing results. - **True**\n\n### Words with similar meanings\n- throughout the area = in every part\n- a route = a line of travel\n- to distribute something = to hand it out\n- to go over something = to review information\n- the final destination = the last place of a trip with many stops\n- the means = the way or method\n- by means of = with the help of\n\n### Word practice\n1. We live in New York, and we flew to Paris **by way of** London.\n2. Doctors identified his illness **by means of** a blood test.\n3. The prisoner tried different **means** to escape, but nothing worked.\n4. Mindy takes a lot of naps **throughout** the day to avoid being tired.\n5. They collected canned food and **distributed** it to people who needed it.\n6. The coach **went over** the rules before the game so that the team understood exactly how to play.\n7. His seat belt prevented him from being thrown **forward** against the glass in the car accident."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "compass", "uz": "kompas"},
+        {"en": "distribute", "uz": "tarqatmoq"},
+        {"en": "throughout", "uz": "butun bo'ylab"},
+        {"en": "means", "uz": "vosita, usul"},
+        {"en": "forward", "uz": "oldinga"},
+        {"en": "transport", "uz": "tashimoq"},
+        {"en": "fold", "uz": "buklamoq"},
+        {"en": "direct", "uz": "yo'naltirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Prepositions of place and direction\n\n**Emergency announcement:** The Fresno River has flooded over parts of Bridge Street. Buildings on the south side of the river are in immediate danger. Be prepared to evacuate and follow all emergency procedures.\n\n### The rule\nPrepositions of **place** are used to show location (*in, on, under, next to, opposite, between, among*). Prepositions of **direction** are used to show movement (*through, across, along, into, toward, around, over*).\n\n**Izoh:** O'rin predloglari narsa qayerdaligini, yo'nalish predloglari esa harakat qaysi tomonga ketayotganini ko'rsatadi.\n\n### Flood report - complete the text\nWater is flowing very rapidly **under** the bridge. If the water continues to flood Bridge Street, parked cars will be in danger of being washed away **into** the river. All of the buildings which are **along** Bridge Street have already been evacuated. People in the office building **across** from the bank are still waiting for instructions from local authorities. Helicopters are prepared to land **on top of** the parking garage if rescue teams are needed in the area. All traffic is being directed **toward** the southern side of town. Drivers should not go northward **on** Central Street. If they approach a flooded area, they should drive **around** the area and not **through** it.\n\n### Opposites\n- in front of - **behind**\n- below - **above**\n- as far as - **no further than**\n- off - **on**\n- outside - **inside**\n- from - **to**\n\n### Obstacle course - choose the correct preposition\nThis obstacle course includes five components which are located **throughout** the area. First, run **through** the tires by stepping **inside** each one. Then, climb **up** the rope to the top of the wall, and jump **down** the other side. After that, crawl **through** the fallen tree between the two big rocks. Next, walk **across** the river to the other side. Finally, find the white flag which is stuck in the ground **among** the trees.\n\n### Describing animals on a map\n- There's a cow **next to** the hospital. It's walking **along** 51st Avenue.\n- There's a snake **on the corner of** 51st and Main Street. It looks like it wants to go **across** the street."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Practice for battle\n\nA field training exercise (FTX) is an exercise in which military personnel practice skills they may need on real missions. In the US Army, the last few days of basic training are used to conduct an FTX in order to give trainees a taste of combat before they graduate. In an FTX, the trainees are required to combine different skills, such as what to do if they are **running short of** supplies, how to use different combat strategies, or how to find their way in unfamiliar areas.\n\nBecause recruits need to navigate unfamiliar areas on foot, they are taught map and compass reading in the classroom before the FTX. Trainees are also specifically **directed** in how to read a topographic map. This kind of detailed map has many special symbols that **correspond** to physical features of the land. The map also indicates important landmarks, such as where major roads **intersect** or where **secondary** waterways **converge** to form bigger rivers.\n\nIn addition to reading topographic maps, trainees must also learn how to use a lensatic compass. This special kind of compass was designed for quick and exact measurements of direction on military missions.\n\nAlthough there are more modern methods of finding location and direction, a simple map and a compass have benefits on certain kinds of missions. For example, a map can be easily **folded**, and a compass is small enough to fit inside a uniform pocket, making them easy to **transport**. In addition, if trainees become lost, they can locate their **previous** position on the map and use it to figure out their current position.\n\n**Izoh:** *Topographic map* - yer relyefini belgilar bilan ko'rsatadigan batafsil xarita. *Converge* - qo'shilmoq, *intersect* - kesishmoq, *correspond* - mos kelmoq.\n\n### True or false?\n1. During an FTX, trainees participate in real combat. - **False**\n2. Basic trainees are instructed in how to use a topographic map. - **True**\n3. Topographic maps only show general information. - **False**\n4. Maps are difficult to carry and use during an FTX. - **False**\n5. A compass is a useful tool to have during an FTX. - **True**\n\n### Make sentences\n1. There are many nice parks **throughout the United States**.\n2. Don't put the gear in reverse **if you want to move forward**.\n3. Lt James folded **his laundry after it had dried**.\n4. Big trucks are **useful for transporting heavy equipment**.\n5. Previous job experience **is necessary to apply for this position**.\n6. Use secondary roads if **the main highway is closed**.\n7. A police officer can **direct traffic after an accident**.\n\n### Which word is it?\n1. Which phrase means to not have enough of something? - **run short of**\n2. What verb describes when two things come together? - **converge**\n3. Which word means to be equal or similar to? - **correspond**\n4. Which verb means to turn or bend something? - **fold**\n5. What verb describes when two lines cross each other? - **intersect**\n6. Which word means not primary? - **secondary**"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "destination", "uz": "manzil"},
+        {"en": "converge", "uz": "birlashmoq"},
+        {"en": "intersect", "uz": "kesishmoq"},
+        {"en": "previous", "uz": "oldingi"},
+        {"en": "secondary", "uz": "ikkinchi darajali"},
+        {"en": "correspond", "uz": "mos kelmoq"},
+        {"en": "arrow", "uz": "strelka"},
+        {"en": "route", "uz": "marshrut"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reported speech with the present perfect progressive\n\n**Nancy:** Hi, John! What have you been doing lately?\n**John:** Well, I've been preparing to move to an apartment on the corner of 1st Street and Main.\n**Nancy:** How exciting! Have you been planning this move for a long time?\n**John:** Oh, for about two months.\n\n**The following week**\n\n**Nancy:** Mary, guess what! I asked John what he **had been doing** lately, and he told me that he **had been preparing** to move to an apartment.\n**Mary:** Really! When did he decide to do this?\n**Nancy:** I'm not sure. I asked him if he **had been planning** this for a long time, and he said for about two months.\n\n### The rule\nIn reported speech, change the **present perfect progressive** (*have/has been doing*) to the **past perfect progressive** (*had been doing*).\n\n- \"What have you been doing lately?\" -> I asked John what he **had been doing** lately.\n- \"I have been preparing to move.\" -> He told me that he **had been preparing** to move.\n- \"Have you been planning this move?\" -> I asked him **if/whether** he **had been planning** this move.\n\n**Izoh:** Bilvosita nutqda zamon bir qadam orqaga suriladi va so'z tartibi oddiy gapdek bo'ladi. Yes/no savol uchun *if* yoki *whether* ishlatiladi.\n\n### Interview practice\n1. Lucy asked David how long he **had been working** for The City Times.\n2. David said he **had been working** there for twenty-four years.\n3. He told Lucy that the city **had been influencing** his work.\n4. Lucy asked if David **had been travelling** anywhere else for his job.\n5. He said not recently, but he **had been hoping** to travel overseas.\n6. David said that they **had been working** as a team for a long time.\n7. Lucy told David his team **had been writing** interesting articles.\n\n### Correct or incorrect?\n1. The sergeant said us he'd been relying on us for help. - **incorrect** (*told us*)\n2. The drill instructor said the recruits had been training hard. - **correct**\n3. The mother told her children that they'd been behaved badly. - **incorrect** (*had been behaving*)\n4. Claire's piano teacher asked her if she had being practicing. - **incorrect** (*had been practicing*)\n5. The policeman told I had been driving too fast. - **incorrect** (*told me*)\n6. The doctor asked whether I'd been waiting long to see him. - **correct**\n7. The travel agent asked that Tara had been planning a trip. - **incorrect** (*asked if/whether*)\n8. I told you that I had been working on my assignment all day. - **correct**"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Finding locations on a map\n\nXaritada yo'nalishni o'qing va har bir savolga javob yozing. Bu mashqda *eastward, northward, southward, opposite, past, across* kabi so'zlarni amalda qo'llaysiz.\n\n1. Start at the Phillips Arena at Spring Street and Martin Luther King Jr. Drive (MLK). Drive **eastward** on MLK five blocks. What's immediately past Central Avenue on the left side of the block?\n2. Continue eastward half a block on MLK, and take the first left. Cross the railroad tracks and stop. What's the gray area part of?\n3. Continue **northward**, and take the first right to get to Piedmont Drive. Follow Piedmont **southward** across the railroad tracks, and go one block. What's on the right just past MLK?\n4. Continue south, one block past Mitchell Avenue. Turn right, and drive until you are one block past Atlanta City Hall. What's between Pryor and Cooper on the **southern** side of the block?\n5. From the corner of Trinity and Cooper Avenue, drive in a **northward** direction on Cooper. Turn left onto Mitchell, then right onto Broad Street. What building is **opposite** the US Post Office?\n\n**Izoh:** Yo'nalish berayotganda avval harakat yo'nalishini (*drive eastward*), so'ng burilishni (*take the first left*), keyin mo'ljalni (*just past MLK*) ayting."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Dialogs: Asking for and giving locations and directions. Describe a city or town you know well - where you live, what is in the center, what is in each corner of the town. Then ask your partner for directions from one place to another and give directions in return. So'z boyligi: *on the eastern side, in the northwestern corner, in the center, take the second left, drive southwestward, turn left, it's on the right after two blocks*.",
+      "reference": "My home is in a small town called Portsdale. I live on the eastern side, near a park. In the center, there's the Portsdale City Hall, the police station, and the library. In the northwestern corner of town, there's a school, a grocery store, a pharmacy, and some restaurants. - Captain Marko, could you tell me how I can get to the Portsdale City Hall from your home, please? - Yes. From my house, take the second left onto Milton Road, and drive southwestward until you reach the edge of downtown, about 3 miles. Then turn left and go southward on Platte Street. It's on the right, after two blocks."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Reviewing sequence connectives\n\nQuyidagi gaplar voqealar tartibida berilgan. Ularni *first, second, then, next, after that, when, eventually, finally* so'zlari bilan bog'lab, bir butun matn qiling.\n\n### My great-grandfather\n- My great-grandfather had an interesting life.\n- He was born in Ireland.\n- He was 18. He came to the US.\n- He enlisted in the US Navy.\n- He married a woman from Japan.\n- They moved to Canada.\n- He retired in Costa Rica.\n\n**Namuna:** *My great-grandfather had an interesting life. **First**, he was born in Ireland. **When** he was 18, he came to the US. **After that**, he enlisted in the US Navy. **Then** he married a woman from Japan, and **next** they moved to Canada. **Finally**, he retired in Costa Rica.*\n\n### A lucky day - put the events in order\n1. I had a wonderful day yesterday.\n2. I woke up and the sun was shining.\n3. There was no traffic when I drove to work.\n4. I got all of my work done quickly.\n5. My boss let me go home early.\n6. I decided to take a walk on the beach.\n7. I found fifty dollars lying on the sand.\n\n**Izoh:** Ketma-ketlik bog'lovchilari matnni tartibli qiladi. *First of all* - avvalo, *eventually* - oxir-oqibat, *finally* - nihoyat."
+    },
+    {
+      "type": "writing",
+      "prompt": "Writing: Addressing an envelope. Konvertni AQSh pochta xizmati (USPS) qoidalari bo'yicha to'ldiring: barcha harflar BOSH HARF bilan, vergul va nuqta ishlatilmaydi, ko'cha turlari qisqartiriladi (Road = RD, Street = ST, Drive = DR, Apartment = APT), shtat nomi 2 harfli qisqartma bilan yoziladi, jo'natuvchi manzili konvertning old tomonining chap yuqori burchagida bo'ladi. Tartib: 1) qabul qiluvchining ismi, 2) uy raqami va ko'cha nomi (kerak bo'lsa kvartira raqami), 3) shahar, shtat qisqartmasi va ZIP kod. Namuna - JOHN DOE / 123 MIDDLE RD / MYTOWN PA 15200. Endi quyidagi ma'lumotlardan to'g'ri manzil tuzing: JOHN SMITHSON, 6543 MYVIEW ST, APT 21, ANYVILLE, CA, 98765-4321. Keyin o'zingizning manzilingizni ham shu qoidalar bo'yicha yozing."
+    },
+    {
+      "type": "text",
+      "md": "## Review and faster reading\n\n### Vocabulary review\n1. Perpendicular lines **intersect**.\n2. I like to take short trips **throughout** the year.\n3. I left my phone **on top of** my car!\n4. I'll make dinner. **In the meantime**, you sweep the floor.\n5. Could you **distribute** these pencils?\n6. Can you **direct** me to the clinic?\n7. These numbers on this answer sheet don't **correspond** to this test.\n8. Follow the **arrow** to find the front office.\n9. We are going to New York **by way of** Washington, D.C.\n10. I sit **opposite** LT Stroeblinski in class.\n11. Stiletto Park is located where Apple Street **converges** with Adams Lane.\n12. The soccer stadium is located in the **southeast** part of the city.\n13. Can you believe that I found my wallet **beneath** the refrigerator?\n\n### Reading faster for better comprehension\nMaktab formasi haqidagi matnni tez o'qing va javob bering.\n\n1. The topic of the text is **wearing uniforms** at school.\n2. The main idea is \"Requiring uniforms in public schools is **a sensible thing to do**.\"\n3. Students' **progress** in school would be one of the good results.\n4. People against uniforms say that telling students what to wear would take away **one of their rights**.\n5. Both sides of the argument insist students' **behavior** would change.\n6. **Parents** would probably be the most pleased if their children wore uniforms.\n7. According to the text, wearing a uniform would lead children to study more. - **True**\n8. If everyone wears a uniform, students have fewer reasons to judge each other. - **True**\n9. With uniforms, families could save money on clothes. - **True**\n10. Because of the arguments against school uniforms, everyone has been convinced not to require them. - **False**"
+    }
+  ],
+  "vocab": [
+    {"term": "destination", "translation": "manzil, boradigan joy", "transcription": "/ˌdestɪˈneɪʃn/", "example": "Your destination is the place you are going."},
+    {"term": "route", "translation": "yo'l, marshrut", "transcription": "/ruːt/", "example": "The goal of the race is to find the quickest route."},
+    {"term": "arrow", "translation": "strelka, ko'rsatkich", "transcription": "/ˈæroʊ/", "example": "The arrow on the street sign tells you which way to go."},
+    {"term": "means", "translation": "vosita, usul", "transcription": "/miːnz/", "example": "The prisoner tried different means to escape."},
+    {"term": "beneath", "translation": "ostida, tagida", "transcription": "/bɪˈniːθ/", "example": "Make sure the surface beneath the map is smooth."},
+    {"term": "opposite", "translation": "qarshisida, ro'parasida", "transcription": "/ˈɑːpəzɪt/", "example": "You might see a high mountain opposite a large lake."},
+    {"term": "previous", "translation": "oldingi", "transcription": "/ˈpriːviəs/", "example": "They can locate their previous position on the map."},
+    {"term": "secondary", "translation": "ikkinchi darajali", "transcription": "/ˈsekənderi/", "example": "Use secondary roads if the main highway is closed."},
+    {"term": "throughout", "translation": "butun bo'ylab, davomida", "transcription": "/θruːˈaʊt/", "example": "This sport is popular throughout the world."},
+    {"term": "converge", "translation": "birlashmoq, qo'shilmoq", "transcription": "/kənˈvɜːrdʒ/", "example": "Secondary waterways converge to form bigger rivers."},
+    {"term": "intersect", "translation": "kesishmoq", "transcription": "/ˌɪntərˈsekt/", "example": "The map shows where major roads intersect."},
+    {"term": "correspond", "translation": "mos kelmoq", "transcription": "/ˌkɔːrəˈspɑːnd/", "example": "The symbols correspond to physical features of the land."},
+    {"term": "distribute", "translation": "tarqatmoq", "transcription": "/dɪˈstrɪbjuːt/", "example": "A map is distributed to each participant."},
+    {"term": "direct", "translation": "yo'naltirmoq, ko'rsatma bermoq", "transcription": "/dəˈrekt/", "example": "A police officer can direct traffic after an accident."},
+    {"term": "fold", "translation": "buklamoq", "transcription": "/foʊld/", "example": "A map can be easily folded."},
+    {"term": "transport", "translation": "tashimoq", "transcription": "/trænˈspɔːrt/", "example": "Big trucks are useful for transporting heavy equipment."},
+    {"term": "forward", "translation": "oldinga", "transcription": "/ˈfɔːrwərd/", "example": "He decided the best means of moving forward."},
+    {"term": "northeast", "translation": "shimoli-sharq", "transcription": "/ˌnɔːrθˈiːst/", "example": "Boston is in the northeast of the US."},
+    {"term": "southwest", "translation": "janubi-g'arb", "transcription": "/ˌsaʊθˈwest/", "example": "Mobile is in the southwestern corner of Alabama."},
+    {"term": "by means of", "translation": "... yordamida", "transcription": "/baɪ ˈmiːnz əv/", "example": "Doctors identified his illness by means of a blood test."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What does the word 'destination' mean?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the place you are going"},
+          {"id": "b", "text": "where you begin the trip"},
+          {"id": "c", "text": "where you stop along the way"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "*Destination* - safar yakunlanadigan joy, ya'ni siz boradigan manzil.",
+      "topic_tag": "maps"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In orienteering, the shortest way between control points is always the quickest way.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Matnda aytilishicha, eng qisqa yo'l doim ham eng tez yo'l emas - yo'lda chuqur daryo yoki baland tog' bo'lishi mumkin.",
+      "topic_tag": "orienteering"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct -ern form.",
+      "payload": {
+        "text_template": "Boston is in the Northeast of the US. It's a ___ city.",
+        "blanks": [{"id": 1, "accepted": ["northeastern"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Joyni bildirish uchun *-ern* qo'shimchasi ishlatiladi: northeast -> **northeastern**.",
+      "topic_tag": "ern_ward"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words and phrases with their meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "throughout the area", "right": "in every part"},
+          {"left": "a route", "right": "a line of travel"},
+          {"left": "to distribute something", "right": "to hand it out"},
+          {"left": "to go over something", "right": "to review information"},
+          {"left": "by means of", "right": "with the help of"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu iboralar orientirlash haqidagi matndan olingan asosiy lug'atdir.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a reported sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "She"},
+          {"id": "w2", "text": "told me"},
+          {"id": "w3", "text": "she"},
+          {"id": "w4", "text": "had been working"},
+          {"id": "w5", "text": "on her computer"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Bilvosita nutqda *have been working* -> *had been working* ga aylanadi, so'z tartibi esa oddiy gapdek qoladi.",
+      "topic_tag": "reported_speech"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Perpendicular lines ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "correspond"},
+          {"id": "b", "text": "intersect"},
+          {"id": "c", "text": "direct"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "*Intersect* - kesishmoq. Perpendikulyar chiziqlar bir-birini kesib o'tadi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a word + -ward.",
+      "payload": {
+        "text_template": "When Sam had to find another job which paid less money, he felt he was taking a ___ step in his career.",
+        "blanks": [{"id": 1, "accepted": ["backward", "backwards"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*Backward step* - orqaga qadam. *-ward* qo'shimchasi harakat yo'nalishini bildiradi.",
+      "topic_tag": "ern_ward"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Direct speech: \"Have you been planning this move for a long time?\" Reported: I asked him if he ___ this move for a long time.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "has been planning"},
+          {"id": "b", "text": "had been planning"},
+          {"id": "c", "text": "was planning"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Bilvosita nutqda present perfect progressive past perfect progressive ga o'zgaradi: *have been planning* -> *had been planning*.",
+      "topic_tag": "reported_speech"
+    }
+  ]
+}

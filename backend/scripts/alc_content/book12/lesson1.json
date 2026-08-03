@@ -1,0 +1,238 @@
+{
+  "book": 12,
+  "lesson": 1,
+  "title": "See the USA!",
+  "title_uz": "AQShni ko'ring!",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# See the USA!\n\nBu darsda AQSh bo'ylab sayohat rejalari, ob-havo va iqlim haqida gapirishni o'rganamiz. Grammatikada shart gaplar (*if*) va present perfect zamoni ko'rib chiqiladi.\n\nIn this lesson you will learn to:\n\n- talk about **travel plans**, the **weather**, and the **climate**\n- ask about and express the effect of a condition on a future action\n- use the **conditional**: *If we have free time, we'll go to the beach.*\n- use the **present perfect**: *I've seen her twice since last year.*\n- take notes, write a **summary**, and guess the meaning of a new word from clues\n\n**Language function — useful phrases:**\n\n- Will you leave at noon if the weather clears up?\n- What will you do if the weather clears up?\n- I expect to leave at noon if the weather clears up.\n- The weather is awful. If you are leaving, you should leave soon."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Travel plans\n\nStan va Pete sayohat rejalari haqida gaplashishmoqda. *Travel Talk* — bazadagi sayohat jurnali.\n\n**Stan:** Hi, Pete. Are you taking any trips this year?\n**Pete:** Yes, I've thought about going skiing.\n**Stan:** That sounds like fun. I want to go to a hotel on a beach.\n**Pete:** Have you seen the trips in Travel Talk?\n**Stan:** No, I haven't. Where can I get Travel Talk? I could use it to plan my trip.\n**Pete:** You can get Travel Talk at the travel office here on base.\n**Stan:** Thanks for clearing that up. Have you ever gone on one of their trips?\n**Pete:** Yes, I went on a trip to New York City last year. It was great.\n**Stan:** I expect I'll find a good trip, too.\n**Pete:** If you go on one of their trips, be sure to send me a postcard.\n\n**This month's trips:** Utah, Hawaii, Colorado, Florida.\n\n*Diqqat:* **could use** — \"kerak bo'lardi, asqotardi\" degan ma'noni beradi. **clear up** — bu yerda \"tushuntirib bermoq\"; ob-havo haqida esa \"ochilmoq\"."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: A postcard from Hawaii\n\nStan Havayidan Petega otkritka yozdi. Yangi so'zlarga e'tibor bering.\n\nHi Pete!\n\nI'm having a great time here in Hawaii. The beaches look **like** the pictures I saw in Travel Talk, and the **sea** is a **clear** blue. There have been **calm breezes** without any **unpleasant wind** the whole week. **Except** for a little **humidity**, the **climate** is great. **Occasionally**, Jill and I spend a **quiet** evening here at the hotel. It **belongs to** a local family. I want to **stay** at this hotel again. How's your ski trip? I hope you're having fun, too!\n\n**So'z ma'nolari:**\n\n- **clear** — easy to see through (tiniq)\n- **quiet** — not noisy (jimjit)\n- **humidity** — water in the air (namlik)\n- **occasionally** — not often (ba'zan)\n- **sea** — salty water on much of the earth (dengiz)\n- **wind** — moving air outdoors (shamol)\n- **beach** — the land next to a sea or ocean (sohil)\n- **like** — almost the same as something else (o'xshash)\n- **stay** — to live in a place, like a hotel, for a short time (turmoq)\n- **climate** — the common weather of a place (iqlim)"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "beach", "uz": "sohil, plyaj"},
+        {"en": "sea", "uz": "dengiz"},
+        {"en": "climate", "uz": "iqlim"},
+        {"en": "humidity", "uz": "namlik"},
+        {"en": "breeze", "uz": "shabada"},
+        {"en": "wind", "uz": "shamol"},
+        {"en": "quiet", "uz": "jimjit, tinch"},
+        {"en": "occasionally", "uz": "ba'zan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: An unpleasant trip\n\nPete Yutadagi Ski Parkdan Stanga xat yozdi. Uning sayohati kutilganidek chiqmadi.\n\nDear Stan,\n\nDiana and I are spending a week at a place for skiing called Ski Park in the town of Blue Tree, Utah. Do you remember the pictures of Blue Tree in Travel Talk? There were snowy mountains with clear blue skies. **During** our drive here, we were happy because we **expected** to go skiing every day.\n\nBut **none** of our days here have been like the pictures in Travel Talk. We're in the middle of a storm that has **lasted** for three days. The sky has been gray, the wind has been **blowing** every day, and there has been too much snow. We can't see the mountains, and skiing is **dangerous** right now.\n\nWe're staying in an apartment in Blue Tree. It's nice, but there's nothing else to do but **remain** in the apartment until the storm **is over**. We can't drive because the snow is too **deep** on the roads. The sidewalks are **slippery** because we have had **freezing** rain, too. I'm **frightened** to walk outside because yesterday I **slipped** and fell. When the storm **clears up**, I hope our trip will **no longer** be so **unpleasant**.\n\nHow's your trip? How are the beautiful beaches of Hawaii? What about the climate? Is it **humid** because of the **heat**, or is it pleasant? Diana had a great **thought**. Next year, we'll go to Hawaii.\n\nSee you soon,\nPete"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "storm", "uz": "bo'ron"},
+        {"en": "slippery", "uz": "sirpanchiq"},
+        {"en": "dangerous", "uz": "xavfli"},
+        {"en": "freezing", "uz": "muzlatadigan, juda sovuq"},
+        {"en": "unpleasant", "uz": "yoqimsiz"},
+        {"en": "remain", "uz": "qolmoq"},
+        {"en": "expect", "uz": "kutmoq"},
+        {"en": "humid", "uz": "nam"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Underlining and using information\n\n*Travel Talk* jurnalidagi to'rtta manzil tavsifi. Matnni o'qing va har bir joy haqidagi asosiy ma'lumotni belgilang (tog'lar, orollar, mehmonxona, kvartira, restoran, iliq iqlim).\n\n### Utah\nThere are many winter sports to try when you visit Blue Tree, Utah. The most popular sport is skiing. At Blue Tree, there are beautiful mountains with lots of snow, and most days are clear and sunny. You will stay at the Ski Park Apartments, where there is a kitchen in each apartment. There are also many restaurants to choose from if you want to go out to eat.\n\n### Hawaii\nGo on a trip to see one of Hawaii's most beautiful islands. Hawaii has terrific beaches, high mountains, and a warm, pleasant climate all year round. During the day, you can relax at the hotel swimming pool, go sightseeing, or swim in the sea. You will stay at the Clear Seas Hotel near the beach and eat every meal at the hotel's restaurant.\n\n### Colorado\nTake a trip to Colorado on your next vacation. Colorado is famous for its high mountains, the Rockies. During the day, you can walk in the mountains, swim in cold lakes, or eat lunch under the trees. You will stay at the Blue River Apartments. Each apartment has a kitchen to make meals. There are also restaurants if you want to go out.\n\n### Florida\nVisit the beautiful islands of Florida called the Keys. The Keys have a warm climate and sunny days all year. Every day you can take a bus to a different island. There you can swim in the sea, relax on the beach, or go sightseeing. You will stay at the West Breezes Hotel in Key West. This hotel has a large swimming pool, two different restaurants, a gym, and so much more.\n\n**Talking about your choice:**\n\n**Student 1:** Where do you want to go on a trip?\n**Student 2:** I want to go to Utah because there are mountains."
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Taking notes and summarizing\n\nMatnni o'qib, asosiy fikrlarni qisqa yozib oling (notes), keyin o'z so'zlaringiz bilan qayta so'zlab bering (summary).\n\n**Example — Texas:**\n\nMany people want to visit Texas each year because they can find many things to see and do there. Texas is the second largest state after Alaska. It takes about 11 hours to drive from East Texas to West Texas. Dallas, Houston, San Antonio, and Austin are big cities where people can go sightseeing. Texas has a pleasant climate, but it is sometimes very hot in the summer. That's why people like to go to South Texas where they can find beautiful beaches with calm breezes from the sea and nice places to swim. Texas also has 125 parks with lakes and rivers.\n\n**Arizona and older Americans:**\n\nArizona is a state in the American Southwest. It is very popular with older Americans because it has a warm climate all year round. Many older Americans like to spend winters there because the winters are pleasant. Arizona can get very hot in the summer, but people still say that the climate is nice because it is not humid. The biggest city in Arizona is Phoenix. Near Phoenix is a small city where only people 55 years old and older can buy houses. It is called Sun City and has about 45,000 people.\n\n**California is the movie state:**\n\nCalifornia is one of the most famous states in the US. Los Angeles, Hollywood, and Beverly Hills are three of the most famous cities in California. Hollywood has many famous companies that make movies. People like to go to Hollywood to visit the movie companies' large buildings, called studios. Beverly Hills has many expensive hotels, restaurants, and shops where famous people often go."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The conditional — true in the present or future\n\nShart gap (*if*-clause) + natija gap (main clause). Agar *if* boshda kelsa, undan keyin vergul qo'yiladi.\n\n**Jill:** Hi, Greg. What are you doing this weekend?\n**Greg:** If the weather's nice, I'm going to go to the beach with Jim.\n**Jill:** You always go to the beach if the weather's nice! When are you going?\n**Greg:** If Jim has to work tonight, we'll go tomorrow.\n**Jill:** What time are you leaving?\n**Greg:** If Jim gets up early, we can go in the morning, but we may wait until noon.\n**Jill:** The weather may stay unpleasant. What will you do if it rains?\n**Greg:** If it rains, we won't go to the beach. We could go to the mall if Jim needs to go shopping. If he doesn't want to go to the mall, we might go to a movie.\n**Jill:** If you go to a movie, you should call me. I'd like to go, too!\n\n**Qoida:**\n\n1. Kelasi zamondagi natija uchun asosiy gapda **will** yoki **be going to + verb** ishlatiladi.\n   - If the weather is nice, we **will go** to the beach.\n   - If the weather is nice, we **are going to go** to the beach.\n2. Taklif va ehtimoliy natija uchun **modal + verb** ishlatiladi: *can / could / may / might / should*.\n   - If the weather is nice, we **may go** to the beach.\n   - If you go to a movie, you **should** call me.\n3. *If*-gapida hozirgi zamon (present simple) qo'llanadi, **will** ISHLATILMAYDI.\n   - To'g'ri: If it **rains**, we won't play soccer.\n   - Xato: ~~If it will rain~~...\n\n**Misollar:**\n\n- If Joe wants to go to the mall, he can come with us.\n- If Sara is sick, we shouldn't bother her.\n- John will use my car if his car isn't working.\n- If it rains tonight, the roads may become slippery.\n- If Kate has a test tomorrow, she should study tonight."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "If we have free time, we will go to the beach.",
+        "If it rains, we will not play soccer.",
+        "The roads may become slippery tonight.",
+        "I expect to leave at noon.",
+        "The storm has lasted for three days.",
+        "He has lived at Fort Sam Houston for four months."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: What can we buy if we have only $10?\n\nSiz sayohatdasiz va do'konda 10 dollaringiz bor. Narxlarni ko'ring va *if* bilan savol-javob tuzing.\n\n**Quick Stop Shop — prices:**\n\n- Soft drinks (6-pack) — $3.50\n- Potato chips — $2.75\n- Corn chips — $2.25\n- Bread — $1.50\n- Meat — $6.00\n- Fruit — $2.00\n- Cookies — $2.50\n- Ice cream — $3.50\n- Candy — $1.50\n- Paper plates — $1.50\n- Paper cups — $1.50\n- Ice — $1.00\n\n**Example:**\n\n**Student 1:** Can we buy fruit and candy if we buy meat?\n**Student 2:** No, we can't. Meat, fruit, and candy cost $9.50 — that's almost all our money.\n\n**Practice:** soda and candy / meat • bread and meat / potato chips • cookies / bread and corn chips • paper cups and ice / sodas and corn chips"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using the present perfect tense\n\nPresent perfect = **have / has + past participle**. Bu zamon o'tmishda boshlanib, hozirgacha davom etayotgan ish-harakat uchun ishlatiladi.\n\n**Officer of the week**\n\nFORT SAM HOUSTON, Texas — Lieutenant Colonel Robert Gray was 22 years old when he decided to become a military officer. He joined the US Army on July 4, 1984. He **has been** in the Army for 20 years.\n\nLTC Gray began his military career at Fort Sill. In 1986, he moved to Germany for three years. Since 1989, he **has served** in five other countries. He went to Command and General Staff College at Fort Leavenworth five years ago. He **has been** a lieutenant colonel since last year.\n\nIn May of this year, he came to Texas. He **has lived** at Fort Sam Houston for four months. Since he arrived, he **has worked** as a Deputy Inspector General. He and his wife **have enjoyed** meeting new people here.\n\n**Shakl:**\n\n- I / We / You / They + **have** (not) + past participle\n- He / She / It + **has** (not) + past participle\n\n**for va since:**\n\n- **for** + davr (period of time): for a week, for 20 minutes, for six months, for three years\n- **since** + nuqta (point in time): since Monday, since 10:00, since May, since 1996\n\n**Misollar:**\n\n- The Walkers have lived in Los Angeles for ten years.\n- Barbara has called Sam three times since noon.\n- George has studied math for two hours today.\n- Emily has known Dave for 20 years.\n- I have seen my aunt three times this week.\n\n**Past va present perfect farqi:**\n\n- I **saw** John yesterday. (aniq o'tgan vaqt — past)\n- We **have studied** English since last year. (davom etmoqda — present perfect)\n- Paul and Jan **bought** their house two years ago. (~~have bought ... ago~~ noto'g'ri)\n\n**Savol shakli:** Has Paul been at the doctor's office since noon? / How long has Tom known Carol?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Choosing the meaning of a word from clues\n\nYangi so'zning ma'nosini gapdagi ipuchlar (clues) yordamida topish mumkin. Gapga qancha ko'p ma'lumot qo'shilsa, ma'no shuncha aniqroq bo'ladi.\n\n**Example:**\n\n- A. Bill uses a **locker**. → It could be a small closet, a savings account, or a basketball.\n- B. Bill uses a locker **at the gym**. → Now a savings account is not possible.\n- C. Bill uses a locker at the gym **to keep his clothes in while he swims**. → A locker is a small closet.\n\n**1. barbecue**\n- A. Bill went with his friends to a barbecue.\n- B. Bill went with his friends to a barbecue and had some meat.\n- C. Bill went with his friends to a barbecue and had some meat cooked over a fire in the open air. → **A barbecue is an outside party.**\n\n**2. condominium**\n- A. Bill has a condominium.\n- B. Bill has a condominium in Florida.\n- C. Bill has a condominium in Florida with two bedrooms. → **A condominium is an apartment.**\n\n**3. convertible**\n- A. Bill bought a convertible.\n- B. Bill bought a convertible with a roof that moves.\n- C. Bill bought a convertible with a roof that moves, and he drives it on nice days. → **A convertible is a vehicle.**"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Look at the four Travel Talk places (Utah, Hawaii, Colorado, Florida). Tell a partner where you want to go and why. Then say what you will do if the weather is good and what you will do if the weather is bad. To'rtta manzildan birini tanlab, nega borishni xohlashingizni va ob-havoga qarab nima qilishingizni 4-5 gapda ayting (*if* bilan kamida ikkita gap tuzing).",
+      "reference": "I want to go to Hawaii because it has terrific beaches and a warm, pleasant climate all year round. If the weather is nice, I'll swim in the sea and relax on the beach. If it rains, I'll stay at the hotel and go to the swimming pool. I expect to have a great time if the humidity isn't too high."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short summary (4-5 sentences) about one of the Travel Talk places, or write a postcard to a friend about a trip. Use at least three new words from this lesson (beach, climate, breeze, humidity, unpleasant, slippery, expect, remain) and one sentence with the present perfect (for / since). Travel Talk manzillaridan biri haqida qisqa xulosa yoki do'stingizga otkritka yozing — yangi so'zlardan uchtasini va present perfect bilan bitta gapni ishlating."
+    }
+  ],
+  "vocab": [
+    {"term": "beach", "translation": "sohil, plyaj", "transcription": "/biːtʃ/", "example": "A beach is the land next to a sea or ocean."},
+    {"term": "sea", "translation": "dengiz", "transcription": "/siː/", "example": "The sea is a clear blue."},
+    {"term": "breeze", "translation": "shabada, yengil shamol", "transcription": "/briːz/", "example": "There have been calm breezes the whole week."},
+    {"term": "calm", "translation": "tinch, sokin", "transcription": "/kɑːm/", "example": "South Texas has beautiful beaches with calm breezes."},
+    {"term": "climate", "translation": "iqlim", "transcription": "/ˈklaɪmət/", "example": "Hawaii has a warm, pleasant climate all year round."},
+    {"term": "humidity", "translation": "namlik", "transcription": "/hjuːˈmɪdəti/", "example": "Humidity is water in the air."},
+    {"term": "humid", "translation": "nam, dim", "transcription": "/ˈhjuːmɪd/", "example": "Is it humid because of the heat?"},
+    {"term": "heat", "translation": "issiqlik", "transcription": "/hiːt/", "example": "The heat from the sun will dry your clothes."},
+    {"term": "wind", "translation": "shamol", "transcription": "/wɪnd/", "example": "Wind is moving air outdoors."},
+    {"term": "blow", "translation": "esmoq, uchirmoq", "transcription": "/bloʊ/", "example": "In autumn, strong winds blow leaves off trees."},
+    {"term": "unpleasant", "translation": "yoqimsiz", "transcription": "/ʌnˈplezənt/", "example": "We wanted to go to the beach, but the weather was cold and unpleasant."},
+    {"term": "dangerous", "translation": "xavfli", "transcription": "/ˈdeɪndʒərəs/", "example": "Driving is dangerous in the winter when there is snow and ice."},
+    {"term": "slippery", "translation": "sirpanchiq", "transcription": "/ˈslɪpəri/", "example": "The sidewalks are slippery because we have had freezing rain."},
+    {"term": "slip", "translation": "sirpanmoq", "transcription": "/slɪp/", "example": "Yesterday I slipped and fell."},
+    {"term": "freezing", "translation": "muzlatadigan, juda sovuq", "transcription": "/ˈfriːzɪŋ/", "example": "We have had freezing rain, too."},
+    {"term": "frightened", "translation": "qo'rqqan", "transcription": "/ˈfraɪtnd/", "example": "When they heard a loud noise late at night, they were frightened."},
+    {"term": "expect", "translation": "kutmoq, umid qilmoq", "transcription": "/ɪkˈspekt/", "example": "I expect to leave at noon if the weather clears up."},
+    {"term": "remain", "translation": "qolmoq", "transcription": "/rɪˈmeɪn/", "example": "The sergeant told me to remain here until he called my name."},
+    {"term": "clear up", "translation": "ochilmoq (ob-havo); tushuntirmoq", "transcription": "/klɪr ʌp/", "example": "After the bad storm, the weather cleared up and got sunny."},
+    {"term": "occasionally", "translation": "ba'zan, gohida", "transcription": "/əˈkeɪʒənəli/", "example": "Occasionally, Jill and I spend a quiet evening at the hotel."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "If it ___, we won't play soccer today.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "will rain"},
+          {"id": "b", "text": "raining"},
+          {"id": "c", "text": "rains"},
+          {"id": "d", "text": "rain"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "If-gapida hozirgi zamon ishlatiladi (it rains), will esa asosiy gapda keladi.",
+      "topic_tag": "conditional"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the dialog, Stan could use Travel Talk to plan his trip.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Stan aynan shunday deydi: \"I could use it to plan my trip.\"",
+      "topic_tag": "travel"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with the correct form.",
+      "payload": {
+        "text_template": "He has ___ at Fort Sam Houston for four months.",
+        "blanks": [{"id": 1, "accepted": ["lived"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Present perfect: has + past participle (lived). \"For four months\" davrni bildiradi.",
+      "topic_tag": "present-perfect"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "humidity", "right": "water in the air"},
+          {"left": "beach", "right": "the land next to a sea"},
+          {"left": "climate", "right": "the common weather of a place"},
+          {"left": "occasionally", "right": "not often"},
+          {"left": "quiet", "right": "not noisy"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar kitobdagi otkritka mashqidan olingan.",
+      "topic_tag": "weather-vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a conditional sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "If"},
+          {"id": "w2", "text": "we"},
+          {"id": "w3", "text": "have"},
+          {"id": "w4", "text": "free time,"},
+          {"id": "w5", "text": "we'll go"},
+          {"id": "w6", "text": "to the beach"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "If-gap boshda kelganda undan keyin vergul qo'yiladi, keyin natija gap keladi.",
+      "topic_tag": "conditional"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "We have studied English since last year."},
+          {"id": "b", "text": "We studied English since last year."},
+          {"id": "c", "text": "I have seen John yesterday."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Since last year\" bilan present perfect ishlatiladi; \"yesterday\" bilan esa oddiy o'tgan zamon.",
+      "topic_tag": "present-perfect"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use for or since.",
+      "payload": {
+        "text_template": "George has studied math ___ two hours today, and he has been at this school ___ September.",
+        "blanks": [
+          {"id": 1, "accepted": ["for"], "case_sensitive": false},
+          {"id": 2, "accepted": ["since"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "for + davr (two hours), since + vaqt nuqtasi (September).",
+      "topic_tag": "for-since"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bill bought a convertible with a roof that moves, and he drives it on nice days. What is a convertible?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a tool"},
+          {"id": "b", "text": "a vehicle"},
+          {"id": "c", "text": "a building"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "\"Roof that moves\" va \"he drives it\" ipuchlari bu transport vositasi ekanini ko'rsatadi.",
+      "topic_tag": "word-clues"
+    }
+  ]
+}

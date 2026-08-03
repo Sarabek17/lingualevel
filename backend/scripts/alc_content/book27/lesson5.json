@@ -1,0 +1,232 @@
+{
+  "book": 27,
+  "lesson": 5,
+  "title": "Review Lesson",
+  "title_uz": "Takrorlash darsi",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review Lesson — Book 27\n\nBu takrorlash darsi. Unda 27-kitobning to'rt darsidagi lug'at, grammatika va funksiyalar bir joyga jamlangan. Avval qisqa konspektni ko'rib chiqing, keyin o'yinlar va mashqlar bilan mustahkamlang.\n\n**Nimalarni takrorlaymiz:**\n\n- **Lesson 1:** willingness va refusal (*will / won't / wouldn't*), tarz ifodalari (*have fun singing*), gerund va participle, *as / just as* bilan tarz ergash gaplari, geografiya lug'ati\n- **Lesson 2:** o'xshashlik va farq (*the same as, similar to, alike, different from*), *-ic / -ical* qo'shimchalari, xulosa bog'lovchilari (*in short, all in all, in conclusion*)\n- **Lesson 3:** *be to* bilan majburiyat, embedded questions, *-ever* so'zlari, portlovchi moddalar lug'ati\n- **Lesson 4:** shart ergash gaplari (*if, in case, in the event that, unless, provided that*), *each other / one another*, sabab ergash gaplari (*because, since, now that*), elektr va magnit lug'ati"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review\n\nHar bir darsning asosiy so'zlari. O'qib chiqing va o'zingizni sinab ko'ring — har bir so'zga misol gap tuza olasizmi?\n\n**Lesson 1 — geografiya va tayyorgarlik**\n\n- equator, latitude, longitude, axis, zone, period — ekvator, kenglik, uzunlik, o'q, mintaqa, davr\n- geography, mass, human, countless — geografiya, massa, inson, son-sanoqsiz\n- isolate, revolve, funds, experiment, discrepancy — ajratmoq, aylanmoq, mablag', tajriba, nomuvofiqlik\n- willing, reprimand, disregard, count on, look up to, look down on, talk back to, surrender, inferior, silent\n\n**Lesson 2 — ma'ruza va egizaklar**\n\n- lecture, enthusiasm, wealth, mechanism, intention, basis, leisure\n- distinguished, genuine, considerable, tremendous, numerous, orderly, muscular, mechanical, independent, dependent\n- catch on, get ahead, get by, gripe, imitate, make up, protrude, stick out, trim\n- all in all, in all, in common, in comparison, in conclusion, in short\n\n**Lesson 3 — portlovchi moddalar**\n\n- explosive, dynamite, fuse, impact, compound, composite, composition, corrosion, interval, diagram, contact, kit, bit\n- classify, detonate, shatter, corrode, deviate, retain, set off, turn over, wind up, blow up\n- absolute, instantaneous, in accordance with, in the event of\n\n**Lesson 4 — elektr va magnit**\n\n- volt, voltage, magnet, pole, rod, bar, electron, electrode, electronics, static, flashlight, beam, breakdown, acid, century, background\n- coil, cut off, drift, extinguish, repel, surge, stick to, check up on, be in on\n- magnetic, negative, positive, primitive"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "equator", "uz": "ekvator"},
+        {"en": "discrepancy", "uz": "nomuvofiqlik"},
+        {"en": "lecture", "uz": "ma'ruza"},
+        {"en": "mechanism", "uz": "mexanizm"},
+        {"en": "dynamite", "uz": "dinamit"},
+        {"en": "interval", "uz": "oraliq"},
+        {"en": "voltage", "uz": "kuchlanish"},
+        {"en": "magnet", "uz": "magnit"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Willingness, refusal and manner\n\n### will / won't / wouldn't\n\n- **will + fe'l** = rozilik (hozirgi/kelasi): He **will** help us. = He **is willing to** help us.\n- **won't + fe'l** = rad javobi (hozirgi/kelasi): Greg **won't** let me see his answers. = Greg **refuses to** let me see his answers.\n- **wouldn't + fe'l** = rad javobi (o'tgan): He **wouldn't** turn it off. = He **refused to** turn it off.\n\n### Expressions of manner + -ing\n\n- It took Ken three hours to cook dinner last night. -> Ken **spent** three hours **cooking** dinner last night.\n- We played games for four hours and enjoyed it. -> We **had fun playing** games for four hours.\n- I lost my glasses and couldn't see without them. -> I **had difficulty seeing** without my glasses.\n- I worked on the first problem for 30 minutes and still missed it. -> I **wasted** 30 minutes **working** on the first problem.\n- Albert stood in line for over an hour waiting for the box office to open. -> Albert **stood** in line **waiting** for the box office to open.\n- Sara sat in the chair for three hours reading the newspaper. -> Sara **sat** in the chair **reading** the newspaper.\n\n### Gerund yoki participle — urg'uga e'tibor bering\n\nGerund + ot: urg'u **birinchi** so'zda. Participle + ot: urg'u **otda**.\n\n1. The cook put the vegetables into **boiling WA**ter. *(participle)*\n2. Jack lost his **FISH**ing pole at the beach. *(gerund)*\n3. Yesterday, the **visiting GEN**erals toured San Antonio. *(participle)*\n4. Our office manager needs to buy some more **TYP**ing paper. *(gerund)*\n5. **Freezing RAIN** made the streets very slippery. *(participle)*\n\n### Adverb clauses of manner with as / just as\n\n- Carolyn did the work **just as** she was told to do it.\n- Jack sings **just as** my brother sings.\n- Richard cooks chicken **as his mother taught him**.\n- The supervisor spoke to the employee **just as he had planned to**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: Similarities, differences and suffixes\n\n### the same (as) / similar (to) / alike / different (from)\n\n- Richard's eyes and nose are **similar to** his father's.\n- Martha and Susan have **similar** hair styles.\n- Their answers were not exactly **alike**.\n- The summer hours are **the same as** the winter hours.\n- The weather here is **different from** the weather in my country.\n\n### Xulosa bog'lovchilari\n\n**in short, all in all, in all, in conclusion, to conclude, in summary, to put it briefly, consequently, in other words**\n\n- I especially liked visiting the Capitol, Congress and the Smithsonian Institute. **All in all**, I had a great time.\n\n### -ic / -ical qo'shimchalari\n\n1. Both nitrogen and oxygen are found in the **atmosphere**.\n2. Mr. Wirth's company makes **surgical** equipment.\n3. Sgt Davis was **emphatic** when he told us to march.\n4. My brother doesn't know anything about cars. He's not very **mechanical**.\n5. Ms. Jackson's **method** of teaching is very effective.\n6. Caffeine is a **chemical** substance in coffee."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "enthusiasm", "uz": "ishtiyoq"},
+        {"en": "explosive", "uz": "portlovchi modda"},
+        {"en": "electrode", "uz": "elektrod"},
+        {"en": "reprimand", "uz": "tanbeh bermoq"},
+        {"en": "numerous", "uz": "ko'p sonli"},
+        {"en": "extinguish", "uz": "o'chirmoq"},
+        {"en": "corrosion", "uz": "zang, korroziya"},
+        {"en": "primitive", "uz": "oddiy, ibtidoiy"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: Obligation, embedded questions and -ever words\n\n### be to va boshqa majburiyat iboralari\n\nHar bir savolni ikki xil tuzing: avval istalgan majburiyat iborasi bilan, keyin `be to` bilan.\n\n- **Must** we answer all the questions? -> **Are** we **to** answer all the questions?\n- Do we **have to** get a driver's license? -> **Are** we **to** get a driver's license?\n- **Should** I purchase the airplane tickets? -> **Am** I **to** purchase the airplane tickets?\n- Do you **need to** report to the captain? -> **Are** you **to** report to the captain?\n- Are you **supposed to** polish your shoes daily? -> **Are** you **to** polish your shoes daily?\n\n### Majburiyat va majburiyat yo'qligi\n\n- Who is responsible for buying drinks for the party? — **It's my responsibility to** buy the drinks.\n- Why didn't you mail the invitations? — **No one expects me to** mail them; that's really not my job.\n- Did you invite Lt Rodgers? — I **promised** I'd invite him, so I did.\n\n### Embedded questions (noun clauses)\n\nSavol gap ichiga kirganda so'z tartibi to'g'ri (ega + fe'l) bo'ladi.\n\n1. His brother told him **when the movie starts**.\n2. **Why he quit his job** is important to us all.\n3. She couldn't understand **how he did it**.\n4. I'm not sure **where the meeting is**.\n5. Do you know **who won the game**?\n6. **How the accident happened** was the subject of the lecture.\n7. I wonder **whether she is coming**.\n8. **Where all my money went** is a mystery to me.\n\n### -ever words\n\n- She's able to do **whatever** she likes.\n- My grandmother will buy me **whichever** watch I choose.\n- Work the problem **however** you want.\n- You can leave **whenever** you wish.\n- **Wherever** you hang the picture will be fine with me.\n- A ticket will be given to **whoever** parks here.\n- You can give invitations to **whomever** you want to invite."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 4: Condition, cause and reciprocal pronouns\n\n### Shart ergash gaplari\n\nEhtimoliy voqea: **if, in case, in case of, in the event (that), in the event of**. Majburiy shart: **provided (that), providing (that)**. Inkor shart: **unless, if...not**.\n\n1. We won't have the party outside **in the event that** the weather is bad.\n2. I'll be there on time **unless** the traffic is bad.\n3. We'll see the play **provided that** she gets the tickets.\n4. The plane will land **if** the fog clears up.\n5. We can't get inside **unless** the door is unlocked.\n\n**What should you do...?**\n\n- What should I do **in the event that** my suitcases are lost? — **If** your suitcases are lost, you should report it to the airline.\n- What should I do **in case** I get sick during the test? — **If** you get sick, tell the instructor at once.\n- What should I do **if** my car runs out of gas on the highway? — **In the event that** your car runs out of gas, pull off the road and call for help.\n\n### Sabab ergash gaplari: because, since, now that\n\n1. The movie started late **because** the projector was broken.\n2. **Now that** he quit his job, he has more free time.\n3. Maj Lang reprimanded the soldier **because** he was late again.\n4. **Now that** Bob has a license, he can drive on base.\n5. **Since** the pool is closed, we can't go swimming.\n6. I won't be able to go to the game **because** I have to work.\n\n### Reciprocal pronouns\n\n- Fred talked to his cousin on the phone last night. -> Fred and his cousin talked to **each other** on the phone last night.\n- Lynn congratulated Bill and Bill congratulated Lynn. -> Lynn and Bill congratulated **each other** on their promotions.\n- Today we talked about the customs of all the students in the class. -> Today we talked about **one another's** customs.\n- I first met Joe Adams two years ago. -> Joe Adams and I met **each other** two years ago.\n- Al seldom sees Dan before summer vacation. -> Al and Dan seldom see **each other** before summer vacation."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "willing", "uz": "rozi, tayyor"},
+        {"en": "distinguished", "uz": "taniqli"},
+        {"en": "detonate", "uz": "portlatmoq"},
+        {"en": "century", "uz": "asr"},
+        {"en": "gripe", "uz": "nolimoq"},
+        {"en": "retain", "uz": "saqlab qolmoq"},
+        {"en": "repel", "uz": "itarmoq"},
+        {"en": "isolate", "uz": "ajratib qo'ymoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Reductions review\n\nDialoglarni sherigingiz bilan tez va tabiiy o'qing.\n\n**A:** Did you go anywhere last weekend? (\"Dija\")\n**B:** No, I had to work all day Saturday. (\"hadda\")\n\n**A:** Are you going to leave right now? (\"gonna\")\n**B:** No, I have to wait for my friend. (\"hafta\")\n\n**A:** They should have been here by this time. (\"shoulda\")\n**B:** You're right. I don't know where they are. (\"dunno\")\n\n**A:** That truck driver had to be doing at least 90. (\"hadta\")\n**B:** Yeah, he must have been in a hurry to get home. (\"musta\")\n\n**A:** You should have told me you didn't have tickets to the game. I could have gotten you a couple free. (\"shoulda\", \"coulda\")\n**B:** That's OK. I didn't really want to see it anyway."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: Finding the summary\n\nMatnni o'qing, xulosani bildiruvchi so'zni toping va xulosa gapining tagini chizing.\n\n### First aid tips\n\nAnyone involved in a serious accident should be checked for several things. First, you must find out if the person is conscious. You can do this by asking him a question. If he does not answer, check to see if he is breathing. Then, check to see if his heart is beating. If he is breathing and his heart is beating, then check to see if he is bleeding from an open wound. If the victim is still not conscious you must use first aid procedures for unconscious people. The last thing you look for is broken bones. **In short**, *make sure the victim is breathing and his heart is working before you do anything else.*\n\n### Water: an endangered resource\n\nWater is a necessity for all living things on our earth. Without it plants and animals as well as people could not live. Too often we forget how important it is and waste it or pollute it. Sometimes people leave water running on the grass around their homes. They forget about it and the water runs into the street. Or, they use toxic chemicals on their grass and in their homes. These chemicals get into the water supply and pollute it. Businesses and factories are guilty of this as well. They pour waste from their buildings into the rivers, lakes and oceans and cause the deaths of many of the plants and animals that live there.\n\nBu ikkinchi matnga xulosa yozilmagan — uni o'zingiz yozasiz (quyidagi yozma topshiriqqa qarang)."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short summary (1-2 sentences) of the text 'Water: an endangered resource'. Begin your summary with a connective that signals a summary: in short, all in all, in conclusion, to conclude, to summarize or in other words. Then write three more sentences of your own about how people waste or pollute water in your country. Xulosa gapi butun matnning asosiy fikrini qamrab olsin, alohida tafsilotni emas."
+    },
+    {
+      "type": "speaking",
+      "prompt": "In conclusion... Talk for one or two minutes on ONE of these topics. Give at least two examples, then end with a conclusion sentence: 1) How are English and your language similar? How are they different? 2) How are you and your brother or sister similar and different? 3) How is life in your country similar to life in the United States? Nutqingizda o'xshashlik/farq iboralarini (alike, similar to, different from, a lot in common, not much difference in) va oxirida xulosa bog'lovchisini (in short, all in all, in conclusion) ishlating.",
+      "reference": "English and my language are different in many ways. First, the word order is not the same: in English the verb comes before the object, but in my language the verb usually comes last. Second, English has articles, and my language doesn't have them at all. However, the two languages also have a lot in common: both of them borrow many international words, and both use the Latin alphabet today. In short, English and my language are similar in their vocabulary but quite different in their grammar."
+    },
+    {
+      "type": "text",
+      "md": "## Let's take a test — namunaviy savollar\n\nQuyida imtihon uslubidagi savollar va to'g'ri javoblar berilgan. Har bir javobning sababini tushunishga harakat qiling.\n\n1. A positive pole is attracted to **a negative pole**. *(qarama-qarshi zaryadlar tortishadi)*\n2. Our class **is** to take the test during the fifth hour tomorrow. *(be to)*\n3. Because Stanley forgot to pay his water bill, the company **cut off** his water.\n4. You must be extra careful when driving in school **zones**.\n5. The firemen had trouble **extinguishing** the fire. *(have trouble + -ing)*\n6. We won't be able to play tennis **unless** it stops raining.\n7. Did you know that tomatoes are **classified** as a fruit?\n8. Richard's eyes and nose are **similar to** his father's.\n9. The main body of an airplane is **cylindrical** in shape.\n10. I told him to go **whenever** he wanted to.\n11. Carolyn did the work **just as** she was told to do it.\n12. If you don't **stick to** your work, you'll never finish.\n13. A sergeant should never **disregard** a captain's orders.\n14. Greg **won't** let me see his answers to the questions.\n15. Both Jack and I explained the problem **to** the supervisors.\n16. We can go swimming in January **now that** we have an indoor pool.\n17. Neal and Nell will leave for Europe tomorrow **provided that** Nell picks up the tickets today.\n18. We can see **whichever** movie you want to see.\n19. Jack sings **just as** my brother sings.\n20. My answer was different from Bill's. There was **a discrepancy** between our answers.\n21. I especially liked visiting the Capitol and the Smithsonian. **All in all**, I had a great time.\n22. Kenji: We have a special meal with our families, and we give **each other** presents.\n23. Jake: I certainly do. They have nothing **in common with each other**.\n24. Marge: Sure. I'll get my first aid **kit**.\n\n### Same meaning\n\n- *Gary can't help me because he's busy.* = **Gary won't help me.**\n- *If it doesn't stop raining, we can't have the picnic.* = **We won't have the picnic unless it stops raining.**\n- *In the event Sgt Jones calls, tell him that I'll be back at noon.* = **If Sgt Jones calls, tell him I'll be back at noon.**\n- *Because Alicia is in a hurry, we're to meet her at the airport.* = **Since Alicia is in a hurry, we'll meet her at the airport.**\n- *George is not willing to have the party at his house.* = **George won't let us have the party at his house.**"
+    }
+  ],
+  "vocab": [
+    {"term": "equator", "translation": "ekvator", "transcription": "/ɪˈkweɪtər/", "example": "At the equator, there is a long period of light every day."},
+    {"term": "isolate", "translation": "ajratib qo'ymoq", "transcription": "/ˈaɪsəleɪt/", "example": "The disease won't spread provided we isolate the patients."},
+    {"term": "discrepancy", "translation": "nomuvofiqlik, tafovut", "transcription": "/dɪsˈkrepənsi/", "example": "There was a discrepancy between our answers."},
+    {"term": "willing", "translation": "rozi, tayyor", "transcription": "/ˈwɪlɪŋ/", "example": "George is not willing to have the party at his house."},
+    {"term": "reprimand", "translation": "tanbeh bermoq", "transcription": "/ˈreprɪmænd/", "example": "Maj Lang reprimanded the soldier for being late."},
+    {"term": "disregard", "translation": "e'tiborsiz qoldirmoq", "transcription": "/ˌdɪsrɪˈɡɑːrd/", "example": "A sergeant should never disregard a captain's orders."},
+    {"term": "lecture", "translation": "ma'ruza", "transcription": "/ˈlektʃər/", "example": "How the accident happened was the subject of the lecture."},
+    {"term": "enthusiasm", "translation": "ishtiyoq", "transcription": "/ɪnˈθuːziæzəm/", "example": "Yes, she has a great deal of enthusiasm for it."},
+    {"term": "distinguished", "translation": "taniqli, obro'li", "transcription": "/dɪˈstɪŋɡwɪʃt/", "example": "He's a distinguished person, known all around the world."},
+    {"term": "gripe", "translation": "nolimoq", "transcription": "/ɡraɪp/", "example": "Yes, she gripes constantly about it."},
+    {"term": "numerous", "translation": "ko'p sonli", "transcription": "/ˈnuːmərəs/", "example": "Yesterday's heavy rainfall contributed to numerous accidents."},
+    {"term": "classify", "translation": "tasniflamoq", "transcription": "/ˈklæsɪfaɪ/", "example": "Did you know that tomatoes are classified as a fruit?"},
+    {"term": "detonate", "translation": "portlatmoq", "transcription": "/ˈdetəneɪt/", "example": "The current sets off the blasting cap, which detonates the explosive."},
+    {"term": "corrode", "translation": "yemirmoq, zanglatmoq", "transcription": "/kəˈroʊd/", "example": "Some chemicals can corrode metal."},
+    {"term": "retain", "translation": "saqlab qolmoq", "transcription": "/rɪˈteɪn/", "example": "No, you'd better retain it for your records."},
+    {"term": "interval", "translation": "oraliq", "transcription": "/ˈɪntərvl/", "example": "Yes, the sales are held at regular intervals."},
+    {"term": "kit", "translation": "to'plam", "transcription": "/kɪt/", "example": "Sure. I'll get my first aid kit."},
+    {"term": "century", "translation": "asr", "transcription": "/ˈsentʃəri/", "example": "Almost a century ago, my great-grandparents came to this country."},
+    {"term": "voltage", "translation": "kuchlanish", "transcription": "/ˈvoʊltɪdʒ/", "example": "If you use a 3-volt battery instead of a 1.5-volt battery, you double the voltage."},
+    {"term": "magnet", "translation": "magnit", "transcription": "/ˈmæɡnət/", "example": "Can a magnet really lift a car? It can, providing that it's large enough."},
+    {"term": "extinguish", "translation": "o'chirmoq (olovni)", "transcription": "/ɪkˈstɪŋɡwɪʃ/", "example": "The firemen had trouble extinguishing the fire."},
+    {"term": "repel", "translation": "itarmoq", "transcription": "/rɪˈpel/", "example": "Rods with like charges repel one another."},
+    {"term": "cut off", "translation": "uzib qo'ymoq", "transcription": "/ˌkʌt ˈɔːf/", "example": "Because Stanley forgot to pay his bill, the company cut off his water."},
+    {"term": "stick to", "translation": "sodiq qolmoq, oxirigacha qilmoq", "transcription": "/ˈstɪk tuː/", "example": "If you don't stick to your work, you'll never finish."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "The firemen had trouble ___ the fire.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "extinguishing"},
+          {"id": "b", "text": "to extinguish"},
+          {"id": "c", "text": "extinguished"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "`have trouble / have difficulty / have fun` iboralaridan keyin fe'lning -ing shakli keladi: have trouble extinguishing.",
+      "topic_tag": "manner_ing"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Neal and Nell will leave for Europe tomorrow ___ Nell picks up the tickets today.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "just as"},
+          {"id": "b", "text": "provided that"},
+          {"id": "c", "text": "whenever"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Bu majburiy shart (provisionality): ular ketishadi, lekin faqat Nell chiptalarni olsa. Shuning uchun `provided that`.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "true_false",
+      "prompt": "'We won't have the picnic unless it stops raining' has the same meaning as 'If it doesn't stop raining, we can't have the picnic'.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. `unless` = `if...not`. Ikkala gap ham bir xil inkor shartni bildiradi.",
+      "topic_tag": "conditionals"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct word: refusal in the present.",
+      "payload": {
+        "text_template": "Greg ___ let me see his answers to the questions, because he thinks it's wrong.",
+        "blanks": [{"id": 1, "accepted": ["won't", "will not", "wont"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Hozirgi zamondagi rad javobi `won't` bilan beriladi. `would` bu yerda mos emas, `will to` esa noto'g'ri shakl.",
+      "topic_tag": "willingness_refusal"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a reciprocal pronoun and the correct connective.",
+      "payload": {
+        "text_template": "We have a special meal with our families, and we give ___ ___ presents.",
+        "blanks": [
+          {"id": 1, "accepted": ["each"], "case_sensitive": false},
+          {"id": 2, "accepted": ["other"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "O'zaro harakat `each other` bilan beriladi: we give each other presents — bir-birimizga sovg'a beramiz.",
+      "topic_tag": "reciprocal_pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each sentence with the grammar point it illustrates.",
+      "payload": {
+        "pairs": [
+          {"left": "He wouldn't turn it off.", "right": "past refusal"},
+          {"left": "You are to report at noon.", "right": "obligation with be to"},
+          {"left": "I don't know where he is.", "right": "embedded question"},
+          {"left": "Bring an umbrella in case it rains.", "right": "conditional of eventuality"},
+          {"left": "Now that we have a pool, we can swim.", "right": "clause of cause/reason"}
+        ]
+      },
+      "points": 1,
+      "explanation": "27-kitobning to'rt darsidagi asosiy strukturalar: rad javobi, be to, embedded question, shart va sabab ergash gaplari.",
+      "topic_tag": "grammar_review"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence with a clause of manner.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Carolyn"},
+          {"id": "w2", "text": "did"},
+          {"id": "w3", "text": "the"},
+          {"id": "w4", "text": "work"},
+          {"id": "w5", "text": "just as"},
+          {"id": "w6", "text": "she was told"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Tarz ergash gapi `just as` bilan boshlanadi va bosh gapdan keyin keladi: Carolyn did the work just as she was told.",
+      "topic_tag": "manner_clauses"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the phrase 'freezing rain', the primary stress falls on the word 'rain'.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. `freezing` — participle (yomg'ir muzlamoqda), shuning uchun urg'u otga tushadi: freezing RAIN. Gerund bo'lganda esa urg'u birinchi so'zda bo'lardi: TYPing paper.",
+      "topic_tag": "gerund_participle"
+    }
+  ]
+}

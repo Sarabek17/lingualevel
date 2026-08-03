@@ -1,0 +1,252 @@
+{
+  "book": 27,
+  "lesson": 2,
+  "title": "They're Alike in Many Ways",
+  "title_uz": "Ular ko'p jihatdan o'xshash",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# They're Alike in Many Ways\n\nBu darsda **o'xshashlik va farqlarni** ifodalashni hamda **xulosa chiqarishni** o'rganamiz. Ikkita katta hikoya orqali yangi lug'at kiritiladi: ma'ruza (the lecture) va egizaklar (the twins).\n\n**Darsda nimalar bor:**\n\n- **Function:** Expressing similarities and differences and stating conclusions\n- **Grammar:** be the same (as), similar (to), alike, different (from); suffixes *-ic* va *-ical*; adverbial connectives of summation\n- **Skills:** Identifying words that signal a summary; marking and explaining the summary; analyzing a short lecture; reducing auxiliaries\n\n**Asosiy strukturalar:**\n\n- This picture is **the same as** that one.\n- This picture is **similar to** that one.\n- These pictures are **alike**.\n- This picture is **different from** that one.\n- **In short**, they are alike but different."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\nSo'zlarni turkumlar bo'yicha yodlang — ular ikki hikoyada bir necha marta uchraydi.\n\n**Verbs (fe'llar)**\n\n- catch on (to) — tushunib yetmoq, ilg'ab olmoq\n- get ahead — oldinga siljimoq, muvaffaqiyat qozonmoq\n- get by (with) — zo'rg'a o'tib ketmoq, amallab kun ko'rmoq\n- gripe — norozilik bildirmoq, nolimoq\n- imitate — taqlid qilmoq, nusxa ko'chirmoq\n- make up — yarashmoq; to'qib chiqarmoq\n- protrude — turtib chiqmoq, bo'rtib turmoq\n- stick out — ko'zga tashlanmoq, turtib chiqmoq\n- trim — qirqmoq, tekislab kesmoq\n\n**Nouns (otlar)**\n\n- basis — asos, negiz\n- enthusiasm — ishtiyoq, qiziqish\n- intention — niyat, maqsad\n- lecture — ma'ruza\n- mechanism — mexanizm\n- wealth — boylik; ko'plik\n- leisure — bo'sh vaqt, dam\n\n**Other (sifatlar)**\n\n- considerable — anchagina, salmoqli\n- dependent — boshqaga bog'liq\n- independent — mustaqil\n- distinguished — taniqli, obro'li\n- genuine — haqiqiy, chin\n- mechanical — texnikaga oid, mexanik\n- muscular — muskulli, baquvvat\n- numerous — ko'p sonli\n- orderly — tartibli, ozoda\n- tremendous — ulkan, juda katta\n\n**Expressions (iboralar)**\n\n- all in all / in all — umuman olganda / jami\n- in common — umumiy (jihat)\n- in comparison — taqqoslaganda\n- in conclusion / to conclude — xulosa qilib aytganda\n- in short — qisqasi"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The lecture\n\nDr. Dunn miya haqida ma'ruza o'qidi. Ma'ruzadan keyin ikki talaba — Paul va Mark — suhbatlashadi.\n\n**Dr. Dunn:** ...And so, **in conclusion**, I'd just like to say that it has been a **genuine** pleasure to speak to you tonight. It really makes me happy to see so many young people interested in science. I hope your **enthusiasm** for the subject will continue and lead you to many great adventures. You may not become men and women of **wealth**, but you will gain much more in life than money. And now, **to conclude**, go out and use your brains!\n\n**Paul:** What did you think of the **lecture**? I thought Dr. Dunn was a wonderful speaker. He's a very **distinguished** scientist whose work is known all around the world. I've always wanted to know how the center of our nervous system operates. The brain **mechanism** is an amazing system!\n\n**Mark:** He was very interesting, but it sure took him a long time to finish. He just kept on talking even after he said *and so in conclusion*. I didn't really want to come tonight, but I had to for my science class. Our teacher, Mr. Barnes, believes that extra work is the only way to **get ahead**. I found out the hard way there is no other way to advance in his class.\n\n**Paul:** I know what you mean. **In comparison** to the other teachers, I think Mr. Barnes is definitely the toughest. Anyone who tries to **get by** with just a little work soon finds himself out of the class.\n\n**Mark:** Yes, it took me a while to **catch on** to his methods of teaching, too. But once I learned, my grades sure improved. I'm a much better student now, though I doubt that was his **intention**. I think Mr. Barnes' plan was just to get rid of all those students who were always **griping** about the work they had to do for his class.\n\n**Paul:** When I was in his class, he certainly took care of my **leisure** time. I ended up without any free time at all. I was always at the library studying or attending some lecture. And I had to spend a **considerable** amount of time reading various scientific papers.\n\n**Mark:** I think the people who make it through his class have that **in common**. We're all serious students now. How many classes are you taking this semester?\n\n**Paul:** Well, I have English, algebra, history, and Spanish — so, five **in all**, counting my science course. Speaking of classes, I'd better be going now. I have a **tremendous** amount of homework to do tonight. I must have 200 pages to read!\n\n**Mark:** Glad that I don't have your teachers. I hope you can finish it all. See you tomorrow at lunch."
+    },
+    {
+      "type": "text",
+      "md": "## Use the new words\n\nQuyidagi gaplarni to'g'ri so'z bilan to'ldiring — javoblar berilgan, ularni o'qib chiqing va so'zlarning ishlatilishini eslab qoling.\n\n1. **In comparison** with New York, Austin is a small city.\n2. Mark's father is a **distinguished** Army officer highly regarded for his leadership and bravery.\n3. I heard a **tremendous** explosion when the plane crashed.\n4. There'll be 15 people **in all** for dinner.\n5. Some students are always **griping** about the food in the mess hall. They're never satisfied.\n6. The clock's **mechanism** broke when Al dropped it on the floor.\n7. I don't think I'll ever **catch on** to American football.\n8. The music was good, the food was delicious, and the guests were interesting. **In short**, it was a wonderful party.\n9. I had to park the car a **considerable** distance from the stadium.\n10. Do you think this signature of Abraham Lincoln's is **genuine**?"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "lecture", "uz": "ma'ruza"},
+        {"en": "enthusiasm", "uz": "ishtiyoq"},
+        {"en": "wealth", "uz": "boylik"},
+        {"en": "distinguished", "uz": "taniqli"},
+        {"en": "genuine", "uz": "haqiqiy"},
+        {"en": "mechanism", "uz": "mexanizm"},
+        {"en": "leisure", "uz": "bo'sh vaqt"},
+        {"en": "considerable", "uz": "anchagina"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The twins\n\nHarry va Larry — egizaklar. Ular haqidagi hikoyada o'xshashlik va farqni bildiruvchi so'zlar ko'p.\n\nHarry and Larry are twins. As children they were **alike** in many ways, but there were also **numerous** ways in which they were quite **different**. For example, Harry was pretty **independent**. He didn't need other people to tell him what to think or do. On the other hand, Larry was somewhat **dependent** on Harry, and liked to have him around for support.\n\nThey were different in other ways, too. Larry was an **orderly** person — his side of the room was always neat and tidy. Harry's was usually a mess. Harry enjoyed sports and liked to work out at the gym. As a result, he was quite **muscular**. Whenever his mother needed anything heavy moved, she called for Harry. Larry wasn't very athletic, but he had great **mechanical** ability. He could take any kind of broken machine and have it working in no time at all.\n\nWhen they were growing up, they had their share of fights. However, they usually **made up** quickly, and soon were playing happily together. At school, all the teachers and the students knew the twins. They were quite tall and with their bright red hair, they **stuck out** in a crowd. One time at school, Harry and Larry decided to trick the teacher by exchanging seats. The other students knew what was happening, but the teacher didn't **catch on** until after lunch. They tried to **make up** a good excuse to tell the principal, but he didn't want to hear any of their stories. **All in all**, though, they were pretty good students.\n\nTheir dad was a barber, and often they would go to his barbershop and watch him work. The boys would **imitate** their father, copying the way he held the scissors to cut someone's hair. **On the basis** of these observations, Harry decided that he could **trim** Larry's hair. He put a towel around Larry's shoulders, told him to sit in a chair, got some scissors, and began to cut. The problem was that one side always seemed just a little shorter than the other. Each time he tried to even it, he only made it worse. Larry ended up practically bald, and they had a big fight. Larry was very angry because his ears **protruded** a little. With no hair, he said that his ears stuck out like the wings of an airplane.\n\nToday they are both attending the same university. They are good students and good friends, too. Although they look alike, they still have a lot of different interests. **In short**, they are alike but different."
+    },
+    {
+      "type": "text",
+      "md": "## What do they mean?\n\nSo'z va ta'riflarni solishtiring:\n\n- basis — that on which something is built (asos)\n- muscular — strong (baquvvat)\n- all in all — everything considered (umuman olganda)\n- numerous — many (ko'p sonli)\n- stick out — to be noticeable (ko'zga tashlanmoq)\n- trim — to cut a small amount (bir oz qirqmoq)\n- dependent — needing support (boshqaga bog'liq)\n- imitate — to copy (taqlid qilmoq)\n- make up — to settle differences (yarashmoq)\n- protrude — to stick out (bo'rtib chiqmoq)\n\n### Savollarga javob bering\n\n1. Were Harry and Larry different in just a few ways? — No, they were different in numerous ways.\n2. Was Harry dependent on Larry? — No, Harry was independent; Larry was dependent on Harry.\n3. Was Larry's side of the room messy? — No, Larry was an orderly person.\n4. Which twin was good with machines? — Larry had great mechanical ability.\n5. Which twin had a lot of muscles? — Harry was quite muscular.\n6. What made everyone notice the twins at school? — They were tall and had bright red hair, so they stuck out in a crowd.\n7. Who did the twins copy? — They imitated their father, the barber."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "numerous", "uz": "ko'p sonli"},
+        {"en": "orderly", "uz": "tartibli"},
+        {"en": "muscular", "uz": "baquvvat"},
+        {"en": "imitate", "uz": "taqlid qilmoq"},
+        {"en": "protrude", "uz": "bo'rtib chiqmoq"},
+        {"en": "trim", "uz": "qirqmoq"},
+        {"en": "gripe", "uz": "nolimoq"},
+        {"en": "basis", "uz": "asos"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The same as, similar to, alike, different from\n\nBu so'zlar o'xshashlik va farqni bildiradi va gapda **sifat** vazifasini bajaradi.\n\n1. **Same** — solishtirilayotgan narsalar bir xil, farqi yo'q. Oldidan doim **the** keladi, keyin esa **as**.\n   - This picture is **the same as** that one.\n   - That is **the same** picture **as** this one.\n2. **Similar** — kichik farqlar bor. `BE + similar` oldidan ko'plikdagi ot yoki qo'shma ega keladi; solishtirilayotgan narsalarni ajratsak, **similar to** ishlatiladi.\n   - The pictures are **similar**.\n   - This picture is **similar to** that one.\n3. **Alike** — deyarli yoki butunlay bir xil. Oldidan ko'plikdagi ot yoki qo'shma ega keladi.\n   - These pictures are **alike**.\n4. **Different** — farqli. Keyin **from** keladi.\n   - This picture is **different from** that one.\n\n### Read the sentences\n\n1. Is your new house the same size as your old house?\n2. Their pet dogs are not alike.\n3. His idea of a snack is different from yours, isn't it?\n4. The pronunciation of *b-u-y* is the same as the pronunciation of *b-y*, but the spelling is not the same.\n5. Isn't their uniform similar to the US Air Force uniform?\n6. His answer and her answer were not exactly alike. They were somewhat different.\n7. This course is similar to a course he took in his country.\n8. The weather in Texas is very different from the weather in Alaska."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: This exercise is different from that one\n\n**Dialog 1**\n\n**Joe:** This suit is **the same as** the one I bought last year except for the color.\n**Jim:** How are they **different**?\n**Joe:** This jacket is exactly **the same**, but these pants are **different from** mine. Mine don't have these pleats in front.\n**Jim:** This one is such a light blue. What color is yours?\n**Joe:** Even the colors are somewhat **different**. Mine is blue, too, but not as light a shade as this.\n\n**Dialog 2**\n\n**Abel:** Your car and Al's car are just **alike**.\n**Adam:** No, not exactly.\n**Abel:** They look like they are **the same**. How is his **different from** yours?\n**Adam:** The exteriors are **similar**, but the interiors aren't. Mine has a tan and black interior and his is just tan. It is **the same as** mine in style, however.\n\n**Dialog 3**\n\n**Bill:** That course is **similar to** the one I took last year.\n**Brad:** Well, I hope it is **different from** the one you took a year ago. It'll be boring if they're exactly **the same**.\n**Bill:** They didn't sound like they were exactly **alike**. That's why I signed up for it.\n\n**Dialog 4**\n\n**Carl:** What are the summer work hours here? I hope they're **different from** the winter hours.\n**Cory:** No, the summer hours are **the same as** the winter hours. We always go to work at 8:00 and get off at 5:00.\n**Carl:** We go on summer hours in June because it's too hot then to work in the afternoons.\n**Cory:** The temperature doesn't get as high here as it does in your country. Our climates are very much **different**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Suffixes -ic / -ical\n\n**-ic** va **-ical** qo'shimchalari ba'zi otlarga qo'shilib sifat yasaydi. Ma'nosi: *bilan bog'liq, shunga oid*.\n\n- This election will be remembered in **history**. -> It's an **historic** event.\n- The study of **history** interests many people. -> **Historical** facts are easy for them to remember.\n\n### So'z yasalishi\n\n- algebra -> algebraic\n- atom -> atomic\n- thermostat -> thermostatic\n- method -> methodical\n- comic -> comical\n- mechanic -> mechanical\n- history -> historic / historical\n- economy -> economic / economical\n- technology -> technological\n- atmosphere -> atmospheric\n- barometer -> barometric\n- cylinder -> cylindrical\n- emphasis -> emphatic\n- surgery -> surgical\n- anesthesia -> anesthetic\n- chemistry -> chemical\n\n### Dialogs\n\n**Doug:** Do you like algebra?\n**Dave:** No, the **algebraic** equations confuse me.\n\n**Fred:** Do you use your barometer?\n**Fran:** Yes, I keep track of the **barometric** pressure during hurricane season.\n\n**Greg:** Do you think the instructor put stronger emphasis on the last half of the chapter?\n**Gwen:** Yes. I think she was pretty **emphatic** about the second half being more important.\n\n**Herb:** Do you have to take your car to a mechanic? Can't you fix it yourself?\n**Hank:** No. I'm not a very **mechanical** person.\n\n**Pat:** The economy is really getting bad.\n**Jan:** You're right. We should buy a more **economical** car.\n\n### Which is correct?\n\n1. Is it true that a drop in the **atmospheric** pressure indicates a storm?\n2. He mixed several **chemical** elements in the container.\n3. The government is working on a new plan for the country's **economic** recovery.\n4. Cans have a **cylindrical** shape.\n5. The sergeant is a very **methodical** man.\n6. This report explains the **technological** advantages of the new equipment."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "mechanical", "uz": "texnikaga oid, mexanik"},
+        {"en": "economical", "uz": "tejamkor"},
+        {"en": "atmospheric", "uz": "atmosferaga oid"},
+        {"en": "chemical", "uz": "kimyoviy"},
+        {"en": "cylindrical", "uz": "silindr shaklidagi"},
+        {"en": "methodical", "uz": "uslubiy, tartibli"},
+        {"en": "surgical", "uz": "jarrohlikka oid"},
+        {"en": "historic", "uz": "tarixiy (muhim)"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Summation using adverbial connectives\n\n**Summation** — asosiy fikrlarning qisqa xulosasi. Ko'pchilik xulosalar ravish iborasi bilan boshlanadi. Quyidagi bog'lovchilar tez-tez ishlatiladi:\n\n- all in all — umuman olganda\n- consequently — natijada\n- in all — jami\n- in conclusion — xulosa qilib\n- to conclude — yakunlab aytganda\n- to put it briefly — qisqacha aytganda\n- in short — qisqasi\n- to summarize — xulosalab\n- in other words — boshqacha aytganda\n- in summary — xulosa sifatida\n\n### Namuna\n\nThe author's signature party was not very successful. Not many people showed up at the book store and those who did did not seem very interested in his book.\n-> **In short**, he's not a very popular author.\n\n### Mashq uchun paragraflar\n\n1. Some comic strips are funny to people because they remind them of themselves or of events in their own lives. It is good to be able to laugh at yourself sometimes or to see humor in something that has been bothering you.\n2. Air pollution has become a serious problem in all parts of the world. Exhaust fumes from vehicles fill the air with contaminants all hours of the day and night. More has to be done about enforcing the use of air filters and fuel emission devices all over the globe.\n3. Many people don't feel the necessity of wearing protective head gear when riding motorcycles. Only someone who has seen the terrible damage done to a person who has been in an accident without a helmet can appreciate the seriousness of this need.\n4. Shopping can be fun. Knowing what you're looking for helps make a shopping trip enjoyable. Knowing where you can afford to shop makes shopping more pleasant. Looking in places you know you can't afford can be pretty depressing.\n\nHar bir paragrafga bittadan xulosa gap tuzing va uni yuqoridagi bog'lovchi bilan boshlang."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: Finding the summary\n\n**Summary** — matndagi eng muhim fikrlarning qisqa bayoni. U ko'pincha ravish bog'lovchisi bilan boshlanadi. O'qiyotganda xulosani bildiruvchi bog'lovchini toping va xulosa gapning tagini chizing.\n\n**Namuna:** Tom and I had a wonderful time on our vacation in New York. We saw the Empire State Building. We went to the top of the Statue of Liberty. We ice skated at Rockefeller Center. We ate some interesting foods in various restaurants. **In short**, *Tom and I spent five days in New York sightseeing, eating and shopping.*\n\n### Reading 1\n\nDr. Dunn, the famous brain surgeon and professor, was examining a textbook about the brain. He liked the contents of the text and the way the chapters were divided. He liked the lifelike illustrations and the clarity of the drawings. He also thought the glossary at the end of each chapter would be helpful for his university students. The index was detailed and gave an easy reference for each topic. And most importantly, the book wasn't too heavy. **All in all**, *the book had many fine qualities that made it a good college text.* He would order it.\n\n### Reading 2\n\nHave you ever considered the three-pound, pink-gray material inside your skull to be the world's greatest mystery? Certainly the human brain has always fascinated man. In recent times, scientists have searched and researched this highly complex control center and have gathered a **considerable** amount of data about the brain.\n\nWe know that the brain is connected to the nervous system and is composed of two halves, or hemispheres. The right hemisphere deals with the position of objects around us (spatial relationships) and intuition. The left hemisphere is concerned with logical, sequential thought and language.\n\nApart from the structural aspect of the brain, we have learned that it generates and functions with electrical impulses — about 25 watts. These impulses carry messages through the nervous system between the brain and other parts of our bodies such as the muscles and joints. But the brain is not only electrical; it is also chemical. Recent research has discovered chemicals such as endorphins which help to deaden pain.\n\n**In conclusion**, *scientists have discovered much about the structure of the brain and its electrical and chemical composition, but much remains to be discovered about this mysterious and wonderful creation.*"
+    },
+    {
+      "type": "text",
+      "md": "## Function: Similarities and differences\n\n### Similarities — o'xshashlik\n\nDeyarli bir xil, lekin aynan emas narsalar haqida gapirganda:\n\nalike, similar (to), like, practically, a bit, more or less, slightly, roughly, (a lot) in common (with), (not much) difference between, (not much) difference in\n\n**Tom Allen:** male, 24, 6'1\", 190 lb, Navy, PO1; likes rock 'n roll, big parties, the ocean; dislikes cleaning, the Army, PT.\n**Bill Watts:** male, 23, 6'0\", 188 lb, Navy, PO1; likes rock 'n roll, parties, the outdoors; dislikes cleaning, land duty, PT.\n\n1. Although Tom and Bill are different in some ways, they are still quite similar.\n2. There is not much difference between the men.\n3. They are practically the same.\n4. There is not much difference in age.\n5. They are more or less the same height, but Tom is a bit taller.\n6. They are roughly the same weight, but Bill weighs slightly less.\n7. Their personalities seem to be alike, too.\n8. They have a lot in common.\n9. Tom is similar to Bill.\n\n### Differences — farq\n\n(many) differences between, (little) in common (with), not the same (as), (considerable) difference in, different (from), not at all (alike / the same)\n\n**Sue Ellis:** female, 27, 5'3\", 110 lb, Air Force, Captain; likes rock 'n roll, reading, exercise; dislikes cooking, big parties, fishing.\n**Mark Jones:** male, 42, 6'4\", 235 lb, Marines, Lt Colonel; likes opera, big parties, fishing; dislikes rock 'n roll, exercise, cooking.\n\n1. Sue and Mark have little in common.\n2. They are quite different from each other.\n3. Their interests are quite different.\n4. They are not the same sex.\n5. There is a considerable difference in age.\n6. Mark's rank is not the same as Sue's.\n7. Their personalities are not at all alike.\n8. There are many differences between them.\n\n### Drawing conclusions\n\nFaktlarni ko'rib chiqqach, xulosa chiqarish mumkin. Xulosani shu iboralar bilan boshlang: **in conclusion, to conclude, in short, all in all, in all**.\n\n1. In conclusion, Tom and Bill have a lot in common.\n2. To conclude, Sue and Mark are not at all alike.\n3. In short, Tom and Bill are quite similar to each other.\n4. All in all, Sue and Mark are very different.\n5. In all, Tom and Bill have more in common than Sue and Mark."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Look at the data about four cities and compare them, then draw a conclusion. Del Mar: area 361 sq mi, population 450,020, average income $26,500, sales tax 6%, average new home $75,750, average temperature 85°F, at sea level. Bayport: area 359 sq mi, population 444,980, average income $27,050, sales tax 6%, average new home $76,250, average temperature 86°F, at sea level. Pinecrest: area 580 sq mi, population 1,875,501, average income $49,275, sales tax 8.5%, average new home $125,000, average temperature 40°F, altitude 5,400 ft. Granville: area 53 sq mi, population 62,355, average income $21,320, sales tax 3%, average new home $40,000, average temperature 77°F, altitude 1,020 ft. Kamida 4 ta taqqoslash gapi tuzing (practically the same, slightly, a bit, roughly, much bigger than) va oxirida xulosa gapi ayting.",
+      "reference": "Bayport and Del Mar are practically the same size. Bayport's population is only slightly smaller than Del Mar's. The average income in the two cities is roughly the same, and the sales tax is exactly the same. Pinecrest is very different from the other three cities: it is much larger, it is a lot colder, and the average income there is almost twice as high. Granville has little in common with Pinecrest. All in all, Del Mar and Bayport are alike in almost every way, while Pinecrest and Granville are quite different from each other."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Reductions\n\nTez nutqda yordamchi fe'llar qisqaradi. Gaplarni tez va tabiiy o'qishga harakat qiling.\n\n1. You **ought to** go to bed early. (\"oughta\")\n2. I **have to** work late. (\"hafta\")\n3. I'**ve got to** finish the report. (\"gotta\")\n\n### More reductions\n\n**A:** You look exhausted. You ought to go to bed early. (\"oughta\")\n**B:** I'd like to, but I have to work late again. (\"hafta\")\n\n**A:** When are you going to finish the report? (\"gonna\")\n**B:** I'm going to finish it this afternoon. (\"gonna\")\n**A:** I could have helped you with that job. (\"coulda\")\n**B:** Thanks, but I had to do it alone. (\"hadda\")"
+    },
+    {
+      "type": "text",
+      "md": "## Listening skill: Analyze a lecture\n\nQisqa ma'ruzani tinglang va quyidagi qismlarni aniqlang. Bu jadval ma'ruza tuzilishini tushunishga yordam beradi.\n\n- **Subject** — ma'ruza mavzusi\n- **Main idea** — asosiy fikr\n- **Transitions** — o'tish so'zlari (first, next, in addition, on the other hand)\n- **Supporting ideas** — asosiy fikrni quvvatlovchi dalillar\n- **Conclusion signal** — xulosa signali (in conclusion, to conclude, in short, all in all)\n- **Summary** — xulosa gapi\n\nQayd (notes) olayotganda to'liq gaplar yozmang: kalit so'zlarni, raqamlarni va sanalarni yozing. Ma'ruza oxirida xulosa signalini eshitganingizda, alohida diqqat qiling — undan keyingi gap odatda butun ma'ruzaning qisqacha mazmuni bo'ladi."
+    },
+    {
+      "type": "writing",
+      "prompt": "Choose two people you know well (two classmates, two relatives or two teachers) and write a short paragraph of 6-8 sentences comparing them. Use at least four of these expressions: alike, similar to, the same as, different from, a lot in common, not much difference in, slightly, roughly, more or less. End your paragraph with a conclusion sentence beginning with in short, all in all, in conclusion or to conclude. Xulosa gapini albatta ravish bog'lovchisi bilan boshlang."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English\n\n### quite a few vs. a great deal of\n\n**quite a few** (= many):\n\n1. Sanaladigan otlar bilan, tasdiq gaplarda, savollarda va inkor savollarda ishlatiladi.\n   - There are **quite a few** lectures scheduled for this week.\n   - Were there **quite a few** people at the lecture?\n   - Aren't there **quite a few** students missing?\n2. Inkor gaplarda ishlatilmaydi.\n\n**a great deal of** (= much):\n\n1. Sanalmaydigan otlar bilan ishlatiladi.\n   - There is **a great deal of** ice on the roads.\n   - He spends **a great deal of** time studying.\n2. Tasdiq, inkor gaplarda va savollarda ishlatilaveradi.\n   - There isn't **a great deal of** enthusiasm being shown for the project.\n   - Was there **a great deal of** opposition to the plan?\n\n### Idiom: around the clock\n\n**Ma'nosi:** tinimsiz, kecha-kunduz (24 soat davomida).\n\n1. The construction crew worked around the clock to finish the project on schedule.\n2. Our planes have been flying around the clock to rescue the people from the island.\n3. Paul studied around the clock so he could pass the examination for medical school."
+    }
+  ],
+  "vocab": [
+    {"term": "lecture", "translation": "ma'ruza", "transcription": "/ˈlektʃər/", "example": "What did you think of the lecture?"},
+    {"term": "enthusiasm", "translation": "ishtiyoq, qiziqish", "transcription": "/ɪnˈθuːziæzəm/", "example": "I hope your enthusiasm for the subject will continue."},
+    {"term": "wealth", "translation": "boylik", "transcription": "/welθ/", "example": "You may not become men and women of wealth, but you will gain much more in life."},
+    {"term": "distinguished", "translation": "taniqli, obro'li", "transcription": "/dɪˈstɪŋɡwɪʃt/", "example": "Mark's father is a distinguished Army officer."},
+    {"term": "genuine", "translation": "haqiqiy, chin", "transcription": "/ˈdʒenjuɪn/", "example": "It has been a genuine pleasure to speak to you tonight."},
+    {"term": "mechanism", "translation": "mexanizm", "transcription": "/ˈmekənɪzəm/", "example": "The clock's mechanism broke when Al dropped it on the floor."},
+    {"term": "get ahead", "translation": "oldinga siljimoq, muvaffaqiyat qozonmoq", "transcription": "/ˌɡet əˈhed/", "example": "Extra work is the only way to get ahead in his class."},
+    {"term": "get by", "translation": "zo'rg'a o'tib ketmoq, amallamoq", "transcription": "/ˌɡet ˈbaɪ/", "example": "Anyone who tries to get by with just a little work soon leaves the class."},
+    {"term": "catch on", "translation": "tushunib yetmoq, ilg'ab olmoq", "transcription": "/ˌkætʃ ˈɑːn/", "example": "I don't think I'll ever catch on to American football."},
+    {"term": "gripe", "translation": "nolimoq, norozilik bildirmoq", "transcription": "/ɡraɪp/", "example": "Some students are always griping about the food in the mess hall."},
+    {"term": "intention", "translation": "niyat, maqsad", "transcription": "/ɪnˈtenʃn/", "example": "I'm a much better student now, though I doubt that was his intention."},
+    {"term": "leisure", "translation": "bo'sh vaqt", "transcription": "/ˈliːʒər/", "example": "He certainly took care of my leisure time."},
+    {"term": "considerable", "translation": "anchagina, salmoqli", "transcription": "/kənˈsɪdərəbl/", "example": "I had to park the car a considerable distance from the stadium."},
+    {"term": "tremendous", "translation": "ulkan, juda katta", "transcription": "/trəˈmendəs/", "example": "I have a tremendous amount of homework to do tonight."},
+    {"term": "numerous", "translation": "ko'p sonli", "transcription": "/ˈnuːmərəs/", "example": "There were numerous ways in which the twins were quite different."},
+    {"term": "independent", "translation": "mustaqil", "transcription": "/ˌɪndɪˈpendənt/", "example": "Harry was pretty independent; he didn't need other people to tell him what to do."},
+    {"term": "dependent", "translation": "boshqaga bog'liq", "transcription": "/dɪˈpendənt/", "example": "Larry was somewhat dependent on Harry."},
+    {"term": "orderly", "translation": "tartibli, ozoda", "transcription": "/ˈɔːrdərli/", "example": "Larry was an orderly person; his side of the room was always neat and tidy."},
+    {"term": "muscular", "translation": "muskulli, baquvvat", "transcription": "/ˈmʌskjələr/", "example": "Harry enjoyed sports, so he was quite muscular."},
+    {"term": "imitate", "translation": "taqlid qilmoq, nusxa ko'chirmoq", "transcription": "/ˈɪmɪteɪt/", "example": "The boys would imitate their father, copying the way he held the scissors."},
+    {"term": "protrude", "translation": "bo'rtib chiqmoq, turtib turmoq", "transcription": "/proʊˈtruːd/", "example": "Larry was angry because his ears protruded a little."},
+    {"term": "basis", "translation": "asos, negiz", "transcription": "/ˈbeɪsɪs/", "example": "On the basis of these observations, Harry decided that he could trim Larry's hair."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Complete the sentence: 'This picture is ___ that one.' (The two pictures are identical.)",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the same as"},
+          {"id": "b", "text": "alike"},
+          {"id": "c", "text": "different"},
+          {"id": "d", "text": "similar"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "`same` oldidan `the`, keyin esa `as` keladi: the same as. `alike` va `similar` esa ko'plikdagi ega bilan ishlatiladi: These pictures are alike.",
+      "topic_tag": "similarities"
+    },
+    {
+      "type": "true_false",
+      "prompt": "'Alike' is used after a plural noun or a compound subject, as in 'These pictures are alike.'",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. `BE + alike` oldidan ko'plikdagi ot yoki qo'shma ega keladi va undan keyin `to`/`as` qo'shilmaydi.",
+      "topic_tag": "similarities"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct expression of comparison.",
+      "payload": {
+        "text_template": "The weather in Texas is very different ___ the weather in Alaska.",
+        "blanks": [{"id": 1, "accepted": ["from"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`different` dan keyin `from` predlogi keladi: different from.",
+      "topic_tag": "differences"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make an adjective from the noun in brackets: 'He mixed several ___ (chemistry) elements in the container.'",
+      "payload": {
+        "text_template": "He mixed several ___ elements in the container.",
+        "blanks": [{"id": 1, "accepted": ["chemical"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`chemistry` (ot) -> `chemical` (sifat). `-ic`/`-ical` qo'shimchalari otdan sifat yasaydi.",
+      "topic_tag": "suffixes"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          {"left": "numerous", "right": "many"},
+          {"left": "protrude", "right": "to stick out"},
+          {"left": "imitate", "right": "to copy"},
+          {"left": "all in all", "right": "everything considered"},
+          {"left": "trim", "right": "to cut a small amount"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar 'The twins' hikoyasidan keyingi mashqdan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which connective would you use to introduce a summary at the end of a lecture?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "in comparison"},
+          {"id": "b", "text": "in conclusion"},
+          {"id": "c", "text": "in common"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "`in conclusion`, `to conclude`, `in short`, `all in all` — xulosani kirituvchi bog'lovchilar. `in comparison` taqqoslash uchun, `in common` esa umumiy jihat haqida.",
+      "topic_tag": "summation"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a summary sentence about the twins.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "In short,"},
+          {"id": "w2", "text": "they"},
+          {"id": "w3", "text": "are"},
+          {"id": "w4", "text": "alike"},
+          {"id": "w5", "text": "but"},
+          {"id": "w6", "text": "different"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Xulosa bog'lovchisi gap boshida keladi, keyin ega va kesim: In short, they are alike but different.",
+      "topic_tag": "summation"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Mr. Barnes' students could pass his class by doing only a little work.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Matnda aytiladi: anyone who tries to get by with just a little work soon finds himself out of the class — kam ishlagan talaba sinfdan chiqib ketardi.",
+      "topic_tag": "reading"
+    }
+  ]
+}

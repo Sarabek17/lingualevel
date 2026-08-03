@@ -1,0 +1,234 @@
+{
+  "book": 11,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 11\n\nBu nazorat darsi 1-4 darslarni takrorlaydi: shifokorga yozilish, yo'l qoidalari, do'kon va xizmat ko'rsatish, hamda ko'ngilochar dasturlar haqida fikr bildirish.\n\nYou will review:\n\n- the **present perfect** and **present perfect progressive**\n- questions with **How long ... ?**\n- the linking verbs **get** and **become**\n- **indefinite pronouns** and **adjective clauses**\n- **too + adjective**, adjectives with **-y**, and the **to-infinitive** of purpose\n- **reported speech** with *told*, **prepositions of time**, and **could**\n- reading: **topic**, **main idea**, **title**, and **summary**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Present perfect and How long\n\n**Have/has been** va **have/has had** — o'tmishda boshlanib, hozir ham davom etayotgan holat uchun.\n\n- Jeff **has been** at this base **for** a year and a half. → *How long has Jeff been at this base?*\n- I**'ve had** a cold **since** last Monday. → *How long have you had a cold?*\n- Ted**'s had** that cough **for** four or five days.\n- The Millers **have been living** in Chicago **since** 1990.\n\n**Present perfect progressive** — davom etayotgan harakat uchun: **have/has been + verb-ing**.\n\n- I**'ve been watching** this program for an hour.\n- I**'ve been trying** to exchange this item for an hour.\n- Mr. Wells **has been teaching** students since 1995.\n\n*Solishtiring:* **Past** — *Bob waited for his brother for three hours yesterday.* (tugagan) · **Present perfect** — *We have had the same teacher for the past two weeks.* (davom etmoqda)\n\n**Aches and symptoms review:** headache · earache · backache · stomachache · sore throat · chest pain · fever · runny nose · cough · sneezing."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "appointment", "uz": "qabulga yozilish"},
+        {"en": "patient", "uz": "bemor"},
+        {"en": "fever", "uz": "isitma"},
+        {"en": "symptom", "uz": "alomat"},
+        {"en": "checkup", "uz": "tekshiruv"},
+        {"en": "emergency", "uz": "shoshilinch holat"},
+        {"en": "headache", "uz": "bosh og'rig'i"},
+        {"en": "temperature", "uz": "harorat"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Driving, get / become, pronouns and clauses\n\n**get / become:** *get* dan keyin faqat sifat, *become* dan keyin sifat yoki ot keladi.\n\n- Anne always **gets** nervous before a big test.\n- David likes medicine. Does he want to **become** a doctor?\n- After her automobile accident, Jackie **became** more cautious.\n- When I have a cold, my nose **gets** runny.\n- Since only the teacher was talking, the class **got** boring.\n\n**Indefinite pronouns:** someone/somebody · no one/nobody · anyone/anybody.\n\n- There isn't **anybody** in that **lane**.\n- **No one** knew the **way** to the base, so we looked at a map.\n- **Somebody** got a ticket because he **failed to** stop at the light.\n- **No one** should **pass** another car on a hill.\n- **Anyone** who **speeds** here gets a ticket.\n\n**Adjective clauses** with *who*, *which*, *that*:\n\n- This is the pen **which/that doesn't work anymore**.\n- The student **who had a fever yesterday** isn't in class today.\n- My flight is 168, **which goes to Chicago**.\n- Diane Johnson is my neighbor **who works at the bank**.\n\n**Opposites review:** ahead — behind · dull — sharp · frequently — seldom · funny — sad · horizontal — vertical · nervous — relaxed · rude — polite · terrible — wonderful."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "intersection", "uz": "chorraha"},
+        {"en": "pedestrian", "uz": "piyoda"},
+        {"en": "sidewalk", "uz": "piyodalar yo'lkasi"},
+        {"en": "signal", "uz": "ishora bermoq"},
+        {"en": "cautious", "uz": "ehtiyotkor"},
+        {"en": "nervous", "uz": "asabiy"},
+        {"en": "yield", "uz": "yo'l bermoq"},
+        {"en": "speed", "uz": "tezlik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: too + adjective, -y adjectives, and purpose\n\n**too + adjective (+ for someone) + to + verb:**\n\n- Joe was too busy to go to the movies before seven o'clock. → Joe **couldn't** go to the movies before seven o'clock.\n- The coffee was **too hot for Fran to drink**.\n- That movie is **too boring to watch**.\n- Those people are **too nervous to relax**.\n\n**Nouns → adjectives with -y:**\n\n- storm → **stormy**: Airplanes don't take off when it's stormy.\n- ice → **icy** · snow → **snowy** · rain → **rainy** · soap → **soapy** · leak → **leaky** · noise → **noisy** · grease → **greasy** · salt → **salty** · sun → **sunny** · cloud → **cloudy**\n- Word groups: **icy** streets, weather, day · **sunny** day, weather, skies, smile · **greasy** hands, food, pan.\n\n**The to-infinitive of purpose** — nima uchun?\n\n- Why is the truck driver changing lanes? — **To pass** another truck.\n- What did the policeman use his lights for? — **To signal** the other drivers.\n- Why did Don go to the car parts store? — **To exchange** a leaky hose.\n- What does the mechanic use that machine for? — **To tune up** engines.\n- Why is Ann calling the department store? — **To charge** some clothes.\n\n**Word pairs:** TV *channel* · steering *wheel* · physical *exam* · frightening *movie* · dissatisfied *customer* · sales *slip* · emergency *vehicle*."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "refund", "uz": "pulni qaytarish"},
+        {"en": "guarantee", "uz": "kafolat"},
+        {"en": "exchange", "uz": "almashtirmoq"},
+        {"en": "engine", "uz": "dvigatel"},
+        {"en": "greasy", "uz": "yog'li"},
+        {"en": "leaky", "uz": "oqadigan"},
+        {"en": "brake", "uz": "tormoz"},
+        {"en": "charge", "uz": "haq olmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Opinions, reported speech, time, and could\n\n**Giving opinions:** *If you ask me, ... · As a matter of fact, ... · In fact, ... · In my opinion, ...*\n\n- What do you think of this restaurant? — If you ask me, the service is too slow.\n- How do you feel about talk shows? — As a matter of fact, I think they're entertaining.\n\n**Reported speech with told** (told + shaxs + that ...):\n\n- Chris said, \"I have a temperature.\" → Chris **told** Pat that she **had** a temperature.\n- Pat said, \"You should see a doctor.\" → Pat **told** Chris that she **should** see a doctor.\n\n**Could / couldn't** — o'tmishdagi imkoniyat:\n\n- Jane had an accident because she **couldn't** change lanes quickly.\n- Kevin **couldn't** speak Spanish when he was a child.\n- Brian **couldn't** stay awake after the movie.\n- Susan **couldn't** understand Harry because he spoke too fast.\n\n**Combining sentences with time words:**\n\n- He finished his homework. Then, he went to a movie. (after) → **After** he finished his homework, he went to a movie.\n- He didn't make a doctor's appointment. He really felt bad. (until) → He didn't make a doctor's appointment **until** he really felt bad.\n- His friend waited. The doctor examined him. (while) → His friend waited **while** the doctor examined him.\n- He looked better. He came out of the examination room. (when) → He looked better **when** he came out of the examination room."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Topic, main idea, summary, and context clues\n\nParagrafni o'qing va eng yaxshi qisqacha mazmunni (*summary*) tanlang.\n\n**Paragraph 1.** Soccer is a sport that almost everyone who is in good physical shape can play. In basketball, most of the players are tall. In football, many of the players are heavy and very strong. Soccer is different. A player who is fast can do well in soccer. He doesn't need to be tall, heavy, or strong.\n→ *Best summary:* Speed, not size, is the thing that's most important to a soccer player.\n\n**Paragraph 2.** People who are driving on long trips should stop often. They can buy gas, eat, sightsee, or just exercise a little. When they get tired, they can pull over to the side of the road and rest. Without regular breaks, drivers can easily become tired or careless.\n→ *Best summary:* Drivers should stop regularly on long trips, because drivers who don't take breaks can become tired and cause accidents.\n\n**Paragraph 3.** Two US pilots really wanted to do something that was difficult, and they found a way. They wanted to show that an airplane could fly around the world and not stop. They decided to build an airplane that was very light and didn't use much gas. It was noisy and slow, but it worked. In 1986, they flew it around the world.\n→ *Topic:* flying around the world · *Main idea:* Two pilots built a special light airplane and flew it around the world without stopping. · *Title:* Around the World in Nine Days\n\n**Context clues:**\n\n- *Tina will remain here in the hospital until she is well and can go back home.* → remain = **stay**.\n- *The teacher was upset because Tom slept during class and didn't hear the question.* → during = **while he was in class**."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "How long have you had a cold?",
+        "No one saw the accident yesterday.",
+        "She told me that she was busy.",
+        "The coffee is too hot to drink.",
+        "I went to the store to buy a hose.",
+        "He could swim well when he was young."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner and take turns. (1) A customer in a restaurant is having a business lunch and the table is very noisy; ask the server for another table and to turn down the music. The server tries to satisfy the customer but cannot change the music. (2) A customer bought curtains last week and they are too short; he wants the same pair four inches longer. The salesperson has no longer curtains but can order them, and they cost more. Norozilikni xushmuomalalik bilan bildirish va unga javob berishni mashq qiling.",
+      "reference": "Customer: Excuse me. It's very noisy where we're sitting. Would you find us another table and turn down the music, please? — Server: I'm sorry, sir. I can move you to a quieter table right now, but I'm not able to change the music. — Customer: That's fine, thank you. — Server: This table is away from the speakers. I hope it's better for your lunch."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write one short paragraph (6-8 sentences) about a problem you had with a doctor's appointment, a car, a store, or a restaurant. Then write the topic, the main idea, and a title for your paragraph. Use the present perfect at least once and one \"too + adjective\" sentence. Bitta qisqa paragraf yozing va uning mavzusi (topic), asosiy fikri (main idea) hamda sarlavhasini (title) ko'rsating."
+    }
+  ],
+  "vocab": [
+    {"term": "appointment", "translation": "qabulga yozilish", "transcription": "/əˈpɔɪntmənt/", "example": "I'd like to make an appointment with the doctor."},
+    {"term": "symptom", "translation": "alomat", "transcription": "/ˈsɪmptəm/", "example": "Tell the nurse about your symptoms."},
+    {"term": "emergency", "translation": "shoshilinch holat", "transcription": "/ɪˈmɜːrdʒənsi/", "example": "An emergency is a very bad accident, for example."},
+    {"term": "catch a cold", "translation": "shamollab qolmoq", "transcription": "/ˌkætʃ ə ˈkoʊld/", "example": "I've had a cold since last Monday."},
+    {"term": "speed limit", "translation": "tezlik chegarasi", "transcription": "/ˈspiːd ˌlɪmɪt/", "example": "Anyone who speeds here gets a ticket."},
+    {"term": "intersection", "translation": "chorraha", "transcription": "/ˌɪntərˈsekʃən/", "example": "The cars hit when someone didn't yield at the intersection."},
+    {"term": "yield", "translation": "yo'l bermoq", "transcription": "/jiːld/", "example": "Slow down and yield to other traffic."},
+    {"term": "cautious", "translation": "ehtiyotkor", "transcription": "/ˈkɔːʃəs/", "example": "After her accident, Jackie became more cautious."},
+    {"term": "pass", "translation": "quvib o'tmoq", "transcription": "/pæs/", "example": "No one should pass another car on a hill."},
+    {"term": "refund", "translation": "pulni qaytarish", "transcription": "/ˈriːfʌnd/", "example": "I'd like a refund, please."},
+    {"term": "exchange", "translation": "almashtirmoq", "transcription": "/ɪksˈtʃeɪndʒ/", "example": "Don went to the store to exchange a leaky hose."},
+    {"term": "guarantee", "translation": "kafolat", "transcription": "/ˌɡærənˈtiː/", "example": "Fixing the windows is not under the guarantee."},
+    {"term": "dissatisfied", "translation": "norozi", "transcription": "/dɪsˈsætɪsfaɪd/", "example": "The dissatisfied customer spoke to the manager."},
+    {"term": "leaky", "translation": "oqadigan", "transcription": "/ˈliːki/", "example": "There's a leak in the faucet — it's leaky."},
+    {"term": "stormy", "translation": "bo'ronli", "transcription": "/ˈstɔːrmi/", "example": "Airplanes don't take off when it's stormy."},
+    {"term": "channel", "translation": "telekanal", "transcription": "/ˈtʃænəl/", "example": "Hal watches a TV channel which doesn't show commercials."},
+    {"term": "recommend", "translation": "tavsiya qilmoq", "transcription": "/ˌrekəˈmend/", "example": "I'm calling him to recommend a mechanic."},
+    {"term": "frightening", "translation": "qo'rqinchli", "transcription": "/ˈfraɪtənɪŋ/", "example": "It was a frightening movie."},
+    {"term": "remain", "translation": "qolmoq", "transcription": "/rɪˈmeɪn/", "example": "Tina will remain in the hospital until she is well."},
+    {"term": "during", "translation": "davomida", "transcription": "/ˈdʊrɪŋ/", "example": "Tom slept during class and didn't hear the question."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Joan ___ at work every day since Monday.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "has been"},
+          {"id": "b", "text": "is"},
+          {"id": "c", "text": "was"},
+          {"id": "d", "text": "is being"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Since Monday\" o'tmishdan hozirgacha davom etayotgan holatni bildiradi, shuning uchun present perfect (has been) kerak.",
+      "topic_tag": "present-perfect"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with could or couldn't.",
+      "payload": {
+        "text_template": "Joe was too busy to go to the movies before seven o'clock. → Joe ___ go to the movies before seven o'clock.",
+        "blanks": [{"id": 1, "accepted": ["couldn't", "could not"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "\"Too busy to go\" = bora olmadi, ya'ni couldn't go (wasn't able to go).",
+      "topic_tag": "could"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the sentence \"Tina will remain here in the hospital until she is well,\" the word remain means to leave.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Kontekstga ko'ra \"remain\" — qolmoq (stay) degani, ketmoq emas.",
+      "topic_tag": "context-clues"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with an indefinite pronoun and a word from the lesson.",
+      "payload": {
+        "text_template": "___ knew the way to the base, so we looked at a map.",
+        "blanks": [{"id": 1, "accepted": ["No one", "Nobody"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Hech kim bilmagani uchun xaritaga qaralgan: No one / Nobody knew the way.",
+      "topic_tag": "indefinite-pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "ahead", "right": "behind"},
+          {"left": "dull", "right": "sharp"},
+          {"left": "frequently", "right": "seldom"},
+          {"left": "nervous", "right": "relaxed"},
+          {"left": "rude", "right": "polite"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar Book 11 dagi qarama-qarshi ma'noli so'zlar.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "This"},
+          {"id": "w2", "text": "is"},
+          {"id": "w3", "text": "the pen"},
+          {"id": "w4", "text": "which"},
+          {"id": "w5", "text": "doesn't"},
+          {"id": "w6", "text": "work"},
+          {"id": "w7", "text": "anymore."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Sifat ergash gap (which doesn't work anymore) o'zi tavsiflayotgan ot (the pen) dan keyin keladi.",
+      "topic_tag": "adjective-clauses"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Read: \"People who are driving on long trips should stop often. Without regular breaks, drivers can easily become tired or careless.\" Which is the best summary?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Drivers should stop regularly on long trips, because drivers who don't take breaks can become tired and cause accidents."},
+          {"id": "b", "text": "Long automobile trips can be boring, so take breaks to go sightseeing."},
+          {"id": "c", "text": "Drivers should buy gas and eat at every stop."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Summary paragrafning asosiy fikrini beradi: uzoq yo'lda muntazam dam olish kerak, aks holda charchoq baxtsiz hodisaga olib keladi.",
+      "topic_tag": "main-idea"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Chris told Pat that she had a temperature."},
+          {"id": "b", "text": "Chris told that she had a temperature."},
+          {"id": "c", "text": "Chris said Pat that she had a temperature."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Told\" fe'lidan keyin doim shaxs keladi (told Pat), \"said\" dan keyin esa shaxs to'g'ridan-to'g'ri kelmaydi.",
+      "topic_tag": "reported-speech"
+    }
+  ]
+}

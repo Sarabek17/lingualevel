@@ -1,0 +1,238 @@
+{
+  "book": 2,
+  "lesson": 1,
+  "title": "My Family's Big",
+  "title_uz": "Mening oilam katta",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# My Family's Big — Mening oilam katta\n\nBu darsda oila a'zolari nomlarini, odamni tasvirlaydigan sifatlarni (*happy, sad, young, old...*), 101–999 raqamlarini va *Let's* bilan taklif qilishni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — oila a'zolari: *mother, father, son, daughter...*\n- Dialogs — oila va do'stlarni tanishtirish\n- Pronunciation — /z/ tovushi, bo'g'in va urg'u\n- Numbers — 101 dan 999 gacha\n- Grammar — ko'plik shakllari, sifatli gaplar va savollar, *and* bilan gaplarni birlashtirish, *or* bilan savollar\n- Imperative — *Let's* bilan taklif qilish"
+    },
+    {
+      "type": "text",
+      "md": "## New Vocabulary — Yangi so'zlar\n\nBu darsning asosiy so'zlari — oila a'zolari va sifatlar. Diqqat qiling: ba'zi otlarning ko'pligi noqonuniy: *child → children*, *man → men*, *woman → women*, *person → people*.\n\n**Nouns (otlar):**\n- boy, girl, man / men, woman / women\n- brother, sister, son, daughter\n- father, mother, parents\n- husband, wife, family\n- child / children, person / people, friend\n\n**Adjectives (sifatlar):**\n- happy — sad\n- young — old\n- hot — cold\n- sick — well\n- tall — short\n- tired, angry\n\n**Other words (boshqa so'zlar):** and, or, too, very, now, hi, bye, let's, hundred, Mr., Mrs., Ms., Miss"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 1, new vocabulary.mp3",
+      "transcript": "Lesson 1, new vocabulary. Nouns: boy, brother, child, children, daughter, family, father, friend, girl, husband, man, men, mother, parents, people, person, sister, son, syllable, wife, woman, women. Adjectives: angry, cold, happy, hot, old, sad, short, sick, tall, tired, well, young. Other words: and, bye, hi, hundred, let's, Miss, Mr., Mrs., Ms., now, or, too, very."
+    },
+    {
+      "type": "text",
+      "md": "## Let's Meet the Wallace Family — Wallace oilasi bilan tanishamiz\n\nWallace oilasida besh kishi bor: Simon (ota), Susan (ona) va uch farzand — Tom, Sally va Jane. Gaplarni o'qing va oila a'zolari qanday atalishiga e'tibor bering.\n\n- Susan is Simon's **wife**.\n- Simon is Susan's **husband**.\n- Tom is Susan and Simon's **son**.\n- Jane is Simon and Susan's **daughter**.\n- Susan is Tom, Sally, and Jane's **mother**.\n- Simon is Tom, Sally, and Jane's **father**.\n- Tom is Sally's **brother**.\n- Jane is Tom's **sister**.\n- Susan and Simon are the children's **parents**.\n- Tom, Sally, and Jane are Susan and Simon's **children**."
+    },
+    {
+      "type": "audio",
+      "file": "page 3, vocabulary.mp3",
+      "transcript": "Listen to the sentences. Susan is Simon's wife. Simon is Susan's husband. Tom is Susan and Simon's son. Jane is Simon and Susan's daughter. Susan is Tom, Sally, and Jane's mother. Simon is Tom, Sally, and Jane's father. Tom is Sally's brother. Jane is Tom's sister. Sally and Jane are Tom's sisters. Susan and Simon are Jane, Sally, and Tom's parents. Tom, Sally, and Jane are Susan and Simon's children."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "father", "uz": "ota"},
+        {"en": "mother", "uz": "ona"},
+        {"en": "brother", "uz": "aka-uka"},
+        {"en": "sister", "uz": "opa-singil"},
+        {"en": "son", "uz": "o'g'il (farzand)"},
+        {"en": "daughter", "uz": "qiz (farzand)"},
+        {"en": "husband", "uz": "er"},
+        {"en": "wife", "uz": "xotin"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The Zook Family — Zook oilasi\n\nRasmli matnni o'qing. *He/She is...*, *his/her* so'zlarining ishlatilishiga e'tibor bering.\n\nThis is James Zook. He is a man. His children are Charles and Louise Zook.\n\nThis is Charles Zook. Charlie is a young boy. James Zook is his father.\n\nThis is Louise Zook. She is a young girl. James Zook is her father, and Charles Zook is her brother.\n\nThis is Isabelle Zook. She is a woman. Isabelle is James Zook's wife. Louise and Charles are Mr. and Mrs. Zook's children.\n\nThis person is Elizabeth Fields. She is a young woman. Miss Fields and Ms. Zook are teachers, and they are friends. Elizabeth is Mr. Zook's friend, too. She's a friend of the family."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Introducing Family and Friends — Oila va do'stlarni tanishtirish\n\nDo'stingizni oilangizga tanishtirishda *This is my friend...* iborasi ishlatiladi. Dialogni o'qing.\n\n**James:** Dad, this is my friend, Zack. Zack, this is my father, Mr. Zook.\n**Mr. Zook:** How are you, Zack? Nice to meet you.\n**Zack:** Fine, thanks. It's nice to meet you, too, Mr. Zook.\n\n**James:** Isabelle, this is my friend, Zack. Zack, this is my wife, Isabelle.\n**Isabelle:** Hi, Zack. Glad to meet you.\n**Zack:** Isabelle, it's nice to meet you, too.\n\n**James:** Zack, let's go now. See you later, Dad. Bye, Isabelle.\n**Zack:** Okay, James. Goodbye, Isabelle. Nice meeting you, Mr. Zook.\n**Mr. Zook:** Bye, Zack. Nice to meet you. See you later, James."
+    },
+    {
+      "type": "audio",
+      "file": "page 6, dialogue.mp3",
+      "transcript": "James: Dad, this is my friend, Zack. Zack, this is my father, Mr. Zook. Mr. Zook: How are you, Zack? Nice to meet you. Zack: Fine, thanks. It's nice to meet you, too, Mr. Zook. James: Isabelle, this is my friend, Zack. Zack, this is my wife, Isabelle. Isabelle: Hi, Zack. Glad to meet you. Zack: Isabelle, it's nice to meet you, too. James: Zack, let's go now. See you later, Dad. Bye, Isabelle. Zack: Okay, James. Goodbye, Isabelle. Nice meeting you, Mr. Zook. Mr. Zook: Bye, Zack. Nice to meet you. See you later, James."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Introduce a friend to your family member. Do'stingizni oilangizdagi biror kishiga tanishtiring: \"This is my friend...\" iborasidan foydalaning.",
+      "reference": "Dad, this is my friend, Aziz. Aziz, this is my father. — How are you, Aziz? Nice to meet you. — Fine, thanks. It's nice to meet you, too."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: The /z/ Sound — /z/ tovushi\n\n/z/ tovushi turli harflar bilan yoziladi: **z** (*zero, Zack*), **s** (*his, isn't*), **s.** (*Ms.*). Tinglang va takrorlang.\n\n- zero, Tuesday, Wednesday\n- isn't, those, Ms.\n- Is he happy?\n- He's angry.\n- Elizabeth is a girl.\n- Those are old.\n- How are you, Zack?\n- Please open it."
+    },
+    {
+      "type": "audio",
+      "file": "page 7, pronunciation.mp3",
+      "transcript": "Listen for /z/. Then repeat: zero, Tuesday, Wednesday, isn't, those, Ms. Is he happy? He's angry. Elizabeth is a girl. Those are old. How are you, Zack? Please open it."
+    },
+    {
+      "type": "text",
+      "md": "## Numbers 101–999 — Raqamlar\n\nYuzliklar *hundred* so'zi bilan aytiladi. *and* qo'shsa ham bo'ladi: *235 — two hundred (and) thirty-five*.\n\n- 101 — one hundred and one\n- 240 — two hundred forty\n- 523 — five hundred and twenty-three\n- 775 — seven hundred and seventy-five\n- 999 — nine hundred and ninety-nine\n\n*This bicycle is $235. — This bicycle is two hundred and thirty-five dollars.*"
+    },
+    {
+      "type": "audio",
+      "file": "page 8, numbers.mp3",
+      "transcript": "The numbers from 101 to 999. This bicycle is two hundred and thirty-five dollars. Say these numbers: seven hundred and seventy-five, two hundred forty, five hundred and twenty-three, nine hundred and ninety-nine. Listen and circle the number you hear."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: More Plurals — Yana ko'plik shakllari\n\nBa'zi otlar ko'plikda maxsus shakl oladi, ba'zilari esa qo'shimcha o'zgartiradi:\n\n- one child → four **children**\n- one person → two **people**\n- one man → eight **men**\n- one woman → three **women**\n- one family → two **families** (*-y → -ies*)\n- one box → three **boxes** (*-x → -xes*)\n- one penny → six **pennies**\n- one boy → five **boys**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Sentences and Questions with Adjectives — Sifatli gaplar va savollar\n\nQolip: **Subject + be + adjective**. Savol yasash uchun fe'l egadan oldinga o'tadi.\n\n**Darak gaplar:**\n- I am young.\n- You are old.\n- He is sick. / She is well.\n- It is (not) hot.\n- We are (very) happy.\n- They are tired.\n\n**Misollar:**\n- Bill isn't sick. He is well.\n- Ms. Bates is old. She isn't young.\n- Mr. Adams is very tired. Mrs. Adams is tired, too.\n\n**Savollar:**\n- Is he sick? — Yes, he is. / No, he isn't.\n- Are you very tired?\n- Is Jerry tired? (*Jerry is tired.* gapidan)\n- Is your father sick?\n- Are those children happy?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "happy", "uz": "xursand"},
+        {"en": "sad", "uz": "xafa"},
+        {"en": "young", "uz": "yosh"},
+        {"en": "old", "uz": "qari, keksa"},
+        {"en": "hot", "uz": "issiq"},
+        {"en": "cold", "uz": "sovuq"},
+        {"en": "tired", "uz": "charchagan"},
+        {"en": "angry", "uz": "jahli chiqqan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Imperative: Making Suggestions with Let's — *Let's* bilan taklif qilish\n\nDo'stlaringizga taklif bildirish uchun **Let's + fe'l** ishlatiladi: *Let's go!* — «Ketdik!»\n\n**Student 1:** Good morning. What time is it?\n**Student 2:** Oh, it's 8:10. Let's go to class.\n\n**Student 1:** Tell me, please, what's the time?\n**Student 2:** It's 10:30. Let's go to lab.\n\n**Student 1:** Excuse me, John. What time is it?\n**Student 2:** It's 11:55. Let's go to lunch.\n\n**Student 1:** What time is it?\n**Student 2:** It's 8:45. Let's take a break."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Syllables and Stress — Bo'g'inlar va urg'u\n\nSo'zlar bo'g'inlarga bo'linadi, bittasi urg'uli (kuchli) aytiladi.\n\n- 1 bo'g'in: *man, girl, friend*\n- 2 bo'g'in: *ANG-ry, VER-y, HAP-py, SIS-ter, WOM-an, CLASS-room, to-DAY, re-PEAT*\n- 3 bo'g'in: *FAM-i-ly, CAL-en-dar, CON-so-nant, AL-pha-bet, me-CHAN-ic, ex-AM-ple, to-MOR-row, e-LEV-en*\n\nUrg'uli bo'g'in katta harflar bilan ko'rsatilgan. Tinglang va urg'uni toping."
+    },
+    {
+      "type": "audio",
+      "file": "page 18, pronunciation.mp3",
+      "transcript": "Counting syllables and listening for stress. Write the words in the column with their stress pattern: angry, very, Mr., repeat, classroom, today, happy, sister, woman, family, calendar, consonant, alphabet, mechanic, example, tomorrow, eleven, recorder."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Combining Sentences with *and* — Gaplarni *and* bilan birlashtirish\n\nIkki o'xshash gapni bitta qilib aytish mumkin:\n\n- Louise is happy. + Charles is happy, too. → **Louise and Charles are happy.**\n- Sue is a student. + Todd is a student, too. → **Sue and Todd are students.**\n- Fred is very sick. + I am sick, too. → **Fred and I are sick.**\n\nIkki har xil gapni ham *and* bilan bog'lash mumkin (vergul bilan):\n\n- Sue is a student, **and** Ms. Roberts is a teacher.\n- Linda is a girl, **and** Bobby is a boy.\n- You're a student, **and** I'm a teacher."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with *or* — *or* bilan savollar\n\n*or* — «yoki». Ikkita variantdan birini tanlab javob beriladi:\n\n- Is Frank young **or** old? — Frank is young. He's 13.\n- Is Jim in the lab **or** in the classroom? — He is in the lab.\n- What are you, a pilot **or** a doctor? — I'm a doctor.\n- Is it 9:45 **or** 10:45? — Oh, it's 10:45. Let's go.\n\n## Dialog: Is your family big or small?\n\n**John:** Is your family big or small?\n**Jeff:** It's big. I have four brothers and two sisters. Is your family big, too?\n**John:** No, it isn't. I have one brother. His name is Sammy.\n\n**Jim:** I have two children.\n**John:** Are your kids boys or girls?\n**Jim:** One's a boy, and one's a girl.\n**John:** What are their names?\n**Jim:** My daughter's name is Sarah, and my son's name is Daniel."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 4-5 sentences about your family: who is in it, and use adjectives (young, old, happy, tall...). Oilangiz haqida 4-5 ta gap yozing, sifatlardan foydalaning. Masalan: My family is big. My father is tall."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "family", "uz": "oila"},
+        {"en": "mother", "uz": "ona"},
+        {"en": "father", "uz": "ota"},
+        {"en": "sister", "uz": "opa-singil"},
+        {"en": "children", "uz": "bolalar"},
+        {"en": "friend", "uz": "do'st"},
+        {"en": "happy", "uz": "xursand"},
+        {"en": "young", "uz": "yosh"}
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "EE-1, Ex C.mp3",
+      "transcript": "End-of-lesson listening exercise. Listen to the sentences about family members and adjectives, then complete the exercise: He is happy. She isn't sad. Is your family big or small? Let's go to class."
+    }
+  ],
+  "vocab": [
+    {"term": "family", "translation": "oila", "transcription": "/ˈfæməli/", "example": "My family is big."},
+    {"term": "father", "translation": "ota", "transcription": "/ˈfɑːðər/", "example": "Simon is Tom's father."},
+    {"term": "mother", "translation": "ona", "transcription": "/ˈmʌðər/", "example": "Susan is Jane's mother."},
+    {"term": "brother", "translation": "aka-uka", "transcription": "/ˈbrʌðər/", "example": "Tom is Sally's brother."},
+    {"term": "sister", "translation": "opa-singil", "transcription": "/ˈsɪstər/", "example": "Jane is Tom's sister."},
+    {"term": "son", "translation": "o'g'il (farzand)", "transcription": "/sʌn/", "example": "Tom is Susan and Simon's son."},
+    {"term": "daughter", "translation": "qiz (farzand)", "transcription": "/ˈdɔːtər/", "example": "Jane is Simon and Susan's daughter."},
+    {"term": "husband", "translation": "er, turmush o'rtoq", "transcription": "/ˈhʌzbənd/", "example": "Simon is Susan's husband."},
+    {"term": "wife", "translation": "xotin, rafiqa", "transcription": "/waɪf/", "example": "Susan is Simon's wife."},
+    {"term": "parents", "translation": "ota-ona", "transcription": "/ˈperənts/", "example": "Susan and Simon are the children's parents."},
+    {"term": "children", "translation": "bolalar", "transcription": "/ˈtʃɪldrən/", "example": "Tom, Sally, and Jane are their children."},
+    {"term": "boy", "translation": "o'g'il bola", "transcription": "/bɔɪ/", "example": "Charlie is a young boy."},
+    {"term": "girl", "translation": "qiz bola", "transcription": "/ɡɜːrl/", "example": "Louise is a young girl."},
+    {"term": "man", "translation": "erkak", "transcription": "/mæn/", "example": "James Zook is a man."},
+    {"term": "woman", "translation": "ayol", "transcription": "/ˈwʊmən/", "example": "Isabelle is a woman."},
+    {"term": "friend", "translation": "do'st", "transcription": "/frend/", "example": "This is my friend, Zack."},
+    {"term": "happy", "translation": "xursand", "transcription": "/ˈhæpi/", "example": "He is happy."},
+    {"term": "sad", "translation": "xafa", "transcription": "/sæd/", "example": "She isn't sad."},
+    {"term": "young", "translation": "yosh", "transcription": "/jʌŋ/", "example": "Linda is very young."},
+    {"term": "old", "translation": "qari, keksa", "transcription": "/oʊld/", "example": "Ms. Bates is old."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Susan is Simon's ___.",
+      "payload": {"options": [{"id": "a", "text": "wife"}, {"id": "b", "text": "husband"}, {"id": "c", "text": "brother"}, {"id": "d", "text": "son"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Susan — ayol, Simonning turmush o'rtog'i, demak u Simonning xotini (wife).",
+      "topic_tag": "family"
+    },
+    {
+      "type": "true_false",
+      "prompt": "One child, two children — the plural of \"child\" is \"children\".",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "\"Child\" so'zining ko'pligi noqonuniy: children.",
+      "topic_tag": "plurals"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the opposite adjective.",
+      "payload": {"text_template": "Bill isn't sick. He is ___.", "blanks": [{"id": 1, "accepted": ["well"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "\"Sick\" (kasal) so'zining zidi — \"well\" (sog').",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words with their opposites.",
+      "payload": {"pairs": [{"left": "young", "right": "old"}, {"left": "happy", "right": "sad"}, {"left": "hot", "right": "cold"}, {"left": "tall", "right": "short"}]},
+      "points": 1,
+      "explanation": "Zid ma'noli sifatlar: young–old, happy–sad, hot–cold, tall–short.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {"items": [{"id": "w1", "text": "Is"}, {"id": "w2", "text": "your"}, {"id": "w3", "text": "family"}, {"id": "w4", "text": "big"}, {"id": "w5", "text": "or"}, {"id": "w6", "text": "small?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]},
+      "points": 1,
+      "explanation": "\"Or\" savoli: Is your family big or small?",
+      "topic_tag": "or-questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "523 — how do you say this number?",
+      "payload": {"options": [{"id": "a", "text": "five hundred and twenty-three"}, {"id": "b", "text": "five hundred and thirty-two"}, {"id": "c", "text": "five twenty-three hundred"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "523 = five hundred and twenty-three.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "It's 8:10. ___ go to class.",
+      "payload": {"options": [{"id": "a", "text": "Let's"}, {"id": "b", "text": "Is"}, {"id": "c", "text": "Are"}, {"id": "d", "text": "Am"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Taklif bildirish uchun \"Let's + fe'l\" ishlatiladi: Let's go to class.",
+      "topic_tag": "suggestions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Combine the sentences: Tom is a pilot. Joe is a pilot, too.",
+      "payload": {"text_template": "Tom and Joe are ___.", "blanks": [{"id": 1, "accepted": ["pilots"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Ikki ega birlashganda ot ko'plikda bo'ladi: Tom and Joe are pilots.",
+      "topic_tag": "and-combining"
+    }
+  ]
+}

@@ -63,6 +63,12 @@ docker compose exec api alembic upgrade head
 docker compose exec api python -m scripts.seed_badges
 # 3) Admin foydalanuvchi:
 docker compose exec api python -m scripts.create_admin admin "Administrator" "KUCHLI_PAROL"
+
+# 4) ALC o'quv kontenti (30 kitob -> 5 kurs, ~148 dars, o'yin/test/lug'at bilan):
+#    Audio uchun repozitoriy ildizidagi `alc_media/` papkasiga mp3 fayllarni
+#    ko'chiring (compose ularni konteynerga /app/alc_media sifatida ulaydi).
+#    Papka bo'sh bo'lsa import ogohlantirish bilan audiosiz davom etadi.
+docker compose exec api python -m scripts.seed_alc
 ```
 
 > Muqobil (tez dev/demo): `python -m scripts.init_db` — create_all bilan jadval

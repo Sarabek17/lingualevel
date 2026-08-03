@@ -1,0 +1,540 @@
+{
+ "book": 28,
+ "lesson": 4,
+ "title": "How Does Radar Work?",
+ "title_uz": "Radar qanday ishlaydi?",
+ "skill": "vocabulary",
+ "is_checkpoint": false,
+ "xp_reward": 15,
+ "pass_threshold": 60,
+ "sections": [
+  {
+   "type": "text",
+   "md": "# How Does Radar Work? — Radar qanday ishlaydi?\n\nBu darsda radio, radar va sonar mavzusidagi **texnik lug'atni** o'rganasiz hamda **ma'lumot so'rash va berish** ko'nikmasini mashq qilasiz.\n\n**Darsda nimalar bor:**\n- **Function** — asking for and giving information\n- **Vocabulary** — radio, radar, sonar\n- **Grammar** — negative statements (review), suffix *-like*, ergash gaplarni participial iboraga qisqartirish\n- **Reading skills** — rasm izohi (caption) va yarim texnik matn bo'yicha savollar, bog'lovchilarni qo'yish\n- **Speaking/Listening** — compound noun / modifier + noun / verb + noun-object urg'usi"
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: Radio — Radio\n\nOne of the first uses of radio was the exchanging of messages with ships at sea. Modern radio is still used for this purpose but now has many other uses. It has become a complex communications system which **encircles** the earth.\n\nRadio waves are **variable**, or changeable. As they travel through the air, they move upward and downward like waves in the ocean. Wave length is the distance a wave travels forward each time it completes an up-and-down movement, and **frequency** is the number of times per second that it changes direction. Both affect the ways radio waves travel and the distance at which they can be received.\n\nWhen radio waves are transmitted, they **radiate** in all directions. Some strike the earth and bounce back, and others travel directly to nearby receivers. Most of the **radiation**, however, travels 100 miles or more into the air before being reflected toward the earth by a layer of the atmosphere called the ionosphere.\n\nFrequency is related to the ways in which radio waves are used. Very low frequencies have little use in radio but can interfere with radio reception. Long waves with low frequency are used for purposes that do not involve carrying audio signals. To send them, one wire is connected to an antenna and another is grounded. This produces a ground wave that is an **image**, or copy, of the antenna wave.\n\nMedium and high frequencies are used to broadcast sounds, while very-high frequencies must be used for television. Relay stations and coaxial **cable** are used to extend television reception. The design of the cable, a long \"skin\" of metal around a thin central wire, eliminates the drag of resistance. Another method of achieving distance uses **scatter** reflection, which spreads out, or scatters, the waves as it returns them to earth."
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: Radar — Radar\n\n**Radar** (radio detection and ranging) is the means by which air traffic controllers measure the distance of airplanes from the airport and other aircraft. It sends out short bursts of radio waves and listens between the bursts for reflected sound waves, or **echoes**. The reflected waves are picked up by the receiver, and the corresponding electric currents are used to **deflect**, or bend aside, an electron beam in a tube.\n\nThe radar **scope**, a screen similar to a television screen, shows the echoes as spots of light called **blips**. The **cycle**, or periodically repeated occurrence, of these blips lets the controller \"see\" the aircraft in his sector by providing a continuous **visual** image of their location. When an airplane is about to leave his sector, he \"hands it over\" (by radio) to the controller of the next sector. After telling the pilot to tune his radio to the new controller's radio frequency, he **terminates** his radio contact with the pilot.\n\nAir traffic controllers are **technicians** highly skilled in interpreting the images they see on their radar scopes. Their job is to **focus** on the radar scope and to advise pilots when and how to land and take off. They also tell pilots when and how to plot new courses in the case of weather or air traffic changes. The scope of their responsibilities is wide.\n\n**Savol-javob mashqi:** What are the reflected sound waves called? *(Echoes.)* What do we call the spots of light? *(Blips.)* Where do they appear? *(On the radar scope.)* What are air traffic controllers highly skilled in interpreting? *(The images on their radar scopes.)*"
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: Sonar — Sonar\n\nWater acts as an **amplifier** of sound. Echoes are **amplified**, or made stronger, under water. **Sonar**, or sound navigation and ranging equipment, is **actuated** by high-frequency waves bounced off objects. It is used to get the **bearing**, or position, of submerged submarines. Their location can then be marked on the squares of a **grid**. The changes in their location allow their course to be plotted. Even the most **minute** sound or motion can be detected by this sensitive equipment, allowing echo-navigators of submarines to **find their way** in the darkest and muddiest waters.\n\nShips, like planes, use radar to penetrate fog, storm, or darkness as far as the **horizon**. Radar spots coastal cliffs (steep rocky surfaces) and the tall lighthouses used as **beacons** to send guiding or warning signals to ships. Radio beacons are also used by ships to get their bearings at sea.\n\n**True or false?**\n- Water amplifies echoes. — **True**\n- Sonar can be made active by submarines. — **True**\n- Sonar is used to find the position of submarines. — **True**\n- Sonar can detect only a great deal of sound or motion. — **False** (u eng mayda tovushni ham sezadi)\n- Sonar enables echo-navigators to find their way. — **True**"
+  },
+  {
+   "type": "text",
+   "md": "## Definitions — Ta'riflar\n\n- A **blip** is a bright spot on a radar screen.\n- **Sonar** is used to get the bearing of submarines.\n- An **amplifier** makes sounds louder.\n- Radio waves are emitted as **radiation**.\n- **Cliffs** are steep surfaces of rock, ice, or earth.\n- To **focus** on a radar screen means to concentrate on it.\n- A **scope** is a radar screen.\n- An **image** is a copy or likeness of something.\n- To **terminate** a conversation means to end it.\n- The opposite of **variable** is fixed or unchanging.\n- The **horizon** is the line where the earth and sky seem to meet.\n- The **frequency** of something is how often it happens in a certain period of time.\n- A **cable** is a thick rope or cord.\n- **Beacons** send signals used for warning or guidance.\n- Things that occur in **cycles** are repeated regularly.\n- A job with a wide **scope** involves a broad range of activities.\n- **Technicians** are experts at handling technical details.\n- **Echoes** are sound waves that bounce back.\n- **Actuating** something is the same as putting it into action.\n- **Plotting** a course or path means planning it or drawing it on a chart."
+  },
+  {
+   "type": "game",
+   "game_type": "quiz_rush",
+   "pairs": [
+    {
+     "en": "echo",
+     "uz": "aks-sado"
+    },
+    {
+     "en": "frequency",
+     "uz": "chastota; takrorlanish"
+    },
+    {
+     "en": "horizon",
+     "uz": "ufq"
+    },
+    {
+     "en": "amplify",
+     "uz": "kuchaytirmoq"
+    },
+    {
+     "en": "terminate",
+     "uz": "tugatmoq"
+    },
+    {
+     "en": "technician",
+     "uz": "texnik mutaxassis"
+    },
+    {
+     "en": "grid",
+     "uz": "to'r, katakli chizma"
+    },
+    {
+     "en": "beacon",
+     "uz": "mayoq, signal manbai"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## The Picture's Out of Focus — Tasvir aniq emas\n\n**Rick:** I don't know how you can put up with this television set. It **distorts** the picture so badly that it's hard to tell what's happening on the screen.\n**Nick:** Oh, come on! It's not that bad. The picture's a little **blurry**, I'll admit. Here, let me **focus** it better. How's that?\n**Rick:** Well, I wouldn't call it a sharp **image**, but it is an improvement. Why don't you get rid of this old, **obsolete** set and get a new one?\n**Nick:** I might if I could find one for a **moderate** price. What I'd like to have, though, is one of those expensive large-screen TVs **enclosed** in a nice wooden cabinet.\n**Rick:** That sounds great. However, until you can invest in one of those, let's watch the games at my place.\n\n**So'zlarni ishlatish (namunaviy javoblar):**\n- The picture isn't clear. Why is it so **blurry**?\n- That camera isn't cheap, but it's not expensive, either. It's **moderately** priced.\n- This is an automatic camera. You don't have to **focus** it before you take a picture.\n- The yard was **enclosed** by a tall wooden fence.\n- The surface of the mirror was uneven, so anyone who looked at himself in it saw a **distorted** image.\n- Because the company came out with a new model right away, John's computer was **obsolete** before he got it paid for."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Negative Statements — Inkor gaplar (takror)\n\n*Be* asosiy fe'l bo'lgan holatlardan tashqari, barcha inkor gaplar **yordamchi fe'l + not** bilan yasaladi.\n\n- She **will** visit her mother today. → She **will not** visit her brother today.\n\nAgar tasdiq gapda yordamchi fe'l bo'lmasa, inkor uchun **do** shakli qo'shiladi. *Not* har doim *do* va *have* yordamchilaridan keyin turadi. Qisqartmalarda apostrof *not* dagi tushib qolgan \"o\" o'rniga qo'yiladi.\n\n- I wash my car every Saturday. → I **do not (don't)** wash my car every Sunday.\n- I washed my car last week. → I **did not (didn't)** wash the truck.\n- I have washed the car. → I **have not (haven't)** washed the truck yet.\n\n*Be* bilan inkor fe'ldan keyin *not* qo'yish orqali yasaladi:\n- My brother was late for work. → My brother **was not (wasn't)** late for work.\n\nFe'l bir necha so'zdan iborat bo'lsa, *not* **birinchi** modal yoki yordamchidan keyin keladi:\n- John might have been working late. → John **might not** have been sleeping late.\n\n**Namunalar:**\n- We **haven't** been playing tennis since the weather turned cold.\n- Jerry **cannot** leave until he finishes the project.\n- We **couldn't** have gone on our trip even if our car hadn't broken down.\n- You **must not** forget to write your name on the answer sheet.\n- I **shouldn't** have gone to the mall. I spent too much money.\n\n**Mashq (namunaviy javoblar):**\n- I play football every Saturday. (Sunday) → I **don't play** football on Sunday.\n- Jerry has learned to speak English. (French) → Jerry **hasn't learned** to speak French.\n- You can turn right at that intersection. (left) → You **can't turn** left there.\n- We'll have a holiday next month. (this month) → We **won't have** a holiday this month.\n- Have you seen Capt Lewis today? — No sir, I **haven't seen** him today."
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: The Big One — Rasm izohi\n\nIzohni o'qib, savollarga javob yozing.\n\n> **The Big One:** A C-5 Galaxy transport plane sits on a runway at Kelly Air Force Base in San Antonio, Texas. The second largest transport plane in the world, the C-5 can carry up to 345 troops on two decks or 265,000 lbs (120,200 kg) of freight for 2,950 miles (4,745 km).\n\n- What kind of aircraft is shown? — **A C-5 Galaxy transport plane.**\n- What is the payload of the C-5? — **Up to 345 troops or 265,000 pounds (120,200 kg) of freight.**\n- What makes this cargo plane so special? — **It is the second largest transport plane in the world and can fly 2,950 miles.**"
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: The Adjective Suffix *-like*\n\nBa'zi otlarga **-like** qo'shimchasini qo'shib sifat yasash mumkin. U \"o'xshash\", \"biror narsaning xususiyatiga ega\" degan ma'noni beradi.\n\n- child + -like = **childlike** (bolaga o'xshash)\n- lady + -like = **ladylike** (xonimga xos)\n\nKo'pincha ijobiy ma'no bildiradi: *Her ladylike manner impresses everyone.*\n\nIkkita \"l\" bilan tugagan so'zlarga qo'shilganda defis qo'yiladi: bell + like = **bell-like**, bull + like = **bull-like**, fall + like = **fall-like**.\n\n**Dialoglar:**\n- I haven't worn a coat or a sweater yet. I'm really enjoying this **springlike** weather.\n- It's the middle of October, but it feels like a summer day. — I can't believe we're having these **summerlike** days.\n- She's not only pretty but also very **ladylike**.\n- Why do you think Steve might have owned his own business? — I don't know. He seems very **businesslike**.\n- What kind of dessert was served? — I'm not sure what it was, but it was sweet and **cakelike**.\n- I love to jog in this **fall-like** weather.\n- I especially liked the **catlike** movements of the dancer dressed in black.\n- I kept hearing a **bell-like** sound last night.\n\n**Mashq (namunaviy javoblar):**\n- We saw a beautiful, **lifelike** painting in the art museum.\n- Tom is a fighter. No one seems to like his **warlike** manner.\n- Jan prepared a **cakelike** dessert for the party.\n- Jim is the most efficient person I know. He is very **businesslike**.\n- The container on the desk was **boxlike**.\n- A nectarine is a sweet, **peachlike** fruit.\n- I prefer this brand of artificial sweetener. It has a more **sugarlike** taste."
+  },
+  {
+   "type": "game",
+   "game_type": "crossword",
+   "pairs": [
+    {
+     "en": "radar",
+     "uz": "radar"
+    },
+    {
+     "en": "cable",
+     "uz": "kabel"
+    },
+    {
+     "en": "image",
+     "uz": "tasvir, nusxa"
+    },
+    {
+     "en": "scope",
+     "uz": "ekran; qamrov"
+    },
+    {
+     "en": "blurry",
+     "uz": "xira, noaniq"
+    },
+    {
+     "en": "obsolete",
+     "uz": "eskirgan"
+    },
+    {
+     "en": "distort",
+     "uz": "buzib ko'rsatmoq"
+    },
+    {
+     "en": "focus",
+     "uz": "diqqatni qaratmoq; sozlamoq"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Guided Missiles — Boshqariladigan raketalar\n\nYarim texnik matnni o'qing va savollarga yozma javob bering.\n\nMost guided missiles are propelled by ramjet, turbojet, or rocket engines. Missiles are guided to the target by means of **preset gyro**, **inertial**, **homing**, **command**, or **beam-rider** guidance systems.\n\n**The earliest guided missiles used preset gyros to control their flights.** Before the missile was launched, the gyros were set to cause the missile to follow a set course. Gyros also provided automatic fuel cutoff when the missile attained a predetermined velocity sufficient to carry it through to the target. A computer carried by the missile maintained a continuous record of progress. When the proper combination of velocity and direction was attained, the power was shut off and the missile proceeded to the target as a free projectile.\n\n**An inertial guidance system uses a predetermined path set on a programming device in the missile.** Three instruments inside measure the distances the missile will travel. The measured distances are compared with the desired distance, and computers determine the necessary corrections to keep the missile on course. Since the motion of the earth and the motion of the missile with respect to the earth are provided for, this type of guidance system can be used for long-range missiles.\n\n**A homing system of guidance is one in which the missile itself seeks out and pursues the target**, guided by some indication from the target: radar or sound wave reflections and optical, magnetic, or heat indications. An effective homing missile must be capable of much higher speed than the target so that it can chase and overtake a target attempting to escape. Most homing systems are limited in range.\n\n**A system in which a missile's flight path is controlled by signals from ground equipment is the command guidance system.** Data as to target position and motion is received by radar and fed to a computer. The missile is then launched on a course designed to intercept the target. Steering orders from computer to missile move the controls so the missile maintains a collision course even when the target takes evasive action.\n\n**Missiles controlled by beam-rider guidance systems are not subject to the direct control of the launching ship or plane.** Once the target has been located, it is tracked by automatic radar tracking devices which keep the radar beam continuously on target. The missile contains mechanisms which keep it in the radar beam to the target. A missile is usually designed to destroy itself if it wanders out of the beam. This system is most accurate at relatively short range.\n\n**Savollar:** What types of missile guidance systems are described? Which guidance system is suitable for long-range missiles? How does a homing missile find its target? How is radar used in the command guidance system?"
+  },
+  {
+   "type": "text",
+   "md": "## Function: Asking For and Giving Information\n\nMa'lumot so'rashning bir necha yo'li bor. Ba'zan javob berishni kechiktiramiz (o'ylash uchun vaqt kerak), ba'zan esa javob bera olmaymiz yoki bermoqchi emasmiz.\n\n### Savol berish usullari\n1. **Yes/No questions** (ovoz ko'tariladi): *Is there a pay phone in this building? Do you need a passport to travel to Mexico?*\n2. **Question-word questions** (ovoz pasayadi): *What time does the football game start? Where can I cash a check on base?*\n3. **Tag questions:** *The lab is open, isn't it? You don't speak French, do you?*\n4. **Maxsus iboralar:** Do you know...? — I was wondering.... — I wonder if you could tell me.... — Can/Could you tell me...? — Can/Could I ask if...? — This may be a stupid question, but...?\n5. **Intonatsiya bilan:** *You're leaving at noon? They're serving steak for dinner?*\n\n### Javobni kechiktirish uchun\nLet me see.... — Let me think for a minute.... — I'm not sure, but I think.... — Well, now,....\n\n### Javob bermaslik uchun\nI really don't know. — I have no idea. — Sorry, I can't answer that one. — That's something I don't care to discuss. — I'd rather not answer that."
+  },
+  {
+   "type": "text",
+   "md": "## You Live Off Base, Don't You?\n\nDialogni o'qing va qalin yozilgan iboralarga e'tibor bering.\n\n**Gary:** Hi, Mark. How are you?\n**Mark:** Oh, hi, Gary. I'm fine, thanks. How have you been?\n**Gary:** Busy. My family is arriving in two weeks, and I've been trying to get things ready. I still haven't found an apartment, though. Say, **you live off base, don't you?**\n**Mark:** I sure do. My wife and I live in the Forest Hill Apartments.\n**Gary:** Where are they? Near the base?\n**Mark:** Yes, they're about two miles from the base, just off Forest Hill Avenue and Pine Street. Near the new library.\n**Gary:** Oh, yeah. I know where you mean. **Do you know if** they have any three-bedroom apartments?\n**Mark:** **Let me think a minute....** Yes, they do.\n**Gary:** **Would you happen to know if** they have any vacancies?\n**Mark:** No, **I really don't know**.\n**Gary:** Now, **this may be a dumb question, but** is it possible to rent furniture?\n**Mark:** Not a dumb question at all. You can rent everything you need from the \"We Rent It All\" store downtown.\n**Gary:** Well, thanks for the information. **Could you tell me who** manages the apartments? I'd like to go by and check them out.\n**Mark:** Sure, it's Mike Carson. Mention my name when you go by. Listen, we're having a few people over for dinner tomorrow night. **I was just wondering if** you'd like to come. It'll give you a chance to meet some of the neighbors.\n**Gary:** That would be great. Thank you very much.\n**Mark:** Fine. Come about six. Good luck on the apartment."
+  },
+  {
+   "type": "speaking",
+   "prompt": "Sherigingiz bilan savol-javob qiling. Avval ushbu savollarga javob bering: Do you know if there's a bus from the base to the mall? Could you tell me if the supervisor will be in today? I was wondering where I can get a sticker for my car. Could you tell me how late the store is open on Saturday? Keyin quyidagi javoblarga mos savol tuzing: \"A grid consists of parallel and perpendicular lines that cross to form squares.\" / \"Fire is a chemical process that produces heat and light.\" Javob berishni kechiktirish (Let me see...) va javob bermaslik (I'd rather not answer that) iboralarini ham sinab ko'ring.",
+   "reference": "A: Do you know if there's a bus from the base to the mall? — B: Let me think a minute.... Yes, there's one every hour. — A: Could you tell me how late the commissary is open on Saturday? — B: I'm not sure, but I think it closes at seven. — A: What is a grid? — B: A grid consists of parallel and perpendicular lines that cross to form squares. — A: What is fire? — B: Fire is a chemical process that produces heat and light."
+  },
+  {
+   "type": "text",
+   "md": "## Speaking/Listening: Stress Patterns — Urg'u qoliplari (umumlashtirish)\n\n**Birinchi so'zga urg'u:** compound noun.\n**Ikkinchi so'zga urg'u:** modifier + noun, verb + noun-object, verb + adverbial.\n\n- The children enjoy playing with **BUILD**ing blocks. *(The blocks are used for constructing things.)*\n- The company is building **BLOCKS** of new apartments. *(The company is constructing groups of apartments.)*\n\n**Mashq — qavsdagi ma'noga qarab urg'uni aniqlang:**\n1. The waiters were serving **PLATES** of fresh fruit. *(They're bringing fruit on plates.)*\n2. Several **SERV**ing plates were placed on the table. *(The plates are used for serving food.)*\n3. Visitors to the city often take **GUID**ed tours. *(The tours are led by guides.)*\n4. Mr. James has guided **TOURS** to Europe for years. *(He has led the tours himself.)*\n5. Your commander must sign your **LEAVE** papers. *(The papers authorize leave.)*\n6. You shouldn't leave **PA**pers lying on your desk. *(Documents should be put away.)*\n7. **TRY**outs for the soccer team will be held tomorrow. *(There will be a competition.)*\n8. Before rejecting it, we should try **OUT** the idea. *(The idea should be tested.)*\n9. Cheap clothing often doesn't hold **UP** well. *(It doesn't last long.)*\n10. The police are investigating a **HOLD**up. *(A crime has been committed.)*"
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Reducing Adverb Clauses to Participial Phrases\n\n*While* bilan boshlangan payt ergash gaplari va *because* bilan boshlangan sabab ergash gaplarini **participial ibora**ga qisqartirish mumkin.\n\n**Qisqartirish qoidalari:**\n1. Bog'lovchi tushiriladi (*while* qolishi mumkin, *because* doim tushadi).\n2. Ega tushiriladi.\n3. *Be* yordamchisining shakllari tushiriladi (majhul nisbatdan tashqari).\n4. Boshqa fe'llar **-ing** shaklga o'tadi; inkor uchun *not* **-ing** dan oldin qo'yiladi.\n\nParticipial ibora gapning boshida, o'rtasida yoki oxirida kelishi mumkin.\n\n### Payt ergash gaplari\n- **While I was swimming in the lake**, I saw a large fish jump. → **(While) swimming in the lake**, I saw a large fish jump.\n- Robert always reads the newspaper **while he eats breakfast**. → ...**while eating breakfast**.\n- The driver, **while he was racing to the hospital**, ran several stop signs. → The driver, **(while) racing to the hospital**, ran several stop signs.\n\n### Sabab ergash gaplari\n- **Because he has been reassigned**, Lt West will leave soon. → **Having been reassigned**, Lt West will leave soon.\n- **Because we were tired of waiting**, we decided to go home. → **Being tired of waiting**, we decided to go home.\n- The players, **because they have won**, want to celebrate. → The players, **having won**, want to celebrate.\n- My suitcase, **because it is not full**, is easy to carry. → My suitcase, **not being full**, is easy to carry.\n- I wasn't able to return the coat **because I'd lost the receipt**. → ...**having lost my receipt**.\n\n**Diqqat:** iboraning yashirin egasi bosh gapning egasi bilan bir xil bo'lishi shart.\n- *Noaniq:* I saw one of my friends standing in line.\n- *Aniq:* **Standing in line**, I saw one of my friends.\n\n### Mashq (namunaviy javoblar)\n- Because we were playing a new game, we lost track of the time. → **Playing a new game**, we lost track of the time.\n- Jack sprained his ankle while he was playing soccer. → Jack sprained his ankle **(while) playing soccer**.\n- Because she's been promoted, Dana is thinking about buying a new car. → Dana, **having been promoted**, is thinking about buying a new car.\n- While she was living in Mexico, Ann became fluent in Spanish. → **Living in Mexico**, Ann became fluent in Spanish.\n- Jim couldn't go to the game because he didn't have a ticket. → Jim couldn't go to the game, **not having a ticket**.\n- Because he doesn't like seafood, James won't eat dinner at that restaurant. → **Not liking seafood**, James won't eat dinner at that restaurant."
+  },
+  {
+   "type": "game",
+   "game_type": "flip_memory",
+   "pairs": [
+    {
+     "en": "deflect",
+     "uz": "burib yubormoq"
+    },
+    {
+     "en": "scatter",
+     "uz": "sochmoq, tarqatmoq"
+    },
+    {
+     "en": "enclose",
+     "uz": "o'rab olmoq, ichiga solmoq"
+    },
+    {
+     "en": "minute",
+     "uz": "juda mayda"
+    },
+    {
+     "en": "moderate",
+     "uz": "o'rtacha"
+    },
+    {
+     "en": "visual",
+     "uz": "ko'rish orqali, vizual"
+    },
+    {
+     "en": "bearing",
+     "uz": "yo'nalish, joylashuv"
+    },
+    {
+     "en": "cycle",
+     "uz": "davr, takrorlanish"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Echo — Aks-sado haqidagi rivoyat\n\nBog'lovchilar tushirib qoldirilgan matnni o'qing; to'ldirilgan variant quyida berilgan.\n\nYou have already learned that the signals received by radar are called echoes; **however**, you may not know that the word *echo* originally comes from the Greek language. **In addition**, you may not know that there are several interesting stories behind the origin of the word. You see, many years ago, Greek storytellers created stories to explain the mysteries of nature. The story which follows is one of the best-known stories told to explain what an echo is.\n\nEcho was a beautiful young girl who lived in the mountains. She loved to talk, **but** she talked so much that she made one of the Greek gods angry. The angry god decided to punish her. **After that**, Echo could no longer speak unless someone spoke to her first; **in addition**, she could only repeat the same words she had heard.\n\nEcho was in love with a very handsome young man named Narcissus. She met him one day in the woods. **Although** she wanted to tell him that she loved him, she was not able to do so. Narcissus said, \"Hello, beautiful one.\" **Then** she answered, \"Hello, beautiful one.\" He asked, \"What are you doing here?\" **Again**, Echo replied, \"What are you doing here?\" Narcissus thought that Echo was very strange **because** she repeated everything that he said. **Finally**, he grew tired of trying to talk to her, **so** he left.\n\nHeartbroken by the loss of her loved one, Echo returned to the mountains. No one knows exactly what happened to her there, **but** many believe that, even today, her spirit remains in mountainous regions and caves throughout the world.\n\nSo the next time you visit a mountain or cave, remember Echo. Be friendly to her **and** say, \"Hello!\" Surely you will hear her soft reply: \"Hello . . . hello . . . hello!\""
+  },
+  {
+   "type": "writing",
+   "prompt": "Write a short paragraph (6-8 sentences) explaining how radar or sonar works. Use the words from this lesson (waves, echo, blip, scope, frequency, image) and connect your sentences with appropriate connectives: first, then, next, after that, however, in addition, finally. Xatboshini bosqichma-bosqich tuzing va bog'lovchilarni takrorlamang."
+  },
+  {
+   "type": "text",
+   "md": "## Enrichment: Troublesome English — *say* va *tell*\n\nIkkalasi ham o'timli fe'l, lekin qurilishi har xil.\n\n**say** — kimdir aytgan gapni takrorlaganda ishlatiladi:\n**SAY + DIRECT OBJECT (+ TO + INDIRECT OBJECT)**\n- I **said** goodbye **to** the teacher.\n- He **said** goodbye **to** me.\n- He **said that** he had to work late. *(noun clause bilan ham keladi)*\n\n**tell** — kimgadir ma'lumot yoki fakt berganda ishlatiladi:\n**TELL + INDIRECT OBJECT + DIRECT OBJECT**\n- He **told me** his name.\n- She **told Mary** the news.\n- I **told him** not to worry about it.\n- He **told me that** he had to work late.\n\n### Idiom: GIVE ONE THE GO-AHEAD\n**Ma'nosi:** to give okay or permission to proceed (ruxsat bermoq, \"yo'l ochiq\" demoq).\n- The air traffic controller **gave the pilot the go-ahead** to land on runway six.\n- The clerk had the manager's **go-ahead** to close the store early.\n- The sergeant obtained the major's **go-ahead** for the surprise inspection."
+  }
+ ],
+ "vocab": [
+  {
+   "term": "frequency",
+   "translation": "chastota; takrorlanish darajasi",
+   "transcription": "/ˈfriːkwənsi/",
+   "example": "Frequency is the number of times per second that a wave changes direction."
+  },
+  {
+   "term": "radiate",
+   "translation": "tarqalmoq, nur sochmoq",
+   "transcription": "/ˈreɪdieɪt/",
+   "example": "When radio waves are transmitted, they radiate in all directions."
+  },
+  {
+   "term": "image",
+   "translation": "tasvir, nusxa",
+   "transcription": "/ˈɪmɪdʒ/",
+   "example": "The ground wave is an image, or copy, of the antenna wave."
+  },
+  {
+   "term": "cable",
+   "translation": "kabel; yo'g'on arqon",
+   "transcription": "/ˈkeɪbl/",
+   "example": "Relay stations and coaxial cable are used to extend television reception."
+  },
+  {
+   "term": "scatter",
+   "translation": "sochmoq, tarqatib yubormoq",
+   "transcription": "/ˈskætər/",
+   "example": "Scatter reflection spreads out the waves as it returns them to earth."
+  },
+  {
+   "term": "echo",
+   "translation": "aks-sado",
+   "transcription": "/ˈekoʊ/",
+   "example": "Radar listens between the bursts for reflected sound waves, or echoes."
+  },
+  {
+   "term": "deflect",
+   "translation": "burib yubormoq, chetga og'dirmoq",
+   "transcription": "/dɪˈflekt/",
+   "example": "The electric currents are used to deflect an electron beam in a tube."
+  },
+  {
+   "term": "scope",
+   "translation": "ekran (radar); qamrov",
+   "transcription": "/skoʊp/",
+   "example": "The radar scope shows the echoes as spots of light called blips."
+  },
+  {
+   "term": "cycle",
+   "translation": "davr, muntazam takrorlanish",
+   "transcription": "/ˈsaɪkl/",
+   "example": "The cycle of these blips lets the controller see the aircraft."
+  },
+  {
+   "term": "visual",
+   "translation": "ko'rish orqali qabul qilinadigan",
+   "transcription": "/ˈvɪʒuəl/",
+   "example": "The scope provides a continuous visual image of their location."
+  },
+  {
+   "term": "terminate",
+   "translation": "tugatmoq, to'xtatmoq",
+   "transcription": "/ˈtɜːrmɪneɪt/",
+   "example": "He terminates his radio contact with the pilot."
+  },
+  {
+   "term": "technician",
+   "translation": "texnik mutaxassis",
+   "transcription": "/tekˈnɪʃn/",
+   "example": "Air traffic controllers are technicians highly skilled in interpreting images."
+  },
+  {
+   "term": "focus",
+   "translation": "diqqatni qaratmoq; sozlamoq",
+   "transcription": "/ˈfoʊkəs/",
+   "example": "Their job is to focus on the radar scope."
+  },
+  {
+   "term": "amplify",
+   "translation": "kuchaytirmoq",
+   "transcription": "/ˈæmplɪfaɪ/",
+   "example": "Echoes are amplified, or made stronger, under water."
+  },
+  {
+   "term": "bearing",
+   "translation": "yo'nalish, joylashuv",
+   "transcription": "/ˈberɪŋ/",
+   "example": "Sonar is used to get the bearing of submerged submarines."
+  },
+  {
+   "term": "grid",
+   "translation": "kataklardan iborat to'r/chizma",
+   "transcription": "/ɡrɪd/",
+   "example": "Their location can be marked on the squares of a grid."
+  },
+  {
+   "term": "minute",
+   "translation": "juda mayda, arzimas",
+   "transcription": "/maɪˈnuːt/",
+   "example": "Even the most minute sound or motion can be detected."
+  },
+  {
+   "term": "horizon",
+   "translation": "ufq",
+   "transcription": "/həˈraɪzn/",
+   "example": "Ships use radar to penetrate fog as far as the horizon."
+  },
+  {
+   "term": "beacon",
+   "translation": "mayoq, signal manbai",
+   "transcription": "/ˈbiːkən/",
+   "example": "Lighthouses are used as beacons to send guiding signals to ships."
+  },
+  {
+   "term": "obsolete",
+   "translation": "eskirgan, ishdan chiqqan",
+   "transcription": "/ˌɑːbsəˈliːt/",
+   "example": "Why don't you get rid of this old, obsolete TV set?"
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq_single",
+   "prompt": "On a radar scope, the echoes appear as spots of light called ___.",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "blips"
+     },
+     {
+      "id": "b",
+      "text": "beacons"
+     },
+     {
+      "id": "c",
+      "text": "grids"
+     },
+     {
+      "id": "d",
+      "text": "cables"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Radar ekranidagi yorug' nuqtalar *blips* deb ataladi; ular aks-sadolarni ko'rsatadi.",
+   "topic_tag": "radar"
+  },
+  {
+   "type": "true_false",
+   "prompt": "Water acts as an amplifier of sound, so echoes are stronger under water.",
+   "payload": {
+    "answer": true
+   },
+   "points": 1,
+   "explanation": "Matnda aytilganidek, suv tovushni kuchaytiradi va suv ostida aks-sado kuchliroq bo'ladi.",
+   "topic_tag": "sonar"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Mos so'zni qo'ying: eski televizor tasvirni buzib ko'rsatadi.",
+   "payload": {
+    "text_template": "This old television set ___ the picture so badly that it's hard to see anything.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "distorts"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*Distort* — buzib ko'rsatmoq; uchinchi shaxs birlikda *distorts*.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "matching",
+   "prompt": "Atamalarni ta'rifi bilan moslang.",
+   "payload": {
+    "pairs": [
+     {
+      "left": "horizon",
+      "right": "yer va osmon tutashadigan chiziq"
+     },
+     {
+      "left": "amplifier",
+      "right": "tovushni kuchaytiruvchi qurilma"
+     },
+     {
+      "left": "technician",
+      "right": "texnik masalalar bo'yicha mutaxassis"
+     },
+     {
+      "left": "beacon",
+      "right": "ogohlantirish yoki yo'l ko'rsatish signali"
+     },
+     {
+      "left": "terminate",
+      "right": "tugatmoq"
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "Bu atamalar radio, radar va sonar bo'limlaridan olingan.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Which sentence correctly reduces the adverb clause? \"Because he was outside, Ted didn't hear the phone.\"",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Being outside, Ted didn't hear the phone."
+     },
+     {
+      "id": "b",
+      "text": "Because being outside, Ted didn't hear the phone."
+     },
+     {
+      "id": "c",
+      "text": "Was outside, Ted didn't hear the phone."
+     },
+     {
+      "id": "d",
+      "text": "Ted didn't hear the phone because outside."
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "*Because* tushadi, ega tushadi, fe'l -ing shaklga o'tadi: Being outside, ...",
+   "topic_tag": "participial-phrases"
+  },
+  {
+   "type": "ordering",
+   "prompt": "Inkor gapni to'g'ri tartibda tuzing.",
+   "payload": {
+    "items": [
+     {
+      "id": "w1",
+      "text": "I"
+     },
+     {
+      "id": "w2",
+      "text": "have"
+     },
+     {
+      "id": "w3",
+      "text": "not"
+     },
+     {
+      "id": "w4",
+      "text": "washed"
+     },
+     {
+      "id": "w5",
+      "text": "the"
+     },
+     {
+      "id": "w6",
+      "text": "truck"
+     },
+     {
+      "id": "w7",
+      "text": "yet"
+     }
+    ],
+    "correct_order": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "points": 1,
+   "explanation": "Inkorda *not* yordamchi fe'ldan (have) keyin turadi: I have not washed the truck yet.",
+   "topic_tag": "negatives"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "A picture that really resembles the subject is ___.",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "lifelike"
+     },
+     {
+      "id": "b",
+      "text": "lifelikeness"
+     },
+     {
+      "id": "c",
+      "text": "life"
+     },
+     {
+      "id": "d",
+      "text": "lifer"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "*-like* qo'shimchasi sifat yasaydi: life + -like = lifelike (haqiqiyga o'xshash).",
+   "topic_tag": "suffix-like"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Ma'lumot so'rash iborasini to'ldiring.",
+   "payload": {
+    "text_template": "Could you ___ me who manages the apartments?",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "tell"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*Tell* kimgadir ma'lumot berish uchun ishlatiladi va vositali to'ldiruvchi (me) oladi.",
+   "topic_tag": "asking-information"
+  }
+ ]
+}

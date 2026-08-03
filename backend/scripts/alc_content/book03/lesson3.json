@@ -1,0 +1,228 @@
+{
+  "book": 3,
+  "lesson": 3,
+  "title": "Where Are You From?",
+  "title_uz": "Siz qayerdansiz?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Where Are You From? — Siz qayerdansiz?\n\nBu darsda mamlakatlar, yilning 12 oyi, vaqt birliklari, BE fe'lining o'tgan zamoni (*was/were*) va test topshirish so'zlarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — turli mamlakatlardan kelgan talabalar bilan tanishish\n- Vocabulary — oylar: *January ... December*\n- Grammar — *How many* bilan savollar\n- Vocabulary — vaqt va dars jadvali: *second, minute, hour*\n- Pronunciation — /ʌ/ tovushi: *up, lunch, country*\n- Grammar — *was / were* va o'tgan zamon savollari\n- Vocabulary — sanalar: *last, next, ago, yesterday*"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 3, New  vocabulary.mp3",
+      "transcript": "Lesson 3, new vocabulary. Nouns: answer sheet, booklet, Canada, China, country, dictionary, Egypt, England, France, hour, Japan, minute, month, quiz, Russia, Saudi Arabia, second, Spain, test, test booklet, the United States, Venezuela, year. Months: January, February, March, April, May, June, July, August, September, October, November, December. Verbs: choose, look up, mark, memorize, review, select, was, were. Other words: ago, last, how many, next, yesterday."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Meeting students from different countries\n\nDialogni o'qing. Qayerdan ekanlikni so'rash: *Where are you from? What country are you from?*\n\n**Lee:** Hi. Are you going to English class?\n**Ray:** Yes, I am. My name's Ray. What's yours?\n**Lee:** Hi, Ray. I'm Lee. Where are you from?\n**Ray:** Venezuela. What country are you from?\n**Lee:** I'm from China.\n**Ray:** Nice to meet you.\n**Lee:** It's nice to meet you, too.\n\nKeyinroq:\n**Lee:** How was your class?\n**Ray:** It was good. How was yours?\n**Lee:** It wasn't bad. How many students are in your class?\n**Ray:** Eight.\n**Lee:** What countries are they from?\n**Ray:** Saudi Arabia, Japan, Egypt, Russia, and Spain. Our teacher's from Canada.\n**Lee:** Canada! My teacher's from the United States.\n\n**Mamlakat va til:** Ali is from Saudi Arabia — he speaks **Arabic**. Goro is from Japan — he speaks **Japanese**. Jean is from France — he speaks **French**. Ray's parents are from Spain — they speak **Spanish**.\n\nEslab qoling: mamlakat va til nomlari doim **bosh harf** bilan yoziladi."
+    },
+    {
+      "type": "audio",
+      "file": "page 49, vocabulary.mp3",
+      "transcript": "Lee: Hi. Are you going to English class? Ray: Yes, I am. My name's Ray. What's yours? Lee: Hi, Ray. I'm Lee. Where are you from? Ray: Venezuela. What country are you from? Lee: I'm from China. Ray: Nice to meet you. Lee: It's nice to meet you, too. Lee: How was your class? Ray: It was good. How was yours? Lee: It wasn't bad. How many students are in your class? Ray: Eight. Lee: What countries are they from? Ray: Saudi Arabia, Japan, Egypt, Russia, and Spain. Our teacher's from Canada."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "country", "uz": "mamlakat"},
+        {"en": "China", "uz": "Xitoy"},
+        {"en": "Japan", "uz": "Yaponiya"},
+        {"en": "Egypt", "uz": "Misr"},
+        {"en": "Spain", "uz": "Ispaniya"},
+        {"en": "Russia", "uz": "Rossiya"},
+        {"en": "France", "uz": "Fransiya"},
+        {"en": "Canada", "uz": "Kanada"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The twelve months of the year — Yilning 12 oyi\n\nOne year has 12 months. Oy nomlari doim bosh harf bilan yoziladi.\n\n1. January (Jan.) — yanvar\n2. February (Feb.) — fevral\n3. March (Mar.) — mart\n4. April (Apr.) — aprel\n5. May — may (qisqartmasi yo'q!)\n6. June (Jun.) — iyun\n7. July (Jul.) — iyul\n8. August (Aug.) — avgust\n9. September (Sept.) — sentyabr\n10. October (Oct.) — oktyabr\n11. November (Nov.) — noyabr\n12. December (Dec.) — dekabr"
+    },
+    {
+      "type": "audio",
+      "file": "page 52, vocabulary.mp3",
+      "transcript": "The twelve months of the year: January, February, March, April, May, June, July, August, September, October, November, December. One year has twelve months. The names of the months always start with a capital letter."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: How many — Nechta?\n\n**How many + ko'plik ot + BE:**\n- **How many students are** in your class? — Eight students are in my class.\n- **How many days are** in June? — Thirty.\n- **How many desks are** in this room?\n\n**How many + ot + do/does:**\n- **How many days does** May **have**? — Thirty-one.\n- **How many letters does** the alphabet **have**? — Twenty-six.\n- **How many meals do** you **eat** a day?\n- **How many languages does** your brother **speak**?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Time and schedules — Vaqt va jadval\n\n**Lee:** What's our class schedule?\n**Mr. Turner:** Classes are from 7:30 to 2:30. Every class is 50 minutes. The book quiz is on Wednesday.\n**Lee:** What time is lunch?\n**Mr. Turner:** It's at 11:30.\n**Lee:** Is it 50 minutes, too?\n**Mr. Turner:** No, lunch is 60 minutes. That's one hour. Be at your desk before 12:30. Just one second after 12:30, and you're late.\n\n**Vaqt birliklari:**\n- 60 **seconds** are in a **minute**. (soniya → daqiqa)\n- 60 **minutes** are in an **hour** (hr.). (daqiqa → soat)\n- 24 **hours** are in a **day**. (soat → kun)\n- 7 **days** are in a **week**. (kun → hafta)\n- 4 **weeks** are in a **month**.\n- 12 **months** are in a **year**. 365 **days** are in a year."
+    },
+    {
+      "type": "audio",
+      "file": "page 56, vocabulary.mp3",
+      "transcript": "Talking about time and schedules. Lee: What's our class schedule? Mr. Turner: Classes are from 7:30 to 2:30. Every class is 50 minutes. The book quiz is on Wednesday. Lee: What time is lunch? Mr. Turner: It's at 11:30. Lee: Is it 50 minutes, too? Mr. Turner: No, lunch is 60 minutes. That's one hour. Sixty seconds are in a minute. Sixty minutes are in an hour. Twenty-four hours are in a day. Seven days are in a week. Four weeks are in a month. Twelve months are in a year."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: The sound /ʌ/ — /ʌ/ tovushi\n\n/ʌ/ tovushi turli harflar bilan yoziladi. Tinglang va takrorlang:\n\n- **u** bilan: **u**p, l**u**nch, n**u**mber, st**u**dy, S**u**nday\n- **o** bilan: m**o**nth, M**o**nday, br**o**ther, n**o**thing, c**o**me\n- **ou** bilan: c**ou**ntry, y**ou**ng\n\nTaqqoslang: *cut* /kʌt/ — *cot* /kɑt/, *hut* /hʌt/ — *hot* /hɑt/."
+    },
+    {
+      "type": "audio",
+      "file": "page 58, pronunciation.mp3",
+      "transcript": "Saying the sound /ʌ/: up, money, Monday, lunch, country, brother. The sound /ʌ/ is spelled in different ways. Listen and compare: hut — hut, same; hut — hot, different; cut — cot — cot; cot — cut — cot."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past tense of BE — was / were\n\nO'tgan zamonda *am/is* → **was**, *are* → **were** bo'ladi:\n\n- I **am** in the US today. → I **was** in Spain last year.\n- He/She/It **is** here now. → He/She/It **was** in class yesterday.\n- We/You/They **are** in the US now. → We/You/They **were** in France two days ago.\n\n**Inkor:** was not = **wasn't**, were not = **weren't**\n- Bob is a student today. → Bob **wasn't** a student yesterday.\n- Sam and Joe are happy today. → They **weren't** happy yesterday.\n\n**ago — oldin:**\n- This is December. I was in the hospital in June. → I was in the hospital **6 months ago**.\n- It's 4 p.m. I was at the BX at noon. → I was at the BX **4 hours ago**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past tense yes/no questions — Was / Were savollari\n\nSavol yasash uchun fe'l eganing oldiga o'tadi:\n\n- He **was** in class yesterday. → **Was he** in class yesterday?\n- You **were** in lab yesterday. → **Were you** in lab yesterday?\n\nJavoblar:\n- Was Linda happy yesterday? — Yes, she **was**. / No, she **wasn't**.\n- Were Bob and Dan in the classroom? — Yes, they **were**. / No, they **weren't**.\n- Were you tired last night? — No, I **wasn't**.\n- Was yesterday Thursday? — No, it **wasn't**."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "COUNTRY", "uz": "mamlakat"},
+        {"en": "MONTH", "uz": "oy"},
+        {"en": "YEAR", "uz": "yil"},
+        {"en": "HOUR", "uz": "soat (60 daqiqa)"},
+        {"en": "MINUTE", "uz": "daqiqa"},
+        {"en": "SECOND", "uz": "soniya"},
+        {"en": "YESTERDAY", "uz": "kecha"},
+        {"en": "DICTIONARY", "uz": "lug'at"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How to study for the book quiz — Testga tayyorgarlik\n\nMr. Tucker'ning maslahatlari:\n\n1. Do your homework every day.\n2. Don't look up words in the dictionary in class. Listen and ask questions.\n3. Review Lessons 1–4 the night before the test.\n4. Don't memorize words. Review the dialogs and readings.\n5. On the quiz, read every question carefully.\n6. Select the correct answer.\n\n**Test so'zlari:**\n- **quiz** — qisqa test\n- **test booklet** — savollar kitobchasi\n- **answer sheet** — javoblar varag'i\n- **mark** — belgilamoq (qog'ozga chiziq/doira qo'ymoq)\n- **look up** — lug'atdan topmoq\n- **memorize** — yodlamoq (juda yaxshi o'rganmoq)\n- **dictionary** — so'zlar va ma'nolari kitobi\n- **select / choose** — tanlamoq"
+    },
+    {
+      "type": "audio",
+      "file": "page 64, vocabulary.mp3",
+      "transcript": "How to study English for the book quiz. Test booklet, answer sheet, marking the answer sheet. Mr. Tucker's instructions: Do your homework every day. Don't look up words in the dictionary in class. Review Lessons 1 to 4 the night before the test. Don't memorize words. Review the dialogs and readings. On the quiz, read every question carefully. Select the correct answer. Listen and repeat: answer sheet, quiz, choose, memorize, select, booklet, mark, test booklet, test, look up, dictionary."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Talking about dates — Sanalar haqida\n\n**PAST (o'tgan) — PRESENT (hozirgi) — FUTURE (kelasi):**\n- **last year** — this year — **next year**\n- **last month** — this month — **next month**\n- **last week** — this week — **next week**\n- **yesterday** — today — **tomorrow**\n- **last night** — tonight — **tomorrow night**\n- **yesterday morning** — this morning — **tomorrow morning**\n\nMisollar:\n- This year is 2003. Last year **was** 2002. Next year **is** 2004.\n- This month is January. Last month **was** December. Next month **is** February.\n- Today is Monday. The day before yesterday **was** Saturday. That was 2 days **ago**.\n- Yesterday was Wednesday. → Today is **Thursday**.\n- Lt Lee is a student this year. → Lt Lee **was** a student **last year**."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Categorizing words — So'zlarni turkumlash\n\n**Ortiqcha so'zni toping:**\n- breakfast, dinner, **friend**, lunch → *friend* ovqat emas\n- morning, afternoon, **month**, evening → *month* kun qismi emas\n- Italian, Russian, French, **Venezuela** → *Venezuela* til emas, mamlakat\n- Tuesday, **May**, March, July → *Tuesday* oy emas, kun\n\n**Guruh nomini toping:**\n- iced tea, milk, water → **drinks**\n- February, March, April → **months**\n- China, Venezuela, US → **countries**\n- minute, second, hour → **time**\n- Italian, Korean, Arabic → **languages**"
+    },
+    {
+      "type": "writing",
+      "prompt": "Spelling practice: write 8 words with the /ʌ/ sound (Sunday, lunch, country, month, brother, number, study, come) and mark the letters that spell /ʌ/. Then write 3 sentences about last week using was/were. /ʌ/ tovushli 8 so'zni yozing va shu tovushni bildiruvchi harflarni belgilang; keyin was/were bilan o'tgan hafta haqida 3 ta gap yozing."
+    },
+    {
+      "type": "audio",
+      "file": "page 70, writing.mp3",
+      "transcript": "Spelling and dictation. Say these words aloud. All have the vowel sound /ʌ/, but the spelling differs: Sunday, young, brother, nothing, lunch, number, month, study, country, Monday, come. Listen and write the words you hear."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I was in Spain last year.",
+        "Were you in lab yesterday?",
+        "How many students are in your class?",
+        "One year has twelve months.",
+        "Our teacher is from Canada.",
+        "Sixty minutes are in an hour."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "ee-13, ex A.mp3",
+      "transcript": "Enabling Exercise 13, Exercise A. Listen and repeat: Where are you from? I'm from China. What country are you from? Venezuela. Was he in class yesterday? Yes, he was. Were you in the US two years ago? No, I wasn't. I was in Japan two years ago."
+    }
+  ],
+  "vocab": [
+    {"term": "country", "translation": "mamlakat", "transcription": "/ˈkʌntri/", "example": "What country are you from?"},
+    {"term": "month", "translation": "oy", "transcription": "/mʌnθ/", "example": "One year has 12 months."},
+    {"term": "year", "translation": "yil", "transcription": "/jɪr/", "example": "Last year was 2002."},
+    {"term": "hour", "translation": "soat (60 daqiqa)", "transcription": "/ˈaʊər/", "example": "Sixty minutes are in an hour."},
+    {"term": "minute", "translation": "daqiqa", "transcription": "/ˈmɪnɪt/", "example": "Every class is 50 minutes."},
+    {"term": "second", "translation": "soniya", "transcription": "/ˈsɛkənd/", "example": "Sixty seconds are in a minute."},
+    {"term": "quiz", "translation": "qisqa test", "transcription": "/kwɪz/", "example": "The book quiz is on Wednesday."},
+    {"term": "test", "translation": "test, imtihon", "transcription": "/tɛst/", "example": "Review Lessons 1-4 the night before the test."},
+    {"term": "dictionary", "translation": "lug'at", "transcription": "/ˈdɪkʃənɛri/", "example": "Do you have a dictionary?"},
+    {"term": "answer sheet", "translation": "javoblar varag'i", "transcription": "/ˈænsər ʃiːt/", "example": "Mark the answer sheet carefully."},
+    {"term": "look up", "translation": "lug'atdan topmoq", "transcription": "/lʊk ˈʌp/", "example": "I look up new words I don't know."},
+    {"term": "memorize", "translation": "yodlamoq", "transcription": "/ˈmɛməraɪz/", "example": "Don't memorize words. Review the dialogs."},
+    {"term": "review", "translation": "takrorlamoq", "transcription": "/rɪˈvjuː/", "example": "Review the dialogs and readings."},
+    {"term": "select", "translation": "tanlamoq", "transcription": "/sɪˈlɛkt/", "example": "Select the correct answer."},
+    {"term": "was", "translation": "edi (birlik)", "transcription": "/wʌz/", "example": "I was in Spain last year."},
+    {"term": "were", "translation": "edi (ko'plik)", "transcription": "/wɜːr/", "example": "Were you in lab yesterday?"},
+    {"term": "ago", "translation": "oldin, avval", "transcription": "/əˈɡoʊ/", "example": "I was in the hospital 6 months ago."},
+    {"term": "last", "translation": "o'tgan", "transcription": "/læst/", "example": "Last month was December."},
+    {"term": "next", "translation": "keyingi", "transcription": "/nɛkst/", "example": "Next month is February."},
+    {"term": "yesterday", "translation": "kecha", "transcription": "/ˈjɛstərdeɪ/", "example": "Yesterday was Monday."}
+  ],
+  "questions": [
+    {
+      "type": "gap_fill",
+      "prompt": "was yoki were — to'g'risini yozing.",
+      "payload": {"text_template": "I ___ in Spain last year.", "blanks": [{"id": 1, "accepted": ["was"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "I bilan o'tgan zamonda was ishlatiladi: I was in Spain.",
+      "topic_tag": "past_be"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "___ you in lab yesterday?",
+      "payload": {"options": [{"id": "a", "text": "Was"}, {"id": "b", "text": "Were"}, {"id": "c", "text": "Are"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "You bilan o'tgan zamonda were: Were you in lab yesterday?",
+      "topic_tag": "past_be_questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "How many days ___ in June?",
+      "payload": {"options": [{"id": "a", "text": "is"}, {"id": "b", "text": "are"}, {"id": "c", "text": "does"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "How many + ko'plik ot + are: How many days are in June?",
+      "topic_tag": "how_many"
+    },
+    {
+      "type": "matching",
+      "prompt": "Oy va uning qisqartmasini bog'lang.",
+      "payload": {"pairs": [{"left": "January", "right": "Jan."}, {"left": "August", "right": "Aug."}, {"left": "September", "right": "Sept."}, {"left": "December", "right": "Dec."}]},
+      "points": 1,
+      "explanation": "Oy qisqartmalari: Jan., Aug., Sept., Dec. — May oyining qisqartmasi yo'q.",
+      "topic_tag": "months"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Sixty minutes are in an hour.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: 1 soat = 60 daqiqa, 1 daqiqa = 60 soniya.",
+      "topic_tag": "time_units"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan savol tuzing.",
+      "payload": {"items": [{"id": "w1", "text": "How"}, {"id": "w2", "text": "many"}, {"id": "w3", "text": "students"}, {"id": "w4", "text": "are"}, {"id": "w5", "text": "in"}, {"id": "w6", "text": "your"}, {"id": "w7", "text": "class?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]},
+      "points": 1,
+      "explanation": "How many + ot + are + joy: How many students are in your class?",
+      "topic_tag": "how_many"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {"text_template": "This is December. I was in the hospital in June. I was in the hospital 6 months ___.", "blanks": [{"id": 1, "accepted": ["ago"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Ago — «oldin»: 6 months ago = 6 oy oldin.",
+      "topic_tag": "time_expressions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Yesterday was Monday. Today is ___.",
+      "payload": {"options": [{"id": "a", "text": "Sunday"}, {"id": "b", "text": "Tuesday"}, {"id": "c", "text": "Wednesday"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Kecha dushanba bo'lsa, bugun seshanba (Tuesday).",
+      "topic_tag": "days_dates"
+    }
+  ]
+}

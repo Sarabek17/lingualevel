@@ -1,0 +1,494 @@
+{
+  "book": 30,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 30\n\nBu nazorat darsi 30-kitobning 1-4 darslarini qamrab oladi. Quyida har bir mavzuning qisqa konspekti, o'yinlar va yakuniy test bor. Avval konspektni ko'rib chiqing, so'ng o'yinlar bilan lug'atni mustahkamlang va testni yeching.\n\n**Nimalar takrorlanadi:**\n\n1. **Lesson 1 — I Appreciate Your Help:** minnatdorchilik; gerundiy/infinitiv ega va anticipatory *it*; hollar tartibi; *that*-ergash gaplari\n2. **Lesson 2 — In Search of a Clean Environment:** atrof-muhit va texnika lug'ati; ichki savol -> infinitiv; *rather than / as well as / but not*; appozitivlar\n3. **Lesson 3 — Military Strategy:** strategiya va taktika; *shall* bilan taklif; sifat yasovchi qo'shimchalar; ega-kesim moslashuvi\n4. **Lesson 4 — I Know How You Must Feel:** hamdardlik va davlat boshqaruvi lug'ati; perfekt gerundiy/infinitiv; ot vazifasidagi sifatlar; olmoshlar moslashuvi"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review\n\n### Lesson 1 — gratitude and a new house\n\ngrateful, compliment, praise, decorate, invite over, welcome, souvenir, mate, remainder, fraction, furnace, figure, kid, boost, research, speech, microphone, link, band, hook, cleaners, speak up, stick around, stick by, keep an eye on, just the same, don't mention it\n\n### Lesson 2 — environment and machines\n\ndo away with, compensate (for), make up for, crumble, diminish, invert, punish, reciprocate, seep, spray, wax, additive, bureau, compressor, crank, deposit, duct, horsepower, mercury, nozzle, rag, residue, valve, well, fully, in search of, intake, mechanized, simultaneous, thereby, underground, in working order, upside down\n\n### Lesson 3 — military strategy\n\nadopt, base, caution, commit, conflict, derive, formulate, originate, secure, simulate, concept, contingency, mobility, opponent, pattern, policy, priority, proportion, ratio, security, setting, tactic, task, ambiguous, contrary to, conventional, feasible, global, in opposition to, joint, missing, mobile, political, in essence, counter-\n\n### Lesson 4 — sympathy and government\n\nburn down, deserve, pass, run for, send for, set about, accord, amendment, condolence, constitution, democracy, king, queen, mayor, office, religion, senator, service, sympathy, astonished, astonishing, shocked, shocking, tragic, religious, in connection with, with respect to, for lack of, for the sake of, back on one's feet, give a ring, It's a shame that...\n\n### Tanlov mashqi\n\n1. Yes, they have a new **mayor**. (governor / mayor / senator / king)\n2. It's a(n) **ambiguous** plan. (joint / ambiguous / global / feasible)\n3. It's a(n) **conventional** engine. (4-valve / astonishing / 4 horsepower / conventional)\n4. Yes, there were several good **speeches** given.\n5. John's appetite was **astonishing**.\n6. They were **invited over** for a birthday party.\n7. It had **a nozzle**.\n8. He gave his son **a boost**.\n9. They **burned down** the building.\n10. Tony's life was a **tragic** one.\n11. The report was returned because two pages were **missing**.\n12. Tony was **shocked** when he learned his son was involved in the accident."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "grateful",
+          "uz": "minnatdor"
+        },
+        {
+          "en": "souvenir",
+          "uz": "esdalik sovg'a"
+        },
+        {
+          "en": "residue",
+          "uz": "qoldiq"
+        },
+        {
+          "en": "diminish",
+          "uz": "kamaytirmoq"
+        },
+        {
+          "en": "priority",
+          "uz": "ustuvorlik"
+        },
+        {
+          "en": "feasible",
+          "uz": "amalga oshsa bo'ladigan"
+        },
+        {
+          "en": "sympathy",
+          "uz": "hamdardlik"
+        },
+        {
+          "en": "amendment",
+          "uz": "tuzatish (qonunga)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Gerund/infinitive subjects and adverb order\n\n### Gerundiy va infinitiv ega + anticipatory \"it\"\n\nGerundiy yoki infinitiv gapning egasi bo'la oladi. Infinitiv ega bo'lganda gap odatda **It** bilan boshlanadi.\n\n- Sending packages is easy. = **It's easy to send packages.**\n- Reading the newspaper is relaxing. = **It's relaxing to read the newspaper.**\n- To sail around the world is my dream. = **It's my dream to sail around the world.**\n- Talking out loud in a library is rude. = **It is rude to talk out loud in a library.**\n- Voting in that country is mandatory. = **It is mandatory to vote in that country.**\n- To survive in the desert is difficult. = **It is difficult to survive in the desert.**\n- Finding a parking place is hard. = **It is hard finding a parking place.**\n\n### Hollarning gap oxiridagi tartibi: joy -> tarz -> vaqt\n\n- John went fishing **at the river with Ed last night**.\n- Susan fixes dinner **quickly every day**.\n- Tom traveled **to France by plane yesterday**.\n- We arrived **home at 10**.\n- The wallet was found **in a trash can by someone**.\n- They stayed **on the sidewalk during the parade**.\n- We went **to California for the wedding last week**.\n- He entered the house **quietly last night**.\n- He was taken **by ambulance to the hospital in the evening**.\n- That man walks **down the street with his dog every day**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: That-noun clauses and embedded questions\n\n### That-ergash gapi ega vazifasida\n\nAnticipatory **it** li gapni *That...* bilan boshlanadigan gapga aylantiring:\n\n- It's sad that they never married. = **That they never married is sad.**\n- It's a wonder he survived. = **That he survived is a wonder.**\n- It's true she has been in prison. = **That she has been in prison is true.**\n- It's unfortunate they moved. = **That they moved is unfortunate.**\n- It's understandable that he would leave town. = **That he would leave town is understandable.**\n- It's unlikely they will agree. = **That they will agree is unlikely.**\n- It's strange that he would lie. = **That he would lie is strange.**\n\n### That-ergash gapi kesim to'ldiruvchisi vazifasida\n\n**NOUN PHRASE + BE + (that) + CLAUSE**\n\nTo'g'ri gaplarga **C**, xatolariga **X** qo'ying va tuzating:\n\n- My understanding that he was hired. — **X** -> My understanding **is** that he was hired.\n- Their mistake was they sold the house too soon. — **C**\n- Her feeling has always been was she treated unfairly. — **X** -> Her feeling has always been **that** she was treated unfairly.\n- Our fear is that will lose our money. — **X** -> Our fear is that **we** will lose our money.\n- The hope is he'll change his mind. — **C**\n- The expectation is will all of you pass the test. — **X** -> The expectation is **that** all of you will pass the test.\n\n### Ichki savol -> infinitiv\n\n- The student doesn't know whose paper he should grade. = ...whose paper **to grade**.\n- We don't know who to believe. = We don't know who **we should believe**.\n- Tom asked the man where he could sleep. = ...where **to sleep**.\n- Could she tell them how to catch the train? = ...how **they can catch** the train?\n- Could you tell them what they can expect? = ...what **to expect**?\n- Mary can't figure out which dog to buy. = ...which dog **she should buy**.\n- Do you know when you can leave? = Do you know when **to leave**?\n- They can't decide which car they should buy. = ...which car **to buy**."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "compressor",
+          "uz": "kompressor"
+        },
+        {
+          "en": "furnace",
+          "uz": "isitish pechi"
+        },
+        {
+          "en": "opponent",
+          "uz": "raqib"
+        },
+        {
+          "en": "condolence",
+          "uz": "ta'ziya"
+        },
+        {
+          "en": "microphone",
+          "uz": "mikrofon"
+        },
+        {
+          "en": "contingency",
+          "uz": "kutilmagan holat"
+        },
+        {
+          "en": "constitution",
+          "uz": "konstitutsiya"
+        },
+        {
+          "en": "mercury",
+          "uz": "simob"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: Connectives, appositives and adjective suffixes\n\n### rather than / as well as / but not\n\n- They will have to go on the bus **rather than** fly because they don't have much money.\n- The regulation says you can eat in the cafeteria at noon, but not **in the evening**.\n- She decided to stay home with her family **rather than** go to the movie.\n- Jerry is the most valuable player because he's strong **as well as** fast.\n- The children's diet was sufficient, but not **balanced**.\n- Bill **as well as** Carl went to the library because they both needed to study.\n- We chose to rent **rather than** buy a house because we were only going to live there a year.\n\n### Appozitivlar (reduced clauses)\n\n- Although she was expecting a child, the woman continued to work hard. = **Although expecting a child**, the woman continued to work hard.\n- Expecting the worst, Jane was afraid to look at the test results. = **Because she was expecting the worst**, Jane was afraid...\n- We tried to contact Mr. Swan, who is a local reporter. = ...Mr. Swan, **a local reporter**.\n- Grenada, which is an island in the Caribbean, is famous for its spices. = Grenada, **an island in the Caribbean**, ...\n- Although he was still very weak, Amos was ready to go back to work. = **Though still very weak**, Amos was ready to go back to work.\n- Because he was feeling lonely, Robert decided to go out for dinner. = **Feeling lonely**, Robert decided to go out for dinner.\n- Sally, who is the smallest child, reads better than anyone in the class. = Sally, **the smallest child**, reads better than anyone.\n\n### Sifat yasovchi qo'shimchalar\n\n1. sugar**y** taste\n2. cost**ly** mistake\n3. second**ary** importance\n4. boy**ish** smile\n5. reflect**ive** tape\n6. the origin**al**\n7. wish**ful** thinker\n8. down**ward** direction\n9. summer**like** weather\n10. enthusiast**ic** welcome\n11. com**ical** situation\n12. reli**able** worker\n13. heart**less** man\n14. pol**ar** exploration\n15. profit**able** business\n16. child**ish** manner"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 4: Agreement, perfect forms, adjectives as nouns\n\n### Ega-kesim moslashuvi\n\n1. The women **come** here every day at 2.\n2. Either of those two cameras **takes** that size of battery.\n3. There **hasn't** been a case of measles in that school.\n4. The general, accompanied by the colonel, **was** driven to the parade ground.\n5. Neither Bill nor his family **knows** when he'll have leave.\n6. All of the rice in that country **is** grown along the southern coast.\n7. **Have** any of the final scores been reported?\n8. Aeronautics **is** a science dealing with the operation of aircraft.\n9. Everybody in this neighborhood **works** in the car factory.\n10. Each officer and each enlisted man **gives** a speech.\n11. Some of the soldiers **were** issued rifles.\n12. Either Sally or her sisters **come** by the house every day.\n\n### Perfekt gerundiy va perfekt infinitiv\n\n1. Mary hopes **to have been** hired by the time she goes home.\n2. Tom was punished for **having** eaten his father's cake.\n3. They planned **to have** taken the trip before this.\n4. Business appears **to have** decreased since the war started.\n5. The colonel was angry about **having** been called in the middle of the night.\n6. The soldier claimed **to have been** injured in the war.\n7. She was lucky **to have** been permitted to stay in the class.\n8. In spite of **having been** paid last week, Ted is still broke.\n9. The colonel gave her an award for **having performed** her duties in an excellent manner.\n\n### Ot vazifasidagi sifatlar\n\n1. **The elderly** are highly respected in that country.\n2. The dogs were tested first, and then **the intelligent** were given 6 weeks of training.\n3. Most of **the sick** were below the age of 16.\n4. Many of **the weak** died, but **the strong** survived.\n5. The judge decides the sentence of **the guilty**.\n6. **Famous people** often lead very stressful lives.\n7. In this country **the poor** receive monetary assistance.\n\n### Olmoshlar moslashuvi\n\n1. I don't remember where I left **my** car.\n2. You'll have to go by **yourself** because I'm busy that night.\n3. Tom and I are going to the movies now, but **we** should be back around 10.\n4. John and Howard wanted to know how to get there, so I gave **them** directions.\n5. Andy cut **himself** while he was shaving this morning.\n6. I would recommend that Mary take **hers** there.\n7. **They** fired half of **their** workers.\n8. Susan didn't want to go at first, but **we** talked **ourselves** into it.\n9. My friends were supposed to bring the ball, but **they** forgot and left **it** at their house.\n10. You don't need to hurry. **You** can take **your** time.\n11. Someone must live here by **himself**.\n12. The sailors left the ship at midnight. **They** didn't get back until 8 a.m."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "praise",
+          "uz": "maqtamoq"
+        },
+        {
+          "en": "seep",
+          "uz": "sizib o'tmoq"
+        },
+        {
+          "en": "invert",
+          "uz": "teskari ag'darmoq"
+        },
+        {
+          "en": "adopt",
+          "uz": "qabul qilmoq"
+        },
+        {
+          "en": "simulate",
+          "uz": "soxta harakat qilmoq"
+        },
+        {
+          "en": "deserve",
+          "uz": "loyiq bo'lmoq"
+        },
+        {
+          "en": "senator",
+          "uz": "senator"
+        },
+        {
+          "en": "ratio",
+          "uz": "nisbat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Functions review\n\nBu kitobda o'rgangan to'rtta muloqot vazifasi. Har bir dialogda mos javobni tanlashni mashq qiling.\n\n### 1. Expressing gratitude (Lesson 1)\n\n- **Minnatdorchilik:** Thanks a million. / I appreciate your help. / I owe you one. / You shouldn't have! / I can't thank you enough.\n- **Javob:** It was nothing. / Don't mention it. / Any time. / My pleasure. / You're more than welcome.\n\n**A:** I've finished changing your tire.\n**B:** Thanks so much. I don't know what I would have done without you.\n**A:** Believe me, it was nothing.\n\n### 2. Asking for and giving information (Lesson 2)\n\n- **Savol oldidan:** Excuse me, do you know where...? / Pardon me. I'm looking for... / I'm sorry to bother you, but... / I was wondering if you could help me. / I hope you don't mind my asking, but...\n\n**Harold:** I hope you don't mind my asking, but where did you go to college?\n**Gloria:** I went to the University of Michigan.\n\n### 3. Suggesting a course of action (Lesson 3)\n\n- **Rasmiy:** I would suggest that... / My suggestion would be to... / The best course of action would be to... / It seems to me that perhaps... / One idea would be to...\n- **Norasmiy:** Why don't you... / What you need to do is... / If I were you, I'd... / Shall we...?\n\n**Dave:** I'm tired of having to repair this old car. Shall we get a newer one?\n**Faye:** Sounds good to me.\n\n**Ted:** The road is very icy. Shall we go later on?\n**Ann:** Yes, let's wait for a while.\n\n### 4. Expressing and responding to sympathy (Lesson 4)\n\n- **Hamdardlik:** I was sorry to hear about... / I was shocked to hear about... / Too bad that... / I understand how you must feel. / Is there anything I can do for you?\n- **Javob:** Thanks for your concern. / I appreciate your thoughtfulness. / It's very nice of you to offer to help. / I'll call if I need you.\n\n**A:** I'm sorry about your father. Is there anything I can do?\n**B:** Thank you for your thoughtfulness. Thanks."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking and listening review: juncture and thought groups\n\n### Sonlarni guruhlash\n\nBir xil raqamlar boshqacha guruhlansa, butunlay boshqacha eshitiladi. Qaysi qatorni eshitganingizni ayting:\n\n1. a. 8 6137 001 1 — b. 861 37 0 0 11\n2. a. 9 9 11 4 2386 — b. 9 9 11 42 386\n3. a. 01 2 935 467 — b. 0 12 935 467\n4. a. 7 73 3246 6 2 — b. 7 7332 46 6 2\n5. a. 3 34 921 07 — b. 334 9 2 107\n\n### Plus juncture (so'zlar orasidagi pauza)\n\n1. a. a nail — b. an ale\n2. a. key players — b. keep layers\n3. a. am owed — b. a mode\n4. a. taxi stop — b. taxi's top\n5. a. bus's top — b. bus stop\n6. a. I scream — b. ice cream\n7. a. Pete struck — b. Pete's truck\n8. a. its lid — b. it slid\n\n### Intonatsiya\n\n- Darak gaplar va wh-savollar oxirida ovoz **pasayadi**.\n- Yes/No savollar oxirida ovoz **ko'tariladi**.\n- *or* bilan bog'langan yes/no savolda: birinchi qismdan keyin ko'tariladi, ikkinchisidan keyin pasayadi.\n- Murakkab yes/no savolda ikkala qismda ham ko'tariladi."
+    },
+    {
+      "type": "writing",
+      "prompt": "Steps for planning a strategy. Number these sentences in the correct time sequence, then write them as one paragraph, adding connectives that signal a time sequence (first, then, next, after that, finally): (a) You should research the objective thoroughly. (b) You are ready to formulate your strategy based on all the information you have accumulated. (c) Determine the objective to be achieved. (d) Accept only those opinions which can be verified by your own research. (e) Discuss your research with experts in the field. Xatboshi kamida to'rtta bog'lovchi so'z bilan yozilsin va gaplar mantiqiy tartibda bo'lsin."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. Prepare four short dialogs, one for each function of this book: (1) thank someone for helping you move into a new house and respond to the thanks; (2) politely ask a stranger for information about the bus stop; (3) suggest a course of action to a colleague whose old equipment keeps breaking down; (4) express sympathy to a friend whose relative has passed away. Har dialogda kamida to'rt replika bo'lsin va har bir vazifa uchun boshqa-boshqa iboralar ishlating.",
+      "reference": "1. A: Thanks a million for helping us with the new house. B: Don't mention it. It was no trouble at all. A: I owe you one. B: Any time. 2. A: Excuse me, I'm looking for a bus stop. Do you know where one is? B: Sure, it's right over there, across the street. A: Do you know how often the buses run? B: Every ten minutes during rush hour. A: Thanks for your help. 3. A: This compressor breaks down every week. B: It seems to me that perhaps we should replace it. One idea would be to change the valves and nozzles first. A: My suggestion would be to get a cost estimate. B: The best course of action would be to talk to the engineer today. 4. A: I was shocked to hear about your uncle. I understand what you're going through. Is there anything I can do for you? B: Thank you for your kindness. I appreciate your concern. A: Please don't hesitate to call on me. B: I'll call if I need you."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "grateful",
+      "translation": "minnatdor",
+      "transcription": "/ˈɡreɪtfl/",
+      "example": "I'm grateful for any help I can get."
+    },
+    {
+      "term": "compliment",
+      "translation": "maqtov, iltifot",
+      "transcription": "/ˈkɑːmplɪmənt/",
+      "example": "Mr. Smith gave Tom a compliment because he did a good job."
+    },
+    {
+      "term": "souvenir",
+      "translation": "esdalik sovg'a",
+      "transcription": "/ˌsuːvəˈnɪr/",
+      "example": "I bring my friends a souvenir from every trip."
+    },
+    {
+      "term": "furnace",
+      "translation": "isitish pechi",
+      "transcription": "/ˈfɜːrnɪs/",
+      "example": "The buildings had no furnaces."
+    },
+    {
+      "term": "boost",
+      "translation": "ko'tarish, dalda",
+      "transcription": "/buːst/",
+      "example": "He gave his son a boost."
+    },
+    {
+      "term": "seep",
+      "translation": "sizib o'tmoq",
+      "transcription": "/siːp/",
+      "example": "A dangerous chemical has seeped into the city's main source of water."
+    },
+    {
+      "term": "residue",
+      "translation": "qoldiq",
+      "transcription": "/ˈrezɪduː/",
+      "example": "The buildings had a residue on them."
+    },
+    {
+      "term": "diminish",
+      "translation": "kamaytirmoq, kamaymoq",
+      "transcription": "/dɪˈmɪnɪʃ/",
+      "example": "The number of trees we cut has diminished every year."
+    },
+    {
+      "term": "compensate",
+      "translation": "o'rnini qoplamoq, tovon to'lamoq",
+      "transcription": "/ˈkɑːmpənseɪt/",
+      "example": "Mark compensated for what he did."
+    },
+    {
+      "term": "nozzle",
+      "translation": "purkagich uchi",
+      "transcription": "/ˈnɑːzl/",
+      "example": "It had a nozzle."
+    },
+    {
+      "term": "conventional",
+      "translation": "an'anaviy",
+      "transcription": "/kənˈvenʃənl/",
+      "example": "No, we just have conventional aircraft here."
+    },
+    {
+      "term": "feasible",
+      "translation": "amalga oshirsa bo'ladigan",
+      "transcription": "/ˈfiːzəbl/",
+      "example": "War is not a feasible strategy for a country that has no weapons."
+    },
+    {
+      "term": "ambiguous",
+      "translation": "noaniq",
+      "transcription": "/æmˈbɪɡjuəs/",
+      "example": "It's an ambiguous plan."
+    },
+    {
+      "term": "priority",
+      "translation": "ustuvorlik",
+      "transcription": "/praɪˈɔːrəti/",
+      "example": "The general had top priority."
+    },
+    {
+      "term": "tactic",
+      "translation": "taktika",
+      "transcription": "/ˈtæktɪk/",
+      "example": "The general used good tactics."
+    },
+    {
+      "term": "missing",
+      "translation": "yo'qolgan, bedarak",
+      "transcription": "/ˈmɪsɪŋ/",
+      "example": "The report was returned because two pages were missing."
+    },
+    {
+      "term": "sympathy",
+      "translation": "hamdardlik",
+      "transcription": "/ˈsɪmpəθi/",
+      "example": "I know just how Roger feels; I have a lot of sympathy for him."
+    },
+    {
+      "term": "condolence",
+      "translation": "ta'ziya",
+      "transcription": "/kənˈdoʊləns/",
+      "example": "Tell him I'm sorry I couldn't make it and give him my condolences."
+    },
+    {
+      "term": "tragic",
+      "translation": "fojiali",
+      "transcription": "/ˈtrædʒɪk/",
+      "example": "Tony's life was a tragic one."
+    },
+    {
+      "term": "amendment",
+      "translation": "tuzatish (qonunga)",
+      "transcription": "/əˈmendmənt/",
+      "example": "It wasn't approved until some amendments were added in 1789."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"We chose to rent ___ buy a house because we were only going to live there a year.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "as well as"
+          },
+          {
+            "id": "b",
+            "text": "contrary to"
+          },
+          {
+            "id": "c",
+            "text": "along with"
+          },
+          {
+            "id": "d",
+            "text": "rather than"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Rather than' afzallik yoki muqobilni bildiradi: sotib olish emas, ijaraga olishni tanladik.",
+      "topic_tag": "connectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"The colonel gave her an award for ___ her duties in an excellent manner.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "having performed"
+          },
+          {
+            "id": "b",
+            "text": "to have performed"
+          },
+          {
+            "id": "c",
+            "text": "perform"
+          },
+          {
+            "id": "d",
+            "text": "having been performed"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "'For' predlogidan keyin gerundiy keladi; harakat mukofotdan oldin sodir bo'lgani uchun perfekt aniq gerundiy: having performed.",
+      "topic_tag": "perfect_gerund"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The sentence \"Either Sally or her sisters come by the house every day\" is correct.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. 'Either... or' bilan bog'langan egalarda kesim eng yaqin ega bilan moslashadi; 'her sisters' ko'plik, shuning uchun 'come'.",
+      "topic_tag": "subject_verb_agreement"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite without anticipatory 'it': \"It's strange that he would lie.\"",
+      "payload": {
+        "text_template": "___ he would lie is strange.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "That",
+              "that"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "That-ergash gapi ega bo'lib gap boshiga chiqadi, 'it' esa tushib qoladi: That he would lie is strange.",
+      "topic_tag": "that_clause"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Reduce the embedded question: \"Do you know when you can leave?\"",
+      "payload": {
+        "text_template": "Do you know when ___ leave?",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "to"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Ichki savol infinitivga qisqaradi: when + to + fe'l. Ega va modal fe'l tushiriladi.",
+      "topic_tag": "embedded_questions"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each opening line with the most logical reply.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "Thanks a million for fixing my TV.",
+            "right": "It was nothing. Any time."
+          },
+          {
+            "left": "Excuse me, is there a bank near here?",
+            "right": "Yes, it's right over there."
+          },
+          {
+            "left": "I'm tired of repairing this old car.",
+            "right": "Shall we get a newer one?"
+          },
+          {
+            "left": "I was sorry to hear about your father.",
+            "right": "Thanks for your concern."
+          },
+          {
+            "left": "I hope you don't mind my asking, but where did you go to college?",
+            "right": "I went to the University of Michigan."
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu kitobning to'rt vazifasi: minnatdorchilikka javob, ma'lumot berish, taklif qilish (shall we) va hamdardlikka javob.",
+      "topic_tag": "functions"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the adverbials in the correct final-position order: place, then manner, then time.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "That man walks"
+          },
+          {
+            "id": "w2",
+            "text": "down the street"
+          },
+          {
+            "id": "w3",
+            "text": "with his dog"
+          },
+          {
+            "id": "w4",
+            "text": "every day"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4"
+        ]
+      },
+      "points": 1,
+      "explanation": "Tartib: joy (down the street) -> tarz (with his dog) -> vaqt (every day).",
+      "topic_tag": "adverb_order"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"She's behaving in a very child___ manner.\" Choose the correct suffix.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "-ent"
+          },
+          {
+            "id": "b",
+            "text": "-ical"
+          },
+          {
+            "id": "c",
+            "text": "-ish"
+          },
+          {
+            "id": "d",
+            "text": "-ous"
+          }
+        ],
+        "correct_option_ids": [
+          "c"
+        ]
+      },
+      "points": 1,
+      "explanation": "To'g'ri shakli - childish (bolalarcha). Solishtiring: childlike - boladay soddadil, ijobiy ma'noda.",
+      "topic_tag": "adjective_suffixes"
+    }
+  ]
+}

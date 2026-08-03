@@ -1,0 +1,248 @@
+{
+  "book": 10,
+  "lesson": 4,
+  "title": "How's the Family?",
+  "title_uz": "Oilangiz qalay?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# How's the Family?\n\nBu darsda oila a'zolari va kasblar haqida gapirishni, kundalik yengil suhbat (small talk) qurishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about your **family** and **relatives**\n- name common **occupations**\n- use **it** as the subject for time, weather, temperature, and distance\n- use **BE able to** (= *can*, but more formal)\n- find the **topic, main idea, and summary** of a text\n\n**Useful phrases:**\n\n- How's the family? - Fine, thank you. And yours?\n- What (kind of work) do you do? - I'm a salesperson. I sell cars.\n- How far is it to Austin? - It's about 80 miles from here.\n- How long does it take? - It takes an hour to get there by car.\n- How's the weather in Paris? - It's very pleasant right now."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Collecting family pictures\n\nInglizchada *family* so'zi faqat ota-ona va bolalarni emas, balki barcha qarindoshlarni ham anglatadi.\n\nThe word **family** means more than just the **parents** and children who live together under one roof. Family also means a group of people with the same **relatives**. These are **grandparents**, **aunts**, **uncles**, **nieces**, **nephews**, and **cousins**. Relatives are also people who belong to the family by **marriage**.\n\nMany families like to remember important times with pictures, or photographs. When a new **baby** comes into the family, when the baby grows into a child and then into a young **adult**, when the young adult graduates from school and then **marries** - these are the times parents want to remember with photographs. There's usually at least one person in every family who takes and **collects** the family's photos. A big **collection** of family photos is a wonderful thing to have!"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Mary and John's family\n\nOilaviy daraxt (family tree) haqidagi matn. *Single* - turmush qurmagan, *get married* - turmush qurmoq, *folks* - ota-ona/oila.\n\nMary and John met many years ago. They were both **single** then, and they soon became good friends. One year later, they decided to **get married**. Their **folks** were very happy when they heard the good **news**. In the years that followed, Mary and John had two children, Sara and Tom. Now Sara and Tom are adults, and Mary and John are beginning to think about their children's marriages. When they're **married**, will Mary be a **grandmother** and John a **grandfather**? It's **pleasant** for Mary and John to think of being **grandparents**.\n\n**Who am I?**\n\n- I'm your sister's daughter. I'm your **niece**.\n- I'm your sister's son. I'm your **nephew**.\n- You're my mother's brother. You're my **uncle**.\n- You're my uncle's wife. You're my **aunt**.\n- Your father and my mother are brother and sister. We're **cousins**.\n- We belong to the same family. We're **relatives**.\n- My mother and father are my **parents**.\n- My mother's or father's parents are my **grandparents**."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "relative", "uz": "qarindosh"},
+        {"en": "parents", "uz": "ota-ona"},
+        {"en": "grandparents", "uz": "buvi va bobo"},
+        {"en": "aunt", "uz": "xola, amma"},
+        {"en": "uncle", "uz": "amaki, tog'a"},
+        {"en": "niece", "uz": "jiyan qiz"},
+        {"en": "nephew", "uz": "jiyan o'g'il"},
+        {"en": "cousin", "uz": "amakivachcha, xolavachcha"},
+        {"en": "single", "uz": "turmush qurmagan"},
+        {"en": "married", "uz": "turmush qurgan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Occupations\n\nOila a'zolarining kasblari. Har bir kasb nima qilishini eslab qoling.\n\nAunt Nancy is a **dentist**. She works on people's teeth. Many people come to her because she knows how to fix people's teeth without hurting them.\n\nUncle Paul is a **famous** **writer**. He writes **articles** for **newspapers** and **magazines**. He writes about important people who are in the **news**.\n\nCousin Jill is a **saleswoman**. She sells computers for a big **company**. She wants to change her job because she doesn't like traveling all the time. She thinks a **salesperson's** work is very difficult.\n\nUncle Joe is a **businessman**. He **owns** five taxis. He has a small, but good **business**. My cousins Junior, Billy, and Mike are his **drivers**. They really like the **work**.\n\nAunt Becky is a **secretary**. She **types** letters, answers the phone, and takes messages for her **boss**. Her boss is my Uncle Joe. You might say that Uncle Joe runs a family business.\n\nCousin Mike is a student and a **cashier** in a shop. He likes taking the money, and he's **able to** stand on his feet and smile all day. He'll make a good **salesman** when he graduates from school.\n\n**What do they do?**\n\n- Writers write articles and books.\n- Cashiers collect money and give change.\n- Dentists look at and work on teeth.\n- Secretaries type letters and answer phones.\n- Drivers take people or things from place to place.\n- Bosses manage or own offices and companies.\n- Salespeople try to sell things to people.\n- Businesswomen work in business."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "relative", "uz": "qarindosh"},
+        {"en": "cousin", "uz": "amakivachcha"},
+        {"en": "nephew", "uz": "jiyan o'g'il"},
+        {"en": "dentist", "uz": "tish shifokori"},
+        {"en": "cashier", "uz": "kassir"},
+        {"en": "secretary", "uz": "kotiba"},
+        {"en": "famous", "uz": "mashhur"},
+        {"en": "magazine", "uz": "jurnal"},
+        {"en": "business", "uz": "biznes, ish"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Listening: Identifying syllable stress\n\nUrg'uli bo'g'in balandroq va uzunroq aytiladi. Quyidagi so'zlarni ovoz chiqarib takrorlang.\n\n- **AC**-ci-dent, **AR**-ti-cle, **COM**-pa-ny, **SIG**-na-ture, **REL**-a-tive, **EV**-ery-where\n- a-**PART**-ment, va-**CA**-tion, de-**POS**-it, in-**SUR**-ance, cor-**RECT**-ly, di-**REC**-tion\n- **BUS**-i-ness-man\n- con-ver-**SA**-tion, oc-cu-**PA**-tion, ex-pla-**NA**-tion\n\n**How do you say the word *information*?** - in-for-**MA**-tion. To'rt bo'g'in, urg'u uchinchi bo'g'inda."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *it* as the subject of a sentence\n\n*It* vaqt, ob-havo, harorat va masofa haqidagi gaplarda ega bo'lib keladi. O'zbekchada tarjima qilinmaydi.\n\n**Time:**\n\n- What time is it? - **It's** midnight. / **It's** a quarter till eight. / **It's** time to go.\n- What day is it? - **It's** Tuesday.\n- Is today May 24? - No, **it's** May 25.\n\n**Weather and temperature:**\n\n- Is it going to rain today? - Yes, **it's** starting to rain now.\n- What's the temperature today? - **It's** very hot. **It's** 95 degrees Fahrenheit.\n- How cold is it in Canada in the winter? - **It's** very cold. **It** snows.\n\n**Distance and time needed:**\n\n- How far is **it** to Austin? - **It takes** an hour to get there by car.\n- How long does **it take** to get to the mountains? - **It takes** about four hours.\n- Is **it** far to your office from here? - No, **it's** only 5 miles from here.\n- How far is **it** to Houston? - **It's** about 250 miles.\n- How long does **it take** you to drive to school? - **It** only takes me 15 minutes."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Making small talk\n\nYengil suhbat mavzulari: oila, ob-havo va ish. Javoblarga munosabat bildirishni ham o'rganing.\n\n**Tim:** It's good to see you, Vera. How are your parents?\n**Vera:** They're fine. And how's your brother?\n**Tim:** He's doing well. He just got a new job.\n**Vera:** Oh, really? What kind of work does he do?\n**Tim:** He's a salesman. He sells computers for a big company in California.\n**Vera:** That's great! How's the weather there?\n**Tim:** It's beautiful. It's sunny and warm most of the time.\n**Vera:** Sounds wonderful. Please tell your brother hello from me.\n\n**Talking about the family:**\n\n- How's the family? - Fine, thank you. And yours?\n- How's your wife? - She's fine, thanks.\n- I visited my parents last weekend. - How are they?\n\n**Talking about the weather:**\n\n- How's the weather in Dallas? - It's pleasant right now.\n- Do you like this hot weather? - Yes, it's good weather for swimming.\n- Is it colder here or in your country? - It's colder in my country.\n\n**Talking about occupations:**\n\n- What do you do? - I'm a salesperson. I sell cars.\n- How's your work? - Not good. I'm looking for another job.\n- What are you working on? - I'm repairing a truck.\n\n**Responding to news:** That's interesting. / That's wonderful! / That's too bad. / I'm sorry to hear it. / I see. / Really? / You don't say."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "dentist", "uz": "tish shifokori"},
+        {"en": "writer", "uz": "yozuvchi"},
+        {"en": "cashier", "uz": "kassir"},
+        {"en": "secretary", "uz": "kotiba"},
+        {"en": "driver", "uz": "haydovchi"},
+        {"en": "boss", "uz": "boshliq"},
+        {"en": "salesperson", "uz": "sotuvchi"},
+        {"en": "occupation", "uz": "kasb"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using BE able to\n\n*BE able to* - *can* bilan bir xil ma'no, lekin rasmiyroq. U barcha zamonlarda ishlatiladi.\n\n**PAST:**\n\n- I **was able to** run five miles.\n- I **wasn't able to** run five miles.\n\n**PRESENT:**\n\n- She's **able to** run five miles.\n- She **isn't able to** run five miles.\n\n**FUTURE:**\n\n- The soldiers **will be able to** run five miles.\n- The soldiers **won't be able to** run five miles.\n\n**Questions and answers:**\n\n- Can you help me tomorrow? - Yes, I'll **be able to** help you tomorrow.\n- Who was able to run five miles? - The boys **were able to** run five miles.\n- Can he operate this big machine? - Yes, he's **able to** operate it.\n- When can Sue go back to work? - She'll **be able to** go back next week.\n- Can animals speak? - No, animals **aren't able to** speak.\n\n**In a job interview:**\n\n**Mr. Scott:** Do you think you can manage a big office with many workers?\n**Mr. Little:** Certainly. I know I'll be able to manage a big office.\n**Mr. Scott:** Very good. When can you start?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The American family yesterday and today\n\nMatnni o'qing, so'ng har bir paragrafning mavzusi va asosiy fikrini toping.\n\nIs the American family smaller today than it was when the first Europeans came to the new land? Historians, the people who study what happened in earlier times, say no. They say that the size of the American family did not change much over the years. The picture of the American family today is similar to the picture of the American family many years ago.\n\nWhen we think back to earlier times, we often think of children growing up in large families - not only around parents, brothers, and sisters, but also around grandparents, aunts, uncles, and cousins. Historians tell us that this was not always true. In earlier times, most American families were small. Historians point to two important things that happened in the new land. First, among the first Europeans to come to the new land, most were single men and women. Of those who were married, most came alone or with only their children. Second, when American cities began to grow big, people went there to look for work. They usually went alone, and didn't bring their relatives with them. Few city families had grandparents living with them.\n\nHistorians tell us that the American family today looks similar to the family of yesterday. And like Americans from earlier times, Americans today enjoy being with all of their relatives when they are able to.\n\n- **Topic of paragraph 1:** the size of the American family.\n- **Main idea of paragraph 1:** the size of the American family did not change much over the years.\n- **Best title:** The American Family Yesterday and Today.\n- **Best summary:** the American family today is similar to the American family many years ago. The early American family was small, and the American family today is also small."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Practice making small talk with a classmate. Talk about three topics: your job, your family, and the weather. Ask at least four questions (How's the family? What do you do? How's the weather in your city? How far is it to your home?) and respond with: That's interesting. / That's wonderful! / That's too bad. / I see. Suhbatni salomlashish bilan boshlang va xayrlashish bilan tugating.",
+      "reference": "A: Hi, Ali. It's good to see you. How's the family? B: They're fine, thank you. And yours? A: Everyone's well. What do you do? B: I'm a driver. I work for a small company. A: That's interesting. How far is it to your office? B: It's about ten miles. It takes me twenty minutes by car. A: How's the weather in your city? B: It's very pleasant right now. A: That's wonderful. It was nice to see you!"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a paragraph (6-8 sentences) about one person in your family and his or her occupation. Say who the person is (uncle, aunt, cousin, parent), what work he or she does, where he or she works, and what he or she is able to do well. Oila a'zolaringizdan biri haqida paragraf yozing: kim, qanday kasb egasi, qayerda ishlaydi va nimani yaxshi uddalaydi. *BE able to* qurilmasidan kamida ikki marta foydalaning."
+    }
+  ],
+  "vocab": [
+    {"term": "relative", "translation": "qarindosh", "transcription": "/ˈrelətɪv/", "example": "We belong to the same family. We're relatives."},
+    {"term": "parent", "translation": "ota yoki ona", "transcription": "/ˈperənt/", "example": "My mother and father are my parents."},
+    {"term": "grandparent", "translation": "buvi yoki bobo", "transcription": "/ˈɡrænperənt/", "example": "My mother's or father's parents are my grandparents."},
+    {"term": "aunt", "translation": "xola, amma", "transcription": "/ænt/", "example": "Aunt Nancy is a dentist."},
+    {"term": "uncle", "translation": "amaki, tog'a", "transcription": "/ˈʌŋkəl/", "example": "You're my mother's brother. You're my uncle."},
+    {"term": "niece", "translation": "jiyan qiz", "transcription": "/niːs/", "example": "I'm your sister's daughter. I'm your niece."},
+    {"term": "nephew", "translation": "jiyan o'g'il", "transcription": "/ˈnefjuː/", "example": "I'm your sister's son. I'm your nephew."},
+    {"term": "cousin", "translation": "amakivachcha, xolavachcha", "transcription": "/ˈkʌzən/", "example": "My cousins are his drivers."},
+    {"term": "folks", "translation": "ota-ona, oila", "transcription": "/foʊks/", "example": "Their folks were very happy when they heard the good news."},
+    {"term": "marriage", "translation": "nikoh, turmush", "transcription": "/ˈmerɪdʒ/", "example": "Relatives are also people who belong to the family by marriage."},
+    {"term": "single", "translation": "turmush qurmagan", "transcription": "/ˈsɪŋɡəl/", "example": "They were both single then."},
+    {"term": "get married", "translation": "turmush qurmoq", "transcription": "/ɡet ˈmerid/", "example": "One year later, they decided to get married."},
+    {"term": "baby", "translation": "chaqaloq", "transcription": "/ˈbeɪbi/", "example": "A baby is a very young child who can't talk."},
+    {"term": "occupation", "translation": "kasb", "transcription": "/ˌɑːkjuˈpeɪʃən/", "example": "He's thinking he might change his occupation."},
+    {"term": "boss", "translation": "boshliq", "transcription": "/bɔːs/", "example": "She takes messages for her boss."},
+    {"term": "business", "translation": "biznes, ish", "transcription": "/ˈbɪznəs/", "example": "He has a small, but good business."},
+    {"term": "cashier", "translation": "kassir", "transcription": "/kæˈʃɪr/", "example": "Cousin Mike is a cashier in a shop."},
+    {"term": "dentist", "translation": "tish shifokori", "transcription": "/ˈdentɪst/", "example": "Aunt Nancy is a dentist. She works on people's teeth."},
+    {"term": "secretary", "translation": "kotiba", "transcription": "/ˈsekrəteri/", "example": "Aunt Becky is a secretary. She types letters."},
+    {"term": "writer", "translation": "yozuvchi", "transcription": "/ˈraɪtər/", "example": "Uncle Paul is a famous writer."},
+    {"term": "article", "translation": "maqola", "transcription": "/ˈɑːrtɪkəl/", "example": "He writes articles for newspapers and magazines."},
+    {"term": "famous", "translation": "mashhur", "transcription": "/ˈfeɪməs/", "example": "He's famous for the stories he writes."},
+    {"term": "own", "translation": "egalik qilmoq", "transcription": "/oʊn/", "example": "Uncle Joe owns five taxis."},
+    {"term": "collect", "translation": "to'plamoq", "transcription": "/kəˈlekt/", "example": "One person in every family collects the family's photos."},
+    {"term": "pleasant", "translation": "yoqimli", "transcription": "/ˈplezənt/", "example": "It's very pleasant right now."},
+    {"term": "be able to", "translation": "qo'lidan kelmoq", "transcription": "/bi ˈeɪbəl tuː/", "example": "Charles is able to run five miles."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "I'm your sister's son. I'm your ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "nephew"},
+          {"id": "b", "text": "niece"},
+          {"id": "c", "text": "cousin"},
+          {"id": "d", "text": "uncle"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Opa-singilning o'g'li - nephew (jiyan o'g'il). Qizi esa niece bo'ladi.",
+      "topic_tag": "family"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the occupation with what the person does.",
+      "payload": {
+        "pairs": [
+          {"left": "dentist", "right": "works on people's teeth"},
+          {"left": "cashier", "right": "collects money and gives change"},
+          {"left": "secretary", "right": "types letters and answers the phone"},
+          {"left": "writer", "right": "writes articles and books"},
+          {"left": "driver", "right": "takes people from place to place"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kasblar va ularning vazifalari kitob matnidan olingan.",
+      "topic_tag": "occupations"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the dialog about distance.",
+      "payload": {
+        "text_template": "How far ___ it to Austin? - ___ about 80 miles from here.",
+        "blanks": [
+          {"id": 1, "accepted": ["is"], "case_sensitive": false},
+          {"id": 2, "accepted": ["It's", "it's", "It is", "it is"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Masofa haqidagi gaplarda ega sifatida \"it\" ishlatiladi: How far is it? - It's about 80 miles.",
+      "topic_tag": "it-as-subject"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Historians say that the size of the American family changed a lot over the years.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Tarixchilarning aytishicha, Amerika oilasining hajmi yillar davomida deyarli o'zgarmagan.",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "It"},
+          {"id": "w2", "text": "takes"},
+          {"id": "w3", "text": "an"},
+          {"id": "w4", "text": "hour"},
+          {"id": "w5", "text": "to"},
+          {"id": "w6", "text": "get"},
+          {"id": "w7", "text": "there"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "\"It takes an hour to get there.\" - qancha vaqt ketishini aytish uchun \"it takes\" ishlatiladi.",
+      "topic_tag": "it-as-subject"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct form: \"The soldiers ___ able to run five miles next month.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "will be"},
+          {"id": "b", "text": "were"},
+          {"id": "c", "text": "are"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Next month\" kelasi zamon, shuning uchun \"will be able to\" ishlatiladi.",
+      "topic_tag": "be-able-to"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with an occupation.",
+      "payload": {
+        "text_template": "Aunt Becky types letters, answers the phone, and takes messages for her boss. She is a ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["secretary"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Xat yozadigan, telefonga javob beradigan va boshliqqa xabar oladigan xodim - secretary (kotiba).",
+      "topic_tag": "occupations"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Your friend says: \"All three of my children are sick.\" What is the best response?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Oh, I'm sorry to hear it."},
+          {"id": "b", "text": "That's wonderful!"},
+          {"id": "c", "text": "Yes, I do."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Yomon xabarga \"I'm sorry to hear it\" yoki \"That's too bad\" deb javob beriladi.",
+      "topic_tag": "small-talk"
+    }
+  ]
+}

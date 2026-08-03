@@ -1,0 +1,3 @@
+# ALC audio fayllari git'ga kirmaydi (~370 MB) — klient fleshkasi/Telegram eksportidan
+# ko'chiriladi va `scripts.seed_alc` import paytida o'qiladi.
+*.mp3

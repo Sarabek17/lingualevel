@@ -1,0 +1,302 @@
+{
+  "book": 1,
+  "lesson": 3,
+  "title": "Is she a teacher?",
+  "title_uz": "U o'qituvchimi?",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Is she a teacher? — U o'qituvchimi?\n\nBu darsda olmoshlar (*he, she, we, they, you*), inkor gaplar (*isn't, aren't*), yes/no savollar va qisqa javoblar, Q–Z harflari hamda Amerika pullarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Speaking — o'zingiz haqingizda ma'lumot berish\n- Grammar — *he/she/they/we/you* olmoshlari, inkor gap, savol yasash, qisqa javoblar\n- Alphabet — Q–Z harflari va A–Z takrori\n- Vocabulary — Amerika pullari (penny, nickel, dime, quarter, dollar)\n- Listening — o'xshash tovushlarni farqlash\n- Writing — lug'at so'zlarini yozish"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 3,New  Vocabulary.mp3",
+      "transcript": "Lesson 3, new vocabulary. Nouns: cent, dime, dollar, half dollar, money, nickel, penny, quarter, student control number. Verbs: aren't — are not, isn't — is not. Pronouns: he, he's, she, she's, they, they're, we, we're. Other words: yes, no, not."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: Giving information — Ma'lumot berish\n\nSgt. Jones talabadan shaxsiy ma'lumotlarini so'ramoqda. Dialogni o'qing va takrorlang.\n\n**Sgt. Jones:** Good morning.\n**Student:** Good morning. How are you?\n**Sgt. Jones:** Fine, thanks. How are you?\n**Student:** Fine.\n**Sgt. Jones:** What's your name?\n**Student:** Rogers.\n**Sgt. Jones:** Spell it, please.\n**Student:** R-o-g-e-r-s.\n**Sgt. Jones:** What's your rank?\n**Student:** I'm a private.\n**Sgt. Jones:** And Private Rogers, what's your student control number?\n**Student:** 84976132.\n**Sgt. Jones:** What's your address?\n**Student:** 2345 Kennedy Street, San Antonio, Texas.\n**Sgt. Jones:** Is your phone number 999-9999?\n**Student:** No, it's 672-5689.\n**Sgt. Jones:** Okay. Thanks, that's all.\n**Student:** Thank you. Goodbye.\n**Sgt. Jones:** Goodbye."
+    },
+    {
+      "type": "audio",
+      "file": "page 47, speaking.mp3",
+      "transcript": "Sgt. Jones: Good morning. Student: Good morning. How are you? Sgt. Jones: Fine, thanks. How are you? Student: Fine. Sgt. Jones: What's your name? Student: Rogers. Sgt. Jones: Spell it, please. Student: R-o-g-e-r-s. Sgt. Jones: What's your rank? Student: I'm a private. Sgt. Jones: What's your student control number? Student: 84976132. Sgt. Jones: What's your address? Student: 2345 Kennedy Street, San Antonio, Texas. Sgt. Jones: Is your phone number 999-9999? Student: No, it's 672-5689. Sgt. Jones: Okay. Thanks, that's all. Student: Thank you. Goodbye."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner: ask for a name, rank, and phone number, and spell the answers. Sherigingiz bilan ism, unvon va telefon raqamini so'rab-javob berish mashqini qiling.",
+      "reference": "What's your name? — Rogers. Spell it, please. — R-o-g-e-r-s. What's your rank? — I'm a private. Is your phone number 999-9999? — No, it's 672-5689."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: he / she — U\n\n*He* — erkak kishi haqida «u», *she* — ayol kishi haqida «u». Qisqartmalar: *he's = he is*, *she's = she is*.\n\n- Paul is a pilot. → **He's** a pilot.\n- Paula is a cook. → **She's** a cook.\n- Samuel is a mechanic. → He's a mechanic.\n- Georgia is a doctor. → She's a doctor.\n- Michelle is a student. → She's a student."
+    },
+    {
+      "type": "audio",
+      "file": "page 48,grammar.mp3",
+      "transcript": "Listen and repeat these sentences. Samuel is a mechanic. He's a mechanic. George is a doctor. He's a doctor. Michael is a student. He's a student. John is a barber. He's a barber. Samantha is a mechanic. She's a mechanic. Georgia is a doctor. She's a doctor. Michelle is a student. She's a student. Joan is a barber. She's a barber."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: they — Ular\n\nBir necha kishi haqida *they* (ular) ishlatiladi: *they're = they are*. Ko'plikda kasb nomi ham ko'plikda bo'ladi.\n\n- He is a doctor. She is a doctor. → **They are** doctors.\n- They're cooks.\n- They're pilots.\n- They're students.\n- They're mechanics."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: we — Biz\n\n*We* — «biz», *we're = we are*. O'zingiz va boshqalar haqida gapirganda ishlatiladi.\n\n- He and I are students. → **We're** students.\n- You and I are teachers. → We're teachers.\n- She and I are mechanics. → We're mechanics.\n- Bob, Tom, and I are pilots. → We're pilots."
+    },
+    {
+      "type": "audio",
+      "file": "page 52, Ex A.mp3",
+      "transcript": "Listen and repeat these sentences. You and I are teachers. We're teachers. He and I are students. We're students. She and I are mechanics. We're mechanics. They and I are barbers. We're barbers. Mr. Jones, Mrs. Smith, and I are cooks. We're cooks. Bob, Tom, and I are pilots. We're pilots."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: you — Siz / Sizlar\n\n*You* birlikda ham («siz»), ko'plikda ham («sizlar») ishlatiladi: *you're = you are*.\n\n- You are a student. (bitta kishi)\n- You are students. (bir necha kishi)\n- He's a pilot, and you're a pilot. → **You're** pilots.\n- She's a doctor. You're a doctor. → You're doctors."
+    },
+    {
+      "type": "audio",
+      "file": "page 54, grammar.mp3",
+      "transcript": "Listen and repeat these sentences. He's a pilot, and you're a pilot. You're pilots. She's a doctor. You're a doctor. You're doctors. You're a cook, and Tom is a cook. You're cooks. Bill's a mechanic. You're a mechanic. You're mechanics."
+    },
+    {
+      "type": "text",
+      "md": "## The Alphabet: Q–Z harflari\n\nAlifboning oxirgi qismini o'rganamiz.\n\n**Kichik harflar:** q r s t u v w x y z\n**Bosh harflar:** Q R S T U V W X Y Z\n\nEndi alifboning barcha 26 harfini bilasiz!"
+    },
+    {
+      "type": "audio",
+      "file": "page 55, Alphabet.mp3",
+      "transcript": "The letters Q to Z. Small letters: q, r, s, t, u, v, w, x, y, z. Capital letters: Q, R, S, T, U, V, W, X, Y, Z."
+    },
+    {
+      "type": "text",
+      "md": "## Alphabet Review: A–Z — Alifbo takrori\n\nBarcha harflarni takrorlang:\na b c d e f g h i j k l m n o p q r s t u v w x y z\n\nQisqartmalarni harflab o'qish mashqi: *CD, USA, UN, FBI, IBM, EU, CIA, DOD, BMW*.\n\nBa'zi qisqartmalar esa so'z kabi o'qiladi: *NATO, OPEC*."
+    },
+    {
+      "type": "audio",
+      "file": "page 57, Ex B.mp3",
+      "transcript": "Listen and repeat the letters you hear: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "he", "uz": "u (erkak)"},
+        {"en": "she", "uz": "u (ayol)"},
+        {"en": "we", "uz": "biz"},
+        {"en": "they", "uz": "ular"},
+        {"en": "yes", "uz": "ha"},
+        {"en": "no", "uz": "yo'q"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Making a negative sentence — Inkor gap\n\nInkor uchun *not* qo'shiladi. Qisqartmalar: *is not = isn't*, *are not = aren't*.\n\n- He's **not** a pilot. = He **isn't** a pilot.\n- She isn't a student.\n- We're not teachers.\n- They aren't mechanics.\n- I'm not a student.\n- Those aren't my books.\n- This is not my book."
+    },
+    {
+      "type": "audio",
+      "file": "page 58, grammar.mp3",
+      "transcript": "Listen and repeat these sentences. We're not teachers. I'm not a student. This isn't my classroom. You aren't a barber. She's not a cook. We aren't doctors. Those aren't my books. You're not cooks. They're not your pencils. This is not my book."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking yes/no questions — Savol yasash\n\nSavol yasash uchun fe'l (*am/is/are*) egadan OLDINGA o'tadi, gap oxiriga savol belgisi (?) qo'yiladi.\n\n- You are a student. → **Are** you a student?\n- He is a teacher. → **Is** he a teacher?\n- These are books. → **Are** these books?\n\nMisollar:\n- Is she a doctor?\n- Are they students?\n- Is that a chair?\n- Am I a teacher?\n- Are Tom and Ben pilots?"
+    },
+    {
+      "type": "audio",
+      "file": "page 62, grammar.mp3",
+      "transcript": "Look at the questions. Then listen and repeat. Is he a student? Are they notebooks? Are Tom and Ben pilots? Is this a book? Is that a chair? Is Sam a mechanic? Are they students? Is she a doctor? Are those books? Are these pencils? Is it a pen? Am I a teacher?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Giving short answers — Qisqa javoblar\n\nYes/no savolga qisqa javob berish mumkin:\n\n- Is this a pen? — Yes, it **is**. / No, it **isn't**.\n- Is she a student? — Yes, she is. / No, she isn't.\n- Are you a student? — Yes, I **am**. / No, I'**m not**.\n- Are they pilots? — Yes, they are. / No, they **aren't**.\n- Are we students? — Yes, we are. / No, we're not."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: American money — Amerika pullari\n\nAQSH tangalarini o'rganamiz:\n\n- This is a **penny**. It's 1 cent. ($0.01)\n- This is a **nickel**. It's 5 cents. ($0.05)\n- This is a **dime**. It's 10 cents. ($0.10)\n- This is a **quarter**. It's 25 cents. ($0.25)\n- This is a **half dollar**. It's 50 cents. ($0.50)\n- This is a **dollar**. It's 100 cents. ($1.00)\n\nPullarni qo'shish:\n- Two dimes and a nickel is 25 cents.\n- Two quarters and a dime is 60 cents.\n- A dime and a nickel is 15 cents.\n- A penny and three nickels is 16 cents."
+    },
+    {
+      "type": "audio",
+      "file": "page 66, vocabulary.mp3",
+      "transcript": "American money. This is a penny. It's 1 cent. This is a nickel. It's 5 cents. This is a dime. It's 10 cents. This is a quarter. It's 25 cents. This is a half dollar. It's 50 cents. This is a dollar. It's 100 cents."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "penny", "uz": "bir sentlik tanga"},
+        {"en": "nickel", "uz": "besh sentlik tanga"},
+        {"en": "dime", "uz": "o'n sentlik tanga"},
+        {"en": "quarter", "uz": "chorak dollar (25 sent)"},
+        {"en": "dollar", "uz": "dollar"},
+        {"en": "money", "uz": "pul"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Listening: Similar sounds — O'xshash tovushlar\n\n**/s/ va /z/** tovushlarini farqlang: *singer/zinger, niece/knees, ice/eyes, lacy/lazy, loose/lose, grace/graze*.\n\n**/t/ va /d/** tovushlarini farqlang: *to/do, let/led, cent/send, at/add, ten/den, note/node*."
+    },
+    {
+      "type": "audio",
+      "file": "page 71, listening.mp3",
+      "transcript": "Discriminating similar sounds. Say these words with s and z: singer, zinger; niece, knees; ice, eyes; lacy, lazy; loose, lose; grace, graze. Listen to two words. Circle S for same and D for different."
+    },
+    {
+      "type": "writing",
+      "prompt": "Listen and write the vocabulary words you hear: penny, nickel, dime, quarter, dollar, money, cent... Eshitgan so'zlaringizni to'g'ri imloda yozing."
+    },
+    {
+      "type": "audio",
+      "file": "page 73, writing.mp3",
+      "transcript": "Practicing vocabulary words. Listen and write the word you hear. Sgt. Jones: Good morning. Student: Good morning. How are you? Sgt. Jones: Fine, thanks. How are you? Student: Fine. Sgt. Jones: What's your name? Student: Rogers. Sgt. Jones: Spell it, please. Student: R-o-g-e-r-s."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He and I are students.",
+        "Are Tom and Ben pilots?",
+        "She is not a cook.",
+        "They are not your pencils.",
+        "This is not my book."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "EE-13,Ex A.mp3",
+      "transcript": "Evaluation Exercises — Lesson 3, Exercise A. Tinglang va eshitgan gaplaringiz bo'yicha mashqni bajaring."
+    }
+  ],
+  "vocab": [
+    {"term": "he", "translation": "u (erkak kishi)", "transcription": "/hiː/", "example": "He's a pilot."},
+    {"term": "she", "translation": "u (ayol kishi)", "transcription": "/ʃiː/", "example": "She's a teacher."},
+    {"term": "we", "translation": "biz", "transcription": "/wiː/", "example": "We're students."},
+    {"term": "they", "translation": "ular", "transcription": "/ðeɪ/", "example": "They're doctors."},
+    {"term": "yes", "translation": "ha", "transcription": "/jɛs/", "example": "Yes, she is."},
+    {"term": "no", "translation": "yo'q", "transcription": "/noʊ/", "example": "No, she isn't."},
+    {"term": "not", "translation": "emas", "transcription": "/nɑːt/", "example": "He's not a mechanic."},
+    {"term": "money", "translation": "pul", "transcription": "/ˈmʌni/", "example": "This is American money."},
+    {"term": "cent", "translation": "sent", "transcription": "/sɛnt/", "example": "A penny is 1 cent."},
+    {"term": "penny", "translation": "bir sentlik tanga", "transcription": "/ˈpɛni/", "example": "This is a penny. It's 1 cent."},
+    {"term": "nickel", "translation": "besh sentlik tanga", "transcription": "/ˈnɪkəl/", "example": "A nickel is 5 cents."},
+    {"term": "dime", "translation": "o'n sentlik tanga", "transcription": "/daɪm/", "example": "A dime is 10 cents."},
+    {"term": "quarter", "translation": "chorak dollar (25 sent)", "transcription": "/ˈkwɔːrtər/", "example": "A quarter is 25 cents."},
+    {"term": "dollar", "translation": "dollar", "transcription": "/ˈdɑːlər/", "example": "A dollar is 100 cents."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Georgia is a doctor. ___ a doctor.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "She's"},
+          {"id": "b", "text": "He's"},
+          {"id": "c", "text": "They're"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Georgia — ayol kishi, shuning uchun «She's» ishlatiladi.",
+      "topic_tag": "pronouns"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "___ you a doctor?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Are"},
+          {"id": "b", "text": "Is"},
+          {"id": "c", "text": "Am"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "«You» bilan «are» ishlatiladi: Are you a doctor?",
+      "topic_tag": "yes_no_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring (am/is/are).",
+      "payload": {
+        "text_template": "She ___ a pilot.",
+        "blanks": [
+          {"id": 1, "accepted": ["is"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "«She» bilan «is» ishlatiladi: She is a pilot.",
+      "topic_tag": "verb_be"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A quarter is 25 cents.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: quarter — 25 sentlik tanga.",
+      "topic_tag": "money"
+    },
+    {
+      "type": "matching",
+      "prompt": "Tangalarni qiymati bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "penny", "right": "1 cent"},
+          {"left": "nickel", "right": "5 cents"},
+          {"left": "dime", "right": "10 cents"},
+          {"left": "quarter", "right": "25 cents"},
+          {"left": "dollar", "right": "100 cents"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Penny — 1, nickel — 5, dime — 10, quarter — 25, dollar — 100 sent.",
+      "topic_tag": "money"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan to'g'ri savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Is"},
+          {"id": "w2", "text": "she"},
+          {"id": "w3", "text": "a"},
+          {"id": "w4", "text": "teacher?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4"]
+      },
+      "points": 1,
+      "explanation": "Savolda fe'l oldinga o'tadi: «Is she a teacher?»",
+      "topic_tag": "yes_no_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Qisqa javobni to'ldiring.",
+      "payload": {
+        "text_template": "Are they students? — No, they ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["aren't", "are not"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor qisqa javob: No, they aren't (are not).",
+      "topic_tag": "short_answers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Two dimes and a nickel is ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "25 cents"},
+          {"id": "b", "text": "20 cents"},
+          {"id": "c", "text": "15 cents"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "10 + 10 + 5 = 25 sent.",
+      "topic_tag": "money"
+    }
+  ]
+}

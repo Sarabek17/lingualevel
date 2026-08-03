@@ -1,0 +1,234 @@
+{
+  "book": 9,
+  "lesson": 1,
+  "title": "I'd Like to Open an Account",
+  "title_uz": "Bankda hisob ochmoqchiman",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I'd Like to Open an Account\n\nBu darsda bank bilan bog'liq eng kerakli iboralarni o'rganamiz: hisob ochish, pul qo'yish va yechish, chekni naqdlashtirish. Shuningdek, kelasi zamon uchun *present progressive*, *because* bog'lovchisi va *linking verbs* (bog'lovchi fe'llar) bilan tanishamiz.\n\nIn this lesson you will learn to:\n\n- **open** a checking account and a savings account\n- **deposit** and **withdraw** money, and **cash** a check\n- use the **present progressive** to talk about the future\n- connect two clauses with **because**\n- describe **tastes** with linking verbs: *look, sound, feel, smell, taste*\n\n**Useful phrases:**\n\n- I'd like to open a bank account.\n- I'd like to make a deposit.\n- I want to withdraw some money.\n- Can I cash a check?\n- Please complete this form. / Please fill out this withdrawal slip.\n- How do you want your cash?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A new bank account\n\nKerol bankka kelib hisob ochmoqchi. Dialogda *checking account* (joriy hisob) va *savings account* (jamg'arma hisobi) farqi tushuntiriladi.\n\n**Teller:** Good morning. May I help you?\n**Carol:** Yes, I want to open an account.\n**Teller:** A checking account or a savings account?\n**Carol:** How is a checking account different from a savings account?\n**Teller:** With a checking account, you have a **checkbook** and can pay for things right away. A **savings account** is for saving your money for a long time. You can **withdraw** the money when you want to **spend** it.\n**Carol:** Well, I think I need to open both accounts, please.\n**Teller:** Fine. Do you also want a **credit card** and a **debit card**?\n**Carol:** What are they?\n**Teller:** With a credit card, you can buy things first and pay for them later. With a debit card, you can pay for things **immediately** from your bank account. You can also take money out of ATM machines in the city.\n**Carol:** That's great. I'd like both cards, please.\n**Teller:** Okay. First, we'll need some **information**. Please **complete** these **forms**, and I'll need to see some identification.\n\n**Yod oling:** bank formasida odatda shu qatorlar bo'ladi — *Name, Address, City/State, checking / savings, credit card / debit card, Signature*."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "account", "uz": "bank hisobi"},
+        {"en": "checkbook", "uz": "chek daftarchasi"},
+        {"en": "deposit", "uz": "pul qo'yish, omonat"},
+        {"en": "withdraw", "uz": "pul yechib olmoq"},
+        {"en": "cash", "uz": "naqd pul"},
+        {"en": "signature", "uz": "imzo"},
+        {"en": "wallet", "uz": "hamyon"},
+        {"en": "form", "uz": "blanka, ariza varaqasi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Making a deposit\n\nKerol formalarni to'ldirdi va endi hisobiga pul qo'ymoqchi. PIN kodni qanday saqlash kerakligiga e'tibor bering.\n\n**Carol:** Okay. I filled out the forms. And I have my **passport** for identification.\n**Teller:** Good. Everything looks okay. Do you want to make a **deposit** immediately?\n**Carol:** Yes, I want to put $200 in checking and $200 in savings.\n**Teller:** That's fine. Now I need your **signature** on these forms.\n**Teller:** Here's your bank card with your account numbers, and this is your checkbook. The bank will mail more checks to you **soon**.\n**Carol:** Okay.\n**Teller:** The bank will also mail the credit card and debit card with PIN numbers.\n**Carol:** PIN numbers?\n**Teller:** A PIN is a Personal Identification Number. Both cards have a PIN. They're secret numbers. Don't keep the PIN numbers in your **wallet**. Memorize them and **hide** the paper in a **safe** place.\n**Carol:** Okay. One more thing. How do I deposit or withdraw money later?\n**Teller:** You can fill out a deposit or **withdrawal slip** and bring it to the teller.\n\n**True or false?** Fikrlarni tekshiring:\n\n1. Carol completed the forms. — **True**\n2. She wanted to make a deposit immediately. — **True**\n3. She used her driver's license for identification. — **False** (she used her passport)\n4. Carol must not keep the PIN numbers in her wallet. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Cashing a check\n\nChekni naqdlashtirish uchun uni orqa tomonidan imzolash va guvohnoma ko'rsatish kerak.\n\n**Carol:** Hi. Can I **cash** this check today?\n**Teller:** Sure. Just sign it on the back and show me your driver's license.\n**Carol:** Here you are.\n**Teller:** Thank you. How do you want your cash?\n**Carol:** I'd like five ten-dollar bills.\n**Teller:** That's ten, twenty, thirty, forty, fifty dollars. Is there anything else I can do for you?\n**Carol:** Thank you, yes. I'm moving next month. How do I **close** my bank accounts?\n**Teller:** You'll need your bank card and some identification.\n**Carol:** Oh, I think I **lost** my bank card. I **took** it home but I can't find it now.\n**Teller:** I'll give you a new bank card. When you want to close your accounts, bring the bank card and fill out two withdrawal slips. They're right here.\n\n**Verbs with bank words:** deposit money **into** an account, take money **out of** an account, withdraw money **from** an account, cash a check, sign a check, fill out a slip, complete a form, show a passport, lose a wallet.\n\n**Opposites:** hid — showed, spent — saved, lost — found, took — left, soon — later, deposited — took out of."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "account", "uz": "bank hisobi"},
+        {"en": "deposit", "uz": "pul qo'yish"},
+        {"en": "withdraw", "uz": "pul yechmoq"},
+        {"en": "passport", "uz": "pasport"},
+        {"en": "wallet", "uz": "hamyon"},
+        {"en": "signature", "uz": "imzo"},
+        {"en": "bitter", "uz": "achchiq"},
+        {"en": "salty", "uz": "sho'r"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using present progressive for the future\n\nHozirgi davomli zamon (*am/is/are + V-ing*) rejalashtirilgan kelajak ish-harakat uchun ham ishlatiladi.\n\nTim and Pam **are flying** to Paris tonight. They **are arriving** tomorrow morning and **are staying** there for four days. After Paris, they **are taking** a train to Switzerland and **are staying** in Zurich for a week. After Switzerland, Tim and Pam **are traveling** to Italy for 3 days and then **are returning** home to Dallas.\n\nUchala shakl ham kelajakni bildiradi:\n\n- The plane **will arrive** tomorrow.\n- The plane **is going to arrive** tomorrow.\n- The plane **is arriving** tomorrow.\n\n**Misollar:**\n\n- Your plane **is taking off** at 12:00.\n- I **am going** to the airport by taxi tomorrow.\n- **Are** you **eating** dinner at a restaurant tonight?\n- Our class **is studying** mathematics after lunch.\n\n**Question and answer about a schedule:**\n\n**A:** Where is flight 06 flying to?\n**B:** Flight 06 is flying to Atlanta.\n\n**A:** Are you free at 1:00?\n**B:** No, I'm having lunch at 1:00."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *because* to connect clauses\n\n*Because* sababni bildiruvchi ergash gapni boshlaydi. Gapirganda *because* qismi oxirida, yozganda esa boshida ham kelishi mumkin.\n\n**A:** You look a little sick. Are you okay?\n**B:** I'm not sick. I'm just tired **because** I'm working late every night.\n**A:** Oh, why?\n**B:** I'm working late **because** I want to make more money.\n\n- I'm working late **because** I want to make more money.\n- **Because** the schedule was wrong, the students started a day late.\n- She went to the doctor **because** she felt sick.\n- He'll take the bus **because** his car isn't working.\n- The students are studying **because** they'll have a test.\n- **Because** a new bus is expensive, the school won't buy one this year.\n\n**Why? → Because ...**\n\n**A:** Why is she studying?\n**B:** She's studying because she has a test tomorrow.\n\n**A:** Why do you like to go to the beach?\n**B:** I like the beach because I like the sun and the water."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I want to open an account.",
+        "Please fill out this withdrawal slip.",
+        "The bank will mail more checks soon.",
+        "I'm working late because I want more money.",
+        "The plane is arriving tomorrow morning.",
+        "This lemon tastes sour."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Tastes\n\nTa'mni tasvirlovchi to'rt asosiy so'z: **sweet** (shirin), **salty** (sho'r), **sour** (nordon), **bitter** (achchiq).\n\n- This cookie **tastes sweet**.\n- These chips **taste salty**.\n- This lemon **tastes sour**.\n- This medicine **tastes bitter**.\n\n**Asking about tastes:**\n\n**A:** How does ice cream taste?\n**B:** It tastes sweet.\n\nQuyidagilar haqida savol-javob qiling: black coffee, french fries, cookies, green apples, chocolate pie, tomato, potato chips, green grapes, black tea."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Linking verbs\n\n*Linking verbs* (bog'lovchi fe'llar) ega bilan sifatni bog'laydi. Ulardan keyin RAVISH emas, SIFAT keladi.\n\nTom came home late from work. He didn't have time to stop at the grocery store. He had some bread in his apartment and wanted to make sandwiches for dinner. The bread **looked** new, but it **felt** hard. It **smelled** okay, but it **tasted** old. The bread was old. Tom didn't want to make sandwiches with old bread.\n\n**This is / feels / looks / sounds / smells / tastes good.**\n\n**Misollar:**\n\n- This coffee **tastes** bitter. We won't drink it.\n- I don't **feel** well. I think I'm sick.\n- She talked to Tom on the phone and he **sounded** happy.\n- I think these eggs are bad. They **smell** awful.\n- That jacket **looks** very expensive. Is it expensive?\n- The sky **looks** very clear today.\n- What **smells** so good in the kitchen? Are you making cookies?\n- You **look** sad today. Is anything wrong?\n\n**Questions:** How does the music **sound**? — It sounds beautiful."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 3-4 sentences to describe a food, a drink, or a thing without naming it. Use linking verbs: It feels dry. It looks yellow and round. It tastes sour. What is it? (answer: a lemon). Then read your sentences to your classmates and ask them to guess. Biror mahsulotni nomini aytmasdan tasvirlab yozing va sinfdoshlaringizga topishmoq qilib bering — kamida uchta linking verb ishlating."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs: one of you is the CUSTOMER, the other is the TELLER. The customer wants to open a checking account, to know when the checks will arrive, and to deposit money. The teller wants the customer to complete the forms and to fill out a deposit slip. Juft bo'lib bank suhbatini o'ynang: mijoz hisob ochmoqchi, kassir esa hujjatlarni to'ldirishni so'raydi.",
+      "reference": "Teller: Good morning. May I help you? / Customer: Yes, I want to open a checking account. / Teller: Fine. We need some information. Please complete this form. / Customer: Okay, I filled out the form. When will I get my checks? / Teller: The bank will mail them to you soon. Now, would you like to make a deposit? / Customer: Yes, please. / Teller: Just fill out this deposit slip. / Customer: Okay. Here's the deposit slip with $100. / Teller: That's a deposit of $100. Thanks and have a nice day."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning\n\n*Scanning* — matnni to'liq o'qimasdan, faqat kerakli ma'lumotni tez topish usuli. Avval savollarni o'qing, keyin javobni matndan qidiring.\n\n**A. Bank information (an announcement):**\n\n1. What will the bank change? — its address and its hours\n2. How many days a week is the bank open? — 6\n3. When is the bank moving? — on July 18\n\n**B. Bank graph (new accounts in January, February, March):**\n\n1. Which month had the biggest number of new checking accounts?\n2. Which month had the biggest number of new savings accounts?\n3. How many new accounts were opened in February?\n\n**Maslahat:** grafik va e'lonlarda avval sana, raqam va joy nomlariga ko'z yugurtiring — javob ko'pincha shu yerda."
+    }
+  ],
+  "vocab": [
+    {"term": "account", "translation": "bank hisobi", "transcription": "/əˈkaʊnt/", "example": "I want to open an account."},
+    {"term": "checking account", "translation": "joriy (chek) hisobi", "transcription": "/ˈtʃekɪŋ əˌkaʊnt/", "example": "With a checking account, you have a checkbook."},
+    {"term": "savings account", "translation": "jamg'arma hisobi", "transcription": "/ˈseɪvɪŋz əˌkaʊnt/", "example": "A savings account is for saving your money for a long time."},
+    {"term": "checkbook", "translation": "chek daftarchasi", "transcription": "/ˈtʃekbʊk/", "example": "This is your checkbook."},
+    {"term": "credit card", "translation": "kredit karta", "transcription": "/ˈkredɪt kɑːrd/", "example": "With a credit card, you can buy things first and pay later."},
+    {"term": "debit card", "translation": "debet karta", "transcription": "/ˈdebɪt kɑːrd/", "example": "With a debit card, you pay immediately from your bank account."},
+    {"term": "deposit", "translation": "pul qo'yish, omonat", "transcription": "/dɪˈpɑːzɪt/", "example": "Do you want to make a deposit immediately?"},
+    {"term": "withdraw", "translation": "pul yechib olmoq", "transcription": "/wɪðˈdrɔː/", "example": "You can withdraw the money when you want to spend it."},
+    {"term": "withdrawal", "translation": "pul yechish", "transcription": "/wɪðˈdrɔːəl/", "example": "Please fill out this withdrawal slip."},
+    {"term": "slip", "translation": "kichik blanka, varaqa", "transcription": "/slɪp/", "example": "Fill out a deposit slip and bring it to the teller."},
+    {"term": "cash", "translation": "naqd pul; naqdlashtirmoq", "transcription": "/kæʃ/", "example": "Can I cash this check today?"},
+    {"term": "fill out", "translation": "to'ldirmoq (blankani)", "transcription": "/fɪl aʊt/", "example": "I filled out the forms."},
+    {"term": "complete", "translation": "to'liq to'ldirmoq", "transcription": "/kəmˈpliːt/", "example": "Please complete these forms."},
+    {"term": "signature", "translation": "imzo", "transcription": "/ˈsɪɡnətʃər/", "example": "Now I need your signature on these forms."},
+    {"term": "passport", "translation": "pasport", "transcription": "/ˈpæspɔːrt/", "example": "I have my passport for identification."},
+    {"term": "wallet", "translation": "hamyon", "transcription": "/ˈwɑːlɪt/", "example": "Don't keep the PIN numbers in your wallet."},
+    {"term": "spend", "translation": "sarflamoq", "transcription": "/spend/", "example": "You can withdraw the money when you want to spend it."},
+    {"term": "save", "translation": "jamg'armoq, tejamoq", "transcription": "/seɪv/", "example": "A savings account is for saving your money."},
+    {"term": "hide", "translation": "yashirmoq", "transcription": "/haɪd/", "example": "Memorize the numbers and hide the paper in a safe place."},
+    {"term": "immediately", "translation": "darhol, shu zahoti", "transcription": "/ɪˈmiːdiətli/", "example": "You can pay for things immediately from your bank account."},
+    {"term": "sweet", "translation": "shirin", "transcription": "/swiːt/", "example": "This cookie tastes sweet."},
+    {"term": "sour", "translation": "nordon", "transcription": "/ˈsaʊər/", "example": "This lemon tastes sour."},
+    {"term": "salty", "translation": "sho'r", "transcription": "/ˈsɔːlti/", "example": "These chips taste salty."},
+    {"term": "bitter", "translation": "achchiq (ta'm)", "transcription": "/ˈbɪtər/", "example": "This medicine tastes bitter."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Carol wants to put $200 into her account. What does she need to fill out?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a deposit slip"},
+          {"id": "b", "text": "a withdrawal slip"},
+          {"id": "c", "text": "a checkbook"},
+          {"id": "d", "text": "a passport"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Hisobga pul qo'yish uchun deposit slip (pul qo'yish varaqasi) to'ldiriladi.",
+      "topic_tag": "banking"
+    },
+    {
+      "type": "true_false",
+      "prompt": "With a credit card you can buy things first and pay for them later.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Kredit karta bilan avval xarid qilib, keyin to'lash mumkin; debet karta esa darhol hisobdan yechadi.",
+      "topic_tag": "banking"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with the correct bank word.",
+      "payload": {
+        "text_template": "You can ___ the money from your savings account when you want to spend it.",
+        "blanks": [{"id": 1, "accepted": ["withdraw", "take out"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Hisobdan pul yechib olish — to withdraw (yoki take out of).",
+      "topic_tag": "banking"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the food with its taste.",
+      "payload": {
+        "pairs": [
+          {"left": "cookie", "right": "sweet"},
+          {"left": "chips", "right": "salty"},
+          {"left": "lemon", "right": "sour"},
+          {"left": "medicine", "right": "bitter"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Pechenye shirin, chips sho'r, limon nordon, dori achchiq bo'ladi.",
+      "topic_tag": "tastes"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the present progressive sentence that talks about the future.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "The plane is arriving tomorrow."},
+          {"id": "b", "text": "The plane arrived yesterday."},
+          {"id": "c", "text": "The plane arrives every day."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Present progressive rejalashtirilgan kelajak uchun ishlatiladi: is arriving tomorrow.",
+      "topic_tag": "present-progressive-future"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Connect the two clauses.",
+      "payload": {
+        "text_template": "I'm working late ___ I want to make more money.",
+        "blanks": [{"id": 1, "accepted": ["because"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Sabab bildiruvchi ergash gap because bilan boshlanadi.",
+      "topic_tag": "because"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence uses a linking verb correctly?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "The soup tastes good."},
+          {"id": "b", "text": "The soup tastes well."},
+          {"id": "c", "text": "The soup is taste good."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Linking verb (taste, look, feel, sound, smell) dan keyin sifat keladi: tastes good.",
+      "topic_tag": "linking-verbs"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a polite request at the bank.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "I'd"},
+          {"id": "w2", "text": "like"},
+          {"id": "w3", "text": "to"},
+          {"id": "w4", "text": "open"},
+          {"id": "w5", "text": "a"},
+          {"id": "w6", "text": "bank account"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Muloyim so'rov: I'd like to + fe'l — \"Men bank hisobi ochmoqchiman\".",
+      "topic_tag": "banking"
+    }
+  ]
+}

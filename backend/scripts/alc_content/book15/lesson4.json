@@ -1,0 +1,259 @@
+{
+  "book": 15,
+  "lesson": 4,
+  "title": "Medical Treatment",
+  "title_uz": "Tibbiy davolash",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Medical Treatment\n\nBu darsda shifokorga borish, shikoyatlarni aytish va dori olish haqida o'rganamiz. Shuningdek, bog'lovchi fe'llar va o'zlik olmoshlarini ko'rib chiqamiz.\n\nIn this lesson you will learn to:\n\n- ask about and describe **medical problems and symptoms**: *How long have you had high blood pressure? — For about five years.*\n- **sign in** at a clinic and **fill out a medical form**\n- talk about **medication**, **prescriptions**, and **treatment**\n- use more **linking verbs**: *Jane became dizzy. You seem very calm.*\n- use **reflexive pronouns**: *How did you hurt yourself? — I hurt myself when I fell down.*\n- use adjectives and adverbs of time with **-ly**: *John gets a yearly checkup. I exercise daily.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Going to military sick call\n\nStaff Sergeant Stone is getting ready to go to the medical **clinic** because he doesn't feel well. His throat hurts, his nose is runny, and his eyes are **swollen**. In fact, he almost can't open his eyes anymore. He's also very **dizzy**, so he's been **lying** on the sofa most of the morning. He took two **aspirin** when he got up, but they didn't help. Until he sees the doctor, he doesn't want to take another **drug**. He's sure that the doctor will **prescribe** the best medicine for his symptoms.\n\nMilitary **sick call** is at 0700. Because SSgt Stone feels too **ill** to drive, he doesn't want to go to the clinic **by himself**. He decides to call his good friend, Staff Sergeant Cole, to help him get there. Thirty minutes later, SSgt Cole arrives.\n\n**SSgt Cole:** Hello, Donald. Are you ready to go?\n**SSgt Stone:** Yes. I have my ID, and the clinic has my medical **records**. Do I need anything else?\n**SSgt Cole:** Take some tissue to **wipe** your runny nose. You look pretty bad. You must feel terrible. Maybe you have the **flu**. Are you running a fever?\n**SSgt Stone:** I don't think so, but I might have **allergies**. This city has so many different trees and flowers which are blooming right now. I have another big problem, John. I have to attend the graduation party for the trainees tomorrow, and I feel terrible.\n**SSgt Cole:** You're getting too excited, Donald. **Calm down.** I've always received very good **care** at the clinic, and I know that you will, too. The doctors will prescribe the **medication** you need. I'm sure you'll get some **pills** or **tablets** that will make you feel better.\n**SSgt Stone:** I hope so.\n\n**True or false?**\n\n1. SSgt Stone is going to sick call because he's ill. — **True**\n2. If something is swollen, it's larger than usual. — **True**\n3. One symptom of the flu is a fever. — **True**\n4. A doctor can't prescribe drugs. — **False**\n5. The medicine in some pills and tablets can make people feel better. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Signing in at the clinic and filling out forms\n\nSSgt Stone and SSgt Cole arrive at the clinic at 0730. The clerk tells SSgt Stone to **sign in**. SSgt Stone writes down his name and the time and then finds a seat next to SSgt Cole.\n\n**SSgt Cole:** How are you feeling?\n**SSgt Stone:** I **still** feel awful, but I don't feel as dizzy as before.\n**Clerk:** Staff Sergeant Stone? You need to fill out this form, please. Be sure to write your **social security number** on the second line next to SSN.\n\n### Medical clinic form\n\n- **Name:** Stone, Donald — **SSN:** 000-55-4455 — **Rank:** SSgt — **Date:** 16 Apr 06 — **DOB:** 14 Jun 82\n- **What are your symptoms?** I'm dizzy. My eyes are swollen, and my nose is runny.\n- **Are you allergic to any medication or food?** Yes — penicillin.\n- **Have you taken any medication today?** Yes — two aspirin.\n- **Have you had any injuries in the past year?** Yes — a sprained wrist; a pulled muscle in my back.\n- **Did you injure yourself at work?** Yes — I had the pulled muscle from lifting a heavy box. I fell on my hand and got the sprained wrist.\n- **What is your blood type?** O positive (O+)\n\n**Questions and answers at the clinic:**\n\n- How did you injure your ankle? — I **sprained** it when I stepped on a rock and fell down.\n- Are you **allergic** to penicillin? — Yes, I can't take that medication.\n- What injuries do you have? — A **pulled muscle** in my shoulder and a **swollen** thumb.\n- Where do I **sign in**? — In the book at the clerk's desk.\n- What's your social security number? — It's 000-44-3322.\n\n**Useful words:** *by himself* = alone; *sneezing* — one symptom of allergies; *medication* = drug; a sprained ankle is usually **swollen**; medical personnel often work in a **clinic**; another word for *pill* is **tablet**; another word for *sick* is **ill**; use a cloth to **wipe** something."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "clinic", "uz": "poliklinika, tibbiy punkt"},
+        {"en": "medication", "uz": "dori"},
+        {"en": "prescription", "uz": "retsept"},
+        {"en": "pharmacy", "uz": "dorixona"},
+        {"en": "dizzy", "uz": "boshi aylanayotgan"},
+        {"en": "swollen", "uz": "shishgan"},
+        {"en": "ill", "uz": "kasal"},
+        {"en": "injury", "uz": "jarohat"},
+        {"en": "treatment", "uz": "davolash"},
+        {"en": "allergic", "uz": "allergiyasi bor"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Writing the topic and the main idea\n\nMatnni o'qing va uning mavzusi hamda asosiy fikrini yozing.\n\n### Another Kind of Bank\n\nEveryone knows about banks that keep money, but have you ever heard about blood banks? Blood banks keep **blood** ready for patients who will need it. When a person has lost a large amount of blood, doctors must exchange it with \"new\" blood. To do that, they often get the blood from a blood bank.\n\nPeople who need an **operation**, have been in an accident, or have other serious medical problems often need blood. One out of every five patients who enters a hospital will need to receive another person's blood. In fact, someone in the US needs blood every five seconds. Blood banks in the US alone save over 4.5 million lives every year.\n\nSometimes when doctors take blood from a donor, or a person who gives blood, they give it to a patient immediately. Hospitals can also save a patient's own blood before an operation. But usually blood goes to a blood bank first. People at the blood bank test the blood to find out its type. They also make sure that it's safe to use. Then they put the blood into a refrigerator or freezer until someone needs it.\n\nMany people are afraid to give blood because they don't have good information. Giving blood is not dangerous to people's health, and it doesn't make people weak. Also, it takes only one hour to give blood. So if you're in good health and want to help others, give blood. The life you save might be your own.\n\n**TOPIC:** blood banks\n\n**MAIN IDEA:** Blood banks collect, test, and store blood so that it is ready to save the lives of patients who need it."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Getting an examination\n\nSSgt Stone is in a small room where the doctor will **examine** him. The sergeant is very nervous and can't keep **still**, so he walks around the room. A nurse enters and takes his **blood pressure**, temperature, and **pulse**.\n\n**Nurse:** You **seem** nervous. Are you?\n**SSgt Stone:** I guess I am.\n**Nurse:** Try to relax. Your blood pressure is a little high, and your pulse is fast probably because you're nervous. Your temperature is normal — 98.6 degrees.\n\n*The doctor enters.*\n\n**Nurse:** Hello, Dr. Thomas. This is Staff Sergeant Stone.\n**Dr. Thomas:** Good morning. What **seems** to be the problem, sergeant?\n**SSgt Stone:** I feel dizzy, my throat hurts, my eyes are swollen, and my nose is runny. Can you give me a **prescription** for some kind of drug that works fast? I have to get well by tomorrow.\n**Dr. Thomas:** First, I'll examine you and order some blood tests. When the **laboratory** returns the results, I might **treat** you with some medicine then. Okay?\n**SSgt Stone:** All right. Thank you, doctor.\n\n**True or false?**\n\n1. SSgt Stone has a fever, and his pulse is slow. — **False**\n2. At first, SSgt Stone was still and stayed in his seat. — **False**\n3. The nurse thought SSgt Stone seemed nervous. — **True**\n4. The doctor will order blood tests. — **True**\n5. The lab will return the test results to the doctor. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Working with paraphrases\n\nQuyidagi paraphrase to'ldirilgan holda berilgan — qon bosimi haqida.\n\n### Paraphrase of *Some Important Numbers*\n\nBlood pressure is more than a couple of **numbers**. If it's too high, it can cause **problems for your body**. Reducing **high blood pressure** can improve your health.\n\nFirst, you should try to **calm down** every day by finding a **quiet place** to relax. Next, people who are too heavy can also decrease their blood pressure by **losing weight**, eating healthy foods, and **exercising**. Using **less salt** and drinking less coffee and alcohol can also help lower your blood pressure.\n\nHaving high blood pressure can be dangerous, so try to lower **the numbers** and keep your body **healthy**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: More linking verbs\n\n**Linking verbs** — BE fe'li kabi egani tavsiflaydigan fe'llar. Ulardan keyin **sifat** keladi, ravish emas.\n\n> You **appear** different today. You **seem** tired, and your eyes **look** red. What's the matter?\n>\n> I think I'm sick. I **feel** hot, weak, and sore.\n\n**Common linking verbs:** be, appear, seem, become, look, get, feel, keep, smell, remain, sound, stay, taste\n\n**Muhim qoida:** Tina **looks beautiful**, and she **sings beautifully**. / The food **tastes wonderful** because Ann **cooks wonderfully**.\n\n**Practice — choose the adjective or the adverb:**\n\n1. Do you think that you dance **poorly**?\n2. She answered the question **easily**.\n3. Did we speak too **loudly**?\n4. Please remain **quiet**.\n5. He appears **happy** today.\n6. She smiled **politely** at me.\n7. They seemed **calm** during the storm.\n8. Was your flight **rough**?\n9. The trip went **smoothly**.\n10. These shoes feel too **tight**.\n\n**10 special verbs** (get, appear, smell, keep, look, sound, remain, stay, feel, taste) bog'lovchi ham, oddiy fe'l ham bo'la oladi:\n\n- Stan **looks** confused. *(linking)* — Stan's **looking** at the map. *(not linking)*\n- Mark **felt** bad yesterday. *(linking)* — Mark **felt** the rough rock. *(not linking)*\n- The flowers **smell** wonderful. *(linking)* — Mary could **smell** the flowers. *(not linking)*\n- The bird **appeared** sick and tired. *(linking)* — A bird **appeared** in the window. *(not linking)*\n- The food **tasted** great. *(linking)* — The customer **tasted** the food. *(not linking)*"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "pulse", "uz": "tomir urishi"},
+        {"en": "blood pressure", "uz": "qon bosimi"},
+        {"en": "muscle", "uz": "mushak"},
+        {"en": "operation", "uz": "operatsiya"},
+        {"en": "shot", "uz": "ukol"},
+        {"en": "pill", "uz": "tabletka, hab"},
+        {"en": "bed rest", "uz": "yotoq rejimi"},
+        {"en": "examine", "uz": "ko'rikdan o'tkazmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Receiving lab results and a prescription\n\nAs SSgt Stone waits for his lab results, he decides to go to the bathroom. He looks at **himself** in the **mirror** and notices that his eyes are still swollen. Afterward, he goes back to his seat in the waiting room.\n\nA young airman in the next seat has a **sprained** ankle which is very swollen. SSgt Stone remembers the **operation** he had on his own ankle. The doctor had to **operate** to fix it and make it strong again. SSgt Stone hears a woman say, \"**Quiet down**, dear.\" Her child is crying loudly because she's **bleeding** from a cut on her arm. The mother is trying to **calm** her upset daughter as they sign in.\n\n*The clerk calls SSgt Stone back to the examination room. The doctor comes in with the results from the laboratory.*\n\n**Dr. Thomas:** I have good news. We won't have to operate.\n**SSgt Stone:** What?\n**Dr. Thomas:** Calm down, sergeant. It's a joke. Nothing **appears** terribly wrong with you. You just have allergies.\n**SSgt Stone:** What am I **allergic** to?\n**Dr. Thomas:** I don't know. We need to do some more tests to find out. For now, the nurse will give you a **shot**. It won't hurt much, and it'll make you feel better. I'll also give you a prescription for some medication that should help. In fact, I take it **myself**. Take one pill every morning.\n**SSgt Stone:** Okay. Do I need a few days of **bed rest**?\n**Dr. Thomas:** No. Just go home and **lie down** for a while, and take the first pill. That's all the **treatment** you need.\n\n*SSgt Stone meets SSgt Cole in the waiting room.*\n\n**SSgt Cole:** Well, what did the doctor say?\n**SSgt Stone:** He said that I have allergies. Let's go to the **pharmacy**. I need to **get a prescription filled**. Afterwards, I need to go home and lie down, but I'm going to that party tomorrow!\n**SSgt Cole:** Good. I didn't want to go and have fun all **by myself**. Now go **sign out**. I want to leave.\n\n### Ill with the Flu — put the story in order\n\n1. This morning, Gary woke up ill with a fever and stomachache.\n2. He decided to go to the clinic to see a doctor.\n3. He signed in at the clinic at 8:30 and waited until the nurse called him.\n4. The nurse took his temperature, pulse, and blood pressure.\n5. Afterwards, the doctor came in and examined Gary.\n6. The doctor told Gary that he had the flu.\n7. Then he wrote a prescription for some medication.\n8. He also ordered five days of bed rest.\n9. Gary left the clinic, went to the pharmacy, and got the prescription filled.\n10. When he arrived home, he immediately took his medicine and lay down."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using reflexive pronouns — Part 1\n\nEga bilan to'ldiruvchi bir xil odam bo'lsa, **reflexive pronoun** (o'zlik olmoshi) ishlatiladi. Ular *-self* yoki *-selves* bilan tugaydi.\n\n**myself, yourself, himself, herself, itself, ourselves, yourselves, themselves**\n\n> Molly was cooking dinner for Mark and **herself** when she cut **herself** with the knife. She went to the bathroom and cleaned the cut. Then she looked at **herself** in the mirror and told **herself**, \"I did that to **myself** because I was in a hurry. I need to slow down.\"\n\n**Examples:**\n\n1. I hurt **myself**.\n2. Pour **yourself** a drink, please.\n3. We are very proud of **ourselves**.\n4. Mary made **herself** a dress.\n5. This oven cleans **itself**.\n6. Men, you must train **yourselves** to listen.\n7. Are the boys taking care of **themselves**?\n8. He gave **himself** a car for graduation.\n\n**Complete the dialogs:**\n\n- Mike: How did you injure **yourself**? — Fran: I dropped an iron on my foot.\n- Phil: Why is that dog so still? — Greg: It's looking at **itself** in the mirror.\n- Peggy: Let's get **ourselves** some ice cream. — Elaine: Sorry, I promised **myself** I wouldn't eat any snacks between meals.\n- Robert: Where's the boss today? — Ricky: I think he gave **himself** a day off work.\n- Bob: Who are you talking to, John? — John: Well, **myself**, of course.\n- Lois: Why is Lisa going to the mall? — Mary: She wants to buy **herself** a new coat."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using reflexive pronouns — Part 2\n\nO'zlik olmoshlari **ta'kidlash** uchun ham ishlatiladi: ishni aynan o'sha odam bajarganini bildiradi.\n\n- Dan: Did John get the message? — Amy: Yes, I gave it to him **myself**.\n- Mark: Are you sure Greg wants us to come to his party? — Todd: Completely. Greg **himself** invited us.\n- Mr. Roberts: Who built the Wilsons' house? — Mrs. Jones: They built it **themselves**.\n\n**Misollar:** I baked a cake **myself**. / I **myself** built a table. / I fixed my car **myself**.\n\n**Complete the dialogs:**\n\n1. Jane: Who cut your hair? — Sally: I cut it **myself**. Do you like it?\n2. Bill: Do the secretaries manage the officers' e-mail? — Ken: No, the officers like to manage it **themselves**.\n3. Alice: Is the latest report really important? — Harry: Yes, the boss wrote it **himself**. He wouldn't let me do it.\n4. PVT Lee: Are the others going to help us with this job? — PVT Kim: No, we have to do it **ourselves**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "aspirin", "uz": "aspirin"},
+        {"en": "pharmacy", "uz": "dorixona"},
+        {"en": "dizzy", "uz": "boshi aylanayotgan"},
+        {"en": "swollen", "uz": "shishgan"},
+        {"en": "muscle", "uz": "mushak"},
+        {"en": "clinic", "uz": "poliklinika"},
+        {"en": "treat", "uz": "davolamoq"},
+        {"en": "injure", "uz": "jarohatlamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Talking about medical problems\n\n**Clerk:** May I help you?\n**PVT Olsen:** I'd like to see a doctor, please.\n**Clerk:** Sure. May I see your ID?\n**PVT Olsen:** Yes. Here it is.\n**Clerk:** Do you have a medical record here?\n**PVT Olsen:** No, I've never been here before.\n**Clerk:** Okay. Then I need to get some information from you. How old are you?\n**PVT Olsen:** I'm twenty.\n**Clerk:** Do you smoke?\n**PVT Olsen:** No. I stopped before I joined the army.\n**Clerk:** Have you taken any medication?\n**PVT Olsen:** I took two aspirin this morning.\n**Clerk:** Are you allergic to any drugs, like penicillin?\n**PVT Olsen:** I don't think so.\n**Clerk:** What are your symptoms?\n**PVT Olsen:** I have a fever, and I feel dizzy. I also have a sore throat and a headache.\n**Clerk:** Okay. Have a seat. In a few minutes, the nurse will check your temperature, blood pressure, and pulse. Afterwards, the doctor will examine you.\n\n### More short dialogs\n\n**Clerk:** How did you hurt yourself?\n**TSgt Cole:** I fell down the stairs.\n**Clerk:** Where's the pain?\n**TSgt Cole:** In my leg. I think I broke it. It's very swollen.\n\n***\n\n**Nurse:** How did you burn yourself?\n**Capt Jones:** I tried to put a grease fire out in my kitchen, and I burned my hand.\n**Nurse:** Did you put anything on it?\n**Capt Jones:** Yes. I put some ice on it.\n\n***\n\n**Doctor:** How do you feel?\n**SSgt Lee:** I have a stomachache and feel dizzy and hot. I can't eat.\n**Doctor:** How long have you felt this way?\n**SSgt Lee:** Since yesterday.\n**Doctor:** Do you have any other symptoms?\n**SSgt Lee:** Yes, I'm sweating a lot.\n\n**Sentences with similar meanings:**\n\n- Do any drugs make you sick? = Are you allergic to any medicine?\n- Please sit down. = Have a seat.\n- Write your name here. = Please sign in.\n- What's the matter? = What are your symptoms?\n- Do you have a temperature? = Do you have a fever?\n- Are you taking any pills? = Are you taking any medication?\n- He wrote me a prescription. = I got an order for some medicine.\n- I injured my ankle. = I sprained my ankle."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjectives and adverbs of time with *-ly*\n\nBa'zi vaqt otlariga **-ly** qo'shib sifat va ravish yasaladi. Ko'p hollarda so'z imlosi o'zgarmaydi.\n\n- day → **daily**\n- hour → **hourly**\n- night → **nightly**\n- week → **weekly**\n- month → **monthly**\n- year → **yearly**\n\n> Do you men exercise every day? — Yes, sir. We exercise **daily**. I always do my **daily** exercises.\n\n**Examples:**\n\n- I shave **daily**.\n- I go to the movies **weekly**.\n- I call my grandparents **monthly**.\n- I take a vacation **yearly**.\n- Mary takes her medicine every night. → Mary takes her medicine **nightly**.\n- Sam has guard duty every week. → He has **weekly** guard duty.\n\n**Fill in the correct form:**\n\n1. I'm reading a **monthly** magazine.\n2. How much money does he earn **yearly**?\n3. The nurse was late with the **hourly** medications.\n4. The pharmacy fills her prescription every **month**.\n5. She goes to Houston for a special treatment once a **year**.\n6. He gets a **weekly** shot for his allergies.\n7. Phillip works at the laboratory every **night**.\n8. John has been sick, so he visits the clinic **daily**."
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Scanning a text to complete a chart\n\nMatnni tez ko'zdan kechirib, kerakli raqamlarni toping.\n\n### More Education — More Money\n\nGetting an education helps men and women make more money. US workers who go to college earn about twice as much money as people who have only a high school diploma. A man with a high school diploma earns about $32,000 a year. A man who graduates from college makes around $60,000. Women with degrees make less than men with degrees, but education helps women as well as men. A woman with a bachelor's degree makes about $42,000 a year, but a woman without a degree earns only $24,000. About 73 percent of Americans have a high school diploma, while only about 27% have a bachelor's degree or higher. That means $28,000 to $18,000 less per year for those who haven't graduated from college. Education is expensive, but it is worth every penny because it pays people back with better pay and better jobs.\n\n**Annual earnings (in thousands):** man with a bachelor's degree — $60; woman with a bachelor's degree — $42; man with a high school diploma — $32; woman with a high school diploma — $24."
+    },
+    {
+      "type": "writing",
+      "prompt": "Fill out a medical form for yourself: your symptoms, any medication you have taken today, allergies, and injuries in the past year. Then write 5-6 sentences summarizing a friend's medical problem and the treatment the doctor gave. O'zingiz uchun tibbiy so'rovnomani to'ldiring (shikoyatlaringiz, bugun ichgan doringiz, allergiyalaringiz, o'tgan yildagi jarohatlaringiz). So'ng do'stingizning kasalligi va shifokor bergan davolash haqida 5-6 gap yozing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. Student A is a doctor in the examining room and asks questions to find out about the patient's symptoms, then gives advice. Student B is a soldier who took two aspirin this morning for a headache; now he or she can't breathe easily, and the eyes are swollen. Sherigingiz bilan rolli suhbat: biri shifokor, ikkinchisi bemor. Shifokor savol beradi va maslahat aytadi, bemor shikoyatlarini tushuntiradi.",
+      "reference": "A: Good morning. What seems to be the problem? B: I feel dizzy, my eyes are swollen, and I can't breathe very easily. A: How long have you felt this way? B: Since this morning. I took two aspirin for a headache, and then it started. A: Are you allergic to any medication, like penicillin? B: I don't think so, but I've never been tested. A: The nurse will check your temperature, blood pressure, and pulse. Then I'll examine you and order some blood tests. B: Do I need a few days of bed rest? A: No. I'll give you a prescription for some medication. Go to the pharmacy, get the prescription filled, then go home and lie down for a while. Take one pill every morning. That's all the treatment you need."
+    }
+  ],
+  "vocab": [
+    {"term": "sick call", "translation": "harbiy tibbiy qabul (ertalabki)", "transcription": "/ˈsɪk kɔːl/", "example": "Military sick call is at 0700."},
+    {"term": "clinic", "translation": "poliklinika, tibbiy punkt", "transcription": "/ˈklɪnɪk/", "example": "Medical personnel often work in a clinic."},
+    {"term": "pharmacy", "translation": "dorixona", "transcription": "/ˈfɑːrməsi/", "example": "Let's go to the pharmacy. I need to get a prescription filled."},
+    {"term": "prescription", "translation": "retsept", "transcription": "/prɪˈskrɪpʃən/", "example": "I'll give you a prescription for some medication that should help."},
+    {"term": "medication", "translation": "dori, dori-darmon", "transcription": "/ˌmedɪˈkeɪʃən/", "example": "The doctors will prescribe the medication you need."},
+    {"term": "pill", "translation": "tabletka, hab", "transcription": "/pɪl/", "example": "Take one pill every morning."},
+    {"term": "tablet", "translation": "tabletka", "transcription": "/ˈtæblət/", "example": "You'll get some pills or tablets that will make you feel better."},
+    {"term": "aspirin", "translation": "aspirin", "transcription": "/ˈæsprɪn/", "example": "He took two aspirin when he got up, but they didn't help."},
+    {"term": "allergic", "translation": "allergiyasi bor", "transcription": "/əˈlɜːrdʒɪk/", "example": "Are you allergic to any drugs, like penicillin?"},
+    {"term": "blood pressure", "translation": "qon bosimi", "transcription": "/ˈblʌd preʃər/", "example": "Your blood pressure is a little high."},
+    {"term": "pulse", "translation": "tomir urishi, puls", "transcription": "/pʌls/", "example": "The nurse put two fingers on my wrist to take my pulse."},
+    {"term": "dizzy", "translation": "boshi aylanayotgan", "transcription": "/ˈdɪzi/", "example": "I feel dizzy and my throat hurts."},
+    {"term": "swollen", "translation": "shishgan", "transcription": "/ˈswoʊlən/", "example": "His eyes are swollen."},
+    {"term": "ill", "translation": "kasal", "transcription": "/ɪl/", "example": "SSgt Stone feels too ill to drive."},
+    {"term": "injure", "translation": "jarohatlamoq", "transcription": "/ˈɪndʒər/", "example": "Did you injure yourself at work?"},
+    {"term": "muscle", "translation": "mushak", "transcription": "/ˈmʌsəl/", "example": "I had the pulled muscle from lifting a heavy box."},
+    {"term": "examine", "translation": "ko'rikdan o'tkazmoq", "transcription": "/ɪɡˈzæmɪn/", "example": "First, I'll examine you and order some blood tests."},
+    {"term": "treat", "translation": "davolamoq", "transcription": "/triːt/", "example": "I might treat you with some medicine then."},
+    {"term": "treatment", "translation": "davolash", "transcription": "/ˈtriːtmənt/", "example": "That's all the treatment you need."},
+    {"term": "operation", "translation": "operatsiya", "transcription": "/ˌɑːpəˈreɪʃən/", "example": "The operation on his stomach took four hours."},
+    {"term": "shot", "translation": "ukol", "transcription": "/ʃɑːt/", "example": "This shot of penicillin will make you feel better fast."},
+    {"term": "bed rest", "translation": "yotoq rejimi", "transcription": "/ˈbed rest/", "example": "The doctor ordered five days of bed rest."},
+    {"term": "sign in", "translation": "ro'yxatdan o'tmoq (kelganda)", "transcription": "/saɪn ɪn/", "example": "When you arrive, please sign in at the front desk."},
+    {"term": "wipe", "translation": "artmoq", "transcription": "/waɪp/", "example": "Take some tissue to wipe your runny nose."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"Here's your prescription,\" said the man to the customer. Where are they?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "At the pharmacy."},
+          {"id": "b", "text": "At the lab."},
+          {"id": "c", "text": "At the club."},
+          {"id": "d", "text": "At the firing range."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Retsept bo'yicha dori dorixonada (*pharmacy*) beriladi.",
+      "topic_tag": "clinic"
+    },
+    {
+      "type": "true_false",
+      "prompt": "If something is swollen, it is larger than usual.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "*Swollen* — shishgan, ya'ni odatdagidan kattaroq bo'lgan.",
+      "topic_tag": "symptoms"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentences with the correct reflexive pronouns.",
+      "payload": {
+        "text_template": "How did you hurt ___? — I hurt ___ when I fell down.",
+        "blanks": [
+          {"id": 1, "accepted": ["yourself"], "case_sensitive": false},
+          {"id": 2, "accepted": ["myself"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ega va to'ldiruvchi bir xil bo'lganda o'zlik olmoshi ishlatiladi: you → yourself, I → myself.",
+      "topic_tag": "reflexive-pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each question with the correct response.",
+      "payload": {
+        "pairs": [
+          {"left": "How did you injure your ankle?", "right": "I sprained it when I stepped on a rock and fell down."},
+          {"left": "Are you allergic to penicillin?", "right": "Yes, I can't take that medication."},
+          {"left": "Where do I sign in?", "right": "In the book at the clerk's desk."},
+          {"left": "What are your symptoms?", "right": "I have a fever, and I feel dizzy."},
+          {"left": "What's your social security number?", "right": "It's 000-44-3322."}
+        ]
+      },
+      "points": 1,
+      "explanation": "Klinikada beriladigan odatiy savollar va ularga javoblar.",
+      "topic_tag": "clinic"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order. (linking verb + adjective)",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "You"},
+          {"id": "w2", "text": "seem"},
+          {"id": "w3", "text": "very"},
+          {"id": "w4", "text": "calm"},
+          {"id": "w5", "text": "today"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Bog'lovchi fe'ldan (seem, appear, look, feel) keyin sifat keladi: You seem very calm today.",
+      "topic_tag": "linking-verbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "The food tastes wonderful because Ann cooks wonderfully."},
+          {"id": "b", "text": "The food tastes wonderfully because Ann cooks wonderful."},
+          {"id": "c", "text": "The food taste wonderful because Ann cook wonderfully."},
+          {"id": "d", "text": "The food tastes wonderfully because Ann cooks wonderfully."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "*taste* bu yerda bog'lovchi fe'l — undan keyin sifat (wonderful); *cook* esa oddiy fe'l — undan keyin ravish (wonderfully).",
+      "topic_tag": "linking-verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make an adverb of time with *-ly*.",
+      "payload": {
+        "text_template": "John has been sick, so he visits the clinic every day. He visits the clinic ___.",
+        "blanks": [{"id": 1, "accepted": ["daily"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "day + -ly = daily. Xuddi shunday: night → nightly, week → weekly, month → monthly, year → yearly.",
+      "topic_tag": "time-adverbs-ly"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The nurse put two fingers on my wrist. What was she doing?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Taking my pulse."},
+          {"id": "b", "text": "Giving me a prescription."},
+          {"id": "c", "text": "Looking in a mirror."},
+          {"id": "d", "text": "Filling out a form."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bilakka ikki barmoq qo'yish — puls (tomir urishi) ni o'lchash.",
+      "topic_tag": "examination"
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "book": 20,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 20\n\nBu nazorat darsi 20-kitobning to'rtta darsini takrorlaydi. Tekshiriladigan mavzular:\n\n- **Vocabulary:** pazandalik va oziq-ovqat (Lesson 1), xavfsizlik va tinchlik (Lesson 2),\n  avtomobil tizimlari (Lessons 3-4)\n- **Grammar:** progressive passive, *want / need + object + to be + V3*, question word +\n  *else*, *as much / many ... as*, maqsad bog'lovchilari, miqdor so'zlari va ularning\n  darajalari, ko'chirma gap (past → past perfect), *-ive / -tive* sifatlar\n\nO'tish uchun kamida **70%** to'g'ri javob kerak. Omad!"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 1\n\n### Complete each sentence with the right word\n\n*repairs, notify, recipe, stir, cost, create, bet, depends on, authorized*\n\n1. Ellen has a great **recipe** for chocolate cake.\n2. The boss has **authorized** Mr. Harris to sign the checks while he's away.\n3. Peggy used a big spoon to **stir** the vegetable soup.\n4. The students were asked to **create** a story about their favorite animal.\n5. I'm not sure if we'll go to the beach tomorrow. It **depends on** the weather.\n6. Larry was sure that his team would win, so he **bet** his friend Mike thirty dollars.\n7. When Sara agreed to buy her niece a pair of jeans, she had no idea of the **cost** of new\n   jeans.\n8. The supervisor asked his employees to **notify** him whenever there was a problem.\n9. Tom needs to have some **repairs** done to his car.\n\n### Words with similar meanings\n\n- to put off = **to postpone**\n- mixture = **combination**\n- to define = **to describe**\n- to shift = **to change position**\n- exterior = **outside part**\n- raw = **not cooked**\n\n### More useful pairs\n\n- wear and tear = **damage due to use**\n- on alert = **ready for anything**\n- from time to time = **occasionally**\n- feel like seeing = **want to see**\n- a good deal of = **a lot of**\n- take a look at = **examine**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {
+          "en": "recipe",
+          "uz": "retsept"
+        },
+        {
+          "en": "groceries",
+          "uz": "oziq-ovqat"
+        },
+        {
+          "en": "security",
+          "uz": "xavfsizlik"
+        },
+        {
+          "en": "border",
+          "uz": "chegara"
+        },
+        {
+          "en": "piston",
+          "uz": "porshen"
+        },
+        {
+          "en": "coolant",
+          "uz": "sovutuvchi suyuqlik"
+        },
+        {
+          "en": "friction",
+          "uz": "ishqalanish"
+        },
+        {
+          "en": "overhaul",
+          "uz": "kapital ta'mir"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Progressive passive and *to be + past participle*\n\n### Present progressive passive — *is / are being + V3*\n\n- The guests **are being introduced** to the president.\n- Mr. Jones **is being examined** by the doctor right now.\n- Your car **is being repaired** right now.\n- Lunch **is being prepared** while we wait.\n\n### Past progressive passive — *was / were being + V3*\n\n- I took leave while my office **was being painted**.\n- No, the balloons **were being sold** for 50 cents each.\n- The hours **were being changed** at the school.\n- He took the bus because his car **was being worked on**.\n- Air conditioning **was being put in** the building.\n\n### want / need / expect / would like + object + (to be) + V3\n\n1. Mike doesn't feel safe when he is alone in his house. He wants all the doors **to be\n   locked**.\n2. The soldier's hair is too long. He needs **his hair to be cut**.\n3. Jason is waiting in line at the bank. He would like **his check to be cashed**.\n4. Bianca just bought a birthday gift. She needs **the gift to be wrapped**.\n5. The commander gave orders to his unit. He expects **the mission to be completed**.\n\n### *-ive / -tive* adjectives\n\n- Janice is the most **talkative** person in our office.\n- Pete said his boss was a very **persuasive** person.\n- Checking the engine regularly **prevents** malfunctions.\n- Eating oranges is **preventive** medicine for a cold.\n- Matthew is a **productive** employee.\n- Harold says that the engine is **defective**.\n- These people are very **secretive**. They seem to have a lot of **secrets**."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "notify",
+          "uz": "xabar bermoq"
+        },
+        {
+          "en": "authorize",
+          "uz": "vakolat bermoq"
+        },
+        {
+          "en": "lubricate",
+          "uz": "moylamoq"
+        },
+        {
+          "en": "eliminate",
+          "uz": "yo'q qilmoq"
+        },
+        {
+          "en": "malfunction",
+          "uz": "nosozlik"
+        },
+        {
+          "en": "talkative",
+          "uz": "gapdon"
+        },
+        {
+          "en": "defective",
+          "uz": "nuqsonli"
+        },
+        {
+          "en": "productive",
+          "uz": "unumdor"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: *else*, *as much / many ... as*, and purpose\n\n### Questions with *else*\n\n- Gina can buy shoes at that store. **Where else** can she buy them?\n- Jill buys her groceries at the commissary. **What else** does she buy there?\n- We can go to the mall on Tuesday. **When else** can we go?\n- Harry's going on this trip because his boss asked him to. **Why else** is he going?\n- Sam should invite the whole family to the lake. **Who else** should he invite?\n\n### as much / as many ... as\n\n- Charlie drives **as many** miles to work **as** Burt does.\n- Aunt Laura uses **as much** sugar **as** Uncle Fred does.\n- Mr. Carlton ordered **as many** computers **as** Mr. Miller did.\n- Eddie ate **as many** eggs **as** his brother at breakfast.\n\n### Reason and purpose\n\nSavolga *so that, because, since, in order to, for the purpose of* bilan javob bering.\n\n- Why do you wake up early in the morning? — I wake up early **so that** I have time for\n  breakfast.\n- Why are you studying English? — I'm studying English **because** I want a better job.\n- Why do people join the military? — People join the military **in order to** serve their\n  country.\n- Why do soldiers carry weapons? — Soldiers carry weapons **for the purpose of** defending\n  their country."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: Quantifiers, degree, and reported speech\n\n### Quantifiers with *people* (count) and *food* (noncount)\n\n- **people:** several, few, many, some, lots of, plenty of, enough\n- **food:** much, a little, little, a great deal of, some, lots of, plenty of, enough\n\nBa'zi so'zlar ikkala turdagi ot bilan ham keladi: *some, lots of, plenty of, enough*.\n\n### less / the least, more / the most, fewer / the fewest\n\nErkin vaqt haqidagi jadval savollariga javob berishda shu darajalar kerak bo'ladi:\n\n- Who watches **the least** TV?\n- Who plays **the most** sports?\n- Who reads **the fewest** books?\n- Who watches **more** TV **than** children?\n\n### Quantifier + of\n\n- My friends and I were too busy, so **none of us** went to the party.\n- There's no pizza left because Dan already ate **all of it**.\n- Jenny left 15 minutes after the movie started. She didn't watch **much of it**.\n- Ben enjoys soccer, and Liz enjoys volleyball, so **both of them** like sports.\n- Steve divided his sandwich and gave me **half of it**.\n- I told Tom that he could use my scarf or my gloves, but he didn't want **either of them**.\n\n### Reported speech: past → past perfect\n\n- Bill: \"I went to bed late last night.\" → Bill **said that he had gone** to bed late the\n  night before.\n- Kate: \"Did your family like the party?\" → Kate **asked me if my family had liked** the\n  party.\n- Mike: \"We went to a great concert last weekend.\" → Mike **said that they had gone** to a\n  great concert.\n- Roger: \"When did you start working here?\" → Roger **asked me when I had started** working\n  there.\n- Amy: \"Where did you grow up?\" → Amy **asked me where I had grown up**."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "engine",
+          "uz": "dvigatel"
+        },
+        {
+          "en": "notify",
+          "uz": "xabar bermoq"
+        },
+        {
+          "en": "create",
+          "uz": "yaratmoq"
+        },
+        {
+          "en": "repair",
+          "uz": "ta'mirlamoq"
+        },
+        {
+          "en": "filter",
+          "uz": "filtrlamoq"
+        },
+        {
+          "en": "supply",
+          "uz": "ta'minlamoq"
+        },
+        {
+          "en": "secure",
+          "uz": "xavfsiz qilmoq"
+        },
+        {
+          "en": "settle",
+          "uz": "hal qilmoq"
+        }
+      ]
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Your car is being repaired right now.",
+        "He wants all the doors to be locked.",
+        "Where else can she buy them?",
+        "Aunt Laura uses as much sugar as Uncle Fred.",
+        "Lubrication reduces friction in the engine.",
+        "Bill said that he had gone to bed late."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 2: Which word fits every phrase?\n\nHar bir ustundagi iboralarning hammasiga to'g'ri keladigan bitta fe'lni toping.\n\n- **create** — a recipe, a story, opportunities\n- **settle** — a fight, an argument, a disagreement\n- **secure** — a gate, the border, the building\n- **supply** — weapons, information, food and water\n- **filter** — air, oil, water\n- **repair** — an engine, a computer, a shoe\n\n### Complete each sentence with your own words\n\n1. I would like to become a member of ...\n2. It's important to defend ...\n3. I think that my country needs additional ...\n4. The government should create ..."
+    },
+    {
+      "type": "speaking",
+      "prompt": "**Find a person who...** Talk to several classmates. Ask a question for each box below.\nIf a person answers *yes*, write that person's name in the box. Write only one name per box.\n\nFind a person who...\n\n- feels like going out for lunch\n- enjoys shopping for groceries\n- works in maintenance\n- is a member of a club\n- can repair a transmission\n- takes vitamins every day\n- is being promoted soon\n- has as many brothers or sisters as you do\n- is very talkative\n- has studied English less than you\n- likes to exercise more than you\n- prefers to drive an automatic car\n\nSinfdoshlaringizdan so'rang va javoblarni yozib boring; keyin sinfga hisobot bering.",
+      "reference": "**A:** Do you feel like going out to lunch?\n**B:** Yes, I do. I'm really hungry.\n**A:** Great. And do you take vitamins every day?\n**B:** No, I don't. But my sister does.\n**A:** Do you have as many brothers or sisters as I do? I have two.\n**B:** No, I don't have as many as you. I only have one brother.\n**A:** One more question — are you being promoted soon?\n**B:** Yes, I am! I was notified last week."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short paragraph (6-8 sentences) about a car or machine you know. Explain what it\nis used for, which parts are the most important, and what maintenance it needs. Use at\nleast four words from this book: *system, function, purpose, filter, lubricate, malfunction,\nmaintenance, overhaul, worn out, defective*. Use *so that / in order to* at least once and\none passive form (*is being repaired / needs to be replaced*).\n\nO'zingiz biladigan mashina yoki texnika haqida qisqa xatboshi yozing: u nima uchun kerak,\nqaysi qismlari muhim va qanday texnik xizmat talab qiladi."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "repair",
+      "translation": "ta'mirlamoq; ta'mir",
+      "transcription": "/rɪˈper/",
+      "example": "Tom needs to have some repairs done to his car."
+    },
+    {
+      "term": "notify",
+      "translation": "xabar bermoq",
+      "transcription": "/ˈnoʊtɪfaɪ/",
+      "example": "The supervisor asked his employees to notify him about any problem."
+    },
+    {
+      "term": "authorize",
+      "translation": "vakolat bermoq",
+      "transcription": "/ˈɔːθəraɪz/",
+      "example": "The boss has authorized Mr. Harris to sign the checks."
+    },
+    {
+      "term": "create",
+      "translation": "yaratmoq",
+      "transcription": "/kriˈeɪt/",
+      "example": "The students were asked to create a story about their favorite animal."
+    },
+    {
+      "term": "stir",
+      "translation": "aralashtirmoq",
+      "transcription": "/stɜːr/",
+      "example": "Peggy used a big spoon to stir the vegetable soup."
+    },
+    {
+      "term": "depend on",
+      "translation": "bog'liq bo'lmoq",
+      "transcription": "/dɪˈpend ɑːn/",
+      "example": "I'm not sure if we'll go to the beach. It depends on the weather."
+    },
+    {
+      "term": "put off",
+      "translation": "keyinga qoldirmoq",
+      "transcription": "/pʊt ˈɔːf/",
+      "example": "Don't put off entering the contest."
+    },
+    {
+      "term": "mixture",
+      "translation": "aralashma",
+      "transcription": "/ˈmɪkstʃər/",
+      "example": "Coolant is a mixture of antifreeze and water."
+    },
+    {
+      "term": "define",
+      "translation": "ta'riflamoq",
+      "transcription": "/dɪˈfaɪn/",
+      "example": "I want to know the meaning of this word. Can you define it for me?"
+    },
+    {
+      "term": "shift",
+      "translation": "o'zgartirmoq, siljitmoq",
+      "transcription": "/ʃɪft/",
+      "example": "The driver shifts gears by moving the gear shift lever."
+    },
+    {
+      "term": "exterior",
+      "translation": "tashqi qism",
+      "transcription": "/ɪkˈstɪriər/",
+      "example": "We aren't painting the inside of the house. We're going to paint the exterior."
+    },
+    {
+      "term": "interior",
+      "translation": "ichki qism",
+      "transcription": "/ɪnˈtɪriər/",
+      "example": "We need to vacuum the interior of the car."
+    },
+    {
+      "term": "lubricate",
+      "translation": "moylamoq",
+      "transcription": "/ˈluːbrɪkeɪt/",
+      "example": "The mechanic needs to use some oil in order to lubricate the wheels."
+    },
+    {
+      "term": "malfunction",
+      "translation": "nosozlik",
+      "transcription": "/mælˈfʌŋkʃn/",
+      "example": "My car isn't running properly. There must be a malfunction somewhere."
+    },
+    {
+      "term": "separate",
+      "translation": "ajratmoq",
+      "transcription": "/ˈsepəreɪt/",
+      "example": "He's separating the clothes he's giving away from the clothes he's keeping."
+    },
+    {
+      "term": "can't help",
+      "translation": "o'zini tuta olmaslik",
+      "transcription": "/kænt ˈhelp/",
+      "example": "I love potato chips. I can't help eating a whole bag at once."
+    },
+    {
+      "term": "secure",
+      "translation": "xavfsiz; mustahkamlamoq",
+      "transcription": "/sɪˈkjʊr/",
+      "example": "At this moment we don't feel any danger. We feel very secure."
+    },
+    {
+      "term": "supply",
+      "translation": "ta'minlamoq",
+      "transcription": "/səˈplaɪ/",
+      "example": "We need to supply the soldiers with enough food for three days."
+    },
+    {
+      "term": "talkative",
+      "translation": "gapdon, ko'p gapiradigan",
+      "transcription": "/ˈtɔːkətɪv/",
+      "example": "Janice is the most talkative person in our office."
+    },
+    {
+      "term": "wear and tear",
+      "translation": "eskirish, yeyilish",
+      "transcription": "/ˌwer ənd ˈter/",
+      "example": "This tool has a lot of damage due to wear and tear."
+    }
+  ],
+  "questions": [
+    {
+      "type": "true_false",
+      "prompt": "Fuel injectors send fuel into the cylinder.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "Ha, purkagichlar yoqilg'ini silindr kallagiga yuboradi, u yerda uchqun bilan yonadi.",
+      "topic_tag": "automotive-systems"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A manual transmission doesn't have a clutch.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Ikkala tizimda ham mufta bor; farq shundaki, mexanikda mufta pedali bor, avtomatda esa yo'q.",
+      "topic_tag": "automotive-systems"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which phrase has the same meaning as 'to put off'?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "to postpone"
+          },
+          {
+            "id": "b",
+            "text": "to describe"
+          },
+          {
+            "id": "c",
+            "text": "to change position"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "To put off = to postpone, ya'ni keyinga qoldirmoq.",
+      "topic_tag": "synonyms"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a word from the box: repairs, stir, cost, notify.",
+      "payload": {
+        "text_template": "Peggy used a big spoon to ___ the vegetable soup.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "stir"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "To stir — qoshiq bilan aralashtirmoq; sho'rva haqida gapirganda aynan shu fe'l ishlatiladi.",
+      "topic_tag": "cooking-vocabulary"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words which have similar meanings.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "to put off",
+            "right": "to postpone"
+          },
+          {
+            "left": "mixture",
+            "right": "combination"
+          },
+          {
+            "left": "to define",
+            "right": "to describe"
+          },
+          {
+            "left": "to shift",
+            "right": "to change position"
+          },
+          {
+            "left": "exterior",
+            "right": "outside part"
+          },
+          {
+            "left": "raw",
+            "right": "not cooked"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Takrorlash mashqidagi bir xil ma'noli so'z juftliklari.",
+      "topic_tag": "synonyms"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the parts in the correct order to report Bill's words: \"I went to bed late last night.\"",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Bill"
+          },
+          {
+            "id": "w2",
+            "text": "said"
+          },
+          {
+            "id": "w3",
+            "text": "that"
+          },
+          {
+            "id": "w4",
+            "text": "he"
+          },
+          {
+            "id": "w5",
+            "text": "had gone"
+          },
+          {
+            "id": "w6",
+            "text": "to bed late"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "O'zlashtirma gapda simple past (went) past perfect (had gone) ga aylanadi.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the comparison of equal amounts.",
+      "payload": {
+        "text_template": "Aunt Laura uses as much sugar ___ Uncle Fred does.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "as"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Tenglik qurilishi: as much/many + ot + as + taqqoslanayotgan tomon.",
+      "topic_tag": "as-much-as"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "There's no pizza left because Dan already ate ___.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "all of it"
+          },
+          {
+            "id": "b",
+            "text": "none of us"
+          },
+          {
+            "id": "c",
+            "text": "either of them"
+          },
+          {
+            "id": "d",
+            "text": "both of them"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Pitsa umuman qolmagan — demak Dan hammasini yeb qo'ygan: all of it.",
+      "topic_tag": "quantifiers-of"
+    }
+  ]
+}

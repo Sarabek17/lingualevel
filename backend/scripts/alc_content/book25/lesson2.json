@@ -1,0 +1,249 @@
+{
+  "book": 25,
+  "lesson": 2,
+  "title": "Ships and Submarines",
+  "title_uz": "Kemalar va suvosti kemalari",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Ships and Submarines\n\nBu darsda AQSh harbiy-dengiz flotidagi kemalar, kemadagi hayot va suvosti kemalari haqida o'qiymiz. Grammatikada vaqt ravishlari (*already, anymore, still, yet*), artikllar (*a / an / the / 0*) va qo'shimcha ma'lumot bog'lovchilari o'rganiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** Types of US Navy vessels, Life on a ship, Submarines and Submariners\n- **Grammar:** Review of time adverbs, Article review, Connectives of addition\n- **Reading:** Reading notes and selecting answers, Reading faster for better comprehension\n- **Listening:** Main idea and supporting information\n- **Dialogs:** Asking for and giving additional information\n\n**Grammar structures:**\n\n- I haven't finished my homework **yet**.\n- Mike has **never** been to an island on vacation.\n- The storm damaged many buildings. **However**, they were easily repaired.\n\n**Language function — ask for and give additional information:**\n\n- I went to Florida last summer. — *Could you tell me more about your trip?*\n- Well, **in addition to** going to the beach, I **also** went to many museums."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\nDars lug'ati asosan dengiz va kema mavzusiga bag'ishlangan. So'zlarni turkumlar bo'yicha yodlang.\n\n**Nouns (otlar)**\n\n- antenna — antenna\n- bow / stern — kema burni / kema quyrug'i\n- cargo — yuk\n- clearance — ruxsatnoma (maxfiylik darajasi); oraliq masofa\n- crew — ekipaj\n- fleet — flot, kemalar to'plami\n- hull — kema korpusi\n- navigator — navigator, yo'l boshlovchi\n- port / starboard — chap bort / o'ng bort\n- radar, sonar — radar, sonar\n- range — masofa (yetib borish masofasi)\n- rocket, torpedo — raketa, torpeda\n- seaport — dengiz porti\n- structure — inshoot, tuzilma\n- submarine (sub) / submariner — suvosti kemasi / uning ekipaj a'zosi\n- transmitter — uzatgich (radio signal yuboruvchi)\n- vessel — kema, suzuvchi vosita\n- warfare — urush harakatlari\n- warship — harbiy kema\n- wave — to'lqin\n\n**Verbs (fe'llar)**\n\n- abandon — tashlab ketmoq\n- capture — qo'lga olmoq, asirga olmoq\n- deal / dealt / dealt (with) — hal qilmoq, shug'ullanmoq\n- displace — joyidan ko'chirmoq; suv siqib chiqarmoq\n- investigate — tekshirmoq, surishtirmoq\n- launch — uchirmoq, ishga tushirmoq\n- sail — suzmoq, yo'lga chiqmoq\n- submerge — suv ostiga cho'kmoq\n\n**Other**\n\n- aboard / on board — kema bortida\n- equally — teng darajada\n- underwater — suv ostida"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Types of US Navy vessels\n\nQuyida AQSh harbiy-dengiz flotidagi besh xil kemaning ko'rsatkichlari berilgan: ekipajning maksimal soni, uzunligi (fut), suv siqib chiqarish hajmi (tonna) va tezligi (uzel). Ma'lumotlarga qarab qaysi kema turi ekanini toping va sherigingiz bilan muhokama qiling.\n\n**Vessel 1** — Max. crew: 5,680 · Length: 1,092 ft · Displacement: 97,000 tons · Speed: 30 knots\n\n- Tasks: aircraft operation and support; disaster response\n\n**Vessel 2** — Max. crew: 364 · Length: 567 ft · Displacement: 9,600 tons · Speed: 30 knots\n\n- Tasks: a combat vessel; multiple target capability\n\n**Vessel 3** — Max. crew: 215 · Length: 445 ft · Displacement: 4,100 tons · Speed: 29 knots\n\n- Tasks: anti-submarine warfare; re-supply other ships\n\n**Vessel 4** — Max. crew: 2,865 · Length: 820 ft · Displacement: 39,400 tons · Speed: 24 knots\n\n- Tasks: support Marine Corps ship-to-shore movement; carry helicopters, landing craft\n\n**Vessel 5** — Max. crew: 135 · Length: 377 ft · Displacement: 7,800 tons · Speed: 25 knots\n\n- Tasks: seek and destroy enemy submarines and ships\n\n**Discuss:** Which vessel is the largest? Which one carries the smallest crew? Which vessel do you think travels underwater?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Life on a ship\n\n\"Permission to come aboard, sir.\" This is what a sailor must say when he or she comes on board a US Navy ship. Whether the vessel the sailor boards is a cruiser or an aircraft carrier, each sailor will begin life at sea with hundreds of other sailors. He will serve as a member of a crew on a ship that is part of a very large, powerful fleet of ships.\n\n### Life at sea\n\nGetting accustomed to life on a ship can be tough. First, it can be difficult to get used to the motion of the sea's waves, especially if the ship is encountering rough seas. Sailors who have never been on sea duty have a tendency to find this motion uncomfortable. In addition, sailors have comparatively little personal space on a ship. Experienced sailors eventually get used to both of these conditions.\n\nBecause navy missions require sailors to be at sea for up to six months, ships offer a lot of services to help sailors pass the time: libraries, education opportunities, exercise rooms, TVs, and computer game rooms. Additionally, the US Navy launches new programs each year to give sailors fun activities to do, such as different types of competitions between crew members.\n\nOccasionally a ship sails to a seaport. If sailors are given liberty, they can leave the ship, tour the city, and buy souvenirs for their family and friends.\n\n### Duties at sea\n\nDuring peacetime, US Navy vessels practice maneuvers, provide assistance in disaster areas, or participate in international military exercises.\n\nOnce a ship leaves a port, sailors deal with many different duties. Cleaning the ship from bow (front) to stern (back) on a daily basis is one duty. Another is managing the cargo, such as food and ammunition, that the ship carries for day-to-day operations.\n\nOccasionally ships carry special cargo for disaster areas; for example, medical supplies and building materials that will be used to build temporary structures needed to house people who have been displaced as a result of the damage a disaster has caused. Another duty may be to unload this type of cargo at its destination."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Life on a ship (continued)\n\n### Weapons practice\n\nExcept for a few non-combat ships, all US Navy ships are warships. They are equipped with guided missiles or rockets which enable them to carry out battle missions alone or as part of a fleet.\n\nDuring training exercises, crews use radar to locate targets on land, sea, or air. Once identified, sailors launch the rockets which quickly and accurately hit the targets. Rockets have a long range and can hit targets sometimes as far as eight hundred miles away.\n\n### Ship maintenance\n\nAfter months at sea, a ship arrives back at its home port. If the ship needs painting, repair, or if important parts need to be replaced, then the ship won't go out to sea again for up to two years.\n\nMaintenance crews begin working in all areas of the ship from the bow to the stern, both port (the left side) and starboard (the right side). The biggest job is cleaning the hull (main body) of the vessel. Maintenance crews can't clean and repair the hull underwater, so the vessel must be taken out of the water and put in dry dock.\n\nWhile the ship is in dry dock, sailors remain assigned to the ship and maintain much of their daily routine. They help paint and repair the ship, take vacation time, and attend training. After the overhaul is complete, a ship and its crew are ready for their next mission at sea.\n\n### Parts of a ship\n\n- **bow** — the front of the ship (kema burni)\n- **stern** — the back of the ship (kema quyrug'i)\n- **port** — the left side (chap bort)\n- **starboard** — the right side (o'ng bort)\n- **hull** — the main body of the vessel (korpus)"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "vessel", "uz": "kema"},
+        {"en": "crew", "uz": "ekipaj"},
+        {"en": "fleet", "uz": "flot"},
+        {"en": "cargo", "uz": "yuk"},
+        {"en": "hull", "uz": "kema korpusi"},
+        {"en": "bow", "uz": "kema burni"},
+        {"en": "stern", "uz": "kema quyrug'i"},
+        {"en": "seaport", "uz": "dengiz porti"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Review of time adverbs\n\n**already, anymore, still, yet** ravishlari noaniq vaqt oralig'i haqida gapirish uchun ishlatiladi.\n\n- **already** — o'tmishda boshlanib, kutilganidan erta tugagan ish. Gap **o'rtasida** keladi, **tasdiq** gapda.\n- **anymore** — ilgari bo'lgan, lekin to'xtagan ish. Gap **oxirida**, **inkor** gapda.\n- **still** — o'tmishda boshlanib, kutilganidan uzoqroq davom etayotgan ish. Gap **o'rtasida**.\n- **yet** — hali sodir bo'lmagan, lekin kutilayotgan ish. Gap **oxirida**, inkor va so'roq gapda.\n\n### Women in the United States military\n\nThe first military career field opened to women was nursing. Although a percentage of women were qualified to serve in other positions, no other fields were open to them **yet**. In the 1940s, a law that allowed females to serve in certain other military career fields was passed.\n\nBy the 70s, having **already** served for decades as military police, drivers, and pilots and seeing no further fields made available to them, women started demanding to expand their role. In 1994, most of the remaining positions were opened to women, including combat support positions. But service in the infantry was denied.\n\nToday the infantry is **still** off-limits to women, who make up 14 percent of all military personnel. However, support to change that policy is growing, and some leaders have stated that the US armed forces cannot afford to keep over ten percent of its troops out of combat positions **anymore**.\n\n### Practice sentences\n\n1. Women are **still** an essential part of the US armed forces.\n2. However, they **still** cannot serve in combat forces.\n3. Are women **still** serving as truck drivers?\n4. Women are not in combat jobs **yet**.\n5. We've **already** had a lot of questions about this topic.\n6. They're not restricted to nursing careers **anymore**.\n\n### Larry Poe's promotions\n\nLarry Poe joined the US Air Force more than ten years ago and has **already** been promoted several times. He is now a senior master sergeant (SMSgt). He is not a master sergeant (MSgt) **anymore**. He was promoted to senior master sergeant two years ago, and he is **still** a SMSgt. He is not a chief master sergeant (CMSgt) **yet**, but he hopes to be promoted soon. He expected to hear about his promotion this week, but he **still** has not heard."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Submarines and Submariners\n\nSubmarines are the most modern underwater machines that have ever been built by the military. The combination of computer technology, precision navigation, nuclear power, accurate weapons, and advanced underwater listening equipment, or sonar, which is located in several places on a sub, makes the submarine an excellent vessel for use in seek-and-destroy warfare.\n\nThese powerful steel vessels are fast and well-armed with torpedoes which are stored and launched from torpedo tubes. Certain submarines can also carry detachable mini-subs. These small 10-person subs enable Navy SEALs and other special units to get close to land without being noticed, then use scuba equipment to swim to a beach.\n\nAnother advantage of using subs in sea warfare is that they're almost undetectable. For example, a submarine can approach a non-military ship and be directly below it or alongside it with a clearance of only a few feet between the two, and the ship's sailors will be unaware of the sub's presence. When the submarine comes to the surface, the periscope and antennas become visible. The antennas for receiving and transmitting radio signals are located on top of the mast. It's when the ship's crew sees this equipment that they realize that a submarine was close by.\n\n### The *sub-* words\n\n- **sub** is an abbreviation for the word *submarine*.\n- Scuba equipment allows divers to **submerge** for a long period of time.\n- A **submarine** is called a boat, not a ship.\n- Training for **submariners** is extensive; they must learn about every system on a submarine."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Qualifications and training for submariners\n\n### Qualifications\n\nImagine working and living with about 200 other men in a vessel about the size of an average 3-bedroom house. There are no windows and the sailors are surrounded by all types of modern technology and nuclear weapons. Now, lock the doors, submerge hundreds of feet beneath the surface of the ocean, and travel in darkness for months. That's life aboard a sub.\n\nBecause this type of working environment exists aboard a submarine, any sailor who wants to serve on the vessel must undergo strict evaluations. To become a submariner, a sailor must be equally strong, both physically and mentally, and he must have above-average intelligence. Government officials investigate a sailor's past and present work record and off-duty activities to determine whether he can be given either a secret or top secret security clearance. This clearance means that a submariner can be trusted to keep information about a sub secret.\n\nIf a sailor doesn't qualify, then he must abandon the idea of serving on a sub, or continue studying until he does qualify. However, a sailor has only three chances to pass the submariner examination.\n\n### Submarine training\n\nSubmariners are some of the most highly trained and skilled people in the US Navy. Submarine training begins on a Navy base, but soon moves on board a sub where trainees gain real experience.\n\nTraining is highly technical and deals with the operation, maintenance, and repair of every system and piece of equipment on board. For example, if a submariner works in the Operations Department, he works for the navigator and learns to determine the sub's location. He also learns to operate and repair communication equipment such as a navigation transmitter that sends radio signals.\n\nSometimes a crew needs to abandon a submarine because of a fire, an uncontrollable leak, or vital equipment failure. Submariners have been trained in escape procedures in case any of these events occur. The crew must also learn strategies to prevent the sub from being captured by an enemy during wartime situations.\n\nThe most important skill a submariner learns is to be part of a team. It's teamwork that results in the safe operation of the submarine and allows the crew to successfully complete its mission.\n\n### The story of U-505\n\nIn June 1944, five US Navy anti-submarine ships and a small aircraft carrier conducting seek-and-destroy **warfare** were searching for an enemy submarine near the coast of Africa. Suddenly, one ship made **sonar** contact with a large **underwater** object: the submarine! However, the **clearance** between the carrier and sub wasn't enough to attack safely. The carrier moved away, and the small fleet coordinated their actions against the sub. Fighter planes from the carrier and the ships participated **equally** in firing on the sub, forcing it to come to the surface. The submarine's captain ordered his crew to **abandon** the vessel. The ships picked up the crew and secretly towed the sub back to the US. Today, visitors to Chicago's Museum of Science and Industry can go aboard this German submarine, U-505, that the US Navy **captured** during World War II."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "submarine", "uz": "suvosti kemasi"},
+        {"en": "torpedo", "uz": "torpeda"},
+        {"en": "sonar", "uz": "sonar (suv ostini tinglash asbobi)"},
+        {"en": "clearance", "uz": "maxfiylikka ruxsatnoma"},
+        {"en": "submerge", "uz": "suv ostiga cho'kmoq"},
+        {"en": "abandon", "uz": "tashlab ketmoq"},
+        {"en": "capture", "uz": "qo'lga olmoq"},
+        {"en": "investigate", "uz": "tekshirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Article review\n\nOtlardan oldin noaniq artikl **a / an**, aniq artikl **the** yoki artiklsiz (**0**) shakl ishlatiladi.\n\n### Use A / AN\n\n- birlikdagi sanaladigan otlar bilan\n- ot matnda **birinchi marta** uchraganda\n- umumiy ma'noda gapirganda\n\n*a battery, a visa, an engineer, an assignment, a characteristic*\n\n### Use THE\n\n- sanaladigan va sanalmaydigan otlar bilan\n- ot matnda **ikkinchi marta** uchraganda\n- aniq bir narsa haqida gapirganda\n\n*the jar, the instructions, the salt, the lightning, the circumference*\n\n### Use 0 (no article)\n\n- sanaladigan va sanalmaydigan otlar bilan, umumiy ma'noda\n- ko'p atoqli otlar bilan\n\n*behavior, volunteers, salt, Jefferson Avenue, North Carolina*\n\n### A yoki AN?\n\nHarf emas, **tovush** hal qiladi. Undosh tovushdan oldin *a*, unli tovushdan oldin *an*.\n\n- a belief, a policy, a defect, a quality, a guitar, a scientist, a helmet, a tendency, a jar, a leader, a valve, a nation, a warning\n- an award, an electrician, an incident, an hour, an observation, an umbrella, an x-ray\n\nDiqqat: *an hour* (h o'qilmaydi — unli tovush), lekin *a unit*, *a university* (u = /juː/ — undosh tovush).\n\n### Names: the yoki 0?\n\n- **the** — yagona narsalar uchun: *the sun, the moon, the earth*\n- **the** — *-s* bilan tugagan yoki *united, union, kingdom, republic* so'zli joy nomlari: *the Bahamas, the United Kingdom, the United States, the former Soviet Union*\n- **the** — tog' tizmalari, cho'llar, suv havzalari (ko'llardan tashqari) va ko'p binolar: *the Pacific Ocean, the Leaning Tower of Pisa, the Empire State Building*\n- **0** — ko'pchilik shahar, harbiy baza, shtat, davlat, qit'a, ko'cha va ko'l nomlari: *Hawaii, California, Fort Jackson, Columbia*\n- **0** — odam ismlari, tillar, fanlar va sport turlari: *Jake, Chinese, engineering*\n\n### General (G) or specific (S)?\n\n- It's important to drink **0** water when the temperature outside is hot. *(G)*\n- Most people prefer drinking **0** bottled water since **the** water from public drinking fountains is too warm. *(S)*\n- **0** Infections can spread easily among people who live or work close together. *(G)*\n- The best way to prevent **an** infection is to wash hands frequently. *(G)*\n- All **0** states have laws which set speed limits. *(G)*\n- Of all **the** states, Hawaii has the lowest speed limit. *(S)*"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Reading notes and selecting answers\n\nQaydlar (notes) to'liq gaplardan iborat bo'lmaydi. Ularni o'qiyotganda sarlavha, tuzilma va kalit so'zlarga qarab maqsadni aniqlash kerak.\n\n### Submarine personnel selection assessment\n\n*Medical evaluator: Please comment on each additional factor.*\n\n**A. Personal adjustment**\n\n1. Overall physical fitness\n2. Medical history and current health\n3. Relationships with family and friends\n4. Mental health and behavior\n\n**B. Adjustment to US Navy**\n\n1. Regular promotions\n2. Discipline\n3. Attitude toward authority\n4. Normal interaction with co-workers\n5. Attitude toward own career\n\n**Questions:** What's the purpose of the notes? Who should be reading these notes and making comments? What does Part B ask about? What does Part A examine?\n\n### Why should I join the navy?\n\nSailors get:\n\n- good pay (starts the first day of training)\n- housing and food allowances\n- free health care\n- 30 days paid vacation a year\n- college classes — on ship and off ship\n- basic and advanced training in a lot of interesting jobs\n- to live and travel around the world\n- tax-free shopping at the commissary and Navy Exchange\n\n**Questions:** Are the notes about navy processes, benefits, or requirements? When does a sailor start getting paid? Why are commissaries and Navy Exchanges a benefit? Where can a sailor take college classes?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Connectives of addition\n\nQo'shimcha ma'lumot bog'lovchilari (**also, besides, furthermore, in addition, moreover**) bir xil mavzudagi ikki gapni bog'laydi va ikkinchi gapda yangi ma'lumot qo'shadi.\n\n**Punktuatsiya:** ikki gap orasida nuqtali vergul yoki nuqta ishlatiladi, bog'lovchidan keyin esa vergul qo'yiladi.\n\n- ... hot and crowded**; moreover,** everyone was coughing ...\n- ... to see you again**. In addition,** I will not recommend you ...\n\n### A letter of complaint\n\nDear Dr. Anthony Emil,\n\nI'm writing to complain about my last medical visit. It was terrible. First of all, your waiting room was hot and crowded; **moreover, everyone was coughing and sneezing on each other.** I waited 45 minutes before the nurse finally called my name.\n\nThe nurse was not very polite. She never looked at me while she filled out my medical report. **Besides, she constantly interrupted me when I tried to speak to her.**\n\nAfter talking to her, I had to wait one more hour until I saw you. You were in a hurry and didn't have time to answer my questions; **also, you forgot to sign my prescription, so I was unable to get my medicine.**\n\nThe experience was a complete disaster. I will not be making any appointments to see you again. **In addition, I will not recommend you to anyone I know.**\n\nSincerely,\nMarita Duiant\n\n### Add the punctuation\n\n1. I cannot study anymore today; besides, I have other work to finish.\n2. Your report was a week late. In addition, I noticed a lot of errors in it.\n3. This car is very fuel efficient; moreover, it is very comfortable to drive.\n4. The fuselage has a dent; furthermore, the windscreen is damaged.\n5. Candy contains too much sugar; also, it is bad for your teeth.\n6. The reckless driver ran two red lights; besides, he was driving without lights.\n7. Gas exhaust is bad for the environment; moreover, it decreases air quality."
+    },
+    {
+      "type": "text",
+      "md": "## Skills: Working with connectives\n\nMatnni o'qing va yangi ma'lumot kirituvchi bog'lovchilarga e'tibor bering.\n\n### Circles of Friends\n\nWith today's computer technology, many people are making friends through Internet web sites. This method of getting to know people is called 'social networking.' It enables busy people to connect with others easily. **In addition,** communication can take place almost anywhere, at any distance, and at any time.\n\nAlthough most people enjoy social networking, others dislike it. They believe that people spend too much time communicating by computer instead of face-to-face. **Also,** they think that social networking can be dangerous. They say that nobody really knows the true identity of the person they are communicating with.\n\nThe majority of people do not consider social networking to be a waste of time or dangerous. **Besides,** they actually enjoy spending time creating a new 'online identity.' **Furthermore,** they believe that the benefits of social networking are greater than the possible risks. For most people, social networking has become an opportunity to make friends not only in new places but also in ways they never could have before."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for and giving additional information\n\nQuyidagi iboralar suhbatda qo'shimcha ma'lumot so'rash va berish uchun ishlatiladi.\n\n**Giving additional information**\n\n- besides\n- moreover\n- also / not only ... but also\n- in addition (to)\n- furthermore\n- as well as\n- and / both ... and\n- too\n\n**Asking for additional information**\n\n- Tell me more about ...\n- What / When / Where (etc.) else ...?\n- Do you also ...?\n- I know about ..., but I'd like to know ...\n- Could you tell me more about ...?\n- Would you mind telling me more ...?\n- Can you add any information about ...?\n\n### Sample conversations\n\n**Kyle:** I went to Spain last summer and had a wonderful time.\n**Mike:** Could you tell me more about your trip?\n**Kyle:** Well, in addition to visiting Madrid, I also spent a week in Barcelona.\n\n**Olivia:** Every Monday night, my friends and I eat at a restaurant called 'La Flamingo'.\n**Julia:** Can you add any information about the restaurant?\n**Olivia:** Not only is the food excellent, but also the service is great.\n\n**Mark:** I took a survival course during basic training.\n**Gary:** What else did you study?\n**Mark:** Besides the survival course, I also studied elementary medical care.\n\n**Colin:** My job requires a lot of knowledge in the field of aviation.\n**Todd:** In addition to aviation, what else do you have to know?\n**Colin:** As well as aviation, I have to know a lot about weather and radio communication.\n\n### A summary\n\nMy partner enjoys scuba diving. He has gone scuba diving not only in Mexico but also in Egypt. He has to wear a special wet suit and fins as well as an oxygen tank and a mask. He's seen a sunken boat in addition to lots of beautiful fish."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "TORPEDO", "uz": "torpeda"},
+        {"en": "SUBMERGE", "uz": "suv ostiga cho'kmoq"},
+        {"en": "NAVIGATOR", "uz": "navigator"},
+        {"en": "CLEARANCE", "uz": "ruxsatnoma"},
+        {"en": "WARSHIP", "uz": "harbiy kema"},
+        {"en": "ANTENNA", "uz": "antenna"},
+        {"en": "STARBOARD", "uz": "o'ng bort"},
+        {"en": "VESSEL", "uz": "kema"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Take turns asking and answering questions about a topic you know very well (a hobby, your job, your city, or your military speciality). Use at least four phrases for asking for additional information and four phrases for giving it (besides, moreover, in addition to, as well as, not only ... but also, Could you tell me more about ...?, What else ...?). Sherigingiz bilan navbatma-navbat savol berib, har javobda kamida bitta qo'shimcha ma'lumot bog'lovchisini ishlating.",
+      "reference": "A: Could you tell me more about the equipment you use while diving? B: Well, in addition to the fins and wet suit, I also wear an oxygen tank on my back. A: What else do you need? B: Besides the tank, I need a mask and a diving computer; moreover, I never dive alone. A: Do you also dive in winter? B: Not only in winter but also at night, as well as in very cold lakes."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write short notes about a topic you are very familiar with, then turn your notes into a paragraph of 8-10 sentences. Use at least four connectives of addition (also, besides, furthermore, in addition, moreover) and at least two time adverbs (already, anymore, still, yet). Avval qisqa qaydlar tuzing, so'ng ulardan to'liq xatboshi yozing va tinish belgilariga (nuqtali vergul + vergul) e'tibor bering."
+    }
+  ],
+  "vocab": [
+    {"term": "vessel", "translation": "kema, suzuvchi vosita", "transcription": "/ˈvesl/", "example": "Whether the vessel the sailor boards is a cruiser or an aircraft carrier, he begins life at sea."},
+    {"term": "fleet", "translation": "flot, kemalar to'plami", "transcription": "/fliːt/", "example": "A group of ships or other vehicles is called a fleet."},
+    {"term": "crew", "translation": "ekipaj", "transcription": "/kruː/", "example": "The group of people who work on a ship is called the crew."},
+    {"term": "cargo", "translation": "yuk", "transcription": "/ˈkɑːrɡoʊ/", "example": "Medical supplies were part of the cargo sent to Haiti."},
+    {"term": "hull", "translation": "kema korpusi", "transcription": "/hʌl/", "example": "The biggest job is cleaning the hull, the main body of the vessel."},
+    {"term": "bow", "translation": "kema burni (old qismi)", "transcription": "/baʊ/", "example": "Cleaning the ship from bow to stern on a daily basis is one duty."},
+    {"term": "stern", "translation": "kema quyrug'i (orqa qismi)", "transcription": "/stɜːrn/", "example": "Maintenance crews begin working in all areas of the ship from the bow to the stern."},
+    {"term": "starboard", "translation": "o'ng bort", "transcription": "/ˈstɑːrbərd/", "example": "Crews work on both port, the left side, and starboard, the right side."},
+    {"term": "submarine", "translation": "suvosti kemasi", "transcription": "/ˈsʌbməriːn/", "example": "A submarine is called a boat, not a ship."},
+    {"term": "submariner", "translation": "suvosti kemasi ekipaji a'zosi", "transcription": "/səbˈmærɪnər/", "example": "Training for submariners is extensive; they must learn about every system on a submarine."},
+    {"term": "torpedo", "translation": "torpeda", "transcription": "/tɔːrˈpiːdoʊ/", "example": "Submarines are armed with torpedoes which are launched from torpedo tubes."},
+    {"term": "sonar", "translation": "sonar, suv ostini tinglash asbobi", "transcription": "/ˈsoʊnɑːr/", "example": "One ship made sonar contact with a large underwater object."},
+    {"term": "radar", "translation": "radar", "transcription": "/ˈreɪdɑːr/", "example": "During training exercises, crews use radar to locate targets on land, sea, or air."},
+    {"term": "clearance", "translation": "maxfiylikka ruxsatnoma; oraliq masofa", "transcription": "/ˈklɪrəns/", "example": "Military members usually have either a secret or top secret clearance."},
+    {"term": "warfare", "translation": "urush harakatlari", "transcription": "/ˈwɔːrfer/", "example": "Sonar makes the submarine an excellent vessel for use in seek-and-destroy warfare."},
+    {"term": "launch", "translation": "uchirmoq, ishga tushirmoq", "transcription": "/lɔːntʃ/", "example": "Sailors launch the rockets which quickly and accurately hit the targets."},
+    {"term": "submerge", "translation": "suv ostiga cho'kmoq", "transcription": "/səbˈmɜːrdʒ/", "example": "Scuba equipment allows divers to submerge for a long period of time."},
+    {"term": "abandon", "translation": "tashlab ketmoq", "transcription": "/əˈbændən/", "example": "The submarine's captain ordered his crew to abandon the vessel."},
+    {"term": "capture", "translation": "qo'lga olmoq, asirga olmoq", "transcription": "/ˈkæptʃər/", "example": "Visitors can go aboard the German submarine U-505 that the US Navy captured during World War II."},
+    {"term": "navigator", "translation": "navigator, yo'l boshlovchi", "transcription": "/ˈnævɪɡeɪtər/", "example": "Years ago, a navigator used the sun and stars to determine a ship's position."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which word means the left side of a ship?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "bow"},
+          {"id": "b", "text": "stern"},
+          {"id": "c", "text": "port"},
+          {"id": "d", "text": "starboard"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Kemada `port` — chap bort, `starboard` — o'ng bort, `bow` — old qismi, `stern` — orqa qismi.",
+      "topic_tag": "ship-parts"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A sailor who wants to serve on a submarine must pass strict evaluations and receive a security clearance.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Matnda aytilishicha, nomzodning ish tajribasi va xizmatdan tashqari faoliyati tekshiriladi hamda unga secret yoki top secret clearance beriladi.",
+      "topic_tag": "submariners"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentences with the correct time adverbs.",
+      "payload": {
+        "text_template": "He is not a chief master sergeant ___, but he hopes to be promoted soon. He has ___ been promoted several times.",
+        "blanks": [
+          {"id": 1, "accepted": ["yet"], "case_sensitive": false},
+          {"id": 2, "accepted": ["already"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`yet` — hali sodir bo'lmagan, lekin kutilayotgan ish, gap oxirida keladi. `already` — allaqachon bajarilgan ish, gap o'rtasida keladi.",
+      "topic_tag": "time-adverbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct article: \"I've never been to ___ island on vacation.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a"},
+          {"id": "b", "text": "an"},
+          {"id": "c", "text": "the"},
+          {"id": "d", "text": "no article"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "`island` unli tovush bilan boshlanadi va bu yerda umumiy, noaniq ma'noda ishlatilgan, shuning uchun `an` kerak.",
+      "topic_tag": "articles"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Rockets on US Navy warships have a short range and can only hit targets a few miles away.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Matnda: \"Rockets have a long range and can hit targets sometimes as far as eight hundred miles away.\"",
+      "topic_tag": "navy-vessels"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "cargo", "right": "yuk"},
+          {"left": "fleet", "right": "flot"},
+          {"left": "sonar", "right": "suv ostini tinglash asbobi"},
+          {"left": "abandon", "right": "tashlab ketmoq"},
+          {"left": "navigator", "right": "yo'l boshlovchi"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning Preview bo'limidagi yangi lug'atdan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence with a connective of addition.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The storm"},
+          {"id": "w2", "text": "damaged"},
+          {"id": "w3", "text": "many buildings;"},
+          {"id": "w4", "text": "moreover,"},
+          {"id": "w5", "text": "it destroyed"},
+          {"id": "w6", "text": "several forests."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Qo'shimcha ma'lumot bog'lovchisi ikki gap orasida keladi: birinchi gap + nuqtali vergul + `moreover,` + ikkinchi gap.",
+      "topic_tag": "connectives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence about a submarine crew.",
+      "payload": {
+        "text_template": "The submarine's captain ordered his ___ to abandon the ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["crew"], "case_sensitive": false},
+          {"id": 2, "accepted": ["vessel", "submarine", "sub", "ship"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`crew` — kemada ishlaydigan odamlar guruhi; `vessel` — kema uchun umumiy so'z (matnda aynan shu ishlatilgan).",
+      "topic_tag": "submariners"
+    }
+  ]
+}

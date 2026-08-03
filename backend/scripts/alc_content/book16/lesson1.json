@@ -1,0 +1,519 @@
+{
+  "book": 16,
+  "lesson": 1,
+  "title": "Fit for Life",
+  "title_uz": "Sog'lom hayot uchun",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Fit for Life\n\nBu darsda sog'liq va jismoniy tayyorgarlik haqida gaplashamiz: mashq, to'g'ri ovqatlanish va dam olish. Shu bilan birga boshqalarga maslahat berish va kuchli tavsiya berish yo'llarini o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **fitness**, healthy **food**, and **relaxation**\n- use **it** in the subject position: *It's hard to be on time.*\n- use the **past perfect**: *had + past participle*\n- give advice and suggestions with **Why don't ...?** and **Why not ...?**\n- give strong advice with **had better (not)**\n- **ask for and give advice** about health and fitness"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Sun Valley Neighborhood Newspaper — October\n\n### Get Going for Fitness!\n\nQuyidagi maqola jismoniy tayyorgarlik haqida. O'qiyotganda *fitness*, *equipment*, *gradually* kabi yangi so'zlarga e'tibor bering.\n\nIn this year's final three newspapers, you'll find some suggestions to help you stay in good health. The most important things to think about are fitness, food, and relaxation. This month's article is about physical fitness.\n\nIt's always important to be active and take part in some kind of exercise to stay in good shape. Proper exercise which is done regularly every week can help you stay fit. First, you'd better see your doctor for a physical to check that you're healthy and can in fact start following a fitness plan. Your doctor will be able to tell you the activities that you should and should not do.\n\nCheck out your gym if you're interested in lifting weights. Ask a professional trainer to show you how to safely use the equipment. A gradual increase in weight is the best way to guarantee that you won't hurt yourself.\n\nIf lifting weights isn't an activity that interests you, take up a new sport like swimming laps at the local swimming pool or running laps on a track. You might just want to jog around your neighborhood. For these activities, you only need a swimsuit or a good pair of running shoes. It's usually unnecessary to spend a lot of money to stay fit.\n\nRemember, if you keep your fitness plan simple, you'll be able to follow it easily. Also remember to begin any new fitness activity gradually by increasing little by little the amount of exercise you do every day. This will keep you safe from injury.\n\nNext month, check out our article on the right foods for your health."
+    },
+    {
+      "type": "text",
+      "md": "### Words and phrases to remember\n\nBu so'zlar dars davomida qayta-qayta uchraydi — yod oling.\n\n- **a lap** — once around a track\n- **to jog** — to run slowly, usually for exercise\n- **an activity** — something people do\n- **equipment** — items that are needed for exercise or a job\n- **regularly** — often; following a schedule\n- **gradually / little by little** — slowly, a small amount at a time\n- **proper / properly** — right; correctly\n- **unnecessary** — not needed\n\n**Common phrases:**\n\n- to be full of **energy**\n- to get some rest and **relaxation**\n- to go to a fitness **center**\n- an indoor **swimming pool**\n- to make a **suggestion**\n- to lift **weights**\n- to get (or stay) **fit**\n- to swim (or run) **laps**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "fitness",
+          "uz": "jismoniy tayyorgarlik"
+        },
+        {
+          "en": "health",
+          "uz": "sog'liq"
+        },
+        {
+          "en": "equipment",
+          "uz": "jihoz, anjom"
+        },
+        {
+          "en": "weights",
+          "uz": "og'irliklar (shtanga)"
+        },
+        {
+          "en": "activity",
+          "uz": "mashg'ulot, faoliyat"
+        },
+        {
+          "en": "to jog",
+          "uz": "sekin yugurmoq"
+        },
+        {
+          "en": "regularly",
+          "uz": "muntazam"
+        },
+        {
+          "en": "a lap",
+          "uz": "bir aylana (yo'lakda)"
+        },
+        {
+          "en": "unnecessary",
+          "uz": "keraksiz"
+        },
+        {
+          "en": "to take up",
+          "uz": "yangi mashg'ulot boshlamoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: It's hard to be on time — IT in the subject position\n\nO'zbekchada \"Kech qolmaslik qiyin\" deymiz; ingliz tilida bunday gap **It** so'zi bilan boshlanadi. Bu yerdagi *it* hech narsani ko'rsatmaydi — u shunchaki gapning egasi o'rnini to'ldiradi.\n\n**It + BE + adjective / noun + to-infinitive (+ other words)**\n\n- **It is** possible **to get** a new ID card.\n- **It's** a good idea **to get** a new one as soon as possible.\n- **It isn't** possible **to help** you today.\n- **It's not** a good idea **to skip** meals.\n\nRead the statements and decide: do you agree or disagree?\n\n1. It's impossible to learn a language in a month.\n2. It's expensive to live in big cities.\n3. It's a good idea to keep your passport with you.\n4. It's a mistake to talk on a cell phone at the movies.\n5. It isn't easy to be on time for class every day.\n6. It isn't a good idea to drive fast at night on a narrow road.\n\n**Questions: (Why) BE + it ...?**\n\n- *Is it impossible to live on the moon?*\n- *Why is it so difficult to understand him?*\n- *Is it interesting to travel overseas?*\n\n**Model dialog**\n\n**Alex:** Hi, Daniel. I didn't know you were studying English here, too.\n**Daniel:** Hi, Alex. It's nice to see you again.\n**Alex:** Nice to see you, too. How do you like your English training?\n**Daniel:** To tell the truth, it's extremely hard for me to understand my teacher.\n**Alex:** Why is it so difficult to understand him?\n**Daniel:** It's difficult to understand him because he speaks very quickly.\n**Alex:** I'm sorry to hear that, but I think that in a few days it won't be a problem to understand him."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Sun Valley Neighborhood Newspaper — November\n\n### Good Food for Good Health\n\nBu maqola to'g'ri ovqatlanish haqida. *Cut down on*, *cut out*, *skip*, *avoid* iboralariga alohida e'tibor bering.\n\nFood and the way it helps keep us healthy are the topics of this month's article. Besides doing the proper kind of exercise, it's also necessary to eat the right food to help us stay healthy. Some foods make us healthier and others don't. Let's check out which foods are best and read advice about eating properly.\n\nGrains, fruits, and vegetables are foods that give us energy to keep going every day. We should eat lots of these. Meat, chicken, and fish are also good, but we should eat them in smaller amounts.\n\nFoods that we should cut down on, or possibly completely cut out, are foods that are made with lots of sugar and fat, like fast foods. These foods cannot make us healthy and can even make us sick.\n\n**Advice for eating properly**\n\n- **Avoid fast food restaurants.** Don't eat there. They may be convenient because many are open all night, but their food is not good for your health.\n- **Don't skip any meals.** Breakfast is the most important meal of the day. A reasonable lunch gives you the energy to keep going. Dinner should be the smallest meal of the day.\n- **Yes, you can have snacks!** One small snack between each meal is okay. Just be sure to eat good things like fruit. And keep that fridge closed!\n\nRemember, a good diet has lots of vegetables, fruits, and grains, a smaller amount of meat, chicken, or fish, and as few foods as possible that have sugar and fat."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "to avoid",
+          "uz": "qochmoq, chetlab o'tmoq"
+        },
+        {
+          "en": "to skip",
+          "uz": "o'tkazib yubormoq"
+        },
+        {
+          "en": "to cut down on",
+          "uz": "kamaytirmoq"
+        },
+        {
+          "en": "to cut out",
+          "uz": "butunlay to'xtatmoq"
+        },
+        {
+          "en": "convenient",
+          "uz": "qulay"
+        },
+        {
+          "en": "energy",
+          "uz": "energiya, quvvat"
+        },
+        {
+          "en": "proper",
+          "uz": "to'g'ri, munosib"
+        },
+        {
+          "en": "necessary",
+          "uz": "zarur, kerakli"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The past perfect — had + past participle\n\n**Past perfect** o'tmishdagi ikki ish-harakatdan *avvalgisini* ko'rsatadi: birinchi bo'lgan ish *had + V3*, keyingisi esa oddiy o'tgan zamon (simple past) bilan beriladi.\n\n- 0700: I ate breakfast. → 0800: class started.\n- **I had already eaten breakfast when class started.**\n\n**Form:** subject + **had (not)** + past participle\n\n- I **had** already **eaten** breakfast.\n- I **hadn't met** him before he joined our class.\n- When I met him, he **had** already **joined** our class.\n\n*Contractions:* I had = **I'd**, had not = **hadn't**.\n\nBa'zi ravishlar (*already, never, ever, just*) fe'lning ikki qismi orasida keladi: *I'd **just** gone to bed.*\n\n**More examples from the book**\n\n- Until I graduated from college, I'd never had a full-time job.\n- By the time they got to the airport, their plane had already taken off.\n- Anita's room looked nice last week because she'd just cleaned it.\n- Before her mother bought a camera, Debra had never used one.\n- We were happy to see our daughter because she'd been away for months.\n- Tony hadn't ever seen a baseball game before he came to the US.\n\n**Questions**\n\n- **Had** you ever **met** the Colonel before he retired?\n- **Where had** you **worked** before you came here?\n- **How long had** you **been** in the military?\n\nShort answers: *Yes, I had. / No, I hadn't.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Sun Valley Neighborhood Newspaper — December\n\n### Time for Relaxation\n\nUchinchi maqola dam olish haqida. *Try out*, *look after*, *take a nap* iboralarini eslab qoling.\n\nIn this last article on health, let's look at some advice about relaxation.\n\nIt's doubtful that being in a hurry all the time is good for your body or your mind. Slowing down and relaxing are possibly among the most important things that you can do to look after yourself.\n\nIf you haven't found a way to relax, try out some calming activities that are new for you, maybe practicing yoga or going for a walk in a park. If reading is a good way for you to relax, check out some interesting books from the library.\n\nBe sure you're getting a good night's sleep. If you don't sleep well at night for one reason or another, try taking a nap in the afternoon. Napping will help you relax.\n\nSo, remember to slow down, take time to try out some relaxing activities, and get the sleep you need. It's not impossible to do all this, and your body will thank you for it!\n\nIn our three health articles, we've discussed the important roles of exercising, eating well, and relaxing.\n\n**For me, relaxation is ...** having a meal with friends, napping in the afternoon, listening to music, walking on the beach, reading a good book.\n\n**Useful replacements**\n\n- *might be* → **are possibly**\n- *take care of* → **look after**\n- *to sleep for 15-20 minutes* → **to nap**\n- *to test it by using it* → **try it out**\n- *to take a book from the library* → **check out**\n- *I don't think that ...* → **It's doubtful that ...**\n- *decreasing the amount of* → **cutting down on**\n- *easier* → **more convenient**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Advice & suggestions with Why don't ...? & Why not ...?\n\nMaslahat berishning eng samimiy yo'li — savol shaklidagi taklif. **Why don't** dan keyin ega keladi, **Why not** dan keyin esa to'g'ridan-to'g'ri fe'lning asosiy shakli qo'yiladi.\n\n- **Why don't you** lie down?\n- **Why don't we** study together?\n- **Why don't I** help you with it?\n- **Why not** see a doctor?\n- **Why not** take up jogging?\n\nYou can also say: *You could ... / You should ... / You ought to ...*\n\n**Match the problem with the advice**\n\n- What should I order for lunch? — *Why don't you try the salad?*\n- I have awful flu symptoms. — *Why don't you go to the doctor?*\n- We have a big test tomorrow. — *Why don't we study together?*\n- I can't find my dictionary. — *Why not borrow mine?*\n- I need to move this big sofa. — *Why don't I help you with it?*\n- Let's ask Tom to go swimming. — *Why not ask Linda, too?*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Giving strong advice with had better (not)\n\n**Had better** — kuchli maslahat: agar aytilgan ish qilinmasa, yomon natija bo'lishi mumkin. Undan keyin fe'lning asosiy shakli keladi.\n\n**Subject + had better (not) + base verb**\n\n- I'm leaving next week, so I**'d better** start packing my suitcase.\n- You**'d better not** forget your passport!\n- You**'d better** get to class on time.\n\n*Contractions:* I had better = **I'd better**; you had better not = **you'd better not**.\n\n**Advice + bad result**\n\n- Mary had better go to work today, **or** she could lose her job.\n- You'd better not go to bed late, **or** you may fall asleep in class.\n- We'd better obey the rules, **or** we'll get in trouble.\n- You'd better save more money, **or** you'll be broke soon.\n- They'd better not drive on the ice, **or** they'll have an accident.\n- You'd better not drive too fast, **or** you might get a ticket.\n- Dora had better take her medicine, **or** she won't get better.\n\n**More practice**\n\n- If we want to eat at that popular restaurant, we**'d better** make reservations first.\n- Your father has high blood pressure. He**'d better** lose some weight and watch his diet.\n- Tom doesn't have his driver's license yet. He**'d better not** drive to the testing office."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Ask for and give advice\n\nQuyidagi ikki suhbatda maslahat so'rash va maslahat berish iboralari ishlatilgan. Ularni ovoz chiqarib o'qing.\n\n**Dialog 1**\n\n**Jan:** Hi, Rick. You look really tired today. Are you feeling well?\n**Rick:** I'm not getting enough sleep, Jan. I have too much studying to do, so I stay up all night. Do you have any suggestions?\n**Jan:** Why not do your studying little by little? I take short breaks and eat small snacks when I study. Then I don't have to stay up late to finish.\n**Rick:** Thanks. I'll try your idea.\n\n**Dialog 2**\n\n**Brad:** Hey, Mark. How do you like those new weights at the fitness center?\n**Mark:** I tried them out once, but I don't really know how to use them properly. What do you think I ought to do?\n**Brad:** You should ask the professional trainer at the gym to help you. You'd better not use them again without his advice.\n**Mark:** You're right. I don't want to hurt myself.\n\n**Asking for advice**\n\n- Do you have any advice?\n- Should I ...?\n- Do you think I ought to ...?\n- Do you think it's a good idea to ...?\n- What should I do? / What's your advice? / What's your suggestion?\n\n**Giving advice**\n\n- Why don't you ...? / Why not ...?\n- You could ... / You should ... / You ought to ...\n- It's a good idea to ...\n- You'd better ... / You'd better not ... / You shouldn't ..."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "fitness",
+          "uz": "jismoniy tayyorgarlik"
+        },
+        {
+          "en": "health",
+          "uz": "sog'liq"
+        },
+        {
+          "en": "energy",
+          "uz": "quvvat"
+        },
+        {
+          "en": "weights",
+          "uz": "og'irliklar"
+        },
+        {
+          "en": "relaxation",
+          "uz": "dam olish"
+        },
+        {
+          "en": "suggestion",
+          "uz": "taklif"
+        },
+        {
+          "en": "activity",
+          "uz": "mashg'ulot"
+        },
+        {
+          "en": "regularly",
+          "uz": "muntazam"
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short fitness plan for yourself (5-7 sentences). Use *It's a good idea to ...*, *It's necessary to ...*, *I'd better (not) ...*, and at least four new words from this lesson (for example: activity, equipment, gradually, regularly, skip, avoid).\n\nO'zingiz uchun qisqa sog'lomlashtirish rejasini yozing. Kamida to'rtta yangi so'zdan hamda *It's a good idea to ...* va *I'd better ...* qoliplaridan foydalaning."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Student A describes a health problem; Student B gives advice with *Why don't you ...?*, *Why not ...?* or *You'd better (not) ...*. Then change roles.\n\nProblem: \"I get tired of sitting in the office all day. I have no energy in the afternoon. Do you have any advice?\"\n\nJuftlikda ishlang: biri muammoni aytadi, ikkinchisi maslahat beradi, keyin o'rin almashasiz.",
+      "reference": "**A:** I get tired of sitting in the office all day, and I have no energy in the afternoon. Do you have any advice?\n**B:** Why not take a walk during your break? It's a good idea to be active for at least twenty minutes.\n**A:** That's a good suggestion. I haven't been able to sleep well, either.\n**B:** Then you'd better not drink coffee after lunch. Why don't you take up swimming at the local swimming pool? Start gradually — little by little.\n**A:** Thanks. I'll try it out this week."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "fitness",
+      "translation": "jismoniy tayyorgarlik, sog'lom holat",
+      "transcription": "/ˈfɪtnəs/",
+      "example": "First, see your doctor before you start following a fitness plan."
+    },
+    {
+      "term": "health",
+      "translation": "sog'liq",
+      "transcription": "/helθ/",
+      "example": "Eat good food and exercise regularly to remain in good health."
+    },
+    {
+      "term": "activity",
+      "translation": "mashg'ulot, faoliyat",
+      "transcription": "/ækˈtɪvəti/",
+      "example": "Your doctor will tell you the activities that you should and should not do."
+    },
+    {
+      "term": "equipment",
+      "translation": "jihoz, anjom",
+      "transcription": "/ɪˈkwɪpmənt/",
+      "example": "Ask a professional trainer to show you how to safely use the equipment."
+    },
+    {
+      "term": "weights",
+      "translation": "og'irliklar, shtanga",
+      "transcription": "/weɪts/",
+      "example": "Lt Gray has become strong because he lifts weights every day."
+    },
+    {
+      "term": "lap",
+      "translation": "bir aylana (yo'lak yoki basseyn bo'ylab)",
+      "transcription": "/læp/",
+      "example": "We can use the indoor swimming pool to swim laps in the winter."
+    },
+    {
+      "term": "energy",
+      "translation": "energiya, quvvat",
+      "transcription": "/ˈenərdʒi/",
+      "example": "Grains, fruits, and vegetables give us energy to keep going every day."
+    },
+    {
+      "term": "relaxation",
+      "translation": "dam olish, bo'shashish",
+      "transcription": "/ˌriːlækˈseɪʃn/",
+      "example": "Your vacation is the time for rest and relaxation."
+    },
+    {
+      "term": "suggestion",
+      "translation": "taklif, maslahat",
+      "transcription": "/səˈdʒestʃən/",
+      "example": "If you have a good idea, make a suggestion to your boss."
+    },
+    {
+      "term": "nap",
+      "translation": "kunduzgi qisqa uyqu; mizg'imoq",
+      "transcription": "/næp/",
+      "example": "If you don't sleep well at night, try taking a nap in the afternoon."
+    },
+    {
+      "term": "jog",
+      "translation": "sekin yugurmoq",
+      "transcription": "/dʒɑːɡ/",
+      "example": "You might just want to jog around your neighborhood."
+    },
+    {
+      "term": "avoid",
+      "translation": "qochmoq, chetlab o'tmoq",
+      "transcription": "/əˈvɔɪd/",
+      "example": "Avoid fast food restaurants if you want to eat properly."
+    },
+    {
+      "term": "skip",
+      "translation": "o'tkazib yubormoq",
+      "transcription": "/skɪp/",
+      "example": "Don't skip any meals; breakfast is the most important one."
+    },
+    {
+      "term": "take up",
+      "translation": "yangi mashg'ulotni boshlamoq",
+      "transcription": "/ˌteɪk ˈʌp/",
+      "example": "At what age did Mike take up tennis?"
+    },
+    {
+      "term": "check out",
+      "translation": "ko'zdan kechirmoq; (kutubxonadan) olmoq",
+      "transcription": "/ˌtʃek ˈaʊt/",
+      "example": "Check out some interesting books from the library."
+    },
+    {
+      "term": "look after",
+      "translation": "g'amxo'rlik qilmoq, qaramoq",
+      "transcription": "/ˌlʊk ˈæftər/",
+      "example": "Slowing down is one of the best things you can do to look after yourself."
+    },
+    {
+      "term": "cut down on",
+      "translation": "kamaytirmoq",
+      "transcription": "/ˌkʌt ˈdaʊn ɑːn/",
+      "example": "To lose weight, Luke is cutting down on candy."
+    },
+    {
+      "term": "gradually",
+      "translation": "asta-sekin",
+      "transcription": "/ˈɡrædʒuəli/",
+      "example": "Start exercising gradually if you don't want to get hurt."
+    },
+    {
+      "term": "regularly",
+      "translation": "muntazam ravishda",
+      "transcription": "/ˈreɡjələrli/",
+      "example": "Proper exercise which is done regularly can help you stay fit."
+    },
+    {
+      "term": "unnecessary",
+      "translation": "keraksiz, shart bo'lmagan",
+      "transcription": "/ʌnˈnesəseri/",
+      "example": "It's usually unnecessary to spend a lot of money to stay fit."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the October article, what should you do FIRST before starting a fitness plan?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "See your doctor for a physical."
+          },
+          {
+            "id": "b",
+            "text": "Buy expensive fitness equipment."
+          },
+          {
+            "id": "c",
+            "text": "Run ten laps on a track."
+          },
+          {
+            "id": "d",
+            "text": "Stop eating breakfast."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Maqolada aytilgan: \"First, you'd better see your doctor for a physical\" — avval shifokorga ko'rinish kerak.",
+      "topic_tag": "fitness"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The November article says that breakfast is the most important meal of the day.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri: \"Breakfast is the most important meal of the day.\" Nonushtani o'tkazib yubormaslik kerak.",
+      "topic_tag": "healthy food"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence from the article: pulni ko'p sarflash shart emas.",
+      "payload": {
+        "text_template": "It's usually ___ to spend a lot of money to stay fit.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "unnecessary"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Unnecessary* = keraksiz, shart emas. Sog'lom bo'lish uchun ko'p pul sarflash shart emas.",
+      "topic_tag": "fitness"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each vocabulary item with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "lap",
+            "right": "once around a track"
+          },
+          {
+            "left": "to jog",
+            "right": "to run slowly, usually for exercise"
+          },
+          {
+            "left": "activity",
+            "right": "something people do"
+          },
+          {
+            "left": "equipment",
+            "right": "items that are needed for exercise or a job"
+          },
+          {
+            "left": "regularly",
+            "right": "often; following a schedule"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar oktabr sonidagi maqolada uchraydi: lap - aylana, jog - sekin yugurish, equipment - jihozlar.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a correct sentence with IT in the subject position.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "It's"
+          },
+          {
+            "id": "w2",
+            "text": "impossible"
+          },
+          {
+            "id": "w3",
+            "text": "to"
+          },
+          {
+            "id": "w4",
+            "text": "live"
+          },
+          {
+            "id": "w5",
+            "text": "on"
+          },
+          {
+            "id": "w6",
+            "text": "the moon"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "Qolip: It + BE + sifat + to-infinitive. \"It's impossible to live on the moon.\"",
+      "topic_tag": "it-subject"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct past perfect form: \"When class started today, I ___ already eaten breakfast.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "had"
+          },
+          {
+            "id": "c",
+            "text": "was"
+          },
+          {
+            "id": "d",
+            "text": "did"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Past perfect = **had** + V3. Nonushta dars boshlanishidan oldin bo'lgan, shuning uchun *had eaten*.",
+      "topic_tag": "past perfect"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Give strong advice. Fill in the missing word: pasportni unutmaslik kerak.",
+      "payload": {
+        "text_template": "You'd better ___ forget your passport!",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "not"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor shakli: **had better not** + asosiy fe'l. \"You'd better not forget your passport!\"",
+      "topic_tag": "had better"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"I have awful flu symptoms.\" What is the best advice?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Why don't you go to the doctor?"
+          },
+          {
+            "id": "b",
+            "text": "Why not borrow mine?"
+          },
+          {
+            "id": "c",
+            "text": "Why don't you try the salad?"
+          },
+          {
+            "id": "d",
+            "text": "Why not ask Linda, too?"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Gripp alomatlari bo'lsa, eng mos maslahat — shifokorga borish: *Why don't you go to the doctor?*",
+      "topic_tag": "giving advice"
+    }
+  ]
+}

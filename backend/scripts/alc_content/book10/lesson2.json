@@ -1,0 +1,249 @@
+{
+  "book": 10,
+  "lesson": 2,
+  "title": "Have You Met?",
+  "title_uz": "Tanishtirib qo'yaymi?",
+  "skill": "speaking",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Have You Met?\n\nBu darsda xarid qilish joylari haqida gapirishni va odamlarni bir-biriga odob bilan tanishtirishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **stores, shops, and shopping centers**\n- greet people and make **polite introductions**\n- use an **adjective + to-infinitive**: *We're ready to go.*\n- use a **verb + gerund**: *She enjoys singing.*\n- use **prepositions of location**: *The parking lot is next to the building.*\n- write and outline a **paragraph**\n\n**Useful phrases for introductions:**\n\n- Have you met Lt Grant?\n- Let me introduce you to Lt Grant.\n- I'd like you to meet Lt Grant.\n- How do you do?\n- It's a pleasure to meet you.\n- It's nice / good to meet you.\n- Good to know you."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Where do you go shopping?\n\nSavdo markazi reklamasini o'qing. Yangi so'zlar qalin berilgan.\n\n**TOWN SQUARE SHOPPING CENTER**\n\nTown Square has your favorite stores and **shops**. Everything you're looking for is in one place. We're easy to get to, and our big **parking lot** makes parking easy too. You can do more than just shop here. Do your banking, have lunch or **supper**, and shop from 9:00 to 9:00 any day of the week. **Decide** to visit Town Square today!\n\n**The stores at Town Square:**\n\n- **Clark's Department Store** - we've got everything for the home and family. You'll find all you need here.\n- **Long & Tall** - over 6 feet tall? More than 180 pounds? We're the men's **clothing store** for you.\n- **Town Square Cafeteria** - good, healthy, home-made food. Stop in for breakfast, lunch, supper, or one of our delicious desserts.\n- **24/7 Supermarket** - we're open 24/7. Shop here for the best **variety** of fruits and vegetables in town.\n- **Short Cuts** - we cut it like you want it. Haircuts for **adults** and children.\n- **My Photo Shop** - we sell cameras, film, and more. Learn how to take great pictures in our weekly photo classes.\n- **Silver Dollar Discount Store** - why pay more? Everything costs a dollar. Nothing more, nothing less.\n- **Western Bank** - your friendly **neighborhood** bank. Come to us for all your banking needs.\n- **Arnold's Gym** - need to lose a few pounds? Want to get stronger? We'll help you do both."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "mall", "uz": "savdo markazi"},
+        {"en": "supermarket", "uz": "oziq-ovqat do'koni"},
+        {"en": "department store", "uz": "univermag"},
+        {"en": "discount store", "uz": "chegirmali do'kon"},
+        {"en": "cafeteria", "uz": "oshxona, kafeteriy"},
+        {"en": "parking lot", "uz": "avtoturargoh"},
+        {"en": "escalator", "uz": "eskalator"},
+        {"en": "elevator", "uz": "lift"},
+        {"en": "supper", "uz": "kechki ovqat"},
+        {"en": "variety", "uz": "xilma-xillik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Inside a department store\n\nUnivermagda qaysi qavatda nima borligini so'rash va aytish. *Upstairs* - yuqorida, *downstairs* - pastda.\n\n**DIRECTORY**\n\n- **Basement:** furniture, appliances\n- **1st floor:** women's clothes; shoes, belts, wallets\n- **2nd floor:** men's clothes, children's clothes\n- **3rd floor:** bed and bath, kitchen\n- **4th floor:** sports and cameras, cafeteria\n\nEscalators, elevators, and **stairs** go to all **floors**.\n\n**Student 1:** I need a man's raincoat. Which floor is it on?\n**Student 2:** Men's clothes are on the second floor. You can take the escalator **up**.\n**Student 1:** And where can I get coffee and cake?\n**Student 2:** The cafeteria is on the fourth floor.\n\nMy favorite shopping **mall** has three floors. Most people like to take the escalator from one floor to the next, but you can also walk **up** or **down** the stairs. Sometimes I go **upstairs** with the escalator, and then go back **downstairs** on foot."
+    },
+    {
+      "type": "text",
+      "md": "## Listening: Identifying syllable stress\n\nSo'zdagi urg'uli bo'g'in balandroq, kuchliroq va uzunroq aytiladi. Quyidagi so'zlarni ovoz chiqarib o'qing va urg'uni his qiling.\n\n**Urg'u 1-bo'g'inda:** *fa*-vor-ite, *op*-er-ate, *care*-ful-ly, *o*-pen-ing, *an*-y-one\n\n**Urg'u 2-bo'g'inda:** an-*oth*-er, re-*mem*-ber, o-*pin*-ion, ex-*pen*-sive\n\n**Urg'u oxirgi bo'g'inda:** af-ter-*noon*, un-der-*stand*\n\n**How do you say the word *favorite*?** - FA-vor-ite. Uch bo'g'in, urg'u birinchi bo'g'inda."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using an adjective + to-infinitive\n\nBa'zi sifatlardan keyin *to* + fe'l keladi: **afraid, glad, happy, pleased, ready, sorry, upset**.\n\n**Are you afraid to fly?** - No, I'm not afraid to fly.\n\n- Linda **is ready to go** home.\n- Linda **isn't ready to go** home.\n\n**Examples:**\n\n- We aren't **ready to eat**.\n- She's **glad to meet** Paul.\n- Harry is **happy to have** a new car.\n- Jane wasn't **afraid to drive** at night.\n- He will be **upset to see** his phone bill.\n- I was **sorry to hear** about your problem.\n- They weren't **pleased to work** on Saturday.\n\n**Combining two sentences:**\n\n- We missed our flight. We were upset. -> We were **upset to miss** our flight.\n- June found her wallet. She was glad. -> June was **glad to find** her wallet.\n- I'm here today. I'm pleased. -> I'm **pleased to be** here today.\n\n**In a dialog:**\n\n**Judith:** Is she happy to go to Moscow?\n**Sally:** Yes, but she's also sorry to leave her job here.\n**Judith:** When will she be ready to leave?\n**Sally:** She'll be ready to travel early next month."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "afraid", "uz": "qo'rqadigan"},
+        {"en": "glad", "uz": "xursand"},
+        {"en": "pleased", "uz": "mamnun"},
+        {"en": "ready", "uz": "tayyor"},
+        {"en": "upset", "uz": "xafa, asabiy"},
+        {"en": "polite", "uz": "odobli"},
+        {"en": "alone", "uz": "yolg'iz"},
+        {"en": "neighbor", "uz": "qo'shni"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Making polite introductions\n\nOdamlarni tanishtirishning rasmiy va norasmiy usullari. Harbiy muhitda unvon va familiya ishlatiladi.\n\n**Major:** Colonel Carter, let me introduce Captain Green to you. He's new here. Colonel Carter, this is Captain Green.\n**Colonel:** How do you do, Captain Green?\n**Captain:** How do you do, sir?\n\n---\n\n**Col Lee:** John, have you met Major Fry?\n**Col Ray:** No, I haven't.\n**Col Lee:** I'd like to introduce him to you. Colonel Ray, I'd like you to meet Major Fry.\n**Col Ray:** It's good to know you, Major Fry.\n**Maj Fry:** It's a pleasure to meet you, sir.\n\n**Rules for polite introductions:**\n\n1. Speak to and look at the woman, or the older person, first.\n2. Tell that person the other person's full name.\n3. Then, tell the second person the first person's title and last name.\n4. During the **introduction**, the younger person is supposed to speak and answer questions **politely**.\n5. A man is supposed to wait until the woman offers her hand to **shake**."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Meeting a new neighbor\n\nQo'shnilar bilan tanishuv dialogi. *Receive, neighborhood, alone, write down* so'zlariga e'tibor bering.\n\n**Sue:** Hi, Liz. I'd like you to meet June. She's my new **neighbor**.\n**Liz:** Hello, June. It's nice to meet you.\n**June:** It's a pleasure to meet you, too.\n**Liz:** What do you think of our **neighborhood**?\n**June:** I like it. Sue is introducing me to the neighbors. Everyone is so friendly.\n**Sue:** Yes, that's why I like living here, too. **Everybody** knows each other. They are always ready to help out. I'm sure you'll **receive** lots of help while you're moving in.\n**June:** That's great. I was afraid to move here **alone**, but now I see there's nothing to worry about.\n**Liz:** That's right. I need to go now, but first, let me **write down** my phone number for you. Call me any time you need help.\n\n**Word meanings:**\n\n- **everybody** = all the people\n- **rule** = something you must do\n- **neighbors** = the people who live near you\n- **receive** = to get\n- **neighborhood** = a small part of town where people live\n- **alone** = without anyone else"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using a verb + gerund\n\nFe'lga *-ing* qo'shilsa gerund hosil bo'ladi. Quyidagi fe'llardan keyin gerund keladi: **begin, enjoy, finish, like, mind, start, stop**.\n\nBrian **began using** computers at work. He immediately **enjoyed working** with them. They helped him work faster and better. Soon, he **started thinking** about buying a computer for his home.\n\nFirst, he read a book about computers. After that, he **began shopping** for a computer. He didn't **stop shopping** until he found just the right one.\n\nWhen Brian is at home, he **likes sending** e-mail to friends and family. He also **likes receiving** e-mail. Brian usually doesn't go to bed until he **finishes answering** every e-mail.\n\n- Brian **enjoys receiving** e-mail.\n- Brian **doesn't enjoy receiving** e-mail.\n\n**In dialogs:**\n\n**George:** Do you enjoy playing football?\n**Mia:** No, I don't like football.\n**George:** What do you enjoy playing?\n**Mia:** I enjoy playing soccer.\n\n**Stan:** Do you think they mind driving us to the airport?\n**Mary:** No, I don't think they mind driving us there.\n\n**Questions and answers:**\n\n- Does Ted enjoy sleeping late on Saturday? - Yes, Ted enjoys sleeping late on Saturday.\n- When did they finish studying for the test? - They finished studying at midnight.\n- How old was Lora when she began speaking English? - She was six when she began speaking English."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "escalator", "uz": "eskalator"},
+        {"en": "elevator", "uz": "lift"},
+        {"en": "neighbor", "uz": "qo'shni"},
+        {"en": "introduce", "uz": "tanishtirmoq"},
+        {"en": "receive", "uz": "olmoq, qabul qilmoq"},
+        {"en": "polite", "uz": "odobli"},
+        {"en": "supper", "uz": "kechki ovqat"},
+        {"en": "decide", "uz": "qaror qilmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using prepositions of location\n\nJoy predloglari narsaning qayerda ekanini bildiradi: *at, on, in, by, near, below, above, under, behind, in front of, in back of, across from, next to*.\n\n**At the mall:**\n\n- Enjoy shopping **at** the mall.\n- The first floor is **below** the second floor.\n- Customer service is **on** the ground floor.\n- The movie theater is **by** the food court.\n- The restrooms are **on** the second floor **near** the travel agency.\n- The stairs are **in** the parking garage.\n- More stairs are **in back of** the food court.\n- The escalator is **in front of** the sports superstore.\n- The bookstore is **across from** the toy store.\n- The pet shop is **next to** the card shop.\n- The home and garden store is **above** the movie theater.\n- The phone shop is **under** the kitchen store.\n- The discount store is **behind** the mall.\n\n**Asking and answering:**\n\n**Student 1:** Is the movie theater above the home and garden store?\n**Student 2:** No, the movie theater is below the home and garden store."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Outlining a paragraph\n\nParagrafni o'qing, so'ng uning asosiy fikrlarini reja (outline) ko'rinishida ajratib oling.\n\n**The Internet**\n\nOne of the best things about the Internet is that it puts the world at your fingertips. The Internet lets you chat, or talk, with people on the other side of the earth. You can make new friends and find out interesting things about the places they come from. The Internet also lets you send e-mails to family and friends with only a quick push of a button. Finally, the Internet lets you shop from home. When you shop on the Internet, you don't have to worry about traffic and parking. Internet shopping saves you time and money! Go online. Open your window to the world.\n\n**Outline:**\n\n- **A. The Internet lets you chat with people far away.**\n  1. You can make new friends.\n  2. You can find out about their places.\n- **B. The Internet lets you send e-mail.**\n  1. You write to family and friends.\n  2. It takes only a quick push of a button.\n- **C. The Internet lets you shop from home.**\n  1. You don't worry about traffic and parking.\n  2. It saves you time and money."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play introductions with two partners. Student A introduces Student B to Student C. Use: Have you met ... ? / Let me introduce ... / I'd like you to meet ... . Answer with: How do you do? / It's a pleasure to meet you. / It's nice to meet you, too. Uchta rol o'ynang: Captain Steve Ward, Colonel Dan Brown va Captain Sarah King. Captain King bugun yangi bazaga keldi; u Captain Ward'ni oldingi bazadan biladi va Colonel Brown qo'l ostida ishlaydi.",
+      "reference": "Capt Ward: Colonel Brown, have you met Captain Sarah King? She arrived today. Col Brown: No, I haven't. How do you do, Captain King? Capt King: How do you do, sir? It's a pleasure to meet you. I'm glad to work for you. Col Brown: Good to know you. Welcome to the base."
+    },
+    {
+      "type": "writing",
+      "prompt": "Fill out an e-form and write about a problem. You ordered some clothes from an online store last week. They arrived today, but they are the wrong size and color. Write 4-6 sentences describing your problem politely. Onlayn do'konga muammoingiz haqida xat yozing: nima buyurtma qilgansiz, qachon kelgan, nima noto'g'ri va nima qilishlarini so'raysiz. *I'm sorry to ... , I'd be happy to ... , Could you please ... * iboralaridan foydalaning."
+    }
+  ],
+  "vocab": [
+    {"term": "mall", "translation": "savdo markazi", "transcription": "/mɔːl/", "example": "My favorite shopping mall has three floors."},
+    {"term": "shopping center", "translation": "savdo majmuasi", "transcription": "/ˈʃɑːpɪŋ ˈsentər/", "example": "Town Square Shopping Center has your favorite stores."},
+    {"term": "department store", "translation": "univermag", "transcription": "/dɪˈpɑːrtmənt stɔːr/", "example": "The department store has everything for the home and family."},
+    {"term": "discount store", "translation": "chegirmali do'kon", "transcription": "/ˈdɪskaʊnt stɔːr/", "example": "At the discount store, everything costs a dollar."},
+    {"term": "supermarket", "translation": "oziq-ovqat do'koni", "transcription": "/ˈsuːpərmɑːrkɪt/", "example": "Shop at the supermarket for the best variety of fruits."},
+    {"term": "cafeteria", "translation": "oshxona, kafeteriy", "transcription": "/ˌkæfəˈtɪriə/", "example": "Stop in at the cafeteria for breakfast or supper."},
+    {"term": "parking lot", "translation": "avtoturargoh", "transcription": "/ˈpɑːrkɪŋ lɑːt/", "example": "Our big parking lot makes parking easy."},
+    {"term": "escalator", "translation": "eskalator", "transcription": "/ˈeskəleɪtər/", "example": "Most people like to take the escalator to the next floor."},
+    {"term": "elevator", "translation": "lift", "transcription": "/ˈelɪveɪtər/", "example": "Escalators, elevators, and stairs go to all floors."},
+    {"term": "stairs", "translation": "zinapoya", "transcription": "/sterz/", "example": "You can also walk up or down the stairs."},
+    {"term": "floor", "translation": "qavat", "transcription": "/flɔːr/", "example": "Men's clothes are on the second floor."},
+    {"term": "supper", "translation": "kechki ovqat", "transcription": "/ˈsʌpər/", "example": "Have lunch or supper at Town Square."},
+    {"term": "variety", "translation": "xilma-xillik, tanlov", "transcription": "/vəˈraɪəti/", "example": "We have the best variety of fruits and vegetables in town."},
+    {"term": "adult", "translation": "katta yoshli odam", "transcription": "/əˈdʌlt/", "example": "Short Cuts gives haircuts for adults and children."},
+    {"term": "neighbor", "translation": "qo'shni", "transcription": "/ˈneɪbər/", "example": "I'd like you to meet June. She's my new neighbor."},
+    {"term": "neighborhood", "translation": "mahalla, atrof", "transcription": "/ˈneɪbərhʊd/", "example": "What do you think of our neighborhood?"},
+    {"term": "introduce", "translation": "tanishtirmoq", "transcription": "/ˌɪntrəˈduːs/", "example": "Let me introduce Captain Green to you."},
+    {"term": "introduction", "translation": "tanishtiruv", "transcription": "/ˌɪntrəˈdʌkʃən/", "example": "During the introduction, answer questions politely."},
+    {"term": "receive", "translation": "olmoq, qabul qilmoq", "transcription": "/rɪˈsiːv/", "example": "You'll receive lots of help while you're moving in."},
+    {"term": "polite", "translation": "odobli, muomalali", "transcription": "/pəˈlaɪt/", "example": "Children are supposed to answer adults' questions politely."},
+    {"term": "alone", "translation": "yolg'iz", "transcription": "/əˈloʊn/", "example": "I was afraid to move here alone."},
+    {"term": "decide", "translation": "qaror qilmoq", "transcription": "/dɪˈsaɪd/", "example": "Decide to visit Town Square today."},
+    {"term": "mind", "translation": "e'tiroz bildirmoq", "transcription": "/maɪnd/", "example": "Do you think they mind driving us to the airport?"},
+    {"term": "rule", "translation": "qoida", "transcription": "/ruːl/", "example": "A rule is something you must do."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "You want to buy fruits and vegetables. Where do you go?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the supermarket"},
+          {"id": "b", "text": "the clothing store"},
+          {"id": "c", "text": "the photo shop"},
+          {"id": "d", "text": "the bank"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Meva va sabzavot oziq-ovqat do'konida (supermarket) sotiladi.",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "true_false",
+      "prompt": "At the Silver Dollar Discount Store everything costs one dollar.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Reklamada shunday deyilgan: \"Everything costs a dollar. Nothing more, nothing less.\"",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the gerund form of the verb in brackets.",
+      "payload": {
+        "text_template": "Brian enjoys ___ (receive) e-mail, and he doesn't stop ___ (shop) until he finds the right computer.",
+        "blanks": [
+          {"id": 1, "accepted": ["receiving"], "case_sensitive": false},
+          {"id": 2, "accepted": ["shopping"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Enjoy va stop fe'llaridan keyin gerund (-ing) keladi: receiving, shopping.",
+      "topic_tag": "gerunds"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "everybody", "right": "all the people"},
+          {"left": "rule", "right": "something you must do"},
+          {"left": "receive", "right": "to get"},
+          {"left": "alone", "right": "without anyone else"},
+          {"left": "neighborhood", "right": "a small part of town where people live"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kitobdagi ta'riflar bilan so'zlarni moslashtiramiz.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a polite answer to an introduction.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "It's"},
+          {"id": "w2", "text": "a"},
+          {"id": "w3", "text": "pleasure"},
+          {"id": "w4", "text": "to"},
+          {"id": "w5", "text": "meet"},
+          {"id": "w6", "text": "you"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "\"It's a pleasure to meet you.\" - tanishganda aytiladigan odobli javob.",
+      "topic_tag": "introductions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "We missed our flight. We were upset. Combine the sentences.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "We were upset to miss our flight."},
+          {"id": "b", "text": "We were upset missing our flight."},
+          {"id": "c", "text": "We were upset to missed our flight."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Upset, glad, ready kabi sifatlardan keyin to + fe'lning boshlang'ich shakli keladi.",
+      "topic_tag": "adjective-to-infinitive"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a preposition of location.",
+      "payload": {
+        "text_template": "The pet shop is next ___ the card shop, and the bookstore is across ___ the toy store.",
+        "blanks": [
+          {"id": 1, "accepted": ["to"], "case_sensitive": false},
+          {"id": 2, "accepted": ["from"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Joy predloglari: next to (yonida), across from (ro'parasida).",
+      "topic_tag": "prepositions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct form: \"Are you ready ___ to the party now?\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "to go"},
+          {"id": "b", "text": "going"},
+          {"id": "c", "text": "go"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ready sifatidan keyin to-infinitive keladi: ready to go.",
+      "topic_tag": "adjective-to-infinitive"
+    }
+  ]
+}

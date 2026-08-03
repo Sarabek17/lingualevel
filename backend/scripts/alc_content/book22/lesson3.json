@@ -1,0 +1,255 @@
+{
+  "book": 22,
+  "lesson": 3,
+  "title": "A Weekend Project",
+  "title_uz": "Dam olish kunidagi loyiha",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# A Weekend Project\n\n*Bu darsda o'z qo'lingiz bilan qushlar uychasini (birdhouse) yasashni o'rganamiz. Asosiy mavzu — asboblar, materiallar va ish bosqichlarini ingliz tilida tushuntirish.*\n\n**In this lesson you will learn how to:**\n\n- name common tools and materials: *hammer, saw, drill, pliers, shovel, nails, glue*;\n- explain what a tool is used **for**;\n- use *(that)* noun clauses after verbs like *believe, think, know, decide*;\n- use **do / does / did** to make a statement stronger;\n- build adjectives with the suffixes **-ful** and **-less**.\n\n### Language function\n\n**Q:** What tools and materials do I need to build a fence?\n**A:** You need boards and nails. You need a saw to cut the boards and a hammer to drive the nails.\n\n*Eslatma: \"do-it-yourself project\" — o'z qo'ling bilan bajariladigan ish; \"handyman\" — uy ishlarini o'zi uddalaydigan usta.*"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: identifying the correct pronoun referent\n\n*Har bir olmosh qaysi so'zga ishora qilyapti? Diqqat bilan o'qing.*\n\n### Text 1 — military vehicles\n\nWhen traveling in a military vehicle, the following procedures must be followed: The vehicle can be operated only by a qualified driver. **It** must be inspected every 24 hours. Also, Form 2878 must be filled out. **It** includes questions about the location of the spare tire, tire-changing equipment, the first-aid kit, and the fire extinguisher.\n\n> **It** (line 2) = *the vehicle*\n> **It** (line 3) = *Form 2878*\n\n### Text 2 — a breakdown during an operation\n\nIf a vehicle breaks down during an operation, first attempt to repair **it**. If the vehicle cannot be repaired, tow it. If the vehicle cannot be towed, two people must remain to defend the vehicle. Be certain that **they** have the necessary equipment, food, and water. If the vehicle could fall into enemy hands, destroy or disable **it**.\n\n> **it** (line 1) = *the vehicle*\n> **they** (line 3) = *the two people*\n> **it** (line 4) = *the vehicle*\n\n*Maslahat: olmosh odatda o'zidan oldingi eng yaqin mos otni almashtiradi, lekin ma'noni ham tekshiring.*"
+    },
+    {
+      "type": "text",
+      "md": "## Building a birdhouse: what you need\n\nThis birdhouse is a do-it-yourself project for beginning **carpenters** of all ages. It requires some basic tools and woodworking skills and just a few hours in the **workshop**. The finished birdhouse will bring **beauty** to your backyard. More importantly, it will attract colorful birds with their lively songs and interesting behaviors.\n\n### Tools\n\n**Required:**\n\n- power **drill**\n- screwdriver\n- **hammer**\n- hand **saw** or circular saw\n\n**Optional:**\n\n- **pliers**\n- **scissors** (for metal)\n- **shovel**\n\n### Materials and equipment\n\n**Required:**\n\n- safety **goggles**\n- **nails**\n- wood **glue**\n- **sandpaper**\n- 2 small hinges and a small latch\n- a **board** 1/2 inch thick\n\n**Optional:**\n\n- 2 **bolts** with nuts\n- an 8-foot metal pole\n- bird-safe paint and a paint brush\n- copper sheet metal\n\n### Practice: advertisements\n\n1. **Flooring World** — If you're tired of carpet in your living room, try a beautiful hardwood floor! Stop by our store to see our variety of natural wood and artificial **boards**.\n2. **Great-Feeling Skin** — Does your skin feel more like **sandpaper** than the smooth skin you were born with?\n3. **Stick No More** — Are you looking for a cleaning product that can remove **glue** and other sticky substances?\n4. **Garage Solutions** — Turn your disorganized garage into a terrific **workshop**. Purchase our shelves and tables to hold all your tools and equipment.\n5. **Greencare** — Increase the **beauty** of your home by using our Greencare yard system.\n6. **Bob's Hardware** — We have a huge selection of all types of fasteners. Purchase **bolts** by the piece or by the box at unbelievable prices.\n7. **Safety First** — Check out our selection of safety products online. You could win a pair of protective **goggles** just for visiting our website!\n8. **Help Wanted** — We're looking for skilled **carpenters** to make kitchen cabinets. Good hours and great pay!"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        { "en": "hammer", "uz": "bolg'a" },
+        { "en": "saw", "uz": "arra" },
+        { "en": "drill", "uz": "parma" },
+        { "en": "pliers", "uz": "ombur" },
+        { "en": "shovel", "uz": "belkurak" },
+        { "en": "nail", "uz": "mix" },
+        { "en": "glue", "uz": "yelim" },
+        { "en": "goggles", "uz": "himoya ko'zoynagi" },
+        { "en": "board", "uz": "taxta" },
+        { "en": "bolt", "uz": "bolt" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I believe (that) you are right.\n\n*Ba'zi fe'llardan keyin **that** bilan boshlanadigan ergash gap to'ldiruvchi vazifasini bajaradi. Kundalik nutqda **that** ko'pincha tushirib qoldiriladi.*\n\n### Structure\n\n> **subject + main verb + (that) + subject + verb + other words**\n\nVerbs of mental activity or communication take *(that)* noun clauses:\n\n**believe, think, know, doubt, imagine, predict, show, indicate, suggest, point out, decide, agree, realize, forget, recognize, conclude, understand, announce, explain, notice, expect**\n\n- Scientists believe **(that)** the air will become cleaner.\n- The facts show **(that)** there isn't a problem.\n- The jury decided **(that)** the man was guilty.\n\n### Match question and answer\n\n**Q:** Did Jon announce he's retiring?\n**A:** Yes, he told us last week.\n\n**Q:** Is living in the US expensive?\n**A:** No, data shows costs are decreasing.\n\n**Q:** Will it rain next week?\n**A:** Yes, the weatherman predicted that there will be thunderstorms.\n\n**Q:** How do the workers feel about the new policy?\n**A:** They don't think that it's a good idea.\n\n### Combine the two sentences into one\n\n1. The recruit doesn't realize **(that)** basic training will be tough.\n2. Did you forget **(that)** the schedule has changed?\n3. Many people agree **(that)** soccer is the world's most popular sport.\n4. The teacher recognizes **(that)** Diane is a good student.\n5. The police concluded **(that)** the man's death wasn't an accident.\n6. Do you understand **(that)** I only wanted to help you?"
+    },
+    {
+      "type": "text",
+      "md": "## Safety and tool care\n\n*Ustaxonada ishlashdan oldin xavfsizlik qoidalarini o'qing.*\n\n### Important safety note\n\n**Adhere to** all safety rules in your workshop. Always read the operating instructions for power tools. Inspect them before each use for **bare** wires or other damage. Use all power tools with caution, and do not allow children to use such **devices**. Children should always be closely supervised in a workshop. Put on safety **goggles** before using any tools.\n\n### Tool care\n\nBe sure to keep your hand tools clean and sharp. **Rust** can form quickly on metal tools and slowly eat away their sharp edges. Wipe off dirt after each use, and remove any rust with **coarse** sandpaper. **Blunt** tools require more work and are not as safe to use as sharp ones. Sharpen tools when needed.\n\n### Useful opposites\n\n- **grip** tightly ↔ hold loosely\n- **join** ↔ take apart\n- **clockwise** ↔ counterclockwise\n- **coarse** ↔ fine\n- **dig** ↔ fill\n- **blunt** ↔ sharp\n- **bare** ↔ painted / covered\n- **stationary** ↔ movable"
+    },
+    {
+      "type": "text",
+      "md": "## Assembling the birdhouse\n\n*Bosqichma-bosqich yig'ish yo'riqnomasi. Buyruq maylidagi fe'llarga e'tibor bering.*\n\n1. Measure and mark the boards according to the diagram, and then **saw** them to size. If using a hand saw, move it **back and forth** in an even **motion**. Using a circular saw will **enable** you to cut the boards more quickly.\n2. Using a 1.5-inch drill attachment, **bore** a hole into Board A. This will allow **entry** into the birdhouse.\n3. **Join** the bottom edge of Board A to the short edge of Board G. **Drill** two very small holes through the bottom where the boards meet. Apply wood **glue** to the edges of the two pieces of wood, and hold them together until they begin to **adhere** to each other.\n4. With the **hammer**, **drive** a small **nail** into each of the holes. Repeat Steps 3-4 until the back and both sides (Boards B, E, and F) are joined together.\n5. To make the roof, glue the bigger, **stationary** roof piece (Board C) to the top of the birdhouse. Drill four small holes, and nail the board into place. Attach the two small hinges to the top edge of the roof with screws. Then attach the smaller, movable roof piece (Board D) to the hinges.\n6. Finally, to keep the roof closed, attach the latch to the bottom edge of the movable side of the roof and the side of the birdhouse.\n\n### True or false?\n\n1. Check that all power tool wires are insulated and undamaged. — **True**\n2. Move the hand saw in only one direction. — **False.** Move it back and forth.\n3. When you saw a board in half, use a smooth motion. — **True**\n4. A 0.5-inch hole should be made for the entry. — **False.** Use a 1.5-inch drill attachment.\n5. Join the edges of Boards A and G before attaching the roof. — **True**\n6. Drive glue into the boards to keep them together. — **False.** You drive nails; you apply glue.\n7. Wait until the glue begins to adhere before you continue driving the nails. — **True**\n\n### Synonyms\n\n1. Use that power tool to **drill** a hole in this board. (= bore)\n2. Many people use **bare** wood to build fences. (= unpainted)\n3. This sandpaper is **coarse**. (= made of large pieces of sand)\n4. It is hard to stop the forward **motion** of a large vehicle.\n5. Maxine is a **carpenter**. (= a person who builds things from wood)\n6. The small trees are moving **back and forth** in the wind.\n7. This special **device** can be used instead of a hammer to drive nails.\n8. My husband has a **workshop** where he makes things out of wood or metal."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        { "en": "HAMMER", "uz": "bolg'a" },
+        { "en": "SHOVEL", "uz": "belkurak" },
+        { "en": "PLIERS", "uz": "ombur" },
+        { "en": "GOGGLES", "uz": "himoya ko'zoynagi" },
+        { "en": "CARPENTER", "uz": "duradgor" },
+        { "en": "WORKSHOP", "uz": "ustaxona" },
+        { "en": "SANDPAPER", "uz": "nadjak qog'oz" },
+        { "en": "DEVICE", "uz": "qurilma" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: summarizing information from an outline\n\n*Yaxshi xulosa rejadagi barcha asosiy qismlarni qamrab oladi va bitta qismga urg'u bermaydi.*\n\n### Outline: three types of parents\n\n1. **The friend** — provides guidance, not punishment; children learn from mistakes\n2. **The helicopter** — always around their children; rescues and protects them from a bad world\n3. **The drill sergeant** — uses discipline; children have no choices\n\n### Which summary is best?\n\n- **a. There are three types of parents. These are the friend, the helicopter, and the drill sergeant.** — correct: it covers the whole outline.\n- b. The parent who is a friend lets children learn from their mistakes ... — only one part of the outline.\n- c. The best type of parent is the helicopter ... — an opinion which is not in the outline.\n\n### Now write your own summary\n\n**Three basic styles of learning**\n\n- **Listening** — the learner must hear information and learns by following instructions.\n- **Seeing** — the learner must see examples and learns by following models.\n- **Touching / experiencing** — the learner must do or try something and learns from his or her own mistakes.\n\n**Model summary:** *People learn in three basic ways: by listening to information, by seeing examples, and by doing things themselves.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: He doesn't have a car, but he does have a boat.\n\n*Gapni kuchaytirish yoki qarama-qarshilikni ta'kidlash uchun **do / does / did** yordamchi fe'lini asosiy fe'l oldiga qo'shamiz. Asosiy fe'l bunda asos shaklda qoladi.*\n\n- He doesn't have a car, but he **does** have a boat.\n- I don't like fishing, but I **do** like hunting.\n- I didn't visit New York City last year, but I **did** visit Miami.\n\n### Complete each dialog\n\n**Michael:** Do you need to stop at the bank?\n**Gary:** No, but I **do** need to stop at the post office.\n\n**John:** Why didn't you finish college?\n**Paul:** What do you mean? I **did** graduate from college.\n\n**Alex:** Does Cristiano still work here?\n**Ryan:** He doesn't work here anymore, but he **does** work across the street.\n\n**Owen:** Do we need to wear our uniforms tomorrow?\n**Darren:** Yes. We **do** need to wear them.\n\n### Complete with your own words\n\n1. No, I don't like to go fishing, but I **do like to go hunting**.\n2. No, I didn't go to Paris. However, I **did visit London**.\n3. No, he can't make laws, but he **does sign** them.\n4. My country doesn't have hurricanes, but it **does have** earthquakes.\n5. They didn't take a vacation, but they **did take** a long weekend.\n6. I don't like grammar. On the other hand, I **do enjoy** reading.\n7. No, I didn't have coffee, but I **did have** tea."
+    },
+    {
+      "type": "text",
+      "md": "## Putting the finishing touches on the birdhouse\n\n### Preparing the exterior\n\nSand the rough areas on the outside of the birdhouse with **fine** sandpaper. Don't sand inside the birdhouse, because the baby birds can't climb a smooth surface.\n\nIf your **aim** is to attract birds, it's best to leave the wood **bare**. If you choose to paint it, be sure the paint is safe for birds. Allow the paint to dry before hanging the house.\n\nFinally, if you'd like to add a metal roof, use the pair of sheet-metal **scissors** to cut the copper into one-inch strips which are the width of the roof. Using the hammer and small nails, attach the strips one by one, starting at the peak of the roof.\n\n### Hanging the birdhouse\n\nThis type of birdhouse should be hung five feet above the ground so that birds won't be defenseless against cats and other animals. It can be hung on a fence, from a tree, or on a pole.\n\nIf you want to install a pole, **dig** a hole three feet deep in the ground with the **shovel**. Drill two holes through the back of the birdhouse and the top of the pole. Insert the bottom **tip** of the pole into the hole, and replace all the dirt. Put **bolts** through the holes in the back of the birdhouse and the pole. Attach a nut to each bolt. To tighten, **grip** the nut with the pair of pliers, and turn the bolt **clockwise** with a screwdriver.\n\n> Remember: right is tight — turn **clockwise**; left is loose — turn **counterclockwise**.\n\n### Maintenance note\n\nIn the spring, simply wait for a pair of birds to move in. When all the baby birds have moved out after the nesting season, be sure to lift the roof and remove the old nest. With a little maintenance, this birdhouse will add beauty to your yard and provide needed shelter for a family of birds each spring.\n\n### Put the steps in order — hanging the birdhouse from a pole\n\n1. Using a shovel, dig a three-foot hole into the ground.\n2. Bore two holes into the back of the birdhouse and the top of the pole.\n3. Then, put the tip of the pole into the hole and fill with dirt.\n4. Put bolts through the holes in the birdhouse and pole, and tighten.\n\n### Verb groups\n\n- **to make a hole:** bore, drill, dig\n- **to attach things:** join, glue, adhere, drive (nails)\n- **other:** saw, sand, grip"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Put on safety goggles before using any tools.",
+        "Use a hammer to drive the nails.",
+        "Turn the bolt clockwise with a screwdriver.",
+        "Dig a hole three feet deep with the shovel.",
+        "I believe that you are right.",
+        "He doesn't have a car, but he does have a boat."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: changes in word stress determined by context\n\n*Ba'zi qo'shma so'zlarda urg'u gapdagi vazifasiga qarab siljiydi. Sifat sifatida ot oldida kelganda urg'u odatda birinchi qismga tushadi.*\n\n### Usual stress vs. stress in a sentence\n\n- impo**LITE** → He's an impo**LITE** boy.\n- out-of-**STATE** → I have an **OUT**-of-state license.\n\n### Listen and mark the stress\n\n**A:** Is your flight over**NIGHT**?\n**B:** Yes, it's an **O**vernight flight.\n\n**A:** Are you hard**WORK**ing?\n**B:** Yes, I'm a **HARD**working guy.\n\n**A:** Can we swim in**DOORS**?\n**B:** Sure. The hotel has an **IN**door pool.\n\n**A:** Can I take a shower down**STAIRS**?\n**B:** Yes. We have a **DOWN**stairs bathroom.\n\n### Practice with a partner\n\n**A:** Does this street go two **WAYS**?\n**B:** Yes, it's a **TWO**-way street.\n\n**A:** Is your kitchen up**STAIRS**?\n**B:** Yes, we have an **UP**stairs kitchen.\n\n**A:** Have you been over**SEAS**?\n**B:** No, I've never taken an **O**verseas trip.\n\n**A:** Is your daughter four**TEEN**?\n**B:** Yes, she's a **FOUR**teen-year-old girl."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: adding -ful and -less to make adjectives\n\n*Otga **-ful** qo'shsak \"to'la, shunga ega\" ma'nosini, **-less** qo'shsak \"...siz\" ma'nosini beradi.*\n\n> beauty + **-ful** = beautiful (full of beauty)\n> care + **-less** = careless (without care)\n\n### Goodbye to Chief Salgado\n\nOn Tuesday, the Air Force will lose one of its most **hardworking** airmen when Chief Master Sergeant Juan Salgado officially retires. Chief Salgado is respected by his co-workers for his **thoughtful** management of personnel and general **helpfulness** to everyone. His commanding officer, Colonel Joseph P. Rushdon, said, \"I know that Chief Salgado has been feeling **restless**, wanting to spend his days fishing and playing with his grandchildren, but we will miss him. He's had a **successful** tour of duty here, and the work he's done for our organization has been **priceless**.\"\n\n### Words that take BOTH suffixes with opposite meanings\n\n*care, color, power, thought, hope, meaning, pain, use, doubt*\n\n1. Lt Bayo is **careless** in his work. He never checks it.\n2. These flags are so **colorful**. They're really beautiful!\n3. There's nothing we can do. The situation is **hopeless**.\n4. Kate's job is **meaningful** because she teaches children.\n5. I may have broken my ankle. It's really **painful**.\n6. I don't make big decisions at work. I'm **powerless** there.\n7. Jack remembered my birthday. He's a **thoughtful** person.\n8. Tom missed his flight. It's **doubtful** that he'll arrive tomorrow.\n\n### Words that take ONLY -ful\n\n*play, success, forget, plenty, wonder, peace, beauty, force*\n\n### Words that take ONLY -less\n\n*life, point, guilt, heart, price, sense, blame, bottom*\n\n1. Everyone talks about Mary's beauty. She's a **beautiful** woman.\n2. Nancy had no blame for the accident. She was **blameless**.\n3. There's no point in doing this easy exercise. It seems **pointless**.\n4. Destroying that house makes no sense. The destruction is **senseless**.\n5. Oscar has had a lot of success in the Air Force. He's **successful**.\n6. Capt Gove forgets everything you tell him. He's a **forgetful** man.\n\n### Both suffixes, but NOT opposites\n\n*help, law, mind, rest, thank*\n\n1. You don't need to think to do this work because it's **mindless**.\n2. Lawrence doesn't know how to fix his car. He feels **helpless**.\n3. Col Collins had a great vacation. It was very **restful**.\n4. Debbie is **thankful** for the wonderful life she has.\n5. This town has many criminals. It's a **lawless** place.\n6. I couldn't sleep last night because I felt too **restless**.\n7. A dictionary is a very **helpful** book.\n8. House cleaning is a **thankless** job. No one seems to appreciate it.\n9. Jenny is **mindful** of Mike's food allergies when she cooks.\n10. Soldiers must always follow **lawful** orders."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Are you a handyman?\n\n*\"Handyman\" — uyda hamma ishni o'zi qiladigan usta. Quyidagi savollarga javob bering.*\n\n### You might be a handyman if you ...\n\n1. own more than 50 tools.\n2. have your own workshop.\n3. enjoy fixing things around the house.\n4. would rather do it yourself than hire someone.\n5. visit home-improvement stores at least once a week.\n6. get calls from your friends and family to fix their things.\n\n**Score:** 5-6 *yes* answers — you're a real handyman, so get to work. 3-4 — you might be a part-time handyman. 0-2 — call a professional.\n\n### Talking about tools\n\n**Ken:** Here's how you repair a chair. First, you take out the old screws. Then, you apply wood glue to the loose joint. After that, you grip the pieces together until the glue adheres.\n**Sara:** What tools do you need to do that?\n**Ken:** Just a screwdriver, some wood glue, and a pair of pliers.\n\n### Compare your workshops\n\n**A:** Do you have a hand saw in your workshop?\n**B:** No, I have a circular saw. Is there a hammer in your workshop?\n**A:** Yes, and I also have a power drill and two pairs of pliers.\n\n*Foydali savollar: What is this tool used for? — It's used for boring holes. / What do I need to build a fence? — You need boards, nails, a saw, and a hammer.*"
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, describe how to build or fix something (a chair, a shelf, a fence, a bicycle tire, a birdhouse). Use the new vocabulary and the transitional words First, Then, After that, Next, Finally. Your partner should ask what tools and materials you need.\n\nO'zbekcha: Sherigingizga biror narsani qanday yasash yoki tuzatishni bosqichma-bosqich tushuntiring; u sizdan qanday asboblar kerakligini so'raydi.",
+      "reference": "A: Here's how you build a simple bookshelf. First, you measure and mark the boards, and then you saw them to size. Then, you bore two small holes where the boards meet. After that, you apply wood glue to the edges and hold the pieces together until they begin to adhere. Next, you drive a nail into each hole with the hammer. Finally, you sand the rough areas with fine sandpaper.\nB: What tools and materials do you need to do that?\nA: You need boards, nails, and wood glue. You need a saw to cut the boards, a drill to bore the holes, and a hammer to drive the nails. And don't forget your safety goggles!"
+    },
+    {
+      "type": "writing",
+      "prompt": "Listen to (or read) a short text about a do-it-yourself project and write the MAIN IDEA in one sentence. Then write a three-sentence summary of the birdhouse project: what you need, how you assemble it, and how you hang it.\n\nO'zbekcha: Matnning asosiy g'oyasini bitta gapda yozing, so'ngra qushlar uychasi loyihasi haqida uch gapli xulosa yozing: nima kerak, qanday yig'iladi va qanday osiladi."
+    },
+    {
+      "type": "text",
+      "md": "## Review of new words from Lesson 3\n\n*To'g'ri javobni tanlang.*\n\n1. I broke the **tip** of my pencil, so I had to sharpen it.\n2. The sand on this beach is very **fine**.\n3. Tighten the bolts by turning them **clockwise**.\n4. William's **aim** is to graduate from college in three years.\n5. All **entries** must be closed during the security exercise.\n6. The rough surface needs to be **sanded**.\n7. Have you ever ridden a **stationary** bicycle?\n8. Some types of birds can **bore** holes in trees.\n\n### Discuss these questions with a partner\n\n1. What electric device could you not live without?\n2. What rules do you think all people should adhere to?\n3. What do you think \"Beauty is only skin deep\" means?\n4. What enables a person to live a happy life?\n5. What is your aim in life?"
+    }
+  ],
+  "vocab": [
+    { "term": "aim", "translation": "maqsad", "transcription": "/eɪm/", "example": "William's aim is to graduate from college in three years." },
+    { "term": "bare", "translation": "bo'yalmagan, yalang'och", "transcription": "/ber/", "example": "If your aim is to attract birds, it's best to leave the wood bare." },
+    { "term": "blunt", "translation": "o'tmas", "transcription": "/blʌnt/", "example": "Blunt tools require more work and are not as safe as sharp ones." },
+    { "term": "board", "translation": "taxta", "transcription": "/bɔːrd/", "example": "Measure and mark the boards, and then saw them to size." },
+    { "term": "bolt", "translation": "bolt", "transcription": "/boʊlt/", "example": "Put bolts through the holes and attach a nut to each bolt." },
+    { "term": "carpenter", "translation": "duradgor", "transcription": "/ˈkɑːrpəntər/", "example": "This project is for beginning carpenters of all ages." },
+    { "term": "clockwise", "translation": "soat mili yo'nalishida", "transcription": "/ˈklɑːkwaɪz/", "example": "To tighten, turn the bolt clockwise with a screwdriver." },
+    { "term": "device", "translation": "qurilma, asbob", "transcription": "/dɪˈvaɪs/", "example": "Do not allow children to use such devices." },
+    { "term": "drill", "translation": "parma; parmalamoq", "transcription": "/drɪl/", "example": "Drill two very small holes where the boards meet." },
+    { "term": "enable", "translation": "imkon bermoq", "transcription": "/ɪˈneɪbl/", "example": "A circular saw will enable you to cut the boards more quickly." },
+    { "term": "glue", "translation": "yelim", "transcription": "/ɡluː/", "example": "Apply wood glue to the edges of the two pieces of wood." },
+    { "term": "goggles", "translation": "himoya ko'zoynagi", "transcription": "/ˈɡɑːɡlz/", "example": "Put on safety goggles before using any tools." },
+    { "term": "grip", "translation": "mahkam ushlamoq", "transcription": "/ɡrɪp/", "example": "Grip the nut with the pair of pliers." },
+    { "term": "hammer", "translation": "bolg'a", "transcription": "/ˈhæmər/", "example": "With the hammer, drive a small nail into each of the holes." },
+    { "term": "nail", "translation": "mix", "transcription": "/neɪl/", "example": "You need a hammer to drive the nails." },
+    { "term": "pliers", "translation": "ombur", "transcription": "/ˈplaɪərz/", "example": "Grip the nut with the pair of pliers." },
+    { "term": "rust", "translation": "zang", "transcription": "/rʌst/", "example": "Rust can form quickly on metal tools." },
+    { "term": "sandpaper", "translation": "nadjak qog'oz", "transcription": "/ˈsændpeɪpər/", "example": "Remove any rust with coarse sandpaper." },
+    { "term": "shovel", "translation": "belkurak", "transcription": "/ˈʃʌvl/", "example": "Dig a hole three feet deep in the ground with the shovel." },
+    { "term": "workshop", "translation": "ustaxona", "transcription": "/ˈwɜːrkʃɑːp/", "example": "Adhere to all safety rules in your workshop." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "I broke the ___ of my pencil, so I had to sharpen it.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "tip" },
+          { "id": "b", "text": "device" },
+          { "id": "c", "text": "bolt" },
+          { "id": "d", "text": "motion" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"tip\" - uchi, uchki qismi. Qalamning uchi sinsa, uni charxlash kerak.",
+      "topic_tag": "vocabulary-tools"
+    },
+    {
+      "type": "true_false",
+      "prompt": "When you use a hand saw, you should move it in only one direction.",
+      "payload": { "answer": false },
+      "points": 1,
+      "explanation": "Noto'g'ri. Yo'riqnomada aytilishicha, qo'l arrasini bir tekis harakatda oldinga-orqaga (back and forth) yuritish kerak.",
+      "topic_tag": "reading-birdhouse"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the noun clause with one word.",
+      "payload": {
+        "text_template": "The jury decided ___ the man was guilty.",
+        "blanks": [
+          { "id": 1, "accepted": ["that"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "\"decide\", \"believe\", \"think\" kabi fe'llardan keyin \"that\" bilan boshlanuvchi ergash gap keladi (og'zaki nutqda tushib qolishi mumkin).",
+      "topic_tag": "grammar-noun-clauses"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each tool with what it is used for.",
+      "payload": {
+        "pairs": [
+          { "left": "hammer", "right": "to drive nails" },
+          { "left": "saw", "right": "to cut boards" },
+          { "left": "drill", "right": "to bore holes" },
+          { "left": "shovel", "right": "to dig a hole in the ground" },
+          { "left": "sandpaper", "right": "to smooth a rough surface" }
+        ]
+      },
+      "points": 1,
+      "explanation": "Har bir asbobning vazifasi \"used to + fe'l\" shaklida ifodalanadi.",
+      "topic_tag": "vocabulary-tools"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make an instruction.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "Turn" },
+          { "id": "w2", "text": "the" },
+          { "id": "w3", "text": "bolt" },
+          { "id": "w4", "text": "clockwise" },
+          { "id": "w5", "text": "with" },
+          { "id": "w6", "text": "a" },
+          { "id": "w7", "text": "screwdriver" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Buyruq gapi: fe'l + to'ldiruvchi + ravish + asbob (with + tool).",
+      "topic_tag": "grammar-imperatives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Water is a ___ liquid. (It has no color.)",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "colorless" },
+          { "id": "b", "text": "colorful" },
+          { "id": "c", "text": "coloring" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"-less\" qo'shimchasi \"...siz\" degan ma'noni beradi: colorless = rangsiz.",
+      "topic_tag": "grammar-ful-less"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a word from the lesson.",
+      "payload": {
+        "text_template": "Right is tight: tighten the bolts by turning them ___.",
+        "blanks": [
+          { "id": 1, "accepted": ["clockwise"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "Boltni mahkamlash uchun soat mili yo'nalishida (clockwise) buraladi; bo'shatish uchun teskari yo'nalishda (counterclockwise).",
+      "topic_tag": "vocabulary-tools"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Some types of birds can ___ holes in trees.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "bore" },
+          { "id": "b", "text": "dig" },
+          { "id": "c", "text": "saw" },
+          { "id": "d", "text": "grip" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"bore a hole\" - teshik ochmoq (qattiq materialda). \"dig\" yerda chuqur qazish uchun ishlatiladi.",
+      "topic_tag": "vocabulary-tools"
+    }
+  ]
+}

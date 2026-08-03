@@ -1,0 +1,241 @@
+{
+  "book": 12,
+  "lesson": 2,
+  "title": "Education",
+  "title_uz": "Ta'lim",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Education\n\nBu darsda AQShdagi ta'lim tizimi, kasb tanlash va qaror qabul qilish haqida gaplashamiz. Grammatikada vaqt ravishlari (*already, still, yet, no longer, anymore*), present perfect va *or / so* bog'lovchilari ko'rib chiqiladi.\n\nIn this lesson you will learn to:\n\n- talk about **schools, degrees, and careers** in the USA\n- ask and talk about **decisions**\n- use **adverbs of time**: *already, still, yet, no longer, anymore, any longer*\n- use the **present perfect** for a past action when the time is not important\n- connect clauses with **or** and **so**\n- underline important information and **summarize** a paragraph\n\n**Language function — useful phrases:**\n\n- Are you going to college? — Yes, I want a degree in business.\n- Have you decided to take that job in New York?\n- No, I've changed my mind. I decided to stay here and go to the university."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Education in the USA\n\nAQShda bolalar ta'lim olishi shart — bu qonun. Quyidagi matnni o'qing.\n\nChildren in the United States must get an **education**. It's the law. When they are six years old, children start first **grade** at an **elementary** (or primary) **school**. In each grade, a teacher **educates** children in reading, spelling, math, and other subjects. The number of years of elementary school is not the same everywhere in the US.\n\nIn some towns, children stay in elementary school from 1st to 6th grade. Then they go to a junior high school from 7th to 9th grade before starting **high school**. In other places, students start **middle school** in the 6th grade. After the 8th grade, they go to high school. Some towns have a six-year high school **instead of** a junior high school or middle school.\n\nFinally, after twelve years of education, students with good grades graduate and receive a high school **diploma**.\n\n**Savollar:**\n\n1. How old are US children when they start school? — *They are six years old.*\n2. Where do children go to first grade? — *To an elementary (primary) school.*\n3. What grades are there at a middle school? — *From 6th to 8th grade.*\n4. How many years of education do US children get? — *Twelve years.*\n5. What do graduates from high school receive? — *A high school diploma.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Higher education\n\nMaktabdan keyingi ta'lim — *higher education*. Turlarini solishtiring.\n\nAfter high school, students can decide to go to a vocational, or **technical**, school. This kind of school **offers courses** in technical **fields** like mechanics, electronics, computers, etc. Students can also choose to go to a community **college**, which usually has many of the subjects students need to study during their first two years of higher education. Community colleges and some vocational schools offer **associate degrees**. It usually takes two years to get an associate degree.\n\nAnother **choice** for students is to go to a college or **university**. A college offers only a **bachelor's degree**, which usually takes four years to finish. A university is larger than a college. It offers degrees in a wider selection of subjects, and also in some **professional** fields like business. Students can get a bachelor's degree, **master's degree**, or a **Ph.D.** at a university. A master's degree usually takes two or more years to finish. A Ph.D., or doctoral degree, takes an extra three to eight years. Students who want to become **medical** doctors must go to medical school after they receive a bachelor's degree.\n\nContinuing education is popular, too. **Professionals** such as teachers, dentists, etc., need to learn new information about their **professions**, so they take extra courses to learn the newest things in their fields. A different kind of continuing education is for adults who **just** enjoy learning new things, like dancing, speaking another language, or using a personal computer. People who take these courses do not receive a diploma — they just have the satisfaction of knowing something new.\n\n**Talking about your education:**\n\n**Student 1:** Can you tell me about your education?\n**Student 2:** I went to high school and got a diploma. Then I went to college. I like math, so I got a bachelor's degree in mathematics."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "education", "uz": "ta'lim"},
+        {"en": "degree", "uz": "ilmiy daraja, diplom darajasi"},
+        {"en": "diploma", "uz": "attestat, diplom"},
+        {"en": "university", "uz": "universitet"},
+        {"en": "college", "uz": "kollej"},
+        {"en": "grade", "uz": "sinf; baho"},
+        {"en": "field", "uz": "soha"},
+        {"en": "course", "uz": "kurs, o'quv fani"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Which job should I accept?\n\nAnn ish taklifini olgan, lekin hali qaror qilmagan. Er-xotin masalani muhokama qilishmoqda.\n\n**Ann:** Ron, I just got a call from Spring Community College.\n**Ron:** Did they **offer** you a teaching job?\n**Ann:** Yes, they did, but I haven't **accepted** it yet. I wanted to **discuss** it with you.\n**Ron:** Let's **talk it over**. It's important for you to make the right **decision**. If you say yes now, you don't want to **change your mind** later.\n**Ann:** You're right, but I'm **confused**. I want to be an **educator**, but I also want my Ph.D. If I take the job, I won't have enough time to get my **degree**.\n**Ron:** It's **confusing** because you want to do both things. If you **refuse** the job offer, you'll finish your degree sooner. They will understand why you're giving them a **refusal**.\n**Ann:** This has been a good **discussion**. I'll **think it over** some more, but it looks like I'll **turn down** the job. It's important to finish my degree **instead**.\n\n**So'z ma'nolari:**\n\n- **refuse** = **turn down** — say no to something (rad etmoq)\n- **accept** — say yes to something (qabul qilmoq)\n- **think over** — take time to think about and decide (o'ylab ko'rmoq)\n- **discuss** = **talk over** — muhokama qilmoq\n- **offer** — ask someone if they would like to have something (taklif qilmoq)\n- **educate** — teach (o'qitmoq)\n- **confused** — not understanding clearly (chalkashib qolgan)"
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: What choice should I make?\n\nTom harbiy xizmatdan keyingi kelajagi haqida o'ylayapti.\n\n**Tom:** I've been thinking about the **future**. If I **retire** from the military in four years, I'll need a **career** as a civilian.\n**Jim:** Have you heard about Highland Vocational School? They offer associate degrees in many different fields.\n**Tom:** I'd like to get a degree in a technical field. How long does it take?\n**Jim:** You can finish an associate degree in two years. Do you think the military will send you on a **tour of duty** far away?\n**Tom:** I've **already** been out of the country on two other tours. They told me I would be here for three years.\n**Jim:** Then Highland is a good choice for you.\n**Tom:** I've **made up my mind**. I'll call today!\n\n**Mashq — to'g'ri so'zni tanlang:**\n\n1. Jan worked for 30 years. Then she **retired** from her job.\n2. Tim teaches English in a high school. His job is to **educate** students.\n3. Pete went to a university. He received a bachelor's **degree** in math.\n4. Roger decided to buy a car **instead of** a truck.\n5. Pam's a student at a college. She takes **courses** in different subjects.\n6. The students talked about the problem. They had a **discussion**.\n7. Karen finished high school and received a **diploma**.\n8. Sgt Miller's in the Air Force. He's on a **tour of duty** in Germany.\n9. Tina's a teacher. Her **career** is in education."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "career", "uz": "kasbiy faoliyat, karyera"},
+        {"en": "decision", "uz": "qaror"},
+        {"en": "choice", "uz": "tanlov"},
+        {"en": "accept", "uz": "qabul qilmoq"},
+        {"en": "refuse", "uz": "rad etmoq"},
+        {"en": "retire", "uz": "nafaqaga chiqmoq"},
+        {"en": "discuss", "uz": "muhokama qilmoq"},
+        {"en": "confused", "uz": "chalkashib qolgan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using adverbs of time\n\n*already, still, yet, no longer, anymore, any longer* — vaqt ravishlari. Ular ish-harakat qachon boshlangani, davom etayotgani yoki to'xtaganini ko'rsatadi.\n\n**Long stay almost over**\n\nFORT HOOD, Texas — Sara and Jim Mills have been at Fort Hood since last summer. They have been caring for their grandson, Mike. They have **already** been here half a year. Pat Mills, their daughter, is a sergeant in the US Army. She is TDY in another country.\n\nMike Mills is in the fourth grade at Fort Hood Elementary School. He has already changed schools two times before moving here. He didn't want to move **anymore**, so Pat asked her parents to take her place. They can stay with Mike because they retired last year and don't work **any longer**.\n\nSara and Jim are **still** here at Fort Hood because Mike's mother hasn't returned home **yet**. When Pat comes home, Mike won't need his grandparents to be with him anymore. He is already excited about seeing his mother again, but he will miss his grandparents when they are **no longer** here.\n\n**Qoidalar:**\n\n- **already** — ish hozirdan oldin (ko'pincha kutilganidan erta) bo'lgan. *Ed already has a high school diploma.* / *Do they already have a new car?*\n- **still** — ish davom etmoqda. *We still want to know the answer.* / *Jan still doesn't have a college degree.*\n- **yet** — ish hozircha bo'lmadi, lekin kelajakda kutilmoqda (faqat inkor va so'roqda). *Al hasn't arrived yet.* / *Is dinner ready yet?*\n- **no longer** — ish to'xtagan yoki o'zgargan (tasdiq gapda). *She no longer works here.*\n- **anymore / any longer** — ish to'xtagan (inkor va so'roqda). *He isn't in the Army anymore.* / *Does he work here any longer?*\n\n*Eslatma:* **be** fe'lidan KEYIN ravish qo'yiladi: *He's no longer a student.* Boshqa fe'llardan oldin: *He no longer works here.*\n\n**Mashq — already, still yoki no longer:**\n\n1. Bill's only 20, but he has **already** gotten a college degree.\n2. Karen stopped teaching because she **no longer** enjoys it.\n3. I've been doing homework for hours, but I **still** haven't finished.\n4. The Smiths moved away. They **no longer** live here.\n\n**Mashq — yet, anymore yoki any longer:**\n\n1. Ron left a week ago. He doesn't work here **anymore**.\n2. Dan's been at college for five years, but he hasn't graduated **yet**.\n3. They stopped smoking a year ago. They don't smoke **any longer**.\n4. Have you gotten your Ph.D. **yet**?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Selecting a word with the same meaning\n\nQalin yozilgan so'zning ma'nosini kontekstdan toping.\n\n**Example:** I have a **stain** on my new pants. I slipped and fell on the wet grass. Now my pants have a green stain from the grass. I tried to wash the pants, but the green is still there. → *a color that is difficult to remove*\n\n1. Barbara works downtown. She likes her job, but she doesn't want to live in the city. She found an apartment that she likes on the city's **outskirts**. She doesn't mind driving longer to get to work. → *a place that is far from the center of a city*\n2. We bought some bread at the store, but it's **stale** now. We've had it for over a week. Now it's old and dry, and doesn't taste good anymore. → *not new*\n3. After all the rain, the river had lots of water. It was brown and full of **trash**. You could see lots of paper, bags, and old bottles in it. → *things that people don't want*\n4. Jane's house is **huge**. It has 25 rooms. All the rooms are large. Some people want to buy the house and make a hotel. → *very big*"
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Talking about decisions\n\nQaror haqida so'rash va javob berish.\n\n**Dialog 1**\n\n**Greg:** Have you made a decision about the job offers yet?\n**Paul:** Yes, I've decided to accept the job in Chicago instead of the one in Dallas.\n**Greg:** Why did you make that choice?\n**Paul:** I already know people in Chicago, and it pays well.\n\n**Dialog 2**\n\n**Jane:** Have you decided to go on vacation this year?\n**Sara:** Yes, I have. I've decided to take two weeks in July.\n**Jane:** Have you made up your mind where you'll go?\n**Sara:** Yes, I'm going to go to Florida. I want to visit friends in Miami.\n\n**Foydali savollar:** Have you made a decision? • What did you decide? • What are you going to do? • Why did you make that choice? • Which offer did you accept? • Have you made up your mind? • Have you changed your mind?\n\n**Foydali javoblar:** Yes, I'm going to accept the job in Dallas. • No, I haven't made a decision yet. • I've decided to turn down the job in Denver. • I've thought it over. It's the best one for me. • Not yet. I want to know more about the job.\n\n**Savol-javobni moslashtiring:**\n\n- What have you decided about your vacation? — *I've decided to go to Mexico in October.*\n- Did you decide which language course to take? — *Yes, I've decided to take Spanish instead of French.*\n- Have you made a decision about buying a car? — *I can't make up my mind. I might keep driving the one I have.*\n- Have you changed your mind about not working anymore? — *No, I haven't. I'm still going to retire next month.*\n- Have you decided to get a master's degree? — *Yes, I have. The university accepted me as a student this fall.*\n- What are you going to do about the job offer? — *I'm going to refuse it. I've decided to keep working here.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I have decided to accept the job.",
+        "She no longer works at the bank.",
+        "They have not made a decision yet.",
+        "He wants a degree in business.",
+        "I can pay with cash, or I can use my credit card.",
+        "I did not have any cash, so I used my card."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using the present perfect tense\n\nPresent perfect o'tmishdagi ish haqida, uning QACHON bo'lgani muhim bo'lmaganda ishlatiladi.\n\n**Solishtiring:**\n\n- **PAST** — ish o'tmishda boshlanib, o'tmishda tugagan; vaqt aytiladi. *Jan visited Rome last year.*\n- **PRESENT PERFECT** — ishning o'zi muhim, qachon bo'lgani emas. *Jan has visited Rome before.*\n\n**Misollar:**\n\n- The Hills have gone to California on vacation often.\n- Roger has already gotten almost a dozen letters.\n- She has taken it to the mechanic many times this month.\n- We still haven't had any tests in Spanish.\n- I live in the US now, but I've lived in Canada, Peru, Japan, and Egypt.\n\n**ever bilan savol:**\n\n- Has Barbara **ever** worked at her uncle's company? — Yes, Barbara has worked at her uncle's company.\n- Has Bob ever lost his wallet? — No, Bob has **never** lost his wallet.\n- Has Col Nichols ever written a book? — Yes, Col Nichols has written two books.\n\n**So'roq so'zi bilan:**\n\n- **Who** has lived in Mexico before? — Carl has lived in Mexico before.\n- **Where** have the Millers already gone? — They have already gone to San Francisco.\n- **What** has Jean decided to do? — She has decided to go to college to get a bachelor's degree.\n\n**Sinfda o'yin (Bingo):** Have you ever had a sports car? • Have you ever drunk iced tea? • Have you ever visited a person in the hospital? • Have you ever cooked your favorite meal?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *or* and *so* to connect clauses\n\n- **or** — tanlov (choices) haqida gapirganda: *Pat can pay with cash, **or** she can use her credit card.*\n- **so** — natija (result) haqida gapirganda: *Pat didn't have any cash, **so** she used her credit card.*\n\n**or bilan birlashtiring:**\n\n1. We might drive to Chicago, or we can take the train.\n2. Bill might buy a car, or he could rent a truck.\n3. The children may stay here, or they might stay with their grandparents.\n\n**so bilan birlashtiring:**\n\n1. They didn't have class on Friday, so they went to the beach.\n2. Doug had to work Friday evening, so he couldn't go to the party.\n3. It was raining hard yesterday, so we didn't work in the yard.\n\n**and, or, but, so — birini tanlang:**\n\n- Tom refused to drive on the slippery road, **and** his wife did, too.\n- Pat didn't get the job, **so** she'll have to look for another one.\n- Are you going to college, **or** will you get a job?\n- Tina likes little children, **so** she wants to teach at an elementary school.\n- It's raining this morning, **but** it should clear up this afternoon."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Underlining important information and summarizing\n\n### A famous African-American: George Washington Carver\n\nGeorge Washington Carver was born in the early 1860s. Carver was very sick when he was young, so he couldn't do the hard work that most young boys could do. Instead, Carver learned to read, and he studied plants in the garden. When he was about ten years old, he went to a school for African-Americans. The school had only one teacher for 75 children. Carver liked to learn, so he studied before and after school. Soon he knew more than his teacher. At age 13, he went to high school.\n\nCarver couldn't go to college until he was almost 30 years old. He wanted to find new ways to use southern plants, so he decided to study agriculture. Carver received his bachelor's degree in 1894. He got his master's degree in 1896, and he became the first African-American to teach at his college. He was an excellent educator, and he also became famous for his work with plants. For example, he found 300 ways to use just one plant, the peanut plant. After a full life, Carver died in 1943.\n\n### Summarizing a paragraph\n\n**Example — The US Coast Guard Academy**\n\nThe Coast Guard Academy began in 1876. Today, young men and women take courses in the classroom, and they spend time every summer learning on a kind of boat called a cutter. When students finish their studies, they receive their bachelor's degree and become ensigns in the US Coast Guard.\n\n**Summary:** *Young people at the Coast Guard Academy learn in the classroom and on a boat. At the end of their studies, students get a bachelor's degree and become ensigns in the Coast Guard.*\n\n**The US Air Force Academy** — The newest military college in the United States. It opened in 1954 in Colorado Springs, Colorado. The first class had 306 men; there are now 4,000 students from all 50 states and some foreign countries. In 1980, the first woman graduated. Graduates receive a bachelor's degree and become second lieutenants in the US Air Force.\n\n**The US Military Academy (West Point)** — The oldest military college in the United States, 50 miles north of New York City. It became a military college in 1802. Many important military leaders studied there, such as Ulysses Grant, Robert E. Lee, Dwight Eisenhower, and George Patton. Graduates become second lieutenants in the US Army.\n\n**The US Naval Academy** — The second oldest military college, in Annapolis, Maryland. It began in 1845. Famous graduates include Chester Nimitz and Hyman Rickover. Graduates become ensigns in the Navy or second lieutenants in the Marines."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Ask and answer about a decision: a job offer, a school, or a vacation. Use these questions: Have you made a decision? What did you decide? Why did you make that choice? Have you changed your mind? Sherigingiz bilan qaror haqida suhbat qursangiz: ikkita tanlov bering, birini tanlab, sababini tushuntiring. Kamida 6 replika bo'lsin.",
+      "reference": "S1: Have you made a decision about the job offers yet? S2: Yes, I've decided to accept the job in Chicago instead of the one in Dallas. S1: Why did you make that choice? S2: I already know people in Chicago, and it pays well. S1: Have you changed your mind about the Dallas job? S2: No, I haven't. I've thought it over, and this is what I want to do."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write about your own education and your plans (5-7 sentences). Say what school you went to, what diploma or degree you have or want, and what career you have chosen. Use at least two adverbs of time (already, still, yet, no longer) and one sentence with so or or. O'z ta'limingiz va rejalaringiz haqida yozing: qaysi maktabni tugatgansiz, qanday diplom yoki daraja olgansiz/olmoqchisiz, qanday kasb tanlagansiz."
+    }
+  ],
+  "vocab": [
+    {"term": "education", "translation": "ta'lim", "transcription": "/ˌedʒuˈkeɪʃən/", "example": "Children in the United States must get an education."},
+    {"term": "educator", "translation": "pedagog, o'qituvchi", "transcription": "/ˈedʒukeɪtər/", "example": "I want to be an educator, but I also want my Ph.D."},
+    {"term": "degree", "translation": "ilmiy daraja", "transcription": "/dɪˈɡriː/", "example": "Pete received a bachelor's degree in math."},
+    {"term": "diploma", "translation": "attestat, diplom", "transcription": "/dɪˈploʊmə/", "example": "Karen finished high school and received a diploma."},
+    {"term": "college", "translation": "kollej", "transcription": "/ˈkɑːlɪdʒ/", "example": "A college offers only a bachelor's degree."},
+    {"term": "university", "translation": "universitet", "transcription": "/ˌjuːnɪˈvɜːrsəti/", "example": "A university is larger than a college."},
+    {"term": "grade", "translation": "sinf; baho", "transcription": "/ɡreɪd/", "example": "Mike Mills is in the fourth grade."},
+    {"term": "course", "translation": "kurs, o'quv fani", "transcription": "/kɔːrs/", "example": "She takes courses in different subjects."},
+    {"term": "field", "translation": "soha", "transcription": "/fiːld/", "example": "I'd like to get a degree in a technical field."},
+    {"term": "career", "translation": "kasbiy faoliyat, karyera", "transcription": "/kəˈrɪr/", "example": "Tina's a teacher. Her career is in education."},
+    {"term": "choice", "translation": "tanlov", "transcription": "/tʃɔɪs/", "example": "Then Highland is a good choice for you."},
+    {"term": "decision", "translation": "qaror", "transcription": "/dɪˈsɪʒən/", "example": "It's important for you to make the right decision."},
+    {"term": "discussion", "translation": "muhokama", "transcription": "/dɪˈskʌʃən/", "example": "The students talked about the problem. They had a discussion."},
+    {"term": "accept", "translation": "qabul qilmoq", "transcription": "/əkˈsept/", "example": "I haven't accepted the job yet."},
+    {"term": "refuse", "translation": "rad etmoq", "transcription": "/rɪˈfjuːz/", "example": "If you refuse the job offer, you'll finish your degree sooner."},
+    {"term": "turn down", "translation": "rad etmoq", "transcription": "/tɜːrn daʊn/", "example": "It looks like I'll turn down the job."},
+    {"term": "offer", "translation": "taklif qilmoq; taklif", "transcription": "/ˈɔːfər/", "example": "Did they offer you a teaching job?"},
+    {"term": "retire", "translation": "nafaqaga chiqmoq", "transcription": "/rɪˈtaɪər/", "example": "If I retire from the military, I'll need a career as a civilian."},
+    {"term": "confused", "translation": "chalkashib qolgan", "transcription": "/kənˈfjuːzd/", "example": "You're right, but I'm confused."},
+    {"term": "instead of", "translation": "o'rniga", "transcription": "/ɪnˈsted əv/", "example": "Roger decided to buy a car instead of a truck."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "A ___ offers the most kinds of degrees.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "technical school"},
+          {"id": "b", "text": "university"},
+          {"id": "c", "text": "college"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Universitet bakalavr, magistr va Ph.D. darajalarini beradi — eng ko'p turdagi darajalar.",
+      "topic_tag": "higher-education"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Students receive a high school diploma at the end of middle school.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Diplomni (attestatni) 12 yillik ta'limdan keyin, high school tugagach oladilar.",
+      "topic_tag": "school-system"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blanks with the correct adverb of time.",
+      "payload": {
+        "text_template": "Bob retired from teaching last year. He ___ longer teaches school. Dan has been at college for five years, but he hasn't graduated ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["no"], "case_sensitive": false},
+          {"id": 2, "accepted": ["yet"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"No longer\" — ish to'xtagan; \"yet\" — inkor gapda hali bo'lmagan ish uchun.",
+      "topic_tag": "adverbs-of-time"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the verb with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "refuse", "right": "say no to something"},
+          {"left": "accept", "right": "say yes to something"},
+          {"left": "think over", "right": "take time to think about and decide"},
+          {"left": "educate", "right": "teach"},
+          {"left": "discuss", "right": "talk over"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar darsdagi lug'at mashqidan olingan.",
+      "topic_tag": "decisions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Paul didn't understand. He was ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "confused"},
+          {"id": "b", "text": "confusing"},
+          {"id": "c", "text": "confuse"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Odam his qiladi — -ed shakl (confused). Narsa his uyg'otadi — -ing shakl (confusing).",
+      "topic_tag": "ed-ing-adjectives"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a sentence with so.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "I"},
+          {"id": "w2", "text": "didn't have"},
+          {"id": "w3", "text": "any cash,"},
+          {"id": "w4", "text": "so"},
+          {"id": "w5", "text": "I used"},
+          {"id": "w6", "text": "my credit card"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "\"So\" natijani bildiradi: sabab birinchi, natija ikkinchi keladi.",
+      "topic_tag": "or-so"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use or or so.",
+      "payload": {
+        "text_template": "Pat wanted to read about the game, ___ she bought a newspaper.",
+        "blanks": [{"id": 1, "accepted": ["so"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Gazeta sotib olish — xohishning natijasi, shuning uchun \"so\".",
+      "topic_tag": "or-so"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Al told me he was going to the party, but he stayed home. He ___ his mind.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "changed"},
+          {"id": "b", "text": "made up"},
+          {"id": "c", "text": "came to"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Change one's mind\" — fikridan qaytmoq. \"Make up one's mind\" esa qaror qabul qilmoq degani.",
+      "topic_tag": "decisions"
+    }
+  ]
+}

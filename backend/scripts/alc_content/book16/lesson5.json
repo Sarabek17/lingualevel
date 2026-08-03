@@ -1,0 +1,518 @@
+{
+  "book": 16,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 16\n\nBu takrorlash darsi. 1-4 darslarning barcha lug'ati va grammatikasi bir joyga jamlangan. Nazorat darsi bo'lgani uchun o'tish bali yuqoriroq — yaxshilab takrorlang!\n\n**What you review in this lesson**\n\n- Lesson 1: health, fitness, food, and relaxation; **IT** in the subject position; the **past perfect**; advice with **Why don't ...? / Why not ...?** and **had better (not)**\n- Lesson 2: military **customs, courtesies, and regulations**; officer ranks; the **present BE passive**; the **past perfect progressive**; **have got to**\n- Lesson 3: theater, movies, and music; **would rather**; **prefer**; **enough**\n- Lesson 4: computer hardware and software; **be unable to**; **too much / too many**; nouns with **-tion / -sion**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 1: Health, fitness, and relaxation\n\nQuyidagi gaplarda to'g'ri so'zni tanlashni mashq qiling — barchasi 1-darsdan.\n\n- People use a lot of **energy** when they are exercising.\n- You can lose weight by **jogging** every day.\n- Babies learn to walk **gradually**.\n- Drive carefully. It's a good way to **avoid** accidents.\n- The clinic is **closed** from 1100 to 1200 for lunch.\n- It's very hot in this room. Please turn on the **air conditioner**.\n\n**Phrasal verbs and phrases**\n\n- **shut down** — to stop the operation of something\n- **put together** — to assemble\n- **cut down (on)** — to decrease in amount\n- **look after** — to take care of something or someone\n- **cut out** — to stop doing something\n- **little by little** — gradually\n- **take up** — to begin to do or study\n- **try out** — to test first\n- **lend a hand** — to help\n\n**Synonyms and antonyms**\n\n- *look after* = *take care of* (sinonim) · *had better* = *ought to* (sinonim)\n- *render* = *give* (sinonim) · *cut out* = *stop* (sinonim) · *gradually* = *slowly* (sinonim)\n- *jog* ↔ *rest* (antonim) · *senior* ↔ *junior* (antonim) · *impossible* ↔ *possible* (antonim)\n- *put together* ↔ *take apart* (antonim) · *open* ↔ *closed* (antonim)"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 2: Military, entertainment, and computers\n\n**Military (Lesson 2)**\n\n- Enlisted personnel must always **salute** officers.\n- Americans have the **right** to read any type of book that they like.\n- Military personnel have **privileges** that civilian personnel don't have.\n- There are many **regulations** (= rules) in the military.\n- Generals are **senior** officers; a lieutenant is a **junior** officer.\n- Lt Col Smith has more **seniority** than Lt Col Dole.\n- We must follow the order. It's **compulsory**.\n- The highest officer rank in the US Army is **general**; in the Navy it is **admiral**. A vice admiral is an **O-9**.\n- All countries **observe** their holidays differently.\n\n**Entertainment and music (Lesson 3)**\n\n- The new TV comedy will make you **laugh**.\n- My grandmother can't **stand** loud music.\n- Tom dislikes pork. He **never** orders it.\n- Mary can't go to the party, and **neither** can I.\n- The last room in the museum has many **antique** watches.\n- It's quite an **adventure** to jump from a plane.\n- Ben **prefers** beef rather than chicken.\n- My sister is **playing** Juliet in *Romeo and Juliet*.\n- Mike plays the drums, so he's a **musician**.\n- *humorous* = funny · *scary* = frightening · *perform* = act · *quit* = stop · *close to* = near\n\n**Computers (Lesson 4)**\n\n- Susan: The wheel on my bicycle is loose. — Steve: Don't worry, I'll **adjust** it for you.\n- John got the computer job because he has a lot of **experience** in that field.\n- I need a new **keyboard** for my computer. Right now, I can't type anything.\n- *intelligent* = smart · *lend a hand* = help · *take apart* ↔ *assemble*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "energy",
+          "uz": "quvvat, energiya"
+        },
+        {
+          "en": "salute",
+          "uz": "harbiy salom"
+        },
+        {
+          "en": "privilege",
+          "uz": "imtiyoz"
+        },
+        {
+          "en": "orchestra",
+          "uz": "orkestr"
+        },
+        {
+          "en": "antique",
+          "uz": "antiqa, qadimiy"
+        },
+        {
+          "en": "keyboard",
+          "uz": "klaviatura"
+        },
+        {
+          "en": "software",
+          "uz": "dasturiy ta'minot"
+        },
+        {
+          "en": "intelligent",
+          "uz": "aqlli"
+        },
+        {
+          "en": "compulsory",
+          "uz": "majburiy"
+        },
+        {
+          "en": "relaxation",
+          "uz": "dam olish"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Giving advice\n\n**Why not + base verb** · **Why don't + subject + base verb**\n\n- A: I have a bad headache. — B: **Why not** take an aspirin?\n- A: I always cough after having a cigarette. — B: **Why not** try to quit smoking?\n- A: I've taken my car to the mechanic three times this month. — B: **Why don't you** buy a new car?\n- A: I'm gaining too much weight. — B: **Why don't you** start jogging?\n- Betty understands math problems, but I don't. — **Why don't you** ask her for help?\n\n**Had better (not) + base verb + or + bad result**\n\n- If you skip today's class, you won't know the new words. → **You'd better not skip** today's class, **or** you won't know the new words.\n- If the trainees run too much, they'll hurt themselves. → They**'d better not** run too much, **or** they'll hurt themselves.\n- If Mary doesn't take an aspirin, her headache won't stop. → Mary**'d better** take an aspirin, **or** her headache won't stop.\n- If John doesn't slow down, he'll get a speeding ticket. → John**'d better** slow down, **or** he'll get a speeding ticket.\n\n**IT in the subject position:** gerundiyli gapni *It + BE + adjective/noun + to-infinitive* ga aylantiring.\n\n- Spending time with your children is important. → **It's important to spend** time with your children.\n- Getting to the clinic on time is a good idea. → **It's a good idea to get** to the clinic on time.\n- Skipping meals is not healthy. → **It's not healthy to skip** meals.\n- Buying a new dress for the dance is not necessary. → **It isn't necessary to buy** a new dress for the dance."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: Past perfect and past perfect progressive\n\n**Past perfect (had + V3)** — o'tmishdagi ikki ishdan avvalgisi.\n\n- I'd already learned to read and write **when** I started school.\n- Amanda was really hungry **because** she hadn't eaten all day.\n- **Before** Kate went to the clinic, she'd made an appointment.\n- The post office had closed **by the time** Justin arrived.\n- I couldn't buy anything on the tour **because** I'd forgotten my wallet.\n- By the time my neighbor got home, the police **had already left**.\n- **How long had** you **served** in the Marines before you retired?\n\n**Past perfect progressive (had been + V-ing)** — o'tmishdagi voqeagacha davom etgan ish.\n\n- I **had been driving** for ten years before I got my first ticket.\n- Ben **hadn't been feeling** well, so he decided to go to the clinic.\n- They**'d been marching** for hours before they took their first rest.\n- She couldn't sleep because she**'d been watching** scary movies.\n- **Had** Jerry **been exercising** long before he lost all that weight?\n- Before Ken quit, **how long had** he **been smoking**?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "shut down",
+          "uz": "ishlashini to'xtatmoq, o'chirmoq"
+        },
+        {
+          "en": "put together",
+          "uz": "yig'moq"
+        },
+        {
+          "en": "cut down on",
+          "uz": "kamaytirmoq"
+        },
+        {
+          "en": "look after",
+          "uz": "qaramoq, g'amxo'rlik qilmoq"
+        },
+        {
+          "en": "cut out",
+          "uz": "butunlay to'xtatmoq"
+        },
+        {
+          "en": "little by little",
+          "uz": "asta-sekin"
+        },
+        {
+          "en": "take up",
+          "uz": "(yangi ish) boshlamoq"
+        },
+        {
+          "en": "try out",
+          "uz": "sinab ko'rmoq"
+        },
+        {
+          "en": "lend a hand",
+          "uz": "yordam bermoq"
+        },
+        {
+          "en": "take advantage of",
+          "uz": "imkoniyatdan foydalanmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: Preference and enough\n\n**Would rather ... than ...**\n\n- **Would you rather** meet a general **than** an admiral? — I**'d rather** meet an admiral.\n- **Would you rather** go to a concert **than** a play?\n- **What would you rather** study, math **or** history?\n\n**Prefer ... to / rather than ...**\n\n- I prefer comedies **to** dramas.\n- I prefer meat **rather than** vegetables.\n- I prefer listening to stories **to** telling them.\n- She prefers **to play** soccer **rather than** read books.\n\n**Adjective / adverb + enough + to-infinitive**\n\n- Sara: No thanks, I'm not **hungry enough to eat** yet.\n- Is he **old enough to join** the army?\n- Yes, the words are **large enough to see**.\n- Mary speaks **well enough to give** a speech in front of the whole school.\n- In rainy weather, people must drive **cautiously enough to avoid** an accident.\n- Sandra brushes her teeth **regularly enough to keep** her teeth healthy.\n- I'll try to finish my homework **quickly enough to go** to the movies with you."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 4: Passive, have got to, be unable to, too much / too many, -tion / -sion\n\n**Active or passive?**\n\n- Passive: *Rice **is grown** in China.* · *Plays **are performed** at the new theater.* · *The US flag **is honored** on June 14th.* · *Concerts **are performed** on Sundays.* · *The paragraph **was written** by Bob.*\n- Active: *Farmers **harvest** wheat every fall.* · *Doctors **examine** sick people.* · *The mailman **delivers** the mail.* · *The soldiers **lower** the flag at five o'clock.*\n\n**Have got to (= must)**\n\n- Susan is going on a trip next week. → She**'s got to** get ready.\n- Tom can't find his ID card. → He**'s got to** look for it.\n- These sweaters are the wrong size. → You**'ve got to** return them.\n- Driving rules are necessary. → Everybody**'s got to** obey them.\n- There's a test tomorrow. → Students **have got to** study tonight.\n\n**BE unable to**\n\n- Sara **is / will be unable to** finish the report.\n- The police **were unable to** find the missing car.\n- The firefighters **have been unable to** put out the fire.\n\n**Too much / too many**\n\n- My mother drinks **too much** coffee in the morning.\n- There are **too many** pictures on the walls.\n- Did John take **too many** courses this year?\n- San Antonio has had **too much** rain this year.\n\n**Verbs → nouns**\n\nobserve → **observation** · install → **installation** · examine → **examination** · cancel → **cancellation** · divide → **division** · repeat → **repetition** · invite → **invitation** · apply → **application** · prepare → **preparation** · continue → **continuation** · satisfy → **satisfaction** · multiply → **multiplication**"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "health",
+          "uz": "sog'liq"
+        },
+        {
+          "en": "salute",
+          "uz": "harbiy salom"
+        },
+        {
+          "en": "theater",
+          "uz": "teatr"
+        },
+        {
+          "en": "keyboard",
+          "uz": "klaviatura"
+        },
+        {
+          "en": "comedy",
+          "uz": "komediya"
+        },
+        {
+          "en": "loyalty",
+          "uz": "sadoqat"
+        },
+        {
+          "en": "admiral",
+          "uz": "admiral"
+        },
+        {
+          "en": "hardware",
+          "uz": "texnik qismlar"
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a paraphrase of the short text below. Read it three times, then retell it in your own words without looking, and finally write it.\n\n*In countries north and south of the equator, the total hours of daylight increase during their summer season. Many of these countries move the time on their clocks forward one hour in the spring because they want to be able to use the extra daylight at the end of the work day during the summer. They turn the clocks back in the fall. This practice is known as Daylight Saving Time.*\n\nRemember: in a paraphrase you rewrite ALL of the information in your own words, your text is about the same length as the original, and you don't add your own opinion.\n\nMatnni uch marta o'qing, so'ng kitobga qaramay o'z so'zlaringiz bilan qayta yozing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "1. Pass a message. Your teacher gives you a short message; read it, then tell it to another student from memory. Examples: \"Meet me after class.\" · \"You got a score of 90! Great job!\" · \"The commander wants to speak to you.\" · \"Tomorrow's a holiday.\"\n\n2. Then ask and answer questions about preferences with a partner using *prefer* and *rather than / to*: comedies or dramas · meat or vegetables · listening to stories or telling them · doing homework or watching TV · playing sports or reading books.\n\nAvval qisqa xabarni sherigingizga yoddan yetkazing, so'ng afzalliklar haqida savol-javob qiling.",
+      "reference": "**A:** I have a message for you: the commander wants to speak to you, and tomorrow's a holiday.\n**B:** Thanks. So the commander wants to see me today, and there's no class tomorrow. I've got to go to his office right away.\n**A:** By the way, which do you prefer, comedies or dramas?\n**B:** I prefer comedies to dramas — I'd rather laugh than cry. And you?\n**A:** Neither, actually. I prefer playing sports rather than watching films. But I'm not fit enough to play soccer for ninety minutes yet!\n**B:** Then why don't you start jogging? You'd better begin gradually, or you'll hurt yourself."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "health",
+      "translation": "sog'liq",
+      "transcription": "/helθ/",
+      "example": "Eat good food and exercise regularly to remain in good health."
+    },
+    {
+      "term": "energy",
+      "translation": "quvvat, energiya",
+      "transcription": "/ˈenərdʒi/",
+      "example": "People use a lot of energy when they are exercising."
+    },
+    {
+      "term": "avoid",
+      "translation": "qochmoq, chetlab o'tmoq",
+      "transcription": "/əˈvɔɪd/",
+      "example": "Drive carefully. It's a good way to avoid accidents."
+    },
+    {
+      "term": "gradually",
+      "translation": "asta-sekin",
+      "transcription": "/ˈɡrædʒuəli/",
+      "example": "Babies learn to walk gradually."
+    },
+    {
+      "term": "look after",
+      "translation": "qaramoq, g'amxo'rlik qilmoq",
+      "transcription": "/ˌlʊk ˈæftər/",
+      "example": "Look after your health, and your body will thank you."
+    },
+    {
+      "term": "had better",
+      "translation": "...gani ma'qul (kuchli maslahat)",
+      "transcription": "/həd ˈbetər/",
+      "example": "You'd better not skip today's class, or you won't know the new words."
+    },
+    {
+      "term": "salute",
+      "translation": "harbiy salom (bermoq)",
+      "transcription": "/səˈluːt/",
+      "example": "Enlisted personnel must always salute officers."
+    },
+    {
+      "term": "regulation",
+      "translation": "nizom, qoida",
+      "transcription": "/ˌreɡjuˈleɪʃn/",
+      "example": "There are many regulations in the military."
+    },
+    {
+      "term": "privilege",
+      "translation": "imtiyoz",
+      "transcription": "/ˈprɪvəlɪdʒ/",
+      "example": "Military personnel have privileges that civilian personnel don't have."
+    },
+    {
+      "term": "seniority",
+      "translation": "unvon yoki staj bo'yicha kattalik",
+      "transcription": "/siːnˈjɔːrəti/",
+      "example": "Lt Col Smith has more seniority than Lt Col Dole."
+    },
+    {
+      "term": "compulsory",
+      "translation": "majburiy",
+      "transcription": "/kəmˈpʌlsəri/",
+      "example": "We must follow the order. It's compulsory."
+    },
+    {
+      "term": "observe",
+      "translation": "rioya qilmoq; nishonlamoq",
+      "transcription": "/əbˈzɜːrv/",
+      "example": "All countries observe their holidays differently."
+    },
+    {
+      "term": "prefer",
+      "translation": "afzal ko'rmoq",
+      "transcription": "/prɪˈfɜːr/",
+      "example": "Ben prefers beef rather than chicken."
+    },
+    {
+      "term": "would rather",
+      "translation": "afzal ko'rardim",
+      "transcription": "/wʊd ˈræðər/",
+      "example": "I'd rather meet an admiral than a general."
+    },
+    {
+      "term": "antique",
+      "translation": "antiqa, qadimiy",
+      "transcription": "/ænˈtiːk/",
+      "example": "The last room in the museum has many antique watches."
+    },
+    {
+      "term": "musician",
+      "translation": "musiqachi",
+      "transcription": "/mjuˈzɪʃn/",
+      "example": "Mike plays the drums. He's a musician."
+    },
+    {
+      "term": "adventure",
+      "translation": "sarguzasht",
+      "transcription": "/ədˈventʃər/",
+      "example": "It's quite an adventure to jump from a plane."
+    },
+    {
+      "term": "adjust",
+      "translation": "sozlamoq",
+      "transcription": "/əˈdʒʌst/",
+      "example": "The wheel on my bicycle is loose. Don't worry, I'll adjust it for you."
+    },
+    {
+      "term": "experience",
+      "translation": "tajriba",
+      "transcription": "/ɪkˈspɪriəns/",
+      "example": "John got the computer job because he has a lot of experience in that field."
+    },
+    {
+      "term": "intelligent",
+      "translation": "aqlli",
+      "transcription": "/ɪnˈtelɪdʒənt/",
+      "example": "Tony scores 100% on all his tests. He's an intelligent child."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "It's very hot in this room. Please turn on the ___.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "air conditioner"
+          },
+          {
+            "id": "b",
+            "text": "screen"
+          },
+          {
+            "id": "c",
+            "text": "monitor"
+          },
+          {
+            "id": "d",
+            "text": "keyboard"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Air conditioner* — konditsioner. Qolgan uch so'z kompyuter qismlari.",
+      "topic_tag": "vocabulary review"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Look after\" and \"take care of\" have the same meaning.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri, ikkalasi ham \"qaramoq, g'amxo'rlik qilmoq\" degani — sinonimlar.",
+      "topic_tag": "phrasal verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Change the verbs to nouns with -tion / -sion. (observe va install fe'llaridan ot yasang.)",
+      "payload": {
+        "text_template": "observe → ___ ; install → ___",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "observation"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "installation"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "observe → **observation**, install → **installation**. Ikkalasi ham -ation qo'shimchasini oladi.",
+      "topic_tag": "word formation"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each phrasal verb with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "shut down",
+            "right": "stop the operation of something"
+          },
+          {
+            "left": "put together",
+            "right": "assemble"
+          },
+          {
+            "left": "cut down on",
+            "right": "decrease in amount"
+          },
+          {
+            "left": "try out",
+            "right": "test first"
+          },
+          {
+            "left": "take up",
+            "right": "begin to do or study"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu iboralar 1 va 4-darslarda uchragan: shut down, put together, cut down on, try out, take up.",
+      "topic_tag": "phrasal verbs"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to give strong advice with HAD BETTER NOT.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "You'd"
+          },
+          {
+            "id": "w2",
+            "text": "better"
+          },
+          {
+            "id": "w3",
+            "text": "not"
+          },
+          {
+            "id": "w4",
+            "text": "skip"
+          },
+          {
+            "id": "w5",
+            "text": "today's class"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor qolip: had better **not** + asosiy fe'l. \"You'd better not skip today's class.\"",
+      "topic_tag": "had better"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mary can't go to the party, and ___ can I. We have to work.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "neither"
+          },
+          {
+            "id": "b",
+            "text": "either"
+          },
+          {
+            "id": "c",
+            "text": "both"
+          },
+          {
+            "id": "d",
+            "text": "likewise"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor fikrga qo'shilganda **neither** ishlatiladi va undan keyin so'z tartibi o'zgaradi: *neither can I*.",
+      "topic_tag": "neither / either"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the past perfect. (Qo'shnim uyga kelgunicha politsiya allaqachon ketgan edi.)",
+      "payload": {
+        "text_template": "By the time my neighbor got home, the police ___ already left.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "had",
+              "'d"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Avvalroq bo'lgan ish past perfect bilan: **had** already left.",
+      "topic_tag": "past perfect"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The highest officer rank in the US Army is ___.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "general"
+          },
+          {
+            "id": "b",
+            "text": "admiral"
+          },
+          {
+            "id": "c",
+            "text": "colonel"
+          },
+          {
+            "id": "d",
+            "text": "major general"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Armiyada eng yuqori ofitser unvoni — **general** (O-10). *Admiral* esa dengiz kuchlarida.",
+      "topic_tag": "officer ranks"
+    }
+  ]
+}

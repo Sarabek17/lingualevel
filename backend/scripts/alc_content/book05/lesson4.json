@@ -1,0 +1,289 @@
+{
+  "book": 5,
+  "lesson": 4,
+  "title": "I'll buy a gallon of milk.",
+  "title_uz": "Men bir gallon sut sotib olaman.",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I'll buy a gallon of milk. — Men bir gallon sut sotib olaman.\n\nBu darsda ovqat va sabzavotlar nomlarini, o'lchov birliklarini (cup, pint, quart, gallon, pound), artikllarni (*a, an, the*), *many / much*, *how many / how much* va *have to* qurilmalarini o'rganamiz.\n\n**Useful phrases:**\n- **I think I'll pass the test.** — Menimcha, imtihondan o'taman.\n- **Very funny.** — Juda kulgili (kinoya bilan)."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 74 preview.mp3",
+      "transcript": "What's new in Lesson 4? New vocabulary. Nouns: bar, bean, bottle, bowl, cake, can, candy, carrot, cheese, chocolate, cookie, corn, cup, dessert, dial, dial tone, dish, dozen, fork, gallon, glass, ham, ice cream, kilogram, knife, knives, lettuce, napkin, onion, ounce, paper, pie, piece, pint, plate, potato, pound, quart, receiver, sandwich, slice, spoon, squash, tomato, ton, tube, vanilla, vegetable. Verbs: dial, have to, had to, make, made. Other words: among, between, half, many, much."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Making vegetable soup\n\n**WINTER SOUP**\n\n*Ingredients:* butter · 2 large onions · half a pound of yellow squash · 4 large carrots · 1 pound of corn · half a pound of green beans · 1 pound of potatoes\n\n1. **Wash** the vegetables. Take the skin off the potatoes.\n2. **Cut** the onions and carrots into small pieces. Cut the squash, corn, and potatoes into large pieces. Do not cut the beans.\n3. In a large pot, **cook** the onions in butter.\n4. **Put** all the vegetables in the pot.\n5. **Put** 6 quarts of water in the pot and cook for 1 hour.\n6. **Eat** the soup with a salad of lettuce and tomatoes.\n\n*Sabzavotlar: onion (piyoz), carrot (sabzi), potato (kartoshka), corn (makkajo'xori), bean (loviya), squash (qovoq), tomato (pomidor), lettuce (salat bargi).*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: We need a dozen eggs.\n\nCindy is calling her husband at work.\n\n**Cindy:** Mark, can you stop at a grocery store after work today?\n**Mark:** Sure. What do I have to get?\n**Cindy:** We need some milk and a dozen eggs.\n**Mark:** How much milk do we need?\n**Cindy:** A gallon.\n**Mark:** Is that all we need? It's not much. I'll have time to buy many things.\n**Cindy:** Well, we don't have much toothpaste. Can you get a big tube of toothpaste and two bars of soap? Oh, and I have to make a cake for Lynn's birthday. I'll need 12 ounces of chocolate.\n**Mark:** Just a minute. I have to make a list.\n\n*a dozen — o'n ikkita; a gallon — gallon (taxminan 3,8 litr).*"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 76 vocabulary.mp3",
+      "transcript": "We need a dozen eggs. Cindy: Mark, can you stop at a grocery store after work today? Mark: Sure. What do I have to get? Cindy: We need some milk and a dozen eggs. Mark: How much milk do we need? Cindy: A gallon. Mark: Is that all we need? It's not much. I'll have time to buy many things. Cindy: Well, we don't have much toothpaste. Can you get a big tube of toothpaste and two bars of soap? Oh, and I have to make a cake for Lynn's birthday. I'll need 12 ounces of chocolate. Mark: Just a minute. I have to make a list."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Containers and measures\n\nMiqdor va idish nomlari — **of** bilan ishlatiladi:\n\n- **a glass of** milk, juice\n- **a bowl of** soup, fruit\n- **a pint of** ice cream, milk\n- **a cup of** sugar, coffee\n- **8 ounces of** cheese, beef\n- **a bar of** soap, chocolate\n- **a slice of** bread, pie\n- **a bottle of** shampoo, juice\n- **a piece of** candy, paper\n- **a can of** soup, corn\n\n**O'lchovlar jadvali:**\n- 8 ounces (oz.) = 1 **cup**\n- 2 cups = 1 **pint** (pt.)\n- 2 pints = 1 **quart** (qt.)\n- 4 quarts = 1 **gallon** (gal.)\n- 16 ounces = 1 **pound** (lb.)\n- 2.2 pounds = 1 **kilogram** (kg.)\n- 2000 pounds = 1 **ton**"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 79 dialogs.mp3",
+      "transcript": "I think I'll pass the test. Carol: We have a test tomorrow. Will you pass? Justin: I think I'll pass. What about you? Carol: I know I'll pass. I studied a lot. — Steve: Let's go swimming tomorrow. Clark: I heard the weather will be bad. Steve: I think it'll be good. Let's go after lunch."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: I think I'll pass the test.\n\n**Carol:** We have a test tomorrow. Will you pass?\n**Justin:** I think I'll pass. What about you?\n**Carol:** I know I'll pass. I studied a lot.\n\n---\n\n**Steve:** Let's go swimming tomorrow.\n**Clark:** I heard the weather will be bad.\n**Steve:** I think it'll be good. Let's go after lunch.\n\n*«I think I'll ...» — kelajak haqidagi taxminni bildiradi.*\n\nSavollar tuzing:\n- Will you pass the test?\n- Will the weather be bad tomorrow?\n- Where will you live in 10 years?\n- What will you be doing in 10 years?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "vegetable", "uz": "sabzavot"},
+        {"en": "onion", "uz": "piyoz"},
+        {"en": "carrot", "uz": "sabzi"},
+        {"en": "potato", "uz": "kartoshka"},
+        {"en": "cheese", "uz": "pishloq"},
+        {"en": "bread", "uz": "non"},
+        {"en": "dessert", "uz": "shirinlik"},
+        {"en": "spoon", "uz": "qoshiq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using articles — a, an, and the\n\n- **a / an** — tinglovchi bilmagan, birinchi marta tilga olinayotgan birlik sanaladigan ot oldida.\n- **the** — tinglovchi biladigan ot oldida (birlik, ko'plik yoki sanalmaydigan).\n\nMisol:\n1. Gary bought **a** new car on Tuesday. *(birinchi marta)*\n2. Gary had to take **the** car to a mechanic on Friday. *(o'sha mashina haqida)*\n\nMatn misoli:\n\n*Cindy needed some things to make **a** cake for her friend, Lynn. She called Mark and asked him to stop at **a** grocery store. He wrote the things she needed for **the** cake on **a** list. He planned to stop at **the** store after work. Later, Cindy wanted to make **an** apple pie, too. She needed **a** pound of apples. She called Mark again, and he put **the** apples on **the** list.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using many and much\n\n- **many** — sanaladigan otlar bilan (cookies, people, things, cups)\n- **much** — sanalmaydigan otlar bilan (ice cream, coffee, food, rice)\n- **a lot of / lots of** — ikkalasi bilan ham\n\nQoida: **much** ni tasdiq gapda ishlatmang — o'rniga *a lot of / lots of* deyiladi.\n\n- I don't have **many** cookies. / I don't have **much** ice cream.\n- Do you have **many** cookies? / Do you have **much** ice cream?\n- I have **a lot of** cookies. / I have **lots of** ice cream.\n\nDialogdan:\n\n**Ashley:** Will many people come?\n**Cindy:** Yes, but many people can't be here before 6:30 p.m.\n**Cindy:** I won't have many things for them to eat, only the birthday cake, the apple pie, and some vanilla ice cream.\n**Cindy:** There isn't much food left. I see only the birthday cake.\n**Ashley:** Is there much coffee left?"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 84 vocabulary.mp3",
+      "transcript": "Eating food. Rick and Perry are eating lunch. Perry is having a bowl of soup, four slices of ham, and a glass of milk. Rick is having a salad, a cheese sandwich, and a cup of tea. They will eat dessert in a few minutes. Perry will have a dish of ice cream and a slice of apple pie. Rick likes chocolate and will have a few chocolate chip cookies. Rick will have a glass of milk with his cookies and Perry will have a cup of coffee."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Eating food\n\nRick and Perry are eating lunch. Perry is having **a bowl of** soup, **four slices of** ham, and **a glass of** milk. Rick is having a salad, **a cheese sandwich**, and **a cup of** tea.\n\nThey will eat dessert in a few minutes. Perry will have **a dish of** ice cream and **a slice of** apple pie. Rick likes chocolate and will have **a few** chocolate chip cookies.\n\n**Table items:** spoon (qoshiq), fork (vilka), knife (pichoq), plate (likopcha), glass (stakan), napkin (salfetka), bowl (kosa), dish (idish/taom).\n\nSavol-javob:\n- Is Rick having **much** food? — No, not much.\n- Is Perry having **many** slices of ham? — Yes, four."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress patterns\n\nUrg'uli bo'g'inni eshiting va takrorlang.\n\n- Birinchi bo'g'in urg'uli: **sand**wich, **doz**en, **let**tuce, **man**y, **cook**ie\n- Ikkinchi bo'g'in urg'uli: va**nil**la, des**sert**, po**ta**to, be**tween**, to**ma**to, a**mong**\n\nGaplarda: How **much** food did they **eat**? · There **isn't much** left. · I **have** to make a **list**."
+    },
+    {
+      "type": "audio",
+      "file": "ALC B5 L4.mp3",
+      "transcript": "Book 5 Lesson 4 pronunciation review. Sandwich, vanilla, dozen, dessert, potato, between, lettuce, many, cookie, tomato, among. How much food did our friends eat? How many dishes did you have to wash? I have to make a cake for Lynn's birthday. I don't have to wear a coat. She made a cake. We ate the cake."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "fork", "uz": "vilka"},
+        {"en": "knife", "uz": "pichoq"},
+        {"en": "plate", "uz": "likopcha"},
+        {"en": "glass", "uz": "stakan"},
+        {"en": "napkin", "uz": "salfetka"},
+        {"en": "bowl", "uz": "kosa"},
+        {"en": "cup", "uz": "chashka"},
+        {"en": "bottle", "uz": "shisha"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Giving instructions — a dial telephone\n\n**How to make a call from a dial telephone**\n1. First, **pick up the receiver**.\n2. Next, **listen for a dial tone before dialing**.\n3. Then, **turn the dial for each number with your finger**.\n4. After that, **wait for a connection before speaking**.\n\n*Endi o'zingiz mavzu tanlab, ko'rsatma bering: Make a sandwich · Make a cake · Make soup · Cook breakfast · Set the table for a meal · Wash dishes.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using how many and how much\n\n- **How many** + sanaladigan ot: How many **cups of coffee** did you drink?\n- **How much** + sanalmaydigan ot: How much **coffee** did you drink?\n\nDialogdan:\n\n**Mark:** Great party, Cindy! And good food. How much food did our friends eat?\n**Cindy:** Thank you, Mark. They ate a lot. There isn't much left, just a few slices of bread. How much coffee did they drink, Mark?\n**Mark:** They drank a lot, too. I had to make 24 cups!\n\n---\n\n**Ashley:** How many dishes did you have to wash?\n**Cindy:** I think we washed more than 30 glasses and plates, and lots of cups and bowls, too.\n**Ashley:** And how many dishes did you break?\n**Cindy:** Very funny!"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 90 grammar.mp3",
+      "transcript": "Using have to and don't have to. Listen and repeat the sentences. 1. I have to go to class. 2. I don't have to wear a coat. 3. He has to prepare the lessons. 4. The instructor doesn't have to wear a uniform. 5. We have to pass the book quiz. 6. We don't have to pay any money. 7. They have to study every day. 8. They don't have to take a test every day."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using have to and don't have to\n\n**have to / has to** — zaruriyat, majburiyatni bildiradi («kerak»).\n**don't have to** — harakat talab qilinmaydi («shart emas»). Bu *must not* degani EMAS.\n\n- I **have to** go to class. — I **don't have to** wear a coat.\n- He **has to** prepare the lessons. — The instructor **doesn't have to** wear a uniform.\n- We **have to** pass the book quiz. — We **don't have to** pay any money.\n\n**O'tgan zamon va savollar:**\n- He **had to** go to the hospital.\n- **Did** he **have to** go to the hospital? — Yes, he did.\n- **Why did** he **have to** go? — He broke his toe.\n- **Does** he **have to** wear a cast? — No, he doesn't have to, but he has to wear a special shoe.\n\nMisol: *To get a library card in my city, I have to have an ID card. I have to give the library my photo. I don't have to live in the city. I don't have to pay for the library card.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "knives", "uz": "pichoqlar"},
+        {"en": "onion", "uz": "piyoz"},
+        {"en": "lettuce", "uz": "salat bargi"},
+        {"en": "quart", "uz": "kvarta (o'lchov)"},
+        {"en": "chocolate", "uz": "shokolad"},
+        {"en": "cookie", "uz": "pechenye"},
+        {"en": "cheese", "uz": "pishloq"},
+        {"en": "potato", "uz": "kartoshka"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topics of paragraphs\n\nHar paragrafning bitta asosiy mavzusi bo'ladi.\n\n1. *Children in the United States go to school five days a week. Their school day begins at 8:00 a.m., and it ends at 3:00 p.m. They have lunch at school. School begins in September every year, and it ends in May. After twelve years of school, they graduate. They are in school a large part of their early years.*\n   → Topic: **school years**\n\n2. *It's important to eat vegetables. Many people don't like them, but we all need to eat them. There are many kinds of vegetables. At a grocery store you can buy carrots, squash, potatoes, tomatoes, lettuce, and many more. Some vegetables you can just wash and eat or put in a salad or put on a sandwich. Some vegetables are cooked in soups and different dishes.*\n   → Topic: **vegetables**"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 94 listening.mp3",
+      "transcript": "Listening: choosing the true statement. 1. Mrs. James bought a lot of vegetables at the commissary. Her children don't like squash, but they like ice cream. She told them they may have ice cream after they eat their squash. 2. Sgt Jackson will visit his mother in New York next month. He called a travel agent and made plane reservations. He will pick up his ticket tomorrow. 3. Ellen is talking to Joan on the telephone. Joan has a sore throat and she is at home. Ellen is working in her office."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Word skills — same or opposite\n\n- start / begin — **same**\n- sad / happy — **opposite**\n- black / white — **opposite**\n- buy / sell — **opposite**\n- dirty / clean — **opposite**\n- coat / jacket — **same**\n- new / old — **opposite**\n- hot / cold — **opposite**\n\nBir xil ma'noli so'zlar: penny = **cent**, test = **quiz**, slacks = **pants**, wash = **clean**, right = **correct**, sore = **hurting**, large = **big**, stop = **end**, fall = **autumn**."
+    },
+    {
+      "type": "writing",
+      "prompt": "Select a topic and write three sentences with have to and don't have to. Quyidagi mavzulardan birini tanlang va «have to» / «don't have to» bilan uchta gap yozing: Get a passport · Travel outside your country · Graduate from a university · Buy a car."
+    }
+  ],
+  "vocab": [
+    {"term": "vegetable", "translation": "sabzavot", "transcription": "/ˈvedʒtəbl/", "example": "It's important to eat vegetables."},
+    {"term": "onion", "translation": "piyoz", "transcription": "/ˈʌnjən/", "example": "Cut the onions into small pieces."},
+    {"term": "carrot", "translation": "sabzi", "transcription": "/ˈkærət/", "example": "You need four large carrots."},
+    {"term": "potato", "translation": "kartoshka", "transcription": "/pəˈteɪtoʊ/", "example": "Take the skin off the potatoes."},
+    {"term": "lettuce", "translation": "salat bargi", "transcription": "/ˈletɪs/", "example": "Eat the soup with a salad of lettuce and tomatoes."},
+    {"term": "cheese", "translation": "pishloq", "transcription": "/tʃiːz/", "example": "Rick is having a cheese sandwich."},
+    {"term": "dessert", "translation": "shirinlik", "transcription": "/dɪˈzɜːrt/", "example": "They will eat dessert in a few minutes."},
+    {"term": "ice cream", "translation": "muzqaymoq", "transcription": "/ˈaɪs kriːm/", "example": "Perry will have a dish of ice cream."},
+    {"term": "dozen", "translation": "o'n ikkita", "transcription": "/ˈdʌzn/", "example": "We need some milk and a dozen eggs."},
+    {"term": "gallon", "translation": "gallon", "transcription": "/ˈɡælən/", "example": "I'll buy a gallon of milk."},
+    {"term": "pound", "translation": "funt (0,45 kg)", "transcription": "/paʊnd/", "example": "She needed a pound of apples."},
+    {"term": "ounce", "translation": "untsiya (28 g)", "transcription": "/aʊns/", "example": "I'll need 12 ounces of chocolate."},
+    {"term": "slice", "translation": "bo'lak, tilim", "transcription": "/slaɪs/", "example": "He ate a slice of apple pie."},
+    {"term": "bowl", "translation": "kosa", "transcription": "/boʊl/", "example": "Perry is having a bowl of soup."},
+    {"term": "plate", "translation": "likopcha", "transcription": "/pleɪt/", "example": "We washed more than 30 glasses and plates."},
+    {"term": "napkin", "translation": "salfetka", "transcription": "/ˈnæpkɪn/", "example": "Put a napkin next to the plate."},
+    {"term": "knife", "translation": "pichoq", "transcription": "/naɪf/", "example": "Cut the bread with a knife."},
+    {"term": "many", "translation": "ko'p (sanaladigan)", "transcription": "/ˈmeni/", "example": "Will many people come?"},
+    {"term": "much", "translation": "ko'p (sanalmaydigan)", "transcription": "/mʌtʃ/", "example": "There isn't much food left."},
+    {"term": "have to", "translation": "…ga majbur bo'lmoq, kerak", "transcription": "/ˈhæv tuː/", "example": "I have to make a cake for Lynn's birthday."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "How much milk does Cindy need?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "A pint"},
+          {"id": "b", "text": "A quart"},
+          {"id": "c", "text": "A gallon"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Dialogda Cindy: «A gallon» deb javob beradi.",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with many or much.",
+      "payload": {
+        "text_template": "There isn't ___ rice in the pot, but Sharon made ___ cookies.",
+        "blanks": [
+          {"id": 1, "accepted": ["much"], "case_sensitive": false},
+          {"id": 2, "accepted": ["many", "a lot of", "lots of"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "*much* sanalmaydigan ot (rice) bilan, *many* sanaladigan ot (cookies) bilan keladi.",
+      "topic_tag": "many-much"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Four quarts make one gallon.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: 4 quarts = 1 gallon.",
+      "topic_tag": "measures"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the containers with the correct foods.",
+      "payload": {
+        "pairs": [
+          {"left": "a bowl of", "right": "soup"},
+          {"left": "a slice of", "right": "bread"},
+          {"left": "a bar of", "right": "soap"},
+          {"left": "a can of", "right": "corn"},
+          {"left": "a glass of", "right": "milk"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Idish nomlari *of* bilan birga keladi: a bowl of soup, a slice of bread, a can of corn.",
+      "topic_tag": "containers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct article: There's ___ onion on the teacher's desk.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a"},
+          {"id": "b", "text": "an"},
+          {"id": "c", "text": "many"},
+          {"id": "d", "text": "any"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Unli tovush bilan boshlanadigan so'z oldida *an* ishlatiladi: an onion.",
+      "topic_tag": "articles"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "How"},
+          {"id": "w2", "text": "many"},
+          {"id": "w3", "text": "dishes"},
+          {"id": "w4", "text": "did"},
+          {"id": "w5", "text": "you"},
+          {"id": "w6", "text": "wash?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "How many + sanaladigan ot + did + ega + fe'l.",
+      "topic_tag": "how-many-much"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Do we have to take a test this week? Choose the correct answer.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "No, we don't have to."},
+          {"id": "b", "text": "No, we have to."},
+          {"id": "c", "text": "No, we don't has to."},
+          {"id": "d", "text": "No, we doesn't has to."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Inkor javob: don't have to — «shart emas».",
+      "topic_tag": "have-to"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence about the sandwich.",
+      "payload": {
+        "text_template": "The sandwich has one slice of cheese ___ two slices of bread.",
+        "blanks": [
+          {"id": 1, "accepted": ["between"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikki narsa orasida — *between*; uch va undan ko'p orasida — *among*.",
+      "topic_tag": "prepositions"
+    }
+  ]
+}

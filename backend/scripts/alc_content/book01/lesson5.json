@@ -1,0 +1,212 @@
+{
+  "book": 1,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Takrorlash darsi\n\nBu dars 1–4 darslarda o'tilgan barcha mavzularni mustahkamlaydi: alifbo va harf birikmalari, olmoshlar va *am/is/are*, savol-javoblar, raqamlar va pullar, hafta kunlari, vaqt hamda o'rin predloglari.\n\nBu — nazorat (checkpoint) darsi: testdan o'tish chegarasi yuqoriroq, shuning uchun barcha bo'limlarni diqqat bilan takrorlang!"
+    },
+    {
+      "type": "text",
+      "md": "## Letters and sounds — Harflar va tovushlar takrori\n\n- Alifbo: a–z, A–Z — jami 26 harf.\n- Harf birikmalari: *sp* (**sp**ell), *ch* (**ch**air), *th* (**th**ey), *nd* (wi**nd**ow), *nt* (stude**nt**), *wr* (**wr**ite), *ck* (clo**ck**), *ph* (al**ph**abet).\n- To'g'ri birikmani tanlash: clock — **cl**ock, student — stude**nt**, spell — **sp**ell, write — **wr**ite, alphabet — al**ph**abet, window — wi**nd**ow.\n- Bo'g'inlar: *win-dow, class-room, week-end, pen-ny, nick-el, Mon-day, ze-ro, to-mor-row, cal-en-dar, me-chan-ic, al-pha-bet, sev-en-teen*."
+    },
+    {
+      "type": "audio",
+      "file": "page 100, Ex A.mp3",
+      "transcript": "Exercise A. Listen to the sentence. Say the letter: m, n, g, q."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review — Grammatika takrori\n\n- Olmoshlar va qisqartmalar: I → I'm, you → you're, he → he's, she → she's, we → we're, they → they're.\n- *This/that* (birlik), *these/those* (ko'plik): This is a calendar. Those are dimes.\n- Inkor: *isn't, aren't* — Are they cooks? No, they aren't.\n- Savollar: Is she a student? Are you doctors? What are these?\n- Predloglar: **on** the wall, **in** the box, **under** the table, **at** 10 o'clock.\n- Kun va vaqt: Today is Monday. Tomorrow is Tuesday. It's 9 o'clock. It's 7:30.\n- Egalik so'zlari: my, your, his, her — What's **his** name? My name is Alan."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "window", "uz": "deraza"},
+        {"en": "teacher", "uz": "o'qituvchi"},
+        {"en": "calendar", "uz": "taqvim"},
+        {"en": "tomorrow", "uz": "ertaga"},
+        {"en": "weekend", "uz": "dam olish kunlari"},
+        {"en": "mechanic", "uz": "mexanik"},
+        {"en": "quarter", "uz": "chorak dollar"},
+        {"en": "penny", "uz": "bir sentlik tanga"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review — Lug'at takrori\n\n- **Sinf xonasi:** book, pen, pencil, notebook, desk, chair, board, clock, map, window, door, picture.\n- **Kasblar:** teacher, student, doctor, pilot, cook, barber, mechanic.\n- **Pullar:** penny (1 cent), nickel (5 cents), dime (10 cents), quarter (25 cents), dollar (100 cents).\n- **Hafta kunlari:** Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.\n- **Raqamlar:** 0–20, 21–100, 1,000.\n\nEsda tuting: 35, 21, 7, 16 — bular *numbers*; a, b, c — bular *small letters*."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "STUDENT", "uz": "talaba"},
+        {"en": "WINDOW", "uz": "deraza"},
+        {"en": "PENNY", "uz": "bir sentlik tanga"},
+        {"en": "NICKEL", "uz": "besh sentlik tanga"},
+        {"en": "QUARTER", "uz": "chorak dollar"},
+        {"en": "CALENDAR", "uz": "taqvim"},
+        {"en": "TOMORROW", "uz": "ertaga"},
+        {"en": "ALPHABET", "uz": "alifbo"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Practice the dialog with a partner: greet each other, ask how they are and what time it is. Sherigingiz bilan dialogni mashq qiling — salomlashing, hol-ahvol va vaqtni so'rang.",
+      "reference": "John: Good morning! How are you? Mark: Fine, thanks. How are you? John: Fine, thanks. What's the time? Mark: It's 7:30. John: See you in class! Mark: Okay. See you later."
+    },
+    {
+      "type": "writing",
+      "prompt": "Answer each question with a complete sentence: 1) What is today? 2) What day is tomorrow? 3) What is 100 pennies? 4) What's a quarter? Har bir savolga to'liq gap bilan javob yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "weekend", "uz": "dam olish kunlari"},
+        {"en": "calendar", "uz": "taqvim"},
+        {"en": "quarter", "uz": "chorak dollar"},
+        {"en": "alphabet", "uz": "alifbo"},
+        {"en": "tomorrow", "uz": "ertaga"},
+        {"en": "mechanic", "uz": "mexanik"}
+      ]
+    }
+  ],
+  "vocab": [
+    {"term": "penny", "translation": "bir sentlik tanga", "transcription": "/ˈpɛni/", "example": "A penny is 1 cent."},
+    {"term": "nickel", "translation": "besh sentlik tanga", "transcription": "/ˈnɪkəl/", "example": "A nickel is 5 cents."},
+    {"term": "dime", "translation": "o'n sentlik tanga", "transcription": "/daɪm/", "example": "A dime is 10 cents."},
+    {"term": "quarter", "translation": "chorak dollar (25 sent)", "transcription": "/ˈkwɔːrtər/", "example": "A quarter is twenty-five cents."},
+    {"term": "calendar", "translation": "taqvim", "transcription": "/ˈkæləndər/", "example": "This is a calendar."},
+    {"term": "weekend", "translation": "dam olish kunlari", "transcription": "/ˈwiːkɛnd/", "example": "The weekend is 2 days."},
+    {"term": "tomorrow", "translation": "ertaga", "transcription": "/təˈmɑːroʊ/", "example": "Today is Monday. Tomorrow is Tuesday."},
+    {"term": "today", "translation": "bugun", "transcription": "/təˈdeɪ/", "example": "What is today?"},
+    {"term": "o'clock", "translation": "soat (aniq vaqt)", "transcription": "/əˈklɑːk/", "example": "It's 9 o'clock."},
+    {"term": "student", "translation": "talaba", "transcription": "/ˈstuːdənt/", "example": "They are students."},
+    {"term": "mechanic", "translation": "mexanik", "transcription": "/məˈkænɪk/", "example": "He's a mechanic."},
+    {"term": "alphabet", "translation": "alifbo", "transcription": "/ˈælfəbɛt/", "example": "The alphabet is 26 letters."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "___ are students.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "They"},
+          {"id": "b", "text": "He"},
+          {"id": "c", "text": "She"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ko'plikdagi «are» bilan «They» ishlatiladi.",
+      "topic_tag": "pronouns"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "A ___ is twenty-five cents.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "quarter"},
+          {"id": "b", "text": "nickel"},
+          {"id": "c", "text": "dime"},
+          {"id": "d", "text": "penny"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Quarter — 25 sent. Nickel — 5, dime — 10, penny — 1 sent.",
+      "topic_tag": "money"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Go to the lab ___ 10 o'clock.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "at"},
+          {"id": "b", "text": "in"},
+          {"id": "c", "text": "on"},
+          {"id": "d", "text": "under"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Vaqt bilan «at» ishlatiladi: at 10 o'clock.",
+      "topic_tag": "prepositions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A dollar is 100 cents.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: 1 dollar = 100 sent.",
+      "topic_tag": "money"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "Today is Monday. ___ is Tuesday.",
+        "blanks": [
+          {"id": 1, "accepted": ["Tomorrow"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bugun dushanba bo'lsa, ERTAGA (tomorrow) — seshanba.",
+      "topic_tag": "days"
+    },
+    {
+      "type": "matching",
+      "prompt": "So'zlarni tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "weekend", "right": "dam olish kunlari"},
+          {"left": "calendar", "right": "taqvim"},
+          {"left": "tomorrow", "right": "ertaga"},
+          {"left": "quarter", "right": "chorak dollar"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Weekend — dam olish kunlari, calendar — taqvim, tomorrow — ertaga, quarter — chorak dollar.",
+      "topic_tag": "review_vocab"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan to'g'ri gap tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "My"},
+          {"id": "w2", "text": "name"},
+          {"id": "w3", "text": "is"},
+          {"id": "w4", "text": "Alan"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri gap: «My name is Alan» — mening ismim Alan.",
+      "topic_tag": "introductions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The weekend is ___ days.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "2"},
+          {"id": "b", "text": "5"},
+          {"id": "c", "text": "3"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Weekend — shanba va yakshanba, ya'ni 2 kun.",
+      "topic_tag": "days"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "book": 30,
+  "lesson": 1,
+  "title": "I Appreciate Your Help",
+  "title_uz": "Yordamingiz uchun minnatdorman",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I Appreciate Your Help\n\nBu darsda minnatdorchilik bildirish va unga chiroyli javob qaytarishni o'rganamiz. Yangi lug'at yangi uy, mehmondorchilik va omma oldida nutq so'zlash mavzulariga tegishli. Grammatikada gerundiy hamda infinitiv ega vazifasida, ravishlarning gap oxiridagi tartibi va *that*-ergash gaplari ko'rib chiqiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** a new house, a speech\n- **Grammar:** infinitive/gerund as subject, anticipatory *it*, sequence of adverbials in final position, that-noun clause as subject and as complement\n- **Function:** expressing gratitude and responding to expressions of gratitude\n- **Speaking/Listening:** suprasegmentals — juncture and thought groups (numbers and equations)\n- **Reading:** time sequence and logical order — supplying connectives\n- **Writing:** writing a narration\n\n**Asosiy tuzilmalar:**\n\n- **Driving** across the city takes about an hour.\n- **It** takes about an hour **to drive** across the city.\n- Alec plans to travel **to Chicago by train next week**.\n- **That you weren't killed** is a wonder.\n- The fact **is that you were late!**"
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\nQuyidagi so'zlar butun dars davomida uchraydi. Ularni turkumlar bo'yicha eslab qolish osonroq.\n\n**Verbs (fe'llar)**\n\n- boost — ko'tarmoq, oshirmoq\n- compliment — maqtamoq, iltifot bildirmoq\n- decorate — bezamoq\n- invite over — uyga taklif qilmoq\n- praise — maqtamoq, olqishlamoq\n- research — tadqiq qilmoq\n- speak/spoke/spoken up — balandroq gapirmoq\n- stick/stuck/stuck around — ketmay qolmoq, atrofda qolmoq\n- stick/stuck/stuck by — yonida turmoq, tashlab ketmaslik\n- welcome — kutib olmoq, xush kelibsiz demoq\n\n**Nouns (otlar)**\n\n- band — halqa, tasma\n- boost — ko'tarish, ilhom\n- cleaners — kimyoviy tozalash shoxobchasi\n- compliment — maqtov, iltifot\n- figure — siluet, gavda; raqam/miqdor\n- fraction — bo'lak, kichik qism\n- furnace — isitish pechi\n- hook — ilgak\n- kid — bola\n- link — bog'lanish, bo'g'in\n- mate — juftlikning bir bo'lagi; hamroh, turmush o'rtog'i\n- microphone — mikrofon\n- remainder — qolgan qism\n- research — tadqiqot\n- souvenir — esdalik sovg'a\n- speech — nutq\n\n**Other (sifat va iboralar)**\n\n- grateful — minnatdor\n- don't mention it — arzimaydi\n- keep/kept/kept an eye on — nazorat qilib turmoq, qarab turmoq\n- just the same — baribir, shunga qaramay"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A happy couple!\n\nQuyidagi hikoyani o'qing. Yangi uy, mehmonlar va maqtovlar haqida gap boradi — `compliment`, `praise`, `welcome`, `decorate` so'zlariga e'tibor bering.\n\nJohn spent many years looking for the ideal mate. So, when he married Marsha, he knew he was ready to spend the remainder of his life with her.\n\nAfter they'd been married a few years, they had two children and built a new home. Marsha decorated the inside of the house, while John fixed up the yard. Finally, they were ready to invite their friends over to see the new house.\n\nMarsha and John welcomed their friends at the front door and showed them through the house. Marsha received many compliments on each and every room, and their friends complimented John on the beautiful yard. After the party, two of their friends stuck around to praise the happy couple even more.\n\n### At the party\n\n**Ann:** I think you've both done a nice job with the house.\n**Norm:** I like the way you've displayed John's souvenirs from his travels. That lamp, for example... but isn't that one of a pair?\n**Marsha:** Yes, it is. Its mate is in John's office downstairs.\n**John:** How do you like the way we did the kids' room?\n**Ann:** It's great! Especially the way you've set aside a fraction of the room for their toys and play area. I bet their playmates will be here all the time.\n**Marsha:** Thank you for the compliments. I appreciate your saying such nice things.\n**Ann:** Don't mention it! You deserve it all.\n**John:** But there's still work to be done. We have to get the furnace working before the cold weather comes.\n**Norm:** Did they quote you a figure on the start-up costs?\n**John:** Yes, and it's expensive, but we have to do it just the same.\n**Norm:** Well, if you're interested, a friend of mine does that kind of work at a discount. In fact, he hasn't had a boost in prices for several years. Do you want his name?\n**John:** Sure! I'm grateful for any help I can get.\n\n### Match it! — so'z va ma'nosi\n\n- grateful — thankful, appreciative\n- furnace — a device for giving heat\n- figure — an amount\n- invite over — to ask someone to visit\n- kid — a child\n- compliment (n) — an expression of praise or admiration\n- welcome — to greet or accept with pleasure\n- souvenir — something that serves as a reminder\n- mate — one of a matched pair\n- just the same — anyway\n- compliment (v) — to praise, to express approval\n- fraction — a part of something"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "grateful",
+          "uz": "minnatdor"
+        },
+        {
+          "en": "compliment",
+          "uz": "maqtov"
+        },
+        {
+          "en": "praise",
+          "uz": "maqtamoq"
+        },
+        {
+          "en": "decorate",
+          "uz": "bezamoq"
+        },
+        {
+          "en": "welcome",
+          "uz": "kutib olmoq"
+        },
+        {
+          "en": "souvenir",
+          "uz": "esdalik sovg'a"
+        },
+        {
+          "en": "furnace",
+          "uz": "isitish pechi"
+        },
+        {
+          "en": "fraction",
+          "uz": "kichik qism"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Gerunds and infinitives as subjects\n\nGerundiy (fe'lning **-ing** shakli) ko'pincha gapning **egasi** bo'lib keladi. Infinitiv (**to** + fe'l) ham ega bo'la oladi, lekin u odatda oldingi o'rinni \"bo'sh\" qoldirib, **anticipatory it** dan keyin turadi.\n\n### Gerundiy ega\n\n| ega | to'ldiruvchi | kesim | to'ldiruvchi |\n\n- **Driving** across the city **takes** about an hour.\n- **Finding** souvenirs to take home **was** not difficult.\n- **Swimming** in the lake **is** fun.\n\n### Infinitiv ega\n\n- **To leave** now **would be** rude.\n- **To welcome** the guests **is** a host's responsibility.\n- **To praise** the food that is served **is** a guest's duty.\n\n### Anticipatory \"it\"\n\nInfinitiv ega bo'lganda, odatda gap **It** bilan boshlanadi va infinitiv oxiriga ko'chadi:\n\n- **It** takes about an hour **to drive** across the city.\n- **It** is fun **swimming** in the lake.\n- **It** was not difficult **finding** souvenirs to take home.\n- **It** is a host's responsibility **to welcome** the guests.\n\n**It + sifat** dan keyin gerundiy kelishi ham mumkin, lekin bu — og'zaki nutq uslubi. Rasmiy yozuvda infinitiv ishlatiladi:\n\n- It was nice **meeting** you. *(so'zlashuv)*\n- It was wonderful **to see** Maria again. *(rasmiy)*\n\n### O'zingiz tuzib ko'ring\n\n- Being invited to a party is usually pleasant. -> It is usually pleasant to be invited to a party.\n- Heating a large house is simple with a good furnace. -> It is simple to heat a large house with a good furnace.\n- Buying souvenirs is a lot of fun. -> It is a lot of fun to buy souvenirs.\n- To give compliments gracefully requires skill. -> It requires skill to give compliments gracefully.\n- To express appreciation shows good manners. -> It shows good manners to express appreciation.\n- To accept compliments graciously takes self-confidence. -> It takes self-confidence to accept compliments graciously."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A speech\n\nBu matnda leytenant Merrining birinchi nutqi haqida o'qiysiz. `research`, `microphone`, `speak up`, `boost`, `figure`, `link`, `keep an eye on` iboralariga e'tibor bering.\n\n### Preparation for a speech\n\nLt Murray, a young cadet, spoke in public for the first time last week. Wanting to impress his audience, he took his uniform to the cleaners. While there, he asked the clerk to replace the band on the waistband of his pants as well.\n\nIn preparation for his speech, he first researched his topic, \"Communication Satellites.\" Once his research was completed, he organized the data into a speech.\n\n### The speech\n\nLt Murray walked up to the microphone and began to speak into it. People in the audience couldn't hear him, so they asked him to speak up. But the microphone was broken, and when he tried to boost the volume, a loud noise came out of it.\n\nFinally, Lt Murray was able to give his speech. However, he failed to establish any link between his ideas, so his audience seemed restless and confused. In addition to that, he saw a tall, thin figure standing alone in back of the room, and realized that it was his commanding officer. At that point, all he wanted to do was to finish his speech quickly. From that moment on, he kept an eye on the clock, watching it closely, until his time was up.\n\n### After the speech\n\nThe lieutenant's speech was a disaster, and he felt terrible about it. His friends stuck by him, though. Realizing that he needed a boost, his friends complimented him on his speech and took him out to dinner to boost his morale.\n\n### Savollarga javob bering\n\n1. Why was Lt Murray in front of an audience?\n2. How did Lt Murray get the information for his speech?\n3. What electrical device did he use to make his voice loud enough to be heard?\n4. What did people in the audience ask him to do?\n5. Why was his speech confusing to the audience?\n6. What made him nervous when he looked out at the audience?\n7. How did he display his nervousness?\n8. Does Lt Murray have some good friends?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "speech",
+          "uz": "nutq"
+        },
+        {
+          "en": "research",
+          "uz": "tadqiqot"
+        },
+        {
+          "en": "microphone",
+          "uz": "mikrofon"
+        },
+        {
+          "en": "boost",
+          "uz": "ko'tarish, oshirish"
+        },
+        {
+          "en": "link",
+          "uz": "bog'lanish"
+        },
+        {
+          "en": "figure",
+          "uz": "siluet, gavda"
+        },
+        {
+          "en": "kid",
+          "uz": "bola"
+        },
+        {
+          "en": "remainder",
+          "uz": "qolgan qism"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Sequence of adverbs in final position\n\nGap oxirida bir nechta hol (ravish yoki ravish iborasi) kelsa, ular odatda shu tartibda joylashadi: **joy -> tarz -> vaqt**.\n\n**PLACE (1) — MANNER (2) — TIME (3)**\n\n- The children are **at home** (1) **alone** (2) **tonight** (3).\n- Alec plans to travel **to Chicago** (1) **by train** (2) **next week** (3).\n- Ann eats breakfast **at the cafe** (1) **every day** (3).\n- John walked **down the walk** (1) **briskly** (2).\n\nOxirgi gapda tartibni almashtirsa ham bo'ladi — \"John walked briskly down the walk\" — chunki bir so'zli hol ko'pincha ibora-holdan oldin keladi.\n\n**Tarz holi (manner)** — quickly, bravely, happily, hard, fast, well kabi so'zlar. **-ly** bilan tugagan ravishlarning ko'pi tarz holidir. Ibora ko'rinishidagi tarz hollari: *by the police, with a pen, by hand, on the phone*.\n\n### Misollar\n\n- He walked **into the room** (1) **quietly** (2) **during the meeting** (3).\n- We helped her to clean house **from top to bottom** (2) **before the party** (3).\n- Ralph answered the questions **fully** (2) **and at once** (3).\n- Dan decorated the rooms **downstairs** (1) **secretly** (2) **after bedtime** (3).\n- A crowd stuck around **curiously** (2) **after the disaster** (3).\n- The marchers walked **across the bridge** (1) **during the storm** (3).\n- The satellite flew **around the earth** (1) **rapidly** (2).\n\n### Gaplarni birlashtiring\n\n- Sally will go to France. She will go by plane. She will go in April. -> Sally will go **to France by plane in April**.\n- John will buy souvenirs at the mall. He will go this morning. -> John will buy souvenirs **at the mall this morning**.\n- Mary will invite her friends over. She will invite them over to her house. She will do it tomorrow. -> Mary will invite her friends over **to her house tomorrow**.\n- The teacher compliments his students. He does it in class. He does it every day. -> The teacher compliments his students **in class every day**."
+    },
+    {
+      "type": "text",
+      "md": "## Function: Thanks for your help. — My pleasure.\n\nKimdir bizga sovg'a, maqtov, yordam yoki foydali ma'lumot bergani uchun minnatdorchilik bildiramiz. Oddiy \"thank you\" dan tashqari ko'plab iboralar bor.\n\n### Minnatdorchilik bildirish\n\n- Thanks a lot. / Thanks very much. / Thank you very much.\n- Thanks so much. / Thanks a million. / Thanks a bunch. / Many thanks.\n- I owe you one.\n- I appreciate it. / I appreciate your help (kindness, thoughtfulness).\n- You shouldn't have (done it).\n- I'm very grateful (to you). / I'm in your debt.\n- Thanks for the compliment.\n- I can't thank you enough. / How can I ever thank you?\n\n### Javob qaytarish\n\n- You're welcome. / You're very welcome. / You're more than welcome.\n- You don't have to thank me. / Think nothing of it.\n- Don't mention it. / Don't worry about it. / Never mind.\n- Any time. / It was no trouble. / It was nothing.\n- (It was) No problem. / (It was) My pleasure. / Forget it.\n\n### Dialoglar\n\n**Jim:** Okay, Ann, I've finished changing your tire. You should be able to drive safely now.\n**Ann:** Thanks so much, Jim. I don't know what I would have done without you.\n**Jim:** Believe me, it was nothing.\n\n**Sue:** Oh, Mom, this dress is absolutely beautiful. You shouldn't have!\n**Mom:** I enjoy making clothes for you. Don't mention it.\n\n**Matt:** Bill, I appreciate your help in fixing my TV set.\n**Bill:** It was no trouble. What are friends for?\n**Matt:** Yeah, but you gave up your whole Saturday afternoon. I owe you one.\n\n**Chris:** Hey, I've got two extra tickets to Saturday's basketball game. Could you use them?\n**Steve:** I sure could. Thanks a million, Chris!\n**Chris:** Any time.\n\n**Mr. Jones:** Oh, Doctor, how can I ever thank you? I'll always be in your debt.\n**Dr. Smith:** You don't have to thank me. I'm just glad that I could help.\n\n**Mr. Palmer:** You really have some nice furniture in this store.\n**Shop Owner:** Thanks for the compliment. Is there anything I can help you with?\n**Mr. Palmer:** No, thank you. I'm just looking today.\n**Shop Owner:** We appreciate your stopping in. Please come again."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "GRATEFUL",
+          "uz": "minnatdor"
+        },
+        {
+          "en": "PRAISE",
+          "uz": "maqtamoq"
+        },
+        {
+          "en": "WELCOME",
+          "uz": "kutib olmoq"
+        },
+        {
+          "en": "SOUVENIR",
+          "uz": "esdalik sovg'a"
+        },
+        {
+          "en": "FURNACE",
+          "uz": "isitish pechi"
+        },
+        {
+          "en": "SPEECH",
+          "uz": "nutq"
+        },
+        {
+          "en": "BOOST",
+          "uz": "ko'tarish"
+        },
+        {
+          "en": "FRACTION",
+          "uz": "kichik qism"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: That-noun clauses\n\n**That**-ergash gapi gapda ham **ega**, ham **kesimning to'ldiruvchisi** bo'la oladi.\n\n### 1. Ega vazifasida\n\nErgash gap gapning boshida (asosiy kesimdan oldin) turadi yoki anticipatory **it** dan keyin keladi:\n\n- **It's a wonder** that you weren't killed. = **That you weren't killed** is a wonder.\n- **It is uncontested** that Charlie Chaplin was a comic genius. = **That Charlie Chaplin was a comic genius** is uncontested.\n- **It's well-known** that laser beams are made of light waves. = **That laser beams are made of light waves** is well-known.\n- **It is a fact** that uranium atoms can be broken down into smaller atoms. = **That uranium atoms can be broken down into smaller atoms** is a fact.\n\nShu qolipda o'zgartiring:\n\n- It is well-known that smoking often leads to cancer. -> That smoking often leads to cancer is well-known.\n- It is regrettable that we didn't hear of his illness sooner. -> That we didn't hear of his illness sooner is regrettable.\n- It is undeniable that Mark is a capable leader. -> That Mark is a capable leader is undeniable.\n- It is certain that the sun will rise in the morning. -> That the sun will rise in the morning is certain.\n\n### 2. Kesim to'ldiruvchisi vazifasida\n\n**BE** fe'lidan keyin *that* bilan yoki *that*siz keladi:\n\n**NOUN PHRASE + BE + (that) + NOUN CLAUSE**\n\n- The fact **is (that)** you were late!\n- The reason **is** one of my kids was sick.\n- My understanding **is that** it's building 9110.\n- Our mistake **was** we waited until it was too late to buy tickets.\n- My feeling **is** he's not such a good actor.\n\nBunday gaplarda ishlatiladigan otlar: *mistake, fact, expectation, truth, fear, hope, wish, understanding, belief, idea, reason, feeling*.\n\n**Namuna:** My hope is that everyone will participate in the game."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: Time sequence and connectives\n\nVoqealarni tartib bilan bayon qilish uchun **connective** (bog'lovchi) so'zlardan foydalanamiz. Ular o'quvchiga nima avval, nima keyin bo'lganini ko'rsatadi.\n\n### Vaqt ketma-ketligini bildiruvchi so'zlar\n\n- **Boshlanish:** first, first of all, at first, at the start, in the beginning, initially, to start with\n- **Davomi:** second, third, next, then, after that, after this, following this, later, meanwhile, in the meanwhile, before that, afterward\n- **Yakun:** finally, eventually, last, last of all\n\n### Namuna: The commander's dinner party\n\nFirst, we were welcomed by the commander and his wife. Following this, we visited with the other officers who'd been invited. Then we ate a wonderful meal. Afterward, we complimented the commander's wife on the food and decorations. Finally, we told them how grateful we were for their hospitality.\n\n### Namuna: Counseling soldiers under your command\n\nFirst, obtain whatever information you can about the soldier. Then call the soldier in to your office. Next, listen to him or her with an open mind. After that, give him or her the best advice you can. Finally, if you cannot help, refer the soldier to someone who can.\n\n### O'zingiz tuzing: Reporting to a senior officer\n\nQuyidagi qadamlarni to'g'ri tartibga soling va bog'lovchilar bilan bitta xatboshi qilib yozing:\n\n- Remove your headgear.\n- Knock on the door.\n- Enter the room when asked to do so.\n- Walk to the front of the officer's desk.\n- Salute.\n- Report by announcing your name to the officer."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking and listening: Thought groups\n\nSonlarni qanday **guruhlab** aytishimiz ma'noni o'zgartiradi. Quyidagi juftliklardagi raqamlar bir xil, lekin guruhlanishi boshqacha bo'lgani uchun butunlay boshqacha eshitiladi.\n\n1. a. 69 231 4 112 / b. 692 314 1 12\n2. a. 1 57 294 860 / b. 157 2 94 8 60\n3. a. 48 761 854 9 / b. 4 876 18 549\n4. a. 21 81 531 40 / b. 2 181 53 14 0\n\nXuddi shunday, matematik ifodalar ham qavslar tufayli boshqacha o'qiladi va boshqa natija beradi:\n\n- (A x B) + C = D\n- A x (B + C) = D\n\nMashq uchun ovoz chiqarib o'qing:\n\n1. (2 x 3) + 5 = X\n2. 2 x (3 + 5) = Y\n3. (12 - 2) x 6 = X\n4. 12 - (2 x 6) = W\n5. 89 + (7 x 12) = X\n6. 16 - (2 x 2)\n7. (16 - 2) x 2\n8. 7 + (8 x 2)\n9. (7 + 8) x 2\n10. (9 x 3) - 12\n\n### Enrichment: verbs followed by a gerund OR an infinitive\n\nBa'zi fe'llardan keyin ham gerundiy, ham infinitiv kelaveradi: *begin, cease, continue, hate, start, like, love, neglect, prefer, intend*.\n\n- John began **to study** the piano when he was six. / John began **studying** the piano when he was six.\n- You never cease **to complain**, do you? / You never cease **complaining**, do you?\n- Sam hates **to ride** backward on the train. / Sam hates **riding** backward on the train.\n- I love **to be** outside in sunny weather. / I love **being** outside in sunny weather.\n\n**Idiom: barking up the wrong tree** — noto'g'ri odamni ayblash yoki masalani noto'g'ri tushunish. *John was barking up the wrong tree when he accused Dave of taking his book.*"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Student 1 compliments Student 2, gives Student 2 a small gift, or gives some useful information. Student 2 responds with an appropriate expression of gratitude, then does the same for Student 3. Har safar YANGI ibora ishlating (Thanks a million / I appreciate your thoughtfulness / You shouldn't have / I owe you one) va sherigingiz javob qaytarsin (Any time / Don't mention it / My pleasure).",
+      "reference": "S1: Your briefcase is very nice. S2: Thank you very much. I bought it in my country. S2 (to S3): Here is a souvenir from Brazil. S3: It's very nice. I appreciate your thoughtfulness. S3 (to S4): You can rent videotapes from the base library. S4: Really? I didn't know that. Thanks a lot. S3: Don't mention it."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a narration of less than 100 words about an experience you have had — your first day at a new job or school, or a day you will never forget. Include time connectives (first, then, next, after that, finally). Narration - bu boshdan kechirgan voqeangiz haqidagi qisqa hikoya; voqealarni tartib bilan bering va kamida to'rtta bog'lovchi so'z ishlating."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "grateful",
+      "translation": "minnatdor, tashakkurli",
+      "transcription": "/ˈɡreɪtfl/",
+      "example": "Sure! I'm grateful for any help I can get."
+    },
+    {
+      "term": "compliment",
+      "translation": "maqtov, iltifot; maqtamoq",
+      "transcription": "/ˈkɑːmplɪmənt/",
+      "example": "Marsha received many compliments on each and every room."
+    },
+    {
+      "term": "praise",
+      "translation": "maqtamoq, olqishlamoq",
+      "transcription": "/preɪz/",
+      "example": "Two of their friends stuck around to praise the happy couple."
+    },
+    {
+      "term": "decorate",
+      "translation": "bezamoq, jihozlamoq",
+      "transcription": "/ˈdekəreɪt/",
+      "example": "Marsha decorated the inside of the house."
+    },
+    {
+      "term": "invite over",
+      "translation": "uyga taklif qilmoq",
+      "transcription": "/ɪnˌvaɪt ˈoʊvər/",
+      "example": "They were ready to invite their friends over to see the new house."
+    },
+    {
+      "term": "welcome",
+      "translation": "kutib olmoq, xush kelibsiz demoq",
+      "transcription": "/ˈwelkəm/",
+      "example": "Marsha and John welcomed their friends at the front door."
+    },
+    {
+      "term": "souvenir",
+      "translation": "esdalik sovg'a",
+      "transcription": "/ˌsuːvəˈnɪr/",
+      "example": "I like the way you've displayed John's souvenirs from his travels."
+    },
+    {
+      "term": "mate",
+      "translation": "juftlikning bir bo'lagi; hamroh",
+      "transcription": "/meɪt/",
+      "example": "Its mate is in John's office downstairs."
+    },
+    {
+      "term": "remainder",
+      "translation": "qolgan qism, qoldiq",
+      "transcription": "/rɪˈmeɪndər/",
+      "example": "He was ready to spend the remainder of his life with her."
+    },
+    {
+      "term": "fraction",
+      "translation": "bo'lak, kichik qism",
+      "transcription": "/ˈfrækʃn/",
+      "example": "You've set aside a fraction of the room for their toys."
+    },
+    {
+      "term": "furnace",
+      "translation": "isitish pechi, o'choq",
+      "transcription": "/ˈfɜːrnɪs/",
+      "example": "We have to get the furnace working before the cold weather comes."
+    },
+    {
+      "term": "figure",
+      "translation": "siluet, gavda; raqam, miqdor",
+      "transcription": "/ˈfɪɡjər/",
+      "example": "He saw a tall, thin figure standing alone in back of the room."
+    },
+    {
+      "term": "kid",
+      "translation": "bola",
+      "transcription": "/kɪd/",
+      "example": "How do you like the way we did the kids' room?"
+    },
+    {
+      "term": "boost",
+      "translation": "ko'tarish, oshirish; ko'tarmoq",
+      "transcription": "/buːst/",
+      "example": "When he tried to boost the volume, a loud noise came out of it."
+    },
+    {
+      "term": "research",
+      "translation": "tadqiqot; tadqiq qilmoq",
+      "transcription": "/ˈriːsɜːrtʃ/",
+      "example": "He first researched his topic, Communication Satellites."
+    },
+    {
+      "term": "speech",
+      "translation": "nutq",
+      "transcription": "/spiːtʃ/",
+      "example": "Once his research was completed, he organized the data into a speech."
+    },
+    {
+      "term": "microphone",
+      "translation": "mikrofon",
+      "transcription": "/ˈmaɪkrəfoʊn/",
+      "example": "Lt Murray walked up to the microphone and began to speak into it."
+    },
+    {
+      "term": "link",
+      "translation": "bog'lanish, bo'g'in",
+      "transcription": "/lɪŋk/",
+      "example": "He failed to establish any link between his ideas."
+    },
+    {
+      "term": "stick around",
+      "translation": "ketmay qolmoq, atrofda qolmoq",
+      "transcription": "/ˌstɪk əˈraʊnd/",
+      "example": "A crowd stuck around curiously after the disaster."
+    },
+    {
+      "term": "keep an eye on",
+      "translation": "nazorat qilib turmoq, qarab turmoq",
+      "transcription": "/ˌkiːp ən ˈaɪ ɑːn/",
+      "example": "He kept an eye on the clock until his time was up."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Steve says, \"Thanks a million, Chris!\" Which reply is the most natural?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Any time."
+          },
+          {
+            "id": "b",
+            "text": "Thanks a lot."
+          },
+          {
+            "id": "c",
+            "text": "I owe you one."
+          },
+          {
+            "id": "d",
+            "text": "I can't thank you enough."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Any time' - minnatdorchilikka javob. Qolgan uchtasi minnatdorchilik bildirish iboralari, javob emas.",
+      "topic_tag": "gratitude"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Don't mention it\" is a polite way of responding to thanks.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. 'Don't mention it' = arzimaydi. Kitobdagi dialogda Ann shunday javob beradi: 'Don't mention it! You deserve it all.'",
+      "topic_tag": "gratitude"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with anticipatory 'it': 'Heating a large house is simple with a good furnace.'",
+      "payload": {
+        "text_template": "___ is simple to heat a large house with a good furnace.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "It",
+              "it"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Infinitiv ega bo'lganda gap boshida anticipatory 'It' turadi, infinitiv esa oxiriga ko'chadi.",
+      "topic_tag": "gerund_infinitive"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the adverbials in the correct final-position order: place, then manner, then time.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Sally"
+          },
+          {
+            "id": "w2",
+            "text": "will go"
+          },
+          {
+            "id": "w3",
+            "text": "to France"
+          },
+          {
+            "id": "w4",
+            "text": "by plane"
+          },
+          {
+            "id": "w5",
+            "text": "in April"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Gap oxirida hollar tartibi: joy (to France) -> tarz (by plane) -> vaqt (in April).",
+      "topic_tag": "adverb_order"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "grateful",
+            "right": "thankful, appreciative"
+          },
+          {
+            "left": "furnace",
+            "right": "a device for giving heat"
+          },
+          {
+            "left": "souvenir",
+            "right": "something that serves as a reminder"
+          },
+          {
+            "left": "mate",
+            "right": "one of a matched pair"
+          },
+          {
+            "left": "fraction",
+            "right": "a part of something"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ma'nolar darsning 'Match it!' mashqidan olingan: grateful = minnatdor, furnace = isitish qurilmasi, souvenir = esdalik, mate = juftning bir bo'lagi, fraction = qism.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence has the same meaning as \"It is a fact that uranium atoms can be broken down into smaller atoms\"?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "That uranium atoms can be broken down into smaller atoms is a fact."
+          },
+          {
+            "id": "b",
+            "text": "Uranium atoms can be broken down into smaller atoms it is a fact."
+          },
+          {
+            "id": "c",
+            "text": "That uranium atoms can be broken down into smaller atoms it is a fact."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "That-ergash gapi ega bo'lib gap boshiga chiqadi va 'it' tushib qoladi.",
+      "topic_tag": "that_clause"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the that-noun clause used as a complement: \"I wasn't at the party. The reason ___ one of my kids was sick.\"",
+      "payload": {
+        "text_template": "The reason ___ one of my kids was sick.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "is",
+              "was"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "That-ergash gapi kesim to'ldiruvchisi bo'lganda BE fe'lidan keyin keladi; 'that' tushib qolishi mumkin.",
+      "topic_tag": "that_clause"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the sentence \"John walked down the walk briskly\", the word 'briskly' is an adverb of manner.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. -ly bilan tugagan ravishlarning ko'pchiligi tarz holidir (adverb of manner): briskly, quickly, quietly.",
+      "topic_tag": "adverb_order"
+    }
+  ]
+}

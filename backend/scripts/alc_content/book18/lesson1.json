@@ -1,0 +1,259 @@
+{
+  "book": 18,
+  "lesson": 1,
+  "title": "US Presidents",
+  "title_uz": "AQSh prezidentlari",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# US Presidents\n\nIn this lesson you will learn who can become president of the United States, how to draw conclusions with *likely*, *probable* and *unlikely*, how to join ideas with correlative conjunctions, and how to report someone's questions.\n\n**Bu darsda:** AQSh prezidentligiga yo'l, xulosa bildiruvchi iboralar (*It's likely that...*), juft bog'lovchilar (*both ... and*, *either ... or*) va savollarni bilvosita nutqda yetkazish o'rganiladi.\n\n### Language function\nInquire about what someone has said - birov aytgan gapni aniqlashtirish.\n\n- **A:** Did Dennis ask what time the party was?\n- **B:** No, he asked what day the party was.\n- **A:** Did Jennifer ask when we have a test?\n- **B:** No, she asked what was on the test."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Can you name these world leaders?\n\nQuyidagi dunyo yetakchilarining nomlarini ingliz tilida ayta olasizmi? Har biri o'z davlatining **leader** (rahbar) bo'lgan.\n\n- Ronald Reagan\n- Nelson Mandela\n- Corazon Aquino\n- Emperor Akihito\n- Queen Elizabeth II\n- Hosni Mubarak\n- Hamid Karzai\n- Vladimir Putin\n- Indira Gandhi"
+    },
+    {
+      "type": "text",
+      "md": "## Who can be president in the US?\n\nAll US citizens who are 18 years or older have the right to **vote** and select the leader of the government. However, not every US citizen can be a **candidate** for the demanding job of president. To be **eligible**, a person must be a natural-born citizen, be 35 years of age or older, and have lived in the US for at least 14 years. People who do not have all three of these **qualifications** are **ineligible** to become president.\n\nWhen there is a group of **qualified** candidates, the voters must examine who these candidates are and what each candidate would do if he or she became president. For this reason, the candidates must **acquire** enough money to start a **campaign**. During the campaign, the candidates talk about their **political** ideas and try to get the American people to believe that they are the best person for the job. This is the time for voters to listen carefully to the candidates' ideas, make their decisions, and select the person that they believe will be best for the country.\n\n**Izoh:** AQShda prezident bo'lish uchun uch shart bor - tug'ma fuqarolik, 35 yosh va kamida 14 yil mamlakatda yashash. Bu shartlarni bajarmagan odam *ineligible* (huquqi yo'q) hisoblanadi.\n\n### Useful answers\n- **candidate** - a person who wants a job or office\n- **acquire** - to get or to own\n- **leader / president** - a country's top person\n- **ineligible** - not qualified or not able to do something"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "candidate", "uz": "nomzod"},
+        {"en": "campaign", "uz": "saylov kampaniyasi"},
+        {"en": "eligible", "uz": "huquqli, munosib"},
+        {"en": "ineligible", "uz": "huquqi yo'q"},
+        {"en": "qualified", "uz": "malakali"},
+        {"en": "vote", "uz": "ovoz bermoq"},
+        {"en": "leader", "uz": "rahbar"},
+        {"en": "acquire", "uz": "qo'lga kiritmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: It's unlikely that the boss will agree with us.\n\nKuzatuvdan chiqarilgan xulosani bildirish uchun `It's + sifat + (that) + gap` qolipi ishlatiladi.\n\n**It's ... (that) ...**\n\n- It's **true** that many people prefer to eat out.\n- It's **clear** that he needs more practice.\n- It's **likely** that it will rain this afternoon.\n- It's **probable** that Ryan will get a speeding ticket.\n- It's **possible** that Mr. Halston will hire a new secretary.\n- It's **unlikely** that we can eliminate all sickness someday.\n- It's **doubtful** that we are the only people in the universe.\n\n**Diqqat:** *unlikely* va *doubtful* sifatlari inkor shakldagi THAT-gap bilan ishlatilmaydi. Ya'ni \"It's unlikely that he won't come\" deyilmaydi.\n\n### Examples from the exercises\n- It's **true** that too many cars make the air in big cities dangerous.\n- It's **likely** that the whole planet will become much warmer soon.\n- It's **doubtful** that all nations can work together to solve world problems.\n- It's **clear** that the moon is not a place where we can live."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The road to the White House\n\nThe road to becoming president of the United States is not an easy one. The candidates must have good **strategies** for their campaigns and for the country if they want to be **elected** president. There are several major steps that each candidate must complete.\n\n### On the road\nPresidential campaigns usually start one year before the national election because there are often a lot of candidates. During this first step, each candidate must show the American people what makes him or her different from the others and why his or her ideas are the best ones for the country. The candidates also have to **design** a plan to **reach** the goal of collecting millions of dollars for their campaigns. Traveling to all the states and advertising can cost millions of dollars, so collecting money is a **primary** goal in the beginning.\n\n### Halfway there\n**Primary** elections in the individual US states are the second step in the race for president. Each political party's members vote in the primary elections. The purpose is to reduce the number of candidates a party has and decide which one will be the party's official candidate for president. After the people in the states vote on who they think will be the best person for their political party, a special gathering, called a convention, is organized. At the convention, the winner of the primary election is officially nominated, or **named**, the party's candidate for president. These official nominees then continue to campaign and prepare for the general election, which is held in early November.\n\n### End of the road\nThe final step is the general election which is held only once every four years. The general election includes each of the candidates from the different political parties. Its purpose is to **elect** the next US president. Even though there may be candidates from several political parties, the new president usually comes from one of two parties. Since 1853, all US presidents have been either Democrats or Republicans.\n\nThe winner of the election doesn't start the job right away. It isn't until January 20th of the next year that the new president begins to **lead** the country. Under his **leadership**, the government will **establish** the political direction of the country for the next four years.\n\nWhen the president finally reaches the White House, his hardest work begins. He has to **appoint** people to positions in his government. These **appointees** will usually be people from his own political party. They will help him accomplish the goals he described during his campaign. The president must **motivate** his senior staff to help him reach these goals and keep the support of the US public.\n\n**Izoh:** Prezident bo'lishning uch bosqichi bor - kampaniya boshlash, *primary* (partiya ichidagi saylov) va *general election* (umumxalq saylovi). G'olib faqat keyingi yilning 20-yanvarida ishni boshlaydi."
+    },
+    {
+      "type": "text",
+      "md": "### Word practice: common collocations\n\nQuyidagi fe'llar bilan qanday so'zlar birga kelishini yodda tuting.\n\n- **strategy:** an exit strategy, a good strategy, a winning strategy\n- **acquire:** a taste, a skill, some money\n- **lead:** by example, a conversation, a group of people\n- **establish:** a school, the rules, himself\n- **reach:** a decision, our goals, someone by phone\n- **name:** the baby, the winner, the new president\n\n**Examples**\n1. General Howard developed **an exit strategy** before he sent the soldiers overseas.\n2. Sally must **reach a decision** about accepting the job by tomorrow.\n3. Robert's begun to **establish himself** as a news reporter.\n4. A good officer should **lead by example**.\n5. John decided to **name the baby** after his father.\n6. Michael has started to **acquire a taste** for German beer since he moved to Berlin."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "strategy", "uz": "strategiya, reja"},
+        {"en": "primary", "uz": "asosiy, birlamchi"},
+        {"en": "appoint", "uz": "tayinlamoq"},
+        {"en": "appointee", "uz": "tayinlangan shaxs"},
+        {"en": "motivate", "uz": "ruhlantirmoq"},
+        {"en": "establish", "uz": "tashkil qilmoq, o'rnatmoq"},
+        {"en": "reach", "uz": "yetib bormoq, erishmoq"},
+        {"en": "leadership", "uz": "rahbarlik"},
+        {"en": "elect", "uz": "saylamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Choices with correlative conjunctions\n\n**Mrs. Hill:** Let's talk about our vacation plans, Mike. I'd like to go to Italy or India if possible.\n**Mr. Hill:** That sounds like a great idea. Why don't we go to **both** Italy **and** India?\n**Mrs. Hill:** Really? I'd love to see **not only** the Roman Coliseum **but also** the Taj Mahal.\n\n**Game Show Host:** Congratulations! You've just won a free trip to **either** Italy **or** India. Which one will you choose?\n**Winner:** Well, I've already been to Rome, so I'll pick India because I want to see the Taj Mahal.\n\n**Ben:** It'll soon be time for my vacation. I want to visit Italy to see the Coliseum or India to see the Taj Mahal, but I'm completely broke.\n**Julia:** Hmm, too bad. I guess **neither** Italy **nor** India is in your future.\n\n### Correlative conjunctions\n- **both ... and ...** - ikkalasi ham qo'shiladi\n- **not only ... but also ...** - ikkalasi ham qo'shiladi\n- **either ... or ...** - faqat bittasini tanlash mumkin\n- **neither ... nor ...** - hech qaysisi mumkin emas\n\nBu bog'lovchilar bir-biriga bog'liq fikrlarni birlashtiradi.\n\n### Verb agreement\nBu bog'lovchilar ikki egani bog'laganda, fe'l o'ziga **eng yaqin** ega bilan moslashadi.\n\n- **Not only** Mike **but also** his friends **are** tired.\n- **Either** John **or** his friends **are** tired.\n- **Neither** his friends **nor** Mike **is** tired.\n- **Both** John **and** Mike **are** tired. (*both ... and* doim ko'plik fe'l oladi)\n\n### Practice\n1. Lee is both tall **and** strong for his age.\n2. Bill has neither written **nor** spoken to his mother in a year.\n3. Not only Meagan **but also** Rita got sick from eating bad seafood.\n4. Either study for the test **or** receive a low score.\n5. We can afford to buy either a sofa **or** a TV, but not both.\n6. Both the driver **and** the passenger **were** injured."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "candidate", "uz": "nomzod"},
+        {"en": "campaign", "uz": "saylov kampaniyasi"},
+        {"en": "president", "uz": "prezident"},
+        {"en": "strategy", "uz": "strategiya"},
+        {"en": "eligible", "uz": "huquqli"},
+        {"en": "appoint", "uz": "tayinlamoq"},
+        {"en": "science", "uz": "fan"},
+        {"en": "vote", "uz": "ovoz bermoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Reading graphs\n\nDiagrammani diqqat bilan o'rganing, so'ng savollarga javob bering. Grafik AQSh Mehnat vazirligi statistikasidan olingan: 2006-yilda erkaklar va ayollar haftasiga necha soat ishlagan.\n\n**Questions**\n1. What percentage of women worked 45-54 hours per week?\n2. In which category did women work more than men?\n3. What percentage of men and women worked 55-99 hours per week?\n4. In the US, a normal work week is around 40 hours. What percentage of men and women work a normal work week?\n5. Who worked more hours in a week - men or women?\n6. Bonus: Where does this information come from and what year is it about?\n\n**Izoh:** Grafik o'qiyotganda avval sarlavha va o'q nomlarini (*Number of hours worked per week*), keyin manbani (*US Dept of Labor, Bureau of Labor Statistics*) ko'ring.\n\n### Presidential salary time line\nPrezident maoshi 1789-yildan beri atigi besh marta oshirilgan:\n\n1. **1789** - George Washington: $25,000\n2. **1873** - Ulysses S. Grant: $50,000\n3. **1901** - Theodore Roosevelt: $75,000\n4. **1949** - Harry Truman: $100,000\n5. **1969** - Richard Nixon: $200,000\n6. **2001** - George W. Bush: $400,000\n\nThe president's salary depends on the current cost of living in the US during the time that he's president. If Washington's salary is compared to and adjusted for the cost of living now, it equals about $550,000."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The accidental US president\n\nMost US presidents come to office through public elections, but Gerald Ford took a very different road when he became president of the US. Ford was **not only** vice president **but also** president without ever being elected by the people of the US.\n\nIn 1973, President Richard Nixon **named** Ford to replace Vice President Agnew because Agnew was having problems with the law and had to leave office. **Neither** Ford **nor** the American people were aware that an even bigger change was about to happen. Ford's **appointment** to president occurred less than a year later when President Nixon also had to leave office. It was a very difficult time for the country because the nation had lost **both** an elected president **and** an elected vice president in a period of only one year. Some newspapers named Ford the \"Accidental President\" because he got the job without being elected.\n\nIn his first speech as president on August 9, 1974, Ford famously said, \"This is an hour of history that troubles our minds and hurts our hearts.\" He worked hard to **reach** all Americans and help them understand the changes in the government. He served as president until 1977 when he lost the next presidential election to Jimmy Carter. President Carter began his first presidential speech to the nation by saying: \"For myself and for our nation, I want to thank Ford for all he has done to heal our land.\"\n\n**Izoh:** Ford AQSh tarixida yagona prezident bo'lib, na vitse-prezidentlikka, na prezidentlikka saylanmagan - ikkala lavozimga ham tayinlangan.\n\n### Word families\nBir o'zakdan turli so'z turkumlari yasaladi:\n\n- NOUN: appointment, qualification, candidate, science\n- VERB: design, motivate, qualify, appoint\n- ADJECTIVE: eligible, qualified, motivated, current\n- ADVERB: primarily, currently"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I asked him if we had any homework.\n\n**Dan:** Do we have any homework? What will we study tomorrow?\n**Mr. Smith:** I'll answer all your questions at the end of class.\n**Sue (later):** What did you ask him?\n**Dan:** I asked him **if we had** any homework. I also asked him **what we would study** tomorrow.\n\n### Reported questions\nSavolni bilvosita yetkazganda so'z tartibi oddiy gap tartibiga aylanadi, fe'l va olmoshlar o'zgaradi.\n\n- Direct yes/no question: *Do we have any homework?*\n- Reported: I asked him **if / whether** we **had** any homework.\n- Direct information question: *What will we study tomorrow?*\n- Reported: I asked him **what** we **would** study tomorrow.\n\n**Esda tuting:** bilvosita nutqda `do/does/did` yordamchi fe'li tushib qoladi, zamon bir qadam orqaga suriladi.\n\n### Practice\n1. \"Mike, do you want some help?\" - Lance asked Mike **if he wanted some help**.\n2. \"Do you need a ride?\" - Pauline asked **me if I needed a ride**.\n3. \"Are the barracks clean?\" - SGT Green asked **us whether the barracks were clean**.\n4. \"Which courses should I take?\" - William asked **the advisor which courses he should take**.\n5. \"When will the cafeteria serve lunch?\" - We asked **when the cafeteria would serve lunch**.\n6. \"How do the students get to school?\" - The new teacher asked **how the students got to school**.\n7. \"Where does Bus 55 stop?\" - The man asked me **where Bus 55 stopped**.\n8. \"Who will win the gold medal?\" - Kris asked **who would win the gold medal**."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I asked him if we had any homework.",
+        "Lance asked Mike if he wanted some help.",
+        "Kris asked who would win the gold medal.",
+        "Both the driver and the passenger were injured.",
+        "It is unlikely that the boss will agree.",
+        "The candidates must acquire enough money."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Dialog: Reporting information. Choose a topic below and ask your partner questions about it. Then find a new partner and report the conversation you had. Mavzular: Current job (position, duties, schedule, training), Food (favorite meal, cooking, eating out, national food), Housing (house/apartment, neighborhood, rooms, security), Hometown (size, transportation, sightseeing, climate), Your best friend (likes and dislikes, personality, physical characteristics), Entertainment (favorite movies, music, books, sports).",
+      "reference": "I asked my partner about his best friend. He told me his friend was in the military, too. I also asked him about entertainment. He said he liked action movies, but he didn't like comedies. Then I asked him where his hometown was and whether the climate was hot. He said it was very hot in the summer."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Science - Examining the world around us\n\n**New Possibilities Science Academy** is helping students make **academic** choices to create the right educational **programs** for their professional careers. Our **graduates** are among the top **scientists** in the US. They **lead** the country in both job opportunities and money. Start your future by taking courses this **semester**.\n\n### Social sciences\nIf you're interested in how people organize their lives and behave in groups, sign up for classes in the social sciences.\n\n- **Anthropology 101** - Introduction to the study of people. Learn about the beliefs, customs, and characteristics of people all over the world.\n- **Sociology 200** - Study how people behave in groups and how they organize their lives. Topics include the family, government, and other social organizations.\n- **Economics 101** - Introduction to money, pricing of items, and buyer behaviors.\n\n### Natural and physical sciences\nSign up for classes in the natural or physical sciences to study the basic parts of life and materials.\n\n- **Physics 100** - Examine the basics of heat energy, wave motion, and magnets. The **design** of the course is primarily for students interested in becoming **engineers**. Prepares students for Engineering 201.\n- **Chemistry 202** - Learn the basics of working in a laboratory. Study what different materials are made of and their characteristics.\n- **Biology 102** - Introduction to the study of life on earth. Half of the course will focus on animals, the other on plants.\n\n**Izoh:** *Social science* (ijtimoiy fan) odamlar va jamiyatni, *physical science* (aniq fan) esa materiya va tabiat qonunlarini o'rganadi. Kimyo - physical science, sotsiologiya - social science."
+    },
+    {
+      "type": "writing",
+      "prompt": "Writing 1 - Sending messages by e-mail: With a partner, role-play two dialogs and take turns being the note taker. The Commandant asks the secretary to send an e-mail to Mr. Martins, the new teacher, to welcome him and to tell him to report at 0645 on Monday to Room G120. The secretary asks questions to find out the information needed. Then use your notes to write the e-mail with a To: line and a Subject: line. Writing 2 - Organizing a text using a visual map: Read the paragraph about compact cars and SUVs, complete a Venn diagram (COMPACT CARS / BOTH / SUVs), then read the paragraph about football and soccer and write a short summary. Xulosa yozganda: o'z so'zlaringizni ishlating, asosiy fikr va eng muhim ma'lumotni bering, o'z fikringizni qo'shmang va qisqa yozing. Boshlang: \"Football and soccer are very different; however, they have some things in common. ...\""
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Reading faster for better comprehension\n\nTez o'qish ko'nikmasi - matnni har bir so'ziga to'xtamay, umumiy mazmunni tez ilg'ash. Quyidagi savollar AQSh harbiy akademiyalari haqidagi matnga tegishli.\n\n1. Which service academy is the oldest?\n2. In which state is the US Naval Academy located?\n3. The Merchant Marine Academy offers its graduates commissions in the Naval Reserves.\n4. Academy candidates are selected by government officials.\n5. How often are appointments to the service academies made? - annually\n6. After graduating from one of the service academies, most students probably become second lieutenants.\n\n**Useful words:** service academy (harbiy akademiya), appointment (tayinlov), commission (ofitserlik unvoni), annually (yiliga bir marta), graduate (bitiruvchi).\n\nThe Coast Guard Academy is in New London, Connecticut."
+    }
+  ],
+  "vocab": [
+    {"term": "candidate", "translation": "nomzod", "transcription": "/ˈkændɪdət/", "example": "There are six candidates for the position."},
+    {"term": "campaign", "translation": "saylov kampaniyasi", "transcription": "/kæmˈpeɪn/", "example": "During presidential campaigns, candidates talk about their ideas."},
+    {"term": "eligible", "translation": "huquqli, munosib", "transcription": "/ˈelɪdʒəbl/", "example": "I'm eligible to retire in two years."},
+    {"term": "ineligible", "translation": "huquqi yo'q, munosib emas", "transcription": "/ɪnˈelɪdʒəbl/", "example": "No, I'm only 17. I'm ineligible because I'm not old enough."},
+    {"term": "qualified", "translation": "malakali", "transcription": "/ˈkwɑːlɪfaɪd/", "example": "Yes, he's very qualified for the job."},
+    {"term": "qualification", "translation": "malaka, talab", "transcription": "/ˌkwɑːlɪfɪˈkeɪʃn/", "example": "What qualifications do you have to have for the job?"},
+    {"term": "qualify", "translation": "malakaga ega bo'lmoq", "transcription": "/ˈkwɑːlɪfaɪ/", "example": "I will qualify for my pilot's license after my final flight."},
+    {"term": "vote", "translation": "ovoz bermoq", "transcription": "/voʊt/", "example": "We vote for a new leader every four years."},
+    {"term": "elect", "translation": "saylamoq", "transcription": "/ɪˈlekt/", "example": "At the next town meeting, the people will elect a new chief of police."},
+    {"term": "president", "translation": "prezident", "transcription": "/ˈprezɪdənt/", "example": "The president must appoint people to positions in his government."},
+    {"term": "leader", "translation": "rahbar, yetakchi", "transcription": "/ˈliːdər/", "example": "In 1968, Pierre Trudeau became Canada's leader."},
+    {"term": "leadership", "translation": "rahbarlik", "transcription": "/ˈliːdərʃɪp/", "example": "Bob doesn't have the leadership qualities that are necessary to be the boss."},
+    {"term": "strategy", "translation": "strategiya, reja", "transcription": "/ˈstrætədʒi/", "example": "The coach used a good strategy to win the basketball game."},
+    {"term": "primary", "translation": "asosiy, birlamchi", "transcription": "/ˈpraɪmeri/", "example": "Collecting money is a primary goal in the beginning."},
+    {"term": "appoint", "translation": "tayinlamoq", "transcription": "/əˈpɔɪnt/", "example": "If he is qualified, the president will appoint him."},
+    {"term": "appointee", "translation": "tayinlangan shaxs", "transcription": "/əˌpɔɪnˈtiː/", "example": "These appointees will usually be people from his own political party."},
+    {"term": "motivate", "translation": "ruhlantirmoq, rag'batlantirmoq", "transcription": "/ˈmoʊtɪveɪt/", "example": "The coach motivated them to play their best."},
+    {"term": "acquire", "translation": "qo'lga kiritmoq, egallamoq", "transcription": "/əˈkwaɪər/", "example": "The candidates must acquire enough money to start a campaign."},
+    {"term": "establish", "translation": "tashkil qilmoq, o'rnatmoq", "transcription": "/ɪˈstæblɪʃ/", "example": "The government will establish the political direction of the country."},
+    {"term": "reach", "translation": "yetib bormoq, erishmoq", "transcription": "/riːtʃ/", "example": "The company reached its goal by finishing the job on time."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "To be eligible to become president of the US, a person must be at least how old?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "18 years old"},
+          {"id": "b", "text": "30 years old"},
+          {"id": "c", "text": "35 years old"},
+          {"id": "d", "text": "40 years old"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Matnga ko'ra prezident bo'lish uchun uch shart bor: tug'ma fuqarolik, kamida 35 yosh va AQShda kamida 14 yil yashagan bo'lish.",
+      "topic_tag": "us_presidents"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Since 1853, all US presidents have been either Democrats or Republicans.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Matnda aynan shunday deyilgan: 1853-yildan beri barcha prezidentlar shu ikki partiyadan chiqqan.",
+      "topic_tag": "us_presidents"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct word.",
+      "payload": {
+        "text_template": "Because of John's 30 years of service, he's ___ for retirement.",
+        "blanks": [{"id": 1, "accepted": ["eligible"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*Eligible* - biror narsaga huquqi bor, shartlarga javob beradi degani. 30 yillik xizmatdan keyin Jon nafaqaga chiqish huquqiga ega.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "candidate", "right": "nomzod"},
+          {"left": "campaign", "right": "saylov kampaniyasi"},
+          {"left": "leadership", "right": "rahbarlik"},
+          {"left": "appoint", "right": "tayinlamoq"},
+          {"left": "acquire", "right": "qo'lga kiritmoq"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning asosiy lug'atidan - saylov va rahbarlik mavzusiga oid.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a reported question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Lance"},
+          {"id": "w2", "text": "asked"},
+          {"id": "w3", "text": "Mike"},
+          {"id": "w4", "text": "if"},
+          {"id": "w5", "text": "he"},
+          {"id": "w6", "text": "wanted"},
+          {"id": "w7", "text": "some help"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Bilvosita savolda so'z tartibi oddiy gapdek bo'ladi: ega + fe'l. \"Do you want...?\" -> \"if he wanted...\".",
+      "topic_tag": "reported_questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Not only the students but also the teacher ___ going to the theater.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "is"},
+          {"id": "b", "text": "are"},
+          {"id": "c", "text": "am"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "*Not only ... but also ...* qo'llanganda fe'l eng yaqin ega bilan moslashadi. Bu yerda yaqin ega - *the teacher* (birlik), shuning uchun *is*.",
+      "topic_tag": "correlative_conjunctions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct correlative conjunction word.",
+      "payload": {
+        "text_template": "Neither Ford ___ the American people were aware of the change.",
+        "blanks": [{"id": 1, "accepted": ["nor"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*Neither* doim *nor* bilan juft keladi va \"na ... na ...\" ma'nosini beradi.",
+      "topic_tag": "correlative_conjunctions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Why did some newspapers call Gerald Ford the \"Accidental President\"?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Because he got the job without being elected."},
+          {"id": "b", "text": "Because he won the election by only one vote."},
+          {"id": "c", "text": "Because he was president for only one day."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ford avval vitse-prezident, keyin prezident lavozimiga tayinlangan - u xalq tomonidan saylanmagan.",
+      "topic_tag": "us_presidents"
+    }
+  ]
+}

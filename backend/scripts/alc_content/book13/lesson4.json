@@ -1,0 +1,236 @@
+{
+  "book": 13,
+  "lesson": 4,
+  "title": "Let's Play Ball!",
+  "title_uz": "Keling, to'p o'ynaymiz!",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Let's Play Ball!\n\nBu darsda basketbol va sport inshootlari haqida o'qiymiz hamda o'lchovlarni (bo'y, vazn, uzunlik, kenglik, chuqurlik, masofa) ingliz va metrik tizimda ifodalashni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **basketball** and staying in shape\n- ask for and give **measurements**: *How wide is the desk? — It's 120 cm wide.*\n- use US and **metric** units: inch, foot, yard, mile / millimeter, centimeter, meter, kilometer\n- use the **conditional** for general truths and commands: *If you're cold, close the window.*\n- ask questions with **How + adjective**: *How deep is the pool?*\n- use **indefinite pronouns**: *a lot, many, some, a few, a little, much, any, none*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Basketball in the USA\n\nBasketbol AQShda amerikan futboli va beysboldan keyingi uchinchi eng ommabop sport turi.\n\nBasketball is the third most popular sport in the US after football and baseball. Men and women as well as boys and girls play it. They play in schools, colleges, universities, and on professional teams.\n\nAfter graduation, the best high school basketball players often go on to play on college teams. Many of the young men who play basketball hope to become rich and famous professional players after college, but only a few great players make it to the pros. The NBA (National Basketball Association) selects only about 60 new players each year. The new players, who are called **rookies** during their first year in the NBA, usually come from American colleges. Occasionally, the NBA recruits players who have just graduated from high school. A few come from countries outside the United States.\n\n**Basketball quiz — sherigingiz bilan muhokama qiling:**\n\n1. What do the letters NBA mean?\n2. About how many men play professional basketball for the NBA?\n3. How many points does a team get for each basket?\n4. How many men play on each team during a game?\n5. How long does a professional basketball game last?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How big are professional basketball players?\n\nProfessional o'yinchilarning bo'yi (*height*) va vazni (*weight*) haqida o'qing.\n\nMost American men are about 5 feet 10 inches tall. That is the same as 70 inches, or about 178 centimeters. NBA players are usually much taller. Many are a whole foot (12 inches) or more taller. Most NBA players stand at a **height** of about 6 ft. 7 in., or 201 cm. A lot are taller than 6'7\", and a few are almost 8 feet tall.\n\nNBA players may look **thin**, but they often **weigh** a lot. Most American men weigh about 190 pounds, or 86 kilograms. Professional basketball players usually weigh about 225 lb., or 102 kg. Usually, a person who weighs 200 lb. or more looks **fat**, but a basketball player's great height allows him to be heavier and still look thin.\n\nOccasionally, a player **gains** too much **weight**, and his coach will tell him to **go on a diet**. That means the player will have to choose healthier foods like fruits and vegetables and eat smaller meals and fewer snacks. He may have to get on the **scale** once a week to show the coach that he is in fact losing the extra weight. One famous player, who is very tall at a height of 7'1\", had to go on a diet because he weighed 325 lb. He didn't have to lose much, only about 15 pounds. Now at 310 lb., he is much quicker on his feet.\n\n**Eslab qoling:** 1 inch = 2.54 cm · 1 foot = 12 inches = 30.48 cm · one centimeter is a little less than half an inch."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "height", "uz": "bo'y, balandlik"},
+        {"en": "weight", "uz": "vazn"},
+        {"en": "width", "uz": "kenglik"},
+        {"en": "depth", "uz": "chuqurlik"},
+        {"en": "length", "uz": "uzunlik"},
+        {"en": "distance", "uz": "masofa"},
+        {"en": "strength", "uz": "kuch"},
+        {"en": "age", "uz": "yosh"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Staying in shape for a basketball career\n\nSportchi qanday qilib sog'lom va tayyor holatda (*in shape*) qoladi?\n\nProfessional basketball players must work very hard to stay in top shape. Players have to be very quick, they must be able to jump high, and they have to shoot the ball over the heads of the tall players on the other team. Also, they have to be able to run the **length** of the court from basket to basket more than a hundred times in every game they play.\n\nTo keep in shape, professional players shoot baskets and practice their game much of the time. They also build their **strength** at the gym, where they work out almost every day. Many eat a regular **diet** of healthy foods, and most players don't smoke cigarettes.\n\nPlaying professional basketball is an exciting career, but it is usually a very short one. Most professional players are quite young. If you add the **ages** of all of the NBA players together and divide by the total number of players, the average age is about 27 years old. NBA players stop playing professional ball and retire quite early. Most retire before they reach the age of 36.\n\n**Savollar:** Why do professional basketball players have to be in top shape? How much does a player have to run in one game? What is the average age of NBA players? At what age do most NBA players retire?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The conditional — general truths and commands\n\n**IF-clause** (shart) + **main clause** (asosiy gap). Umumiy haqiqatlarda ikkala qism ham *simple present* da bo'ladi; buyruq gapda esa asosiy qism buyruq shaklida bo'ladi.\n\n- **If** you want to get in shape, you work out every day.\n- **If** you want to get in shape, work out every day! (buyruq)\n- **If** you're cold, close the window.\n\n**Umumiy haqiqatlar:**\n\n- If it's freezing and it rains, the roads get slippery.\n- If you make a fire in the fireplace, the room gets warmer.\n- You gain weight if you eat a lot and don't exercise.\n- If you touch a hot stove, you burn your finger.\n- If it's 0° centigrade, water freezes.\n- If students are late to class, the teacher marks them tardy.\n\n**Buyruqlar:**\n\n- Exercise every day if you want to get in shape.\n- Study more often if you don't want to fail the test.\n- Put on a jacket if it's cold outside.\n- If you like kicking a ball, join a soccer team.\n\n**Savollarda ikki qismning o'rni almashishi mumkin:** Is it dangerous if you look at the sun too long? = If you look at the sun too long, is it dangerous?\n\n**Maqollar:** If at first you don't succeed, try, try again. · If you live in a glass house, don't throw stones. · If you want something done well, do it yourself. · If you can't beat them, join them."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "inch", "uz": "dyuym (2.54 sm)"},
+        {"en": "foot", "uz": "fut (30.48 sm)"},
+        {"en": "yard", "uz": "yard (0.91 m)"},
+        {"en": "mile", "uz": "mil (1.61 km)"},
+        {"en": "meter", "uz": "metr"},
+        {"en": "centimeter", "uz": "santimetr"},
+        {"en": "kilometer", "uz": "kilometr"},
+        {"en": "millimeter", "uz": "millimetr"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Comparing US and metric measurements\n\nAQShda *imperial* (inch, foot, yard, mile), boshqa mamlakatlarda esa *metric* (mm, cm, m, km) tizimi ishlatiladi.\n\n**US measurements:**\n\n- 1 inch = 1 in. = 1\" = **2.54 cm**\n- 1 foot = 1 ft. = 1' = 12\" = **30.48 cm**\n- 1 yard = 1 yd. = 3' or 36\" = **0.91 m**\n- 1 mile = 1 mi. = 5,280' or 1,760 yd. = **1.61 km**\n\n**Metric measurements:**\n\n- 1 millimeter = 1 mm = **0.039\"**\n- 1 centimeter = 1 cm = 10 mm = **0.39\"**\n- 1 meter = 1 m = 100 cm or 1,000 mm = **39.37\", 3.28', or 1.09 yd.**\n- 1 kilometer = 1 km = 1,000 m = **0.62 mi.**\n\n**Belgilar:** \" = inches · ' = feet · x = by (8½\" x 11\" = eight and a half inches **by** eleven inches)\n\n**Mashq:** Chizg'ich oling va o'lchang — How wide and long is this page? How tall is your desk? How long is your pencil?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The length, width, and depth of sports facilities\n\nSport inshootlari o'lchamlari haqida o'qing: basketbol maydonchasi, Olimpiya suzish havzasi va yugurish yo'lkasi.\n\n**The basketball court.** People play basketball on a hard, flat floor made of wood. The playing field is a basketball **court**. There is a division line that divides the length of the court into two halves, and in the middle of this line there are two circles. In metric measurements, the court's **length** is 28.7 meters and its **width** is 16.5 meters. Basketball gets its name from the baskets which it uses as goals. Players must throw a ball through the basket to make points. The basket hangs from a metal circle, or hoop, which is 10 feet (or 3.05 meters) above the ground. The ball adult players use is 76.2 centimeters in circumference, and its **weight** is 20 to 22 ounces (528-625 grams).\n\n**The Olympic pool.** Many people swim for fun, but some people also like to swim in races. An Olympic pool is called that because it is the size used for the Olympic Games. For the best swimming, ropes divide the pool into **lanes**. In races, each swimmer swims alone in a lane. Nine ropes evenly divide the pool into lanes, and each lane is 2.5 meters **wide**. Thick black lines on the bottom of the pool mark each lane's center. A perpendicular line marks the end of each lane just before the wall, and this shows the swimmer when he should make his turn. At the pool's **depth**, the water is over most people's heads.\n\n**The running track.** Bicycles and motorcycles race on other tracks, and there are also tracks just for car racing. Once around a running track measures a **distance** of 400 meters. Four times around the track is almost the same length as one mile. Different races start and stop at different places on this track. The 400-meter race starts at the white line and stops at exactly the same place. The race from line A to line B is only 100 meters long — it's very short and very fast, and there are no curves. Runners in the 100-meter race are sometimes so fast that they travel the distance in fewer than 10 seconds."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking questions with *How* + adjective\n\nO'lchov haqida so'rashning ikki yo'li bor: **How + sifat** yoki **What's its + ot**.\n\n- How cold/hot is it? = What's its **temperature**?\n- How deep is it? = What's its **depth**?\n- How far is it? = What's its **distance**?\n- How heavy is it? = What's its **weight**?\n- How high / tall is it? = What's its **height**?\n- How long is it? = What's its **length**?\n- How old is it? = What's its **age**?\n- How wide is it? = What's its **width**?\n\n*tall* — odamlar va tor, baland narsalar uchun (a tall glass); *high* — tog'lar va yerdan baland narsalar uchun (How high was the plane?); binolar uchun ikkalasi ham ishlatiladi.\n\n**Misollar:**\n\n- How high is Mount Saint Helens? (2,220 m) — Its height is 2,220 meters.\n- How deep is the middle of this river? (12') — Its depth is 12 feet.\n- How heavy is your suitcase? (53 lb.) — Its weight is 53 pounds.\n- How long is the Franklin Bridge? (2 mi.) — Its length is 2 miles.\n- How wide is the teacher's desk? — It's 120 cm wide.\n- How tall do you think Lisa is? — I think she's 5 feet 6 inches tall.\n- How far is it from here to Rome? — It's about 4,500 miles away."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: There's only so much room in an airplane\n\nAviakompaniyalar yo'lovchi olib kirishi mumkin bo'lgan chamadonning og'irligi va o'lchamini belgilaydi. Jadval asosida sherigingiz bilan savol-javob qiling.\n\n**Namuna:**\n\n**A:** I'm flying with Alpha Airlines. What's the length of the suitcase I can take on the plane?\n**B:** Its length can't be more than 45 inches.\n\n**Baggage rules:**\n\n- **Alpha Airlines** — 2 pieces plus some small carry-on items; maximum 26.4 lb (12 kg) total; maximum 45\" long (115 cm long).\n- **Bravo Airlines** — 1 suitcase plus 1 carry-on bag; maximum 11 lb (5 kg); 46\" total (length + width + height), or 115 cm total.\n- **Echo Airlines** — 2 suitcases plus 1 carry-on bag; maximum 26.4 lb (12 kg) total; 22\" x 10\" x 14\" (55 x 25 x 35 cm).\n- **Golf Airlines** — 1 suitcase plus 1 carry-on bag; maximum 14 lb (6 kg); 18\" x 9\" x 14\" (45 x 23 x 35 cm).\n\n**Savollar:** How heavy can your suitcase be on Bravo Airlines? Which airline allows the biggest suitcase? How wide can a suitcase be on Golf Airlines?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using indefinite pronouns\n\nMiqdorni bildiruvchi olmoshlar otsiz ham ishlatiladi.\n\n- I have **a lot**. / **many**. / **some**. / **a few**. / **a little**. / **none**.\n- Do you have **a lot** / **any** / **some** / **a few** / **many** / **a little** / **much**?\n- I don't have **a lot**. / **many**. / **much**. / **any**.\n\n**Qoida:** *a few* va *many* — sanaladigan otlar bilan; *a little* va *much* — sanalmaydigan otlar bilan.\n\n- count nouns: cups, men, coins, movies, words, hours → a few / many\n- noncount nouns: water, air, salt, time, coffee, money → a little / much\n\n**Javob variantlari:**\n\n- Do you have any tickets for sale? — Yes, I have some. / Yes, I have a few. / Yes, but I don't have many. / No, I don't have any.\n- Do you have any coffee left? — Yes, I have a little. / Yes, but I don't have much. / No, none.\n\n*I don't have any* javobi *No, none* dan ancha ko'p ishlatiladi.\n\n**Misollar:**\n\n- We drank some tea this morning, but we didn't drink **much**.\n- I need to buy some lemons, but I don't need **many**.\n- I don't have any quarters for the vending machine. Can I borrow **a few**?\n- There's a lot of coffee, but the officers don't want **any**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "measure", "uz": "o'lchamoq"},
+        {"en": "weigh", "uz": "tortmoq, vazni bo'lmoq"},
+        {"en": "scale", "uz": "tarozi"},
+        {"en": "diet", "uz": "parhez, ovqatlanish tartibi"},
+        {"en": "strength", "uz": "kuch"},
+        {"en": "distance", "uz": "masofa"},
+        {"en": "height", "uz": "bo'y, balandlik"},
+        {"en": "width", "uz": "kenglik"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite this text in the past tense. Underline the verbs first, then change them: \"Every day, Captain Carl Miller gets up at 5 a.m. He puts on his shorts and a T-shirt and runs two miles. After he finishes his run, he takes a shower. Then he gets dressed in his military uniform. He eats breakfast and reads the newspaper before he leaves for work. He's at work from 8:00 a.m. to 5:00 p.m. at the military hospital where he sees patients all day. After work, Carl doesn't watch TV, and he also doesn't go to movies. He plays soccer with friends. After soccer, he goes home and is in bed by 10:00 p.m.\" Matnni *Yesterday, ...* deb boshlang va barcha fe'llarni o'tgan zamonga o'tkazing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, ask and answer questions about the length, width, height, depth, and weight of things in your classroom or school. Use *How + adjective* and *What's its ...?* Sherigingiz bilan sinfdagi narsalarning uzunligi, kengligi, balandligi va og'irligi haqida savol-javob qiling; aniq o'lchov bo'lmasa ham taxmin qiling.",
+      "reference": "A: How long is the teacher's desk? B: I think its length is about 150 centimeters. A: How wide is it? B: It's about 70 cm wide. A: How heavy is your book? B: Its weight is about one kilogram. A: How high is the door? B: It's a little more than two meters high. A: How far is the library from here? B: It's less than a block away."
+    }
+  ],
+  "vocab": [
+    {"term": "height", "translation": "bo'y, balandlik", "transcription": "/haɪt/", "example": "Most NBA players stand at a height of about 6 ft. 7 in."},
+    {"term": "weight", "translation": "vazn", "transcription": "/weɪt/", "example": "A scale tells you what your weight is."},
+    {"term": "width", "translation": "kenglik", "transcription": "/wɪdθ/", "example": "What is the desk's width? It's 47 in. wide."},
+    {"term": "depth", "translation": "chuqurlik", "transcription": "/depθ/", "example": "How deep is the pool? What's its depth?"},
+    {"term": "length", "translation": "uzunlik", "transcription": "/leŋθ/", "example": "Players run the length of the court many times in a game."},
+    {"term": "distance", "translation": "masofa", "transcription": "/ˈdɪstəns/", "example": "Once around this track measures a distance of 400 meters."},
+    {"term": "strength", "translation": "kuch", "transcription": "/streŋθ/", "example": "They build their strength at the gym."},
+    {"term": "age", "translation": "yosh", "transcription": "/eɪdʒ/", "example": "The average age of NBA players is about 27."},
+    {"term": "scale", "translation": "tarozi", "transcription": "/skeɪl/", "example": "He has to get on the scale once a week."},
+    {"term": "diet", "translation": "parhez, ovqatlanish tartibi", "transcription": "/ˈdaɪət/", "example": "His coach told him to go on a diet."},
+    {"term": "gain", "translation": "orttirmoq (vazn)", "transcription": "/ɡeɪn/", "example": "Occasionally, a player gains too much weight."},
+    {"term": "weigh", "translation": "vazni bo'lmoq, tortmoq", "transcription": "/weɪ/", "example": "Professional players usually weigh about 225 pounds."},
+    {"term": "measure", "translation": "o'lchamoq", "transcription": "/ˈmeʒər/", "example": "Measure the height of your desk."},
+    {"term": "thin", "translation": "ozg'in; yupqa", "transcription": "/θɪn/", "example": "NBA players may look thin, but they often weigh a lot."},
+    {"term": "thick", "translation": "qalin", "transcription": "/θɪk/", "example": "Thick black lines mark the center of each lane."},
+    {"term": "fat", "translation": "semiz", "transcription": "/fæt/", "example": "Usually, a person who weighs 200 lb. or more looks fat."},
+    {"term": "foot", "translation": "fut (12 dyuym, 30.48 sm)", "transcription": "/fʊt/", "example": "Many NBA players are a whole foot taller than most men."},
+    {"term": "inch", "translation": "dyuym (2.54 sm)", "transcription": "/ɪntʃ/", "example": "One inch is exactly equal to 2.54 cm."},
+    {"term": "mile", "translation": "mil (1.61 km)", "transcription": "/maɪl/", "example": "Four times around the track is almost one mile."},
+    {"term": "meter", "translation": "metr", "transcription": "/ˈmiːtər/", "example": "The court's length is 28.7 meters."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Most NBA players stand at a height of about ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "6 ft. 7 in. (201 cm)"},
+          {"id": "b", "text": "5 ft. 10 in. (178 cm)"},
+          {"id": "c", "text": "8 feet (244 cm)"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Matnda aytilishicha, NBA o'yinchilarining ko'pchiligi taxminan 6 fut 7 dyuym (201 sm) bo'yli; 5 fut 10 dyuym — oddiy amerikalik erkakning o'rtacha bo'yi.",
+      "topic_tag": "basketball"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A scale tells you what your weight is.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Scale — tarozi; u vazningizni ko'rsatadi.",
+      "topic_tag": "measurements"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question with the right adjective.",
+      "payload": {
+        "text_template": "How ___ is the swimming pool? — Its depth is two meters.",
+        "blanks": [{"id": 1, "accepted": ["deep"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "depth (ot) — deep (sifat): How deep is it? = What's its depth?",
+      "topic_tag": "how-adjective"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "width", "right": "how wide something is"},
+          {"left": "depth", "right": "how deep something is"},
+          {"left": "distance", "right": "how far away something is"},
+          {"left": "height", "right": "how tall something or someone is"},
+          {"left": "kilometer", "right": "a distance that equals 1,000 meters"}
+        ]
+      },
+      "points": 1,
+      "explanation": "O'lchov otlari va ularning ma'nolari.",
+      "topic_tag": "measurements"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a conditional command.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "If"},
+          {"id": "w2", "text": "you're"},
+          {"id": "w3", "text": "cold,"},
+          {"id": "w4", "text": "close"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "window"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Shart gap oldin, buyruq keyin keladi: If you're cold, close the window.",
+      "topic_tag": "conditional"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "We have juice, but I don't want ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "any"},
+          {"id": "b", "text": "many"},
+          {"id": "c", "text": "a few"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "juice — sanalmaydigan ot; inkor gapda \"any\" ishlatiladi (many va a few faqat sanaladigan otlar bilan).",
+      "topic_tag": "indefinite-pronouns"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the conversion.",
+      "payload": {
+        "text_template": "One inch is exactly equal to ___ cm.",
+        "blanks": [{"id": 1, "accepted": ["2.54", "2,54"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "1 in. = 2.54 sm; 1 fut = 12 dyuym = 30.48 sm.",
+      "topic_tag": "metric-us-units"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I don't have much time."},
+          {"id": "b", "text": "I don't have many time."},
+          {"id": "c", "text": "I don't have a few time."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "time — sanalmaydigan ot, shuning uchun much ishlatiladi; many va a few sanaladigan otlar uchun.",
+      "topic_tag": "indefinite-pronouns"
+    }
+  ]
+}

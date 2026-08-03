@@ -1,0 +1,236 @@
+{
+  "book": 9,
+  "lesson": 3,
+  "title": "A Piece of Advice",
+  "title_uz": "Bir og'iz maslahat",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# A Piece of Advice\n\nBu darsda maslahat so'rash va berishni o'rganamiz: **should** (kerak) va **could** (mumkin edi, taklif). Shuningdek, **-ly** qo'shimchali ravishlar (adverbs of manner) va **How** bilan tarz haqidagi savollar bilan tanishamiz.\n\nIn this lesson you will learn to:\n\n- ask for and give **advice**: *What should I do? — You should wait for your friend.*\n- give **suggestions**: *You could call a taxi.*\n- use **adverbs of manner**: *He drives carefully.*\n- ask about manner with **How**: *How does he drive?*\n- talk about **opinions**, **secrets**, **the truth** and **lies**\n\n**Useful phrases:** In my opinion... / Maybe... / You should... / You shouldn't... / You could..."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The Advice Column\n\n*Annie's Advice* — gazetadagi maslahat rukni. Odamlar muammolarini yozadi, Anni javob beradi. Yangi so'zlar: *advice* (maslahat), *lie* (yolg'on), *truth* (haqiqat), *borrow / lend* (qarz olmoq / qarz bermoq).\n\n**Dear Annie,**\nI'm a mechanic in a small **garage**. Last week, my boss told me to **fix** a small problem in a car. I **repaired** the car. Then my boss told the customer it was a big, expensive problem. I **guess** the **lie** didn't **hurt anyone** because the insurance paid the bill. But I feel bad. I know my boss needs the money. But he wasn't telling his customer the **truth**. What **should** I do?\n— *Unhappy Worker*\n\n**Dear Unhappy,**\nYour boss lies to his customers. Maybe he tells you lies, too. You **should** tell him you won't do dishonest work again. You **could** also look for a new job at another garage.\n\n**Dear Annie,**\nI need advice about my **roommate**. I **care about** her and **enjoy** her **friendship**. But I also worry about her. Her friends tell her their **secrets**. Then she tells me their secrets! Can I tell her to stop? I don't want to **hurt her feelings**. What's your **opinion**?\n— *Worried Roommate*\n\n**Dear Worried,**\nTell her politely but firmly that you cannot hear any more secrets. You could also remind her that you like her, but don't **care for** her actions.\n\n**Dear Annie,**\nMy younger brother often **borrows** my garden **tools**. He uses them **carelessly** (he broke two of them) and doesn't clean them. I don't want to **lend** him any more tools, but he is my brother. What should I do?\n— *Bothered Brother*\n\n**Dear Bothered,**\nYour brother should repair the tools he broke. Tell him that you will lend him your tools, but he must soon save his money to buy his own."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "advice", "uz": "maslahat"},
+        {"en": "opinion", "uz": "fikr"},
+        {"en": "secret", "uz": "sir"},
+        {"en": "truth", "uz": "haqiqat"},
+        {"en": "borrow", "uz": "qarz olmoq"},
+        {"en": "lend", "uz": "qarz bermoq"},
+        {"en": "repair", "uz": "ta'mirlamoq"},
+        {"en": "roommate", "uz": "xona sherigi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Telling and caring\n\n**tell + someone + something** qolipi: *tell me a story / a secret / a lie / the truth / the time*.\n\n- He wasn't telling his customers **the truth**.\n- Maybe he tells you **lies**, too.\n- Her friends tell her **their secrets**.\n- **Excuse me, can you tell me the time?** — Yes, it's 9:45.\n- You should **tell the captain the truth** right away.\n- I told the children **a story** to help them fall asleep.\n\n**Opposites:**\n\n- repair — **break**\n- not care for — **like**\n- guess — **know**\n- lie — **truth**\n- borrow — **lend**\n- excited — **bored**\n- carelessly — **carefully**\n\n**someone / anyone:** *Someone* odatda tasdiq gapda, *anyone* inkor va so'roq gapda ishlatiladi.\n\n- Jamie saw **someone** in the lab.\n- Peter didn't see **anyone** in the lab.\n- Did you see **anyone** in the lab?\n- Leslie didn't talk to **anyone** in the class yesterday.\n- **Someone** parked his car in the wrong place. The police took it."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *should* to ask for and give advice\n\n**should** — boshqa modal fe'llar kabi ishlatiladi (can, will, may, might). Undan keyin fe'l asosiy shaklda keladi.\n\n- We **should** leave.\n- **Should** we leave?\n- When **should** we leave?\n\n**Dialoglar:**\n\n**Dan:** I didn't pass the test. What should I do?\n**Tina:** You **should** ask the teacher for help and you **should** study every day.\n\n**Luke:** Should I tell Lisa how much I care for her?\n**Amy:** Yes, you should. Tell her before you leave for your next base.\n\n**Mike:** Which tie should I buy?\n**Lois:** In my opinion, you **shouldn't** buy the red one. Buy the blue one.\n\n**Advice and its opposite:**\n\n- You **should** ask her to stop calling friends.\n- You **shouldn't** make noise when she's calling.\n- I lost my wallet. What should I do? — You **should** call the police.\n- It's raining. Should we go now? — No, we **shouldn't** leave now.\n- Where should we eat lunch? — We should go to the new restaurant."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *could* to give suggestions\n\n**could** taklif berish uchun ishlatiladi va faqat tasdiq gaplarda keladi. *Should* — kuchliroq maslahat, *could* — yumshoqroq variant.\n\n**Bill:** I can't study in my room. My roommate's friends visit him every day and watch TV for hours. What should I do?\n**Art:** You **should** tell them you need to study. You **could** also ask them to turn off the TV sometimes.\n**Dan:** You **could** ask your roommate to stop the visits for two or three hours in the evenings.\n**Mel:** I know. He **could** visit his friends in their rooms, not in yours.\n\n**Muammolarga taklif bering (could bilan):**\n\n1. We need to get to the airport with a lot of luggage, but we don't have a car.\n2. You ate dinner in an expensive restaurant. You can't find your wallet to pay.\n3. You return to your car after studying, but you can't find your car keys.\n4. You had a car accident a week ago. The other driver caused it, but won't pay to repair your car.\n5. You find a wallet on the bus. There is no ID in it, but there are five $100 bills."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Advice and suggestions\n\nQuyidagi suhbatlarda maslahat (*should*) va taklif (*could*) qanday almashishiga e'tibor bering.\n\n**Greg:** What should I do for my 30th birthday?\n**Paul:** You should have a big **party** with all your friends!\n**Greg:** That advice sounds good, but that's a lot of work.\n**Paul:** Well then, you could just **go out** with your friends to a nice restaurant.\n\n**Jane:** Should I buy a big dog? I want to be **safe** in the city.\n**Sally:** Do you have a house with a large yard?\n**Jane:** No, I have an apartment.\n**Sally:** You shouldn't get a large dog. **Maybe** you could get a small one.\n\n**Practice:**\n\n**S1:** Should I fix my car, or just sell it and buy a new one?\n**S2:** How old is your car?\n**S1:** It's nine years old, but I really enjoy driving it.\n**S2:** Then you should fix it. A new car is very expensive.\n\n**S1:** Where should we go for lunch?\n**S2:** We could try that new restaurant.\n**S1:** I heard it's not good. We shouldn't go there."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "advice", "uz": "maslahat"},
+        {"en": "opinion", "uz": "fikr"},
+        {"en": "friendship", "uz": "do'stlik"},
+        {"en": "garage", "uz": "avtoustaxona"},
+        {"en": "carefully", "uz": "ehtiyotkorlik bilan"},
+        {"en": "slowly", "uz": "sekin"},
+        {"en": "safely", "uz": "xavfsiz tarzda"},
+        {"en": "borrow", "uz": "qarz olmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adverbs of manner with *-ly*\n\nKo'p sifatlarga **-ly** qo'shib ravish yasaladi: *safe + ly = safely*. Ravish fe'lni tasvirlaydi, sifat esa otni.\n\nRose is an instructor in a driving school. She teaches people to drive **safely**. First, the students must read their driving book **carefully** and take a test. Almost all of her students study and pass the test **easily**. Then they can learn to drive on the road. Last year Rose had one very bad student. He was young and read his book **carelessly**. He did **badly** on the test, but he passed. On the road, he did not drive **slowly**. He always drove **fast**. He never learned to drive **well**.\n\n**ADJECTIVE → ADVERB:**\n\n- safe → **safely** (drive safely)\n- careful → **carefully** (read carefully)\n- easy → **easily** (pass easily)\n- careless → **carelessly** (read carelessly)\n- bad → **badly** (do badly)\n- slow → **slowly** (drive slowly)\n- correct → **correctly** (answer correctly)\n- angry → **angrily**, happy → **happily**, hungry → **hungrily**\n- **Maxsus shakllar:** fast → **fast**, good → **well**\n\n**Adjective vs adverb:**\n\n- Frank is a **slow** mechanic. He works **slowly**.\n- They are **bad** soccer players. They play **badly**.\n- Ed gave the **correct** answer. Ed answered **correctly**.\n- You are a **good** student. You study **well** and learn **easily**.\n\n**Diqqat:** *look, sound, feel, taste, smell* fe'llaridan keyin RAVISH emas, SIFAT ishlatiladi: *She looks sleepy* (emas *sleepily*)."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *How* in questions about manner\n\n**How** — ish qanday bajarilganini so'raydi. Boshqa so'roq so'zlari (What, Which, When, Where) kabi ishlatiladi.\n\n- Lt Keller writes **fast**.\n- **Does** Lt Keller write fast?\n- **How does** Lt Keller write?\n\n**Dialoglar:**\n\n**Sara:** How's your exercise class going?\n**Jill:** It's going **well**. I feel better and healthier.\n\n**Ken:** We had a test, but you arrived late to class. How did you finish?\n**Ted:** Well, I had to work very fast, but I think I answered **correctly**.\n\n**Lt Hill:** How's your old car working?\n**Lt Lake:** It's not working well. It needs a lot of repairs.\n\n**Savol va javob:**\n\n- **How did you do** on the test? — I did **badly**. My score was only 73.\n- **How will you drive** with a broken hand? — I'll drive very **carefully**.\n- **How did the major speak** at the meeting? — The major spoke **angrily**.\n- **How did your boys play** last weekend? — They played **well**. They won three games.\n- **How are you sleeping** this week? — I'm not sleeping **well**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "carefully", "uz": "ehtiyotkorlik bilan"},
+        {"en": "carelessly", "uz": "beparvolik bilan"},
+        {"en": "easily", "uz": "osonlik bilan"},
+        {"en": "badly", "uz": "yomon"},
+        {"en": "correctly", "uz": "to'g'ri"},
+        {"en": "slowly", "uz": "sekin"},
+        {"en": "safely", "uz": "xavfsiz"},
+        {"en": "well", "uz": "yaxshi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Modal review\n\nModal fe'llarning vazifalarini takrorlaymiz.\n\n- **can** — qobiliyat va 100% imkoniyat: *I can swim a mile. You can drive to New York from here.*\n- **can / may** — ruxsat so'rash va berish: *Can/May I use your cell phone? — Yes, you can/may use it.*\n- **will / be going to** — kelasi zamon: *We'll wash the car tomorrow. He's going to leave at 3 p.m.*\n- **may / might** — 50% imkoniyat: *I may go home early because I feel sick. I might swim with you later.*\n- **must / have to** — zarurat: *You must arrive on time at work. You have to go to work every day.*\n- **must not** — taqiq: *We must not smoke inside.*\n\n**Inkor shakllar:**\n\n- **can't** — imkonsizlik: *We can't drive to Houston in just 2 hours.*\n- **may not** — ruxsat bermaslik: *You may not borrow my car.*\n- **might not** — ehtimol yo'q: *My brother might not come tonight.*\n- **won't / aren't going to** — inkor kelasi zamon: *The airplane won't leave on time.*\n- **don't have to** — zarurat yo'q: *She doesn't have to bring her book to class.*\n\n**O'xshash ma'noli gaplar:**\n\n- I may go to the beach later. = I **might** go.\n- I have to return my book. = I **must** do it.\n- I'm going to take a break. = I'll stop working for a short time.\n- Can I use your pen, please? = **May I borrow it?**\n- You must not park here. = **Don't break the law.**"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short letter to Annie (4-6 sentences) about a problem, and then write her answer with should, shouldn't and could. Example: \"Dear Annie, I have a big problem with my new roommate. I like to clean the apartment carefully, but she doesn't like to help. What should I do?\" Anniga muammo haqida qisqa xat va unga javob yozing; javobda should, shouldn't va could ni ishlating."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs. Student A tells a problem, Student B gives advice with should/shouldn't and a suggestion with could. Then change roles. Use at least one adverb of manner. Juftlikda ishlang: biri muammosini aytadi, ikkinchisi should/shouldn't bilan maslahat va could bilan taklif beradi.",
+      "reference": "A: My friend borrowed $40 from me six weeks ago. Every time I ask him about it, he says, \"Next week.\" What should I do? / B: You should ask him again, but politely. You shouldn't get angry with him. You could also tell him that you need the money now. / A: That's good advice. / B: And next time, you should think carefully before you lend money to a friend."
+    }
+  ],
+  "vocab": [
+    {"term": "advice", "translation": "maslahat", "transcription": "/ədˈvaɪs/", "example": "I need advice about my roommate."},
+    {"term": "opinion", "translation": "fikr, qarash", "transcription": "/əˈpɪnjən/", "example": "What's your opinion about the new schedule?"},
+    {"term": "secret", "translation": "sir", "transcription": "/ˈsiːkrət/", "example": "Her friends tell her their secrets."},
+    {"term": "truth", "translation": "haqiqat, rost", "transcription": "/truːθ/", "example": "He wasn't telling his customer the truth."},
+    {"term": "lie", "translation": "yolg'on; yolg'on gapirmoq", "transcription": "/laɪ/", "example": "The lie didn't hurt anyone."},
+    {"term": "friendship", "translation": "do'stlik", "transcription": "/ˈfrendʃɪp/", "example": "I care about her and enjoy her friendship."},
+    {"term": "roommate", "translation": "xona sherigi", "transcription": "/ˈruːmmeɪt/", "example": "John's roommate enjoys sleeping with the windows open."},
+    {"term": "garage", "translation": "avtoustaxona; garaj", "transcription": "/ɡəˈrɑːʒ/", "example": "I'm a mechanic in a small garage."},
+    {"term": "tool", "translation": "asbob", "transcription": "/tuːl/", "example": "My younger brother often borrows my garden tools."},
+    {"term": "borrow", "translation": "qarz olmoq, so'rab turmoq", "transcription": "/ˈbɑːroʊ/", "example": "Which book should I borrow?"},
+    {"term": "lend", "translation": "qarz bermoq", "transcription": "/lend/", "example": "I don't want to lend him any more tools."},
+    {"term": "repair", "translation": "ta'mirlamoq", "transcription": "/rɪˈper/", "example": "Your brother should repair the tools he broke."},
+    {"term": "guess", "translation": "taxmin qilmoq", "transcription": "/ɡes/", "example": "I guess we should leave at 6:15."},
+    {"term": "care about", "translation": "qadrlamoq, g'amini yemoq", "transcription": "/ker əˈbaʊt/", "example": "Jack likes to help his friends because he cares about them."},
+    {"term": "not care for", "translation": "yoqtirmaslik", "transcription": "/nɑːt ker fɔːr/", "example": "Roger liked the movie, but he didn't care for the music in it."},
+    {"term": "hurt someone's feelings", "translation": "birovning ko'nglini og'ritmoq", "transcription": "/hɜːrt ˈfiːlɪŋz/", "example": "I don't want to hurt her feelings."},
+    {"term": "should", "translation": "kerak (maslahat)", "transcription": "/ʃʊd/", "example": "You should ask the teacher for help."},
+    {"term": "could", "translation": "mumkin (taklif)", "transcription": "/kʊd/", "example": "You could look for a new job."},
+    {"term": "maybe", "translation": "balki", "transcription": "/ˈmeɪbi/", "example": "Tony is late, but maybe he'll arrive in a few minutes."},
+    {"term": "carefully", "translation": "ehtiyotkorlik bilan", "transcription": "/ˈkerfəli/", "example": "The students must read their driving book carefully."},
+    {"term": "carelessly", "translation": "beparvolik bilan", "transcription": "/ˈkerləsli/", "example": "He uses the tools carelessly."},
+    {"term": "easily", "translation": "osonlik bilan", "transcription": "/ˈiːzəli/", "example": "Almost all of her students pass the test easily."},
+    {"term": "safely", "translation": "xavfsiz tarzda", "transcription": "/ˈseɪfli/", "example": "She teaches people to drive safely."},
+    {"term": "go out", "translation": "sayr qilib chiqmoq", "transcription": "/ɡoʊ aʊt/", "example": "Tonight, my husband and I are going out."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"I didn't pass the test. What should I do?\" What is the best advice?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "You should ask the teacher for help and study every day."},
+          {"id": "b", "text": "You should tell the teacher a lie."},
+          {"id": "c", "text": "You shouldn't come to class again."},
+          {"id": "d", "text": "You could break the law."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Should bilan foydali maslahat beriladi: o'qituvchidan yordam so'rash va har kuni o'qish.",
+      "topic_tag": "advice"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the adverb form.",
+      "payload": {
+        "text_template": "Frank is a slow mechanic. He works ___.",
+        "blanks": [{"id": 1, "accepted": ["slowly"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Fe'lni tasvirlash uchun sifatga -ly qo'shiladi: slow → slowly.",
+      "topic_tag": "adverbs-of-manner"
+    },
+    {
+      "type": "true_false",
+      "prompt": "We use *could* only in positive sentences to give suggestions.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Could taklif ma'nosida faqat tasdiq gaplarda ishlatiladi.",
+      "topic_tag": "could"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "repair", "right": "break"},
+          {"left": "borrow", "right": "lend"},
+          {"left": "lie", "right": "truth"},
+          {"left": "carelessly", "right": "carefully"},
+          {"left": "guess", "right": "know"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar darsdagi qarama-qarshi so'zlar mashqidan olingan.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct question about manner.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "How does your brother drive his car?"},
+          {"id": "b", "text": "How your brother drives his car?"},
+          {"id": "c", "text": "Maybe does your brother drive his car?"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "How + does + ega + fe'l asosi. Yordamchi fe'l tushib qolmaydi.",
+      "topic_tag": "how-questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Choose *someone* or *anyone*.",
+      "payload": {
+        "text_template": "Leslie didn't talk to ___ in the class yesterday.",
+        "blanks": [{"id": 1, "accepted": ["anyone"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Inkor gapda anyone ishlatiladi (some/any qoidasi kabi).",
+      "topic_tag": "someone-anyone"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make advice.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "You"},
+          {"id": "w2", "text": "should"},
+          {"id": "w3", "text": "call"},
+          {"id": "w4", "text": "the"},
+          {"id": "w5", "text": "police"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Should dan keyin fe'l asosiy shaklda keladi: You should call the police.",
+      "topic_tag": "should"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct after a linking verb?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "She looks sleepy."},
+          {"id": "b", "text": "She looks sleepily."},
+          {"id": "c", "text": "She is looking sleepily."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "look, sound, feel, taste, smell fe'llaridan keyin ravish emas, sifat keladi.",
+      "topic_tag": "adverbs-of-manner"
+    }
+  ]
+}

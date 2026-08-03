@@ -1,0 +1,252 @@
+{
+  "book": 11,
+  "lesson": 3,
+  "title": "I'd Like a Refund",
+  "title_uz": "Pulimni qaytarib bering",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I'd Like a Refund\n\nBu darsda avtomobil nosozliklari, xizmat ko'rsatish va norozilikni xushmuomalalik bilan bildirish o'rganiladi. Grammatikada **too + sifat**, **-y** qo'shimchasi va maqsad bildiruvchi **to-infinitive**.\n\nIn this lesson you will learn to:\n\n- talk about **car problems** and car **services**\n- use **too + adjective**\n- change nouns to adjectives with **-y**\n- say politely that you **aren't satisfied**\n- use the **to-infinitive** to express purpose\n- find the **topic**, **main idea**, and **title** of a paragraph\n\n**Language function — saying politely that you aren't satisfied:**\n\n- I'd like to return this shirt. It's dirty.\n- Do you want to exchange it? — No, I'd like a refund.\n- Waiter, there's a fly in my soup! — I'm sorry. I'll bring you another bowl."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Car problems\n\nMijoz avtoustaga murojaat qilmoqda. Suhbatni o'qing.\n\n**Mechanic:** What can I do for you?\n**Customer:** My car **stalled** two times in traffic this morning. I think that there's something wrong with the **motor**.\n**Mechanic:** I can check the **engine** for you. Are there any other problems?\n**Customer:** Yes, the **brakes** make **noise** when I slow down.\n**Mechanic:** That doesn't sound good. I'll check them, too.\n**Customer:** How much will you **charge** for your services?\n**Mechanic:** I won't know until I examine your car. Call me later today. I'll be able to tell you then.\n**Customer:** When do I have to pay you?\n**Mechanic:** When you pick up the car. You can pay with cash, by check, or on **credit**. Many of my customers put the charges on their credit cards.\n**Customer:** Do you **guarantee** your work?\n**Mechanic:** Certainly! I give a guarantee for six months, or 6,000 miles. When I fail to do a job right the first time, I repair the car with no charge to the customer, or I give your money back.\n\n*Eslatma:* **motor** va **engine** — sinonim (dvigatel). **stall** — dvigatel to'satdan o'chib qolmoq."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Ace's Car Services\n\nAvtoservis e'loni. Har bir xizmat turi qanday muammoni hal qilishini o'qing.\n\n**Brake service.** Do you hear a noise when you step on the brake? A **noisy** brake isn't a safe brake. It's a symptom that means your car needs a brake repair. The brake system has many **parts** that must work together for safe stopping. A regular brake examination is important to find problems that can be dangerous to you, and expensive to repair.\n\n**Engine service.** Does your car stall in traffic? Does your engine knock when you speed up? Are you always **warming up** the engine? You may need an engine repair. Our mechanics will examine your engine to find the problem.\n\n**Cooling service.** Does something green **leak** from your engine? Is the leak from a **hose** that is more than four years old? Your engine's cooling system may need service. The number one cause cars stop on the highway is because their cooling systems fail.\n\n**Oil service.** **Grease** and **oil** are important for your engine. Your vehicle has hundreds of moving parts that cause the engine to become very hot. We'll grease and oil all of the moving parts to keep the engine from getting too hot. We'll also change your engine oil every three months (or 3,000 miles).\n\n**Tune-up.** Does your car use more gas now than it did before? Let us **tune up** your car. After a tune-up, your car should use 5-10% less gas.\n\n**Guarantee.** We stand behind our work. We offer a **guarantee** for six months, or 6,000 miles. When your car problem continues after we fixed it, we will do the work again at no charge to you, or we will **refund** your money! We want to **satisfy** our customers.\n\n**Word pairs:** grease *the pan* · stop *the leak* · satisfy *the customer* · step on *the brake* · give *a guarantee* · start *the motor* · refund *the money* · buy *on credit*."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "engine", "uz": "dvigatel"},
+        {"en": "brake", "uz": "tormoz"},
+        {"en": "leak", "uz": "oqish, teshik"},
+        {"en": "refund", "uz": "pulni qaytarish"},
+        {"en": "guarantee", "uz": "kafolat"},
+        {"en": "exchange", "uz": "almashtirmoq"},
+        {"en": "sales slip", "uz": "chek, savdo qog'ozi"},
+        {"en": "charge", "uz": "haq olmoq; kartadan to'lamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using too + adjective\n\n**too** — \"haddan tashqari\" degani va sifatdan OLDIN keladi. Diqqat: *to* (ga) va *too* (juda ortiq) — boshqa so'zlar.\n\n**Simple form:** *It's 100 degrees outside. That's **too hot**!*\n\n**too + adjective + to + verb:**\n\n- It's **too hot for us to go** outside.\n- I ran 10 miles today. I'm **too tired to run** anymore.\n- Paris is **too expensive for us to visit**.\n- The hat is **too large for the baby to wear**.\n- This coffee doesn't taste good. It's **too bitter**.\n- I'm too old to play with dolls.\n- Mary's only 5 feet tall. She's too short to play basketball.\n\n**Questions:**\n\n- Is that box too heavy to lift? — Yes, it's too heavy to lift.\n- Can we go to the movie now? — No, it's too late.\n- Are you going to buy that car? — No, it's too expensive.\n- Is Ed too young to get a driver's license? — Yes, he's too young.\n\n**Word order pattern:** *It's* + **too dark** + *for Sally* + *to walk home alone.* / *Is it* + **too late** + *for us* + *to go shopping?*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A leaky hose\n\nJim yangi shlang sotib oldi, lekin muammo chiqdi. Hikoyani o'qing.\n\nJim went to the Home and Garden Store to buy a new **hose** for his yard. The hose was **on sale**, and Jim was happy that he got it for a good price.\n\nLater, Jim fastened his new hose to an outside faucet and turned on the water. The hose **leaked**! He took the hose back to the store and told the salesperson that he didn't need a hose with a leak in it.\n\nThe salesperson took the **leaky** hose and said, \"Would you like to **exchange** this hose for a different one?\" Jim said, \"No, I'd like to get a **refund**.\" \"No problem,\" said the clerk. \"I can give back your money, but first I need to see your **sales slip**.\" When Jim showed her the sales slip, she said, \"Oh, you **charged** the hose with your credit card. I can't give back money on charges, but I can **credit** your account for the cost of the hose.\"\n\nThen, Jim went to the Super Discount Store and bought another hose. He saved five dollars, and he was pleased. But that soon changed when he got home. Jim was **unhappy** to learn that the first hose didn't really have a leak. It was the outside faucet that was leaky!\n\n### Returning things to a store\n\n**Salesperson:** May I help you?\n**Customer:** I'd like to exchange this jacket. It's too small.\n**Salesperson:** Do you have the sales slip?\n**Customer:** Yes, here it is.\n**Salesperson:** Thank you. I'll credit your account. You can select another jacket.\n\n**Salesperson:** What can I do for you?\n**Customer:** I bought this watch on sale here, but it stopped working.\n**Salesperson:** Would you like to exchange it for another one?\n**Customer:** It was the only one like it. I'd like a refund. Here's the sales slip.\n**Salesperson:** Thank you. Here's your money.\n\n**Salesperson:** Can I help you?\n**Customer:** I bought this fan here last week. It doesn't work. I'd like a refund.\n**Salesperson:** Do you have the sales slip?\n**Customer:** No, I couldn't find it.\n**Salesperson:** I'm sorry. We can't refund your money without a sales slip, but you can exchange it for one that is exactly the same."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "on sale", "uz": "chegirmada"},
+        {"en": "credit", "uz": "hisobga o'tkazmoq; kredit"},
+        {"en": "unhappy", "uz": "xafa, norozi"},
+        {"en": "leaky", "uz": "oqadigan, teshik"},
+        {"en": "noisy", "uz": "shovqinli"},
+        {"en": "greasy", "uz": "moyli, yog'li"},
+        {"en": "satisfied", "uz": "mamnun"},
+        {"en": "dissatisfied", "uz": "norozi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic, main idea, and title\n\n- **The topic** — paragrafning mavzusi; so'z yoki so'z birikmasi.\n- **The main idea** — muallif shu mavzu haqida aytmoqchi bo'lgan asosiy fikr; to'liq gap.\n- **The title** — sarlavha; gap, birikma yoki bitta so'z bo'lishi mumkin.\n\n**Sarlavha yozish qoidalari:**\n\n- birinchi so'z, oxirgi so'z va barcha muhim so'zlar bosh harf bilan yoziladi;\n- *a, an, the, and, or, but, to, from, in, on* kabi so'zlar bosh harf bilan yozilmaydi;\n- oxiriga nuqta qo'yilmaydi, lekin so'roq yoki undov belgisi qo'yilishi mumkin.\n\n**Examples:** *The First Man on the Moon* · *Rules of the Road* · *How to Talk to Your Soldiers* · *Is the Customer Really Always Right?* · *Our Team's the Best!*\n\n**Practice paragraph:**\n\nA lemon is not just a fruit. A lemon is also a car which doesn't work right. When you buy a car, you don't want to get a lemon. It has one problem after another. A used car, or car which someone else owned before you did, can be a lemon. To buy a good car and not a lemon, try to get a lot of information about the car. Talk to the owner. Look at old bills for repairs. Ask about accidents. Finally, ask a mechanic to look at and test drive the car.\n\n→ *Topic:* buying a used car · *Main idea:* A lemon is a car that has one problem after another, so get a lot of information about a car before you buy it. · *Title:* How Not to Buy a Lemon"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Dissatisfied customers\n\nMark va Mindy restoranda ovqatdan norozi. Suhbatni o'qing.\n\n**Mark:** I think I'll order another hamburger. The first one didn't **satisfy** me. I'm still hungry.\n**Mindy:** I'm also not **satisfied** with my food.\n**Mark:** Really? What's wrong with it?\n**Mindy:** My French fries are too **greasy**, and the salad's too **oily**.\n**Mark:** You sound to me like a **dissatisfied** customer.\n**Mindy:** I am. This meal has brought me no **satisfaction**!\n**Mark:** Look what I just found in my salad — a **fly**, and it's not moving!\n**Mindy:** You're kidding! Do you think they charge extra for the **bugs**?\n**Mark:** Let's get out of here.\n**Mindy:** Good idea. This is the last time we'll be eating at Joe's!\n\n**So'z oilalari:**\n\n- grease (ot) — greasy (sifat): *My hands were covered with grease. My hands were greasy.*\n- oil (ot) — oily (sifat): *I don't like oily fish. Fish oil is very healthy.*\n- satisfy (fe'l) — satisfied / dissatisfied (sifat) — satisfaction (ot): *She gets a lot of satisfaction from her work.*\n\n**Interview practice:** Were you **satisfied with** the food? — No, I was **dissatisfied with** it. It was awful."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Changing nouns to adjectives with -y\n\nKo'p otlarga **-y** qo'shib sifat yasash mumkin: *cloud → cloudy*.\n\n**Undosh bilan tugagan otlar — shunchaki -y qo'shiladi:**\n\n- leak → **leaky**, oil → **oily**, rain → **rainy**, salt → **salty**, snow → **snowy**, soap → **soapy**, storm → **stormy**, water → **watery**\n\n**-e bilan tugaganda — -e tushadi:**\n\n- grease → **greasy**, ice → **icy**, noise → **noisy**\n\n**-un bilan tugaganda — n ikkilanadi:**\n\n- fun → **funny**, sun → **sunny**\n\n*Diqqat:* hamma ot ham **-y** bilan sifatga aylanavermaydi.\n\n**Examples:**\n\n- The children have soap on their hands. → The children's hands are **soapy**.\n- There was ice on the streets last night. → The streets were **icy**.\n- There's a lot of noise in the cafeteria at noon. → It's very **noisy** in the cafeteria at noon.\n- These French fries don't have a lot of grease on them. → These French fries aren't very **greasy**."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Saying politely that you aren't satisfied\n\nNorozilikni xushmuomalalik bilan bildirish uchun *Excuse me*, *Would you ...?*, *Would you mind ...?* iboralaridan foydalaning.\n\n### In a restaurant\n\n**Customer:** Excuse me, waiter.\n**Waiter:** Yes, how can I help you?\n**Customer:** Would you bring me another knife? This one looks dirty.\n**Waiter:** I'm sorry. I'll bring you another one immediately.\n**Customer:** Thank you.\n\n### On the phone\n\n**Clerk:** Speedy Brake Repair.\n**Customer:** Hi. One of your mechanics worked on my brakes yesterday, but they're still making noise.\n**Clerk:** We'll be glad to take another look at the brakes. Can you bring the car in tomorrow morning? We're really busy today.\n**Customer:** Yes, I'll be there at 7:30. Will there be a charge?\n**Clerk:** No, our work has a 90-day guarantee.\n\n### At the watch repair shop\n\n**Customer:** I came to pick up my watch. I left it here last week.\n**Clerk:** I'm sorry, it's not ready.\n**Customer:** But you said it would be ready today. What's the problem?\n**Clerk:** We had to order a part for it. It should be ready tomorrow.\n**Customer:** Would you mind calling me when it's ready? Here's my phone number."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I would like a refund, please.",
+        "The coffee is too hot to drink.",
+        "Do you have the sales slip?",
+        "He went to the store to buy a hose.",
+        "The brakes make noise when I slow down.",
+        "I am not satisfied with my food."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The to-infinitive to express purpose\n\n**to + fe'lning sodda shakli** (to go, to come, to call) fe'ldan keyin kelganda *maqsad*ni — nima uchun qilinganini bildiradi.\n\n- John came **to learn** English.\n- Bill came here **to meet** new people.\n- Sam came to the school **to have** fun. He didn't come **to study**.\n\n**More examples:**\n\n- Kathy will call the doctor's office **to change** her appointment.\n- Victor uses a recorder **to record** his favorite music.\n- I paid the mechanic **to fix** my car.\n- The students went to the library **to borrow** some books.\n- We exercise every day **to stay** in shape.\n- I borrowed his dictionary **to look up** a word.\n\n**Dialog:**\n\n**Kim:** Did you call the doctor's office to make an appointment?\n**Lee:** Yes, I did.\n**Kim:** Did you go to the library to return the books?\n**Lee:** Yes, I did.\n**Kim:** Did you use the credit card to pay for the gas?\n**Lee:** Yes, I did.\n**Kim:** Well, I know one thing you didn't do. You didn't stop at the barbershop.\n**Lee:** How could I? I didn't have time!"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "engine", "uz": "dvigatel"},
+        {"en": "brake", "uz": "tormoz"},
+        {"en": "refund", "uz": "pulni qaytarish"},
+        {"en": "hose", "uz": "shlang"},
+        {"en": "grease", "uz": "moy, yog'"},
+        {"en": "noisy", "uz": "shovqinli"},
+        {"en": "exchange", "uz": "almashtirmoq"},
+        {"en": "guarantee", "uz": "kafolat"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner and take turns. (1) Customer in a shoe store: the shoes you bought last week are too tight; you want your money back and you have the sales slip. Salesperson: you will refund the money, but you must see the sales slip first. (2) Customer calling a garage: your car is making a terrible noise after a tune-up last week. Mechanic: you are too busy now, but you can look at it later today, and the work is guaranteed. Sherigingiz bilan norozilikni xushmuomalalik bilan bildirish suhbatini o'ynang.",
+      "reference": "Customer: Excuse me. I bought these shoes here last week, but they're too tight. I'd like a refund. — Salesperson: Do you have the sales slip? — Customer: Yes, here it is. — Salesperson: Thank you. Would you like to exchange them for a larger size? — Customer: No, thank you. I'd like a refund. — Salesperson: No problem. Here's your money."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short letter (5-7 sentences) to a store or a garage. Say what you bought or what service you paid for, what the problem is, and what you want (an exchange, a refund, or free repair). Use polite language and at least one \"too + adjective\" sentence. Do'kon yoki avtoservisga norozilik xati yozing: nima sotib olganingiz, muammo nimada va nima istayotganingizni ayting."
+    }
+  ],
+  "vocab": [
+    {"term": "engine", "translation": "dvigatel", "transcription": "/ˈendʒɪn/", "example": "I can check the engine for you."},
+    {"term": "motor", "translation": "motor, dvigatel", "transcription": "/ˈmoʊtər/", "example": "Another name for an engine is a motor."},
+    {"term": "brake", "translation": "tormoz", "transcription": "/breɪk/", "example": "The brakes make noise when I slow down."},
+    {"term": "stall", "translation": "to'xtab qolmoq (dvigatel)", "transcription": "/stɔːl/", "example": "My car stalled two times in traffic."},
+    {"term": "leak", "translation": "oqmoq; oqish", "transcription": "/liːk/", "example": "Does something green leak from your engine?"},
+    {"term": "hose", "translation": "shlang", "transcription": "/hoʊz/", "example": "Jim went to the store to buy a new hose."},
+    {"term": "grease", "translation": "moy, konsistent moy", "transcription": "/ɡriːs/", "example": "Grease and oil are important for your engine."},
+    {"term": "tune-up", "translation": "sozlash, texnik xizmat", "transcription": "/ˈtuːn ʌp/", "example": "After a tune-up, your car uses less gas."},
+    {"term": "part", "translation": "ehtiyot qism", "transcription": "/pɑːrt/", "example": "We had to order a part for it."},
+    {"term": "charge", "translation": "haq olmoq; karta bilan to'lamoq", "transcription": "/tʃɑːrdʒ/", "example": "How much will you charge for your services?"},
+    {"term": "credit", "translation": "kredit; hisobga o'tkazmoq", "transcription": "/ˈkredɪt/", "example": "I can credit your account for the cost of the hose."},
+    {"term": "guarantee", "translation": "kafolat; kafolat bermoq", "transcription": "/ˌɡærənˈtiː/", "example": "I give a guarantee for six months."},
+    {"term": "refund", "translation": "pulni qaytarish", "transcription": "/ˈriːfʌnd/", "example": "No, I'd like a refund."},
+    {"term": "exchange", "translation": "almashtirmoq", "transcription": "/ɪksˈtʃeɪndʒ/", "example": "Would you like to exchange this hose for a different one?"},
+    {"term": "sales slip", "translation": "kassa cheki", "transcription": "/ˈseɪlz slɪp/", "example": "We can't refund your money without a sales slip."},
+    {"term": "on sale", "translation": "chegirmada", "transcription": "/ɑːn ˈseɪl/", "example": "The hose was on sale, and Jim got a good price."},
+    {"term": "satisfied", "translation": "mamnun", "transcription": "/ˈsætɪsfaɪd/", "example": "I'm not satisfied with my food."},
+    {"term": "dissatisfied", "translation": "norozi", "transcription": "/dɪsˈsætɪsfaɪd/", "example": "You sound like a dissatisfied customer."},
+    {"term": "noisy", "translation": "shovqinli", "transcription": "/ˈnɔɪzi/", "example": "A noisy brake isn't a safe brake."},
+    {"term": "greasy", "translation": "yog'li, moyli", "transcription": "/ˈɡriːsi/", "example": "My French fries are too greasy."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "The clerk ___ the money. He gave it back.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "refunded"},
+          {"id": "b", "text": "satisfied"},
+          {"id": "c", "text": "charged"},
+          {"id": "d", "text": "guaranteed"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Refund\" — to'langan pulni qaytarib bermoq degani.",
+      "topic_tag": "refunds"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with to or too.",
+      "payload": {
+        "text_template": "It's midnight. It's ___ late to go ___ the movies now.",
+        "blanks": [
+          {"id": 1, "accepted": ["too"], "case_sensitive": false},
+          {"id": 2, "accepted": ["to"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Too\" — haddan tashqari (juda kech), \"to\" — yo'nalish ko'rsatuvchi predlog (kinoga).",
+      "topic_tag": "too-adjective"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The store can refund your money without a sales slip.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Dialogda aytilgan: chek bo'lmasa pul qaytarilmaydi, faqat aynan shunday mahsulotga almashtirish mumkin.",
+      "topic_tag": "returns"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make an adjective from the noun in brackets.",
+      "payload": {
+        "text_template": "There's a lot of noise in the cafeteria at noon. It's very ___ there. (noise)",
+        "blanks": [{"id": 1, "accepted": ["noisy"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "-e bilan tugagan otga -y qo'shilganda -e tushib qoladi: noise → noisy.",
+      "topic_tag": "adjectives-y"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "sales slip", "right": "a piece of paper that shows you have paid"},
+          {"left": "exchange", "right": "to give one thing and get another thing"},
+          {"left": "refund", "right": "money you get back for something you bought"},
+          {"left": "on sale", "right": "selling at a lower price than before"},
+          {"left": "credit", "right": "to add money to an account"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar do'kon va xizmat ko'rsatish lug'atidan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "It's"},
+          {"id": "w2", "text": "too dark"},
+          {"id": "w3", "text": "for Sally"},
+          {"id": "w4", "text": "to walk"},
+          {"id": "w5", "text": "home"},
+          {"id": "w6", "text": "alone."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Tuzilma: too + sifat + for + shaxs + to + fe'l.",
+      "topic_tag": "too-adjective"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Why did the students go to the library?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "To borrow some books."},
+          {"id": "b", "text": "For borrow some books."},
+          {"id": "c", "text": "To borrowing some books."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Maqsadni bildirish uchun \"to + fe'lning sodda shakli\" ishlatiladi: to borrow.",
+      "topic_tag": "to-infinitive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which title is written with the correct capitalization?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Rules of the Road"},
+          {"id": "b", "text": "Rules Of The Road."},
+          {"id": "c", "text": "rules of the road"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Sarlavhada muhim so'zlar bosh harf bilan, \"of\" va \"the\" kichik harf bilan yoziladi; oxiriga nuqta qo'yilmaydi.",
+      "topic_tag": "titles"
+    }
+  ]
+}

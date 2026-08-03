@@ -1,0 +1,491 @@
+{
+  "book": 30,
+  "lesson": 3,
+  "title": "Military Strategy",
+  "title_uz": "Harbiy strategiya",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Military Strategy\n\nBu darsda harbiy strategiya va taktika tushunchalari bilan tanishamiz. Funksiya sifatida taklif berish (**suggesting a course of action**) o'rganiladi, grammatikada esa *shall* bilan taklif, sifat yasovchi qo'shimchalar va ega-kesim moslashuvi ko'rib chiqiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** military strategy; military tactics; the prefix *counter-*\n- **Grammar:** *shall* for making a suggestion; adjective suffixes; subject-verb agreement\n- **Function:** suggesting a course of action\n- **Speaking:** suprasegmentals — thought groups and rising/falling terminal juncture\n- **Reading:** previewing a text (SQ3R-type approach)\n- **Writing:** rewriting a text; writing a narration\n\n**Asosiy tuzilmalar:**\n\n- **Shall we** go to lunch?\n- The land has proved to be very **productive**.\n- **Each of** the instructors **has** a maximum of ten students.\n- Neither Tom nor his friends **were** there."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\n**Verbs (fe'llar)**\n\n- adopt — qabul qilmoq, joriy etmoq\n- base — joylashtirmoq, asoslamoq\n- caution — ogohlantirmoq\n- commit — jangga kiritmoq, jalb qilmoq\n- conflict — to'qnashmoq, zid kelmoq\n- derive — kelib chiqmoq, olmoq\n- formulate — ishlab chiqmoq, tuzmoq\n- originate — yaratmoq, boshlab bermoq\n- secure — xavfsiz qilmoq; qo'lga kiritmoq\n- simulate — soxta harakat qilmoq, taqlid qilmoq\n\n**Nouns (otlar)**\n\n- concept — konsepsiya, umumiy g'oya\n- conflict — mojaro, to'qnashuv\n- contingency — kutilmagan holat\n- mobility — harakatchanlik\n- opponent — raqib\n- pattern — namuna, chizma\n- policy — siyosat, yo'l-yo'riq\n- priority — ustuvorlik\n- proportion — ulush\n- ratio — nisbat\n- security — xavfsizlik\n- setting — sharoit, joy\n- tactic — taktika\n- task — vazifa\n\n**Other (sifat va iboralar)**\n\n- ambiguous — noaniq, ikki xil tushuniladigan\n- contrary to — ...ning aksincha\n- conventional — an'anaviy\n- feasible — amalga oshirsa bo'ladigan\n- global — global, umumjahon\n- in opposition to — ...ga qarshi\n- joint — qo'shma\n- missing — yo'qolgan, bedarak\n- mobile — harakatchan\n- political — siyosiy\n- in essence — mohiyatan\n- **Prefix:** counter- (counterattack, counterstrategy, counterfire)"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Strategy wins wars...\n\nHarbiy strategiyaning ko'plab ta'riflari bor. Quyidagisi AQSh Qo'shma shtablar boshlig'i tomonidan tasdiqlangan:\n\n> The art and science of employing the armed forces of a nation to obtain the objectives of national policy by the application of force or the threat of force.\n\nBoshqacha aytganda, harbiy strategiya — davlat rejalarini amalga oshirish uchun mamlakat qurolli kuchlaridan foydalanish usuli. Muhokama uchun u odatda uch qismga bo'linadi:\n\n1. **The military objective** = what the strategy is designed to achieve\n2. **The strategic concept** = how the strategy will be accomplished\n3. **The military force** = the personnel who carry out the strategy\n\n### The military objective\n\nThe military objective is the specific mission or task to which military efforts are applied. In a majority of countries, military objectives are really national policies or plans decided upon by governments. Unfortunately, national policies can be not only military, but also political and even economic in nature. For this reason, military commanders sometimes have difficulty obtaining or deriving military objectives from their countries' policies.\n\nIt just isn't possible to use military force to achieve some goals. For example, it would not be feasible to use military force to improve an economy which needs better educated workers. In other cases, national policies may be ambiguous, and this lack of clarity also makes it difficult to plan specific military actions. Military objectives may be global in scope, and thus include all countries, or they may be limited to a particular country or area of the world."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Strategy wins wars... (continued)\n\n### The strategic concept\n\nThe strategic concept is a broad, general idea which establishes priorities for employing armed forces throughout the area of conflict. For example, a large nation may decide that it needs highly mobile forces so that it can move soldiers into battle very quickly. Mobility would then be a top priority for that nation. On the other hand, a nation which has a smaller area to secure, or make safe, might want to base its troops in stationary sites in forward areas and to formulate purely defensive plans. Other nations choose to formulate or design joint military plans so that their military forces can be used together.\n\nBefore any troops are committed to action and actually start fighting, it is very important for their leaders to consider all contingencies. Well-researched plans for dealing with these unexpected events should be originated and adopted by the military. In fact, creating and adopting plans for what to do in any possible situation is one of the most important parts of military operations.\n\n### The military force\n\nFinally, the military forces may include either conventional or nonconventional forces, such as nuclear or chemical forces. How they are to be used will determine the proportion of men and resources assigned to each branch of the military service. For instance, a country with little or no coastline would probably have a high ratio of army personnel to navy personnel. Or, if a potential opponent has a strong air force, this might mean that a country should commit a large proportion of its military resources to air defense systems.\n\n### True or false?\n\n- War is one means by which a country can secure national policy objectives. — **T**\n- A strategic concept is a specific task given to the military. — **F**\n- War is a feasible strategy for a country that has no weapons. — **F**\n- A global objective involves participation in worldwide events. — **T**\n- It's simple to plan military objectives from ambiguous policies. — **F**\n- A priority on the mobility of forces means that it's important to be able to move forces. — **T**\n- A commander who formulates a joint military plan creates a plan just for his branch of the service. — **F**\n- A plan that is adopted is accepted. — **T**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "strategy",
+          "uz": "strategiya"
+        },
+        {
+          "en": "tactic",
+          "uz": "taktika"
+        },
+        {
+          "en": "priority",
+          "uz": "ustuvorlik"
+        },
+        {
+          "en": "mobility",
+          "uz": "harakatchanlik"
+        },
+        {
+          "en": "opponent",
+          "uz": "raqib"
+        },
+        {
+          "en": "contingency",
+          "uz": "kutilmagan holat"
+        },
+        {
+          "en": "feasible",
+          "uz": "amalga oshsa bo'ladigan"
+        },
+        {
+          "en": "ambiguous",
+          "uz": "noaniq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Shall — making a suggestion\n\n**Shall** so'roq gapda **I** yoki **we** bilan qo'llanib, taklif berish va suhbatdoshning roziligini so'rash uchun ishlatiladi.\n\n- Do'stingiz baliq tozalashning boshqa usulini bilmaydi. Siz taklif qilasiz: **Shall I show you** how I do this?\n- Soat o'n ikki, siz ochsiz: **Shall we go** to lunch?\n\n### Misollar\n\n1. I think we've spent enough time on this lesson. **Shall we go on** to the next one?\n2. They're having an excellent performance at the theater this weekend. **Shall we go?**\n3. Oh! There's no catsup on the table. **Shall I get** some?\n4. The travel agency has a very reasonable tour offer to Italy this summer. **Shall we make** reservations?\n5. According to the map, there's a small park about twenty miles from here. **Shall we stop** and rest a while?\n6. The TV is too loud. **Shall we turn** the volume down?\n7. It's getting too cold for us to continue working in the yard. **Shall we go** inside?\n8. We're out of milk and coffee. **Shall we stop** at the grocery store after work?\n9. I think it's getting hot in here now. **Shall I open** the window?\n\n### Mashq: taklif tuzing\n\n- This is the best apartment we've seen. (we/rent) -> **Shall we rent it?**\n- It probably isn't safe to have the computers on while it's thundering. (I/turn off) -> **Shall I turn them off?**\n- We need more practice with two-word verbs. (we/review) -> **Shall we review them?**\n- We're going to need more wood for the fireplace. (we/cut) -> **Shall we cut some?**\n- We've been at the party long enough. I'm getting tired. (we/go) -> **Shall we go?**\n- Our plane is leaving in fifteen minutes. (board) -> **Shall we board it?**\n- That music sounds wonderful. (dance) -> **Shall we dance?**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: ...But tactics win battles\n\nStrategiya va taktikaning farqi — ko'lamda. Strategiya keng va umumiy, taktika esa aniq va kichik ko'lamli.\n\nThe planning process which provides for a nation's security involves both military strategy and military tactics. The difference between military strategy and military tactics is one of scope. A strategy is a broad, general course of action. For example, when one country conflicts with another, its strategy might be to destroy its opponents' airfields. On the other hand, the decisions to use a particular aircraft in a particular setting or to use a particular pattern of bombing to carry out that mission are all military tactics. Thus, we could say that, contrary to a strategy, a tactic is much more specific and much smaller in scale. A tactic is, in essence, a military maneuver.\n\nAs a further example, let's say that the commander of Army X has just been cautioned that the forces of Army Y outnumber his forces by a ratio of 3 to 1. Because of this, the commander of Army X decides to simulate an attack against Army Y. By pretending to attack their lines, he hopes that the commander of Army Y will commit his troops to a counterattack against Army X. In this way Army Y would unknowingly find itself in opposition to Army X's well defended positions.\n\n### The prefix counter-\n\n**counter-** qo'shimchasi \"javoban, qarshi\" ma'nosini beradi: *counterattack* (qarshi hujum), *counterstrategy* (qarshi strategiya), *counterfire* (javob o'ti).\n\n### You might also say...\n\n- The strategy we used against them was very good. = Our **counterstrategy** was excellent.\n- The war took place in a difficult environment. = The **setting** of the war was challenging.\n- The troops simulated a retreat. = The soldiers gave the appearance of going back.\n- The uniform has a camouflage pattern. = The clothing has a design that can't be easily seen.\n- The data I got earlier wasn't the same. = That information **conflicts** with some I got earlier.\n- The troops did not report for duty. = The troops were **missing**.\n- The troops were warned against making political statements. = Troops were **cautioned** not to talk about the government.\n- The troops used a surprise tactic to win. = The troops won with an unexpected maneuver.\n- The task of this unit is base security. = This unit guards the base.\n- He spoke against the concept. = He was **in opposition to** the idea.\n- In essence, the troops were just boys. = The troops were basically all young men."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {
+          "en": "adopt",
+          "uz": "qabul qilmoq"
+        },
+        {
+          "en": "commit",
+          "uz": "jangga kiritmoq"
+        },
+        {
+          "en": "formulate",
+          "uz": "ishlab chiqmoq"
+        },
+        {
+          "en": "originate",
+          "uz": "boshlab bermoq"
+        },
+        {
+          "en": "simulate",
+          "uz": "soxta harakat qilmoq"
+        },
+        {
+          "en": "secure",
+          "uz": "xavfsiz qilmoq"
+        },
+        {
+          "en": "derive",
+          "uz": "kelib chiqmoq"
+        },
+        {
+          "en": "caution",
+          "uz": "ogohlantirmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjective suffixes\n\nSifatlar otlarga, fe'llarga va boshqa o'zaklarga qo'shimcha qo'shish bilan yasaladi.\n\n### Otlardan sifat yasovchi qo'shimchalar\n\n**-y, -ly, -ful, -less, -ern, -ous, -ic, -ical, -ish, -like, -al, -ar, -ary**\n\n- silk -> silky, brother -> brotherly, use -> useful, home -> homeless\n- north -> northern, danger -> dangerous, hero -> heroic\n- hysteria -> hysterical, style -> stylish, child -> childlike\n- monument -> monumental, family -> familiar, station -> stationary\n\n### Ot va fe'llardan sifat yasovchi qo'shimchalar\n\n**-able, -ible, -ive, -tive, -ative**\n\n- refund -> refundable, force -> forcible, protect -> protective, produce -> productive, talk -> talkative\n\n### Fe'llardan sifat yasovchi qo'shimchalar\n\n**-ent, -ant**: differ -> different, assist -> assistant\n\n**-ward** turli o'zaklarga qo'shiladi: back -> backward, land -> landward\n\n### Misollar\n\n1. Sgt Thomas didn't get enough sleep; therefore, he is very **sleepy** today.\n2. I had never met such a **friendly** person.\n3. The mechanic reassembles each part with care. He is a **careful** individual.\n4. Tom spent every penny. He is **penniless** now.\n5. They're living somewhere in **southern** Texas.\n6. He has been **famous** since he was a little boy.\n7. This is an old city with a lot of history. It has many **historic** buildings.\n8. It was an excellent **historical** documentation.\n9. He was acting like a child. It was a **childish** remark.\n10. Dissatisfied citizens started a **revolutionary** movement.\n11. That picture is amazingly **lifelike**.\n\n*Eslatma:* **historic** — tarixga ega bo'lgan narsa haqida (*a historic fort*); **historical** — tarixga tegishli narsa haqida (*a historical lecture*).\n\n### To'ldiring\n\n- James likes a lot of cream in his coffee. He really likes that **creamy** flavor. (-y)\n- That land has proved to be very **productive**. (-tive)\n- His parents are **hopeful** that it'll happen soon. (-ful)\n- I enjoy talking to him because he's so **knowledgeable**. (-able)\n- Those are **dangerous** chemical fumes. (-ous)\n- He is reviewing two **geographical** maps. (-ical)\n- Why is she so **secretive** about herself and her family? (-ive)\n- Mr. Howard is an **insistent** man. (-ent)"
+    },
+    {
+      "type": "text",
+      "md": "## Function: Suggesting a course of action\n\nBa'zan guruh yoki shaxsga qanday yo'l tutishni taklif qilishga to'g'ri keladi. Rasmiy vaziyatda fikr aniq va qat'iy bildiriladi.\n\n### Qat'iy, rasmiy takliflar\n\n- I think that you (we) should...\n- I would suggest that...\n- My suggestion would be to...\n- The best thing to do would be to...\n- Your (our) best option would be to...\n- The best course of action would be to...\n- I believe you (we) ought to...\n\n**Col Smith:** All right, class. Your assignment for today was to study an imaginary conflict and to design a military strategy for winning it. Who would like to begin? Capt Gale.\n**Capt Gale:** Given the favorable defensive position of the enemy and the 1:2 ratio of enemy troops to ours, **I would suggest that** encirclement would be our best tactic.\n**Capt Reed:** That tactic would take too long in this case. **I think we should** commit all our troops to a surprise attack.\n**Maj Allen:** Excuse me, Captain, but **I believe we shouldn't** put so much emphasis on the time element.\n**Capt Keel:** The major is right. Besides, the enemy forces are extremely mobile, and they have large numbers of high quality conventional weapons. To me, **our best option would be to** adopt a strategy of counterattacking.\n**Maj Lewis:** We're overlooking an important fact here. Since we have superior air power, **my suggestion would be to** surround the enemy, and then originate a campaign of heavy bombings.\n\n### Shubha bilan bildirilgan takliflar (rasmiy)\n\n- It seems to me that perhaps...\n- You (we) might want to...\n- Have you (we) considered... / Has ... ever been considered...?\n- I think it might be a good idea...\n- One idea would be to...\n- Maybe you (we) ought to...\n- It would appear that your (our) best course of action would be to...\n\n**Mr. Cox:** Ladies and gentlemen, we have a serious production problem in our southern oil field. I'm open to any suggestions about how to solve it.\n**Charles:** Well, sir, even though it won't fully solve the problem, **I think it might be a good idea to** replace the compressors we're using down there.\n**Gilbert:** He's right. But, **we might want to consider** just changing the valves and nozzles on them to save expenses.\n**Theresa:** **It seems to me that** our main problem is the low horsepower of our pump engines. **Has** replacing them **ever been considered?**\n**Mr. Cox:** We did some years ago, but **maybe we ought to** look into that idea again.\n\n### Do'stlar orasida (norasmiy)\n\n**Qat'iy:** I think you'd better... / Why don't you... / You should... / You ought to... / If I were you, I'd... / What you need to do is... / Take my advice and... / Let's...\n\n**Kamroq ishonch bilan:** You might want to... / It may be a good idea to... / You probably should... / You might want to think about... / Maybe you'd better... / Maybe you should think about...\n\n**Del:** I can't figure out how to get Sally to notice me.\n**Peg:** **Why don't you** try wearing a suit and tie?\n**Bev:** Okay, listen. **What you need to do is** take the same classes she does and then sit across from her.\n**Peg:** That's a good idea, except **maybe you'd better** sit in back of her.\n**Bev:** No, that's no good. **Take my advice and** sit in front of her.\n**Peg:** Well, then, **maybe you should think about** sticking around after school and complimenting her on her dress.\n**Peg:** Look. **If you want my opinion**, the best thing you can do is just go up to her and introduce yourself.\n**Del:** Well, I guess that would be the easiest thing to do. I appreciate your help.\n**Peg:** Don't mention it."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Rising and falling intonation\n\nGapirganda ovoz darajasi ko'tariladi yoki pasayadi. Oddiy darak gaplar va **wh-** savollari ovozning **pasayishi** bilan tugaydi. **Yes/No** savollari esa ovozning **ko'tarilishi** bilan tugaydi.\n\n### Simple sentences\n\n**Statements and wh-questions (pasayadi):**\n\n1. Their work is done.\n2. We went to France.\n3. Who is going with you?\n4. You must be tired.\n5. Where did you see him?\n\n**Yes/No questions (ko'tariladi):**\n\n1. Are you happy?\n2. Do you like coffee?\n3. Do you still have a headache?\n4. Are you going to use the computer?\n\n### Compound sentences\n\n*and, but, or* bilan bog'langan ikki sodda gapda ikkala qismda ham ovoz pasayadi. Qiya chiziq (/) pauzani bildiradi.\n\n1. I like vegetables, / but I don't care for spinach.\n2. We visited our uncle, / and we drove back to town.\n3. Who is your husband, / and where does he work?\n\nAmmo *or* bilan bog'langan yes/no savolda birinchi qismdan keyin ovoz **ko'tariladi**, ikkinchisidan keyin **pasayadi**:\n\n1. Can we go to Paris, / or do we have to stay here?\n2. Do you like ice cream, / or do you prefer yogurt?\n\n### Complex sentences\n\nBosh va ergash gapda ohang bir xil bo'ladi — ikkalasida ham pasayadi:\n\n1. She seemed happy / when she got here.\n2. He won't go / unless you give him an invitation.\n3. How can you answer the question / if you didn't hear it?\n\nMurakkab yes/no savollarida esa ikkala qismda ham ovoz ko'tariladi; ergash gap oldinda kelsa, undan keyin pasayadi, savoldan keyin ko'tariladi:\n\n1. Does he want to go / even if it rains today?\n2. Will you be hungry by 6:00 / if we eat right now?\n3. If the weather is nice, / can we go outside?\n4. When the speaker is finished, / may we leave?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: Previewing a text\n\nO'qishni yaxshilashning yaxshi usuli — matnni **oldindan ko'zdan kechirish** (previewing):\n\n1. Sarlavhani o'qing.\n2. Birinchi va oxirgi xatboshini o'qing.\n3. Qolgan xatboshilarning bosh gaplarini o'qing.\n4. Matn oxiridagi savollarni o'qing — ular diqqatingizni muhim nuqtalarga qaratadi.\n5. Endi matnni to'liq o'qing va savollarga javob yozing.\n\n### Preventing cold weather injuries in the field\n\nRegardless of which branch of the service you are in, you may find yourself fulfilling your military duties out in the field. You must be prepared to face a variety of weather conditions in order to prevent possible injuries due to exposure. In cold weather conditions, there are several guidelines which you should definitely follow.\n\nThe first thing you must remember is to wear your uniform properly. Wear clothing in loose layers, and avoid tight clothing of any kind. Wear headgear to prevent body heat loss.\n\nNext, you should try to keep your body warm. Keep moving, if at all possible. Exercise your large muscles (arms, shoulders, trunk, and legs) frequently to keep warm. If you must remain in a small area, exercise your toes, feet, fingers, and hands. Avoid tobacco products. The use of such products decreases blood flow to your skin. In addition to these things, you should eat all your meals and drink plenty of water.\n\nIn cold weather conditions, it is vitally important to protect your feet. Bring at least five pairs of boot socks with you. Change wet or damp socks as soon as possible. Beware of wet socks from sweating! Avoid tight socks and boots. Finally, wear overshoes to keep your boots dry.\n\nIt is also necessary to protect other parts of your body which might be exposed to the cold. You should wear gloves or mittens at all times. If possible, cover your face and ears with a scarf or other material. Wear your insulated cap with flaps down to cover your ears. Exercise your facial muscles whenever possible to keep the blood flowing through them.\n\nFinally, don't forget to protect your buddy. Watch him or her for any signs of frostbite on exposed skin (pale or gray areas). Do not let him or her sleep directly on the ground or in an enclosed area where an open fire is burning (carbon monoxide poisoning).\n\nRemember that, when exposed to extremely cold weather conditions, you are responsible for yourself and your buddy.\n\n### Savollar\n\n1. When in cold weather, should you wear tight clothing?\n2. Why should you avoid tobacco products in cold weather?\n3. What are some ways in which you can protect your feet?\n4. Should you keep your ears covered?\n5. Why should you keep your buddy from sleeping in an enclosed area where an open fire is burning?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Subject-verb agreement\n\nIngliz tilida kesim har doim ega bilan songa ko'ra moslashadi. Buning uchun avval eganing birlik yoki ko'plik ekanini aniqlash kerak.\n\n### 1. Birlikdagi noaniq olmoshlar\n\n*one, each, either, neither, every, somebody, someone, everybody, everyone, no one, nobody* — birlik kesim oladi.\n\n- One of the teachers in our school **has** a foreign car.\n- Each of the children in the class **has** a dictionary.\n- Neither of the two instructors **was** at the party.\n- Everybody in our office **drives** to work.\n- No one in our family **reads** mystery stories.\n\n### 2. There + BE\n\nKesim o'zidan keyingi haqiqiy ega bilan moslashadi.\n\n- There **is** a pencil on the table.\n- There **are** some pencils on the table.\n- There **are** a notebook and a pen on the table.\n- There **are** ten chemical formulas we have to learn by tomorrow.\n\n### 3. Qo'shma egalar — birlik kesim\n\na. Ikkala qism bir shaxs/narsani bildirsa: Her brother and president of the company **was** at the party.\nb. *together with, accompanied by, in addition to* bilan bog'langanda: Betty, together with her sister, **is** going to Italy. / David, accompanied by Theresa, **was** at the theater.\nc. *each / every* birlik qismlarni aniqlaganda: Every student and every teacher **was** at the meeting.\nd. Ikki qism bir butunni bildirsa: Bacon and eggs **is** my favorite breakfast.\ne. *or / nor* bilan bog'langan birlik egalarda: Thomas or Eric **operates** the new computer. / Neither Todd nor Roy **understands** the problem.\n\n**Diqqat:** *or / nor* bilan bog'langan egalar songa ko'ra farq qilsa, kesim **eng yaqin** ega bilan moslashadi:\n\n- Either you or the girl **has** to complete the task.\n- Either you or the girls **have** to complete the task.\n- Neither Tom nor Jim **was** here.\n- Neither Tom nor his friends **were** there.\n\n*and* bilan bog'langanda esa doim ko'plik: Ross and Ted **are** good friends.\n\n### 4. Miqdor ifodalari\n\n*any, all, some, none, more, most* + **of** iborasidan keyingi ot bilan moslashadi.\n\n- **Are** any of the students from Ecuador? / **Is** any of the coffee from Colombia?\n- All of the students **bring** their dictionaries. / All of the water **has** a lot of minerals.\n- None of the pie **was** eaten. / None of the pies **were** eaten.\n\n### 5. Noto'g'ri (irregular) shakllar\n\n- Doim ko'plik: The clothes **are** in the dryer. / Whose pliers **are** on the table?\n- -s bilan tugagan, ma'nosi birlik: Physics **keeps** Ed very busy. / Mathematics **confuses** many students. / Economics **deals** with the study of money. / Measles **is** a contagious disease.\n- s'siz ko'plik: The man **works** eight hours. / The men **work** eight hours. / The children **go** out to play.\n- Shakli o'zgarmaydiganlar: One fish **was** in the shallow water. / Ten fish **were** in deep water. / The sheep on our ranch **produce** a lot of wool.\n\n### To'ldiring\n\n1. Either the boys or their father **is** going to repair the flat tire.\n2. Most of these engines **generate** the same horsepower.\n3. Each of the instructors **has** a maximum of ten students.\n4. A brush, a broom, or a mop **helps** a lot.\n5. There **were** many gas stations along the road we were on last night.\n6. The pliers **get** rusty if you don't take care of them.\n7. Somebody **studies** in this room every night.\n8. Mary, Paul and John **accompany** their parents on their trips."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "policy",
+          "uz": "siyosat"
+        },
+        {
+          "en": "concept",
+          "uz": "konsepsiya"
+        },
+        {
+          "en": "conventional",
+          "uz": "an'anaviy"
+        },
+        {
+          "en": "joint",
+          "uz": "qo'shma"
+        },
+        {
+          "en": "global",
+          "uz": "global"
+        },
+        {
+          "en": "ratio",
+          "uz": "nisbat"
+        },
+        {
+          "en": "setting",
+          "uz": "sharoit, joy"
+        },
+        {
+          "en": "in essence",
+          "uz": "mohiyatan"
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Read this passage and rewrite it, changing the past tense verbs to the present tense. Make sure that your subjects and verbs agree (one sentence cannot be changed). Passage: \"Jim and Robert were the best of friends. They were also excellent soldiers. Jim was a weapons expert, and Robert was an expert in tactics. Their expertise in these different areas often helped their superiors in strategy-planning. The two men were well-liked by subordinates as well as superiors. Each knew how to deal with other people. Their ability to get along with others was a result of their educational background. They both graduated from Harvard with bachelor of science degrees in psychology. The two were also great athletes. Jim played basketball, and Robert excelled in running.\" Fe'llarni hozirgi zamonga o'tkazganda ega-kesim moslashuviga (Each knows..., They both graduated - bu gap o'zgarmaydi) alohida e'tibor bering va o'zgartirgan joylaringizni tagiga chizing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Survival strategy. Read the situation with a partner and discuss what course of action should be taken. Situation: You are with a group of 10 people aboard a small airplane traveling from Portland, Oregon to Calgary, Canada. Your plane crashes in the mountains near the US-Canadian border. The pilot and two passengers are killed. Eight people have only minor injuries, except for one man with a broken leg. The wreck is at 5000 feet on a heavily wooded mountainside. The pilot could not notify anyone of your position. It is mid-January and there is a blinding snowstorm. About 15 minutes before the crash you saw a town from the left window. You saved: 4 blankets, 2 bottles of alcohol, 2 pairs of skis, 1 metal coffee pot, 1 candle, 1 knife, 1 small mirror, 1 flashlight, 1 air map, 1 rifle with ammunition, 1 box of matches, 1 heavy piece of plastic, 12 packages of peanuts, 3 pairs of sunglasses. Taklif berish iboralaridan foydalaning (I would suggest that... / My suggestion would be to... / It seems to me that perhaps... / One idea would be to...) va kelishilgan strategiyani guruhga taqdim eting.",
+      "reference": "A: I would suggest that our first priority is shelter. My suggestion would be to use the heavy piece of plastic and the blankets to make a shelter. B: I agree, but it seems to me that perhaps we should first take care of the man with the broken leg. A: Good point. One idea would be to use the skis to make a stretcher for him. B: Have we considered signalling for help? The best thing to do would be to use the mirror during the day and the flashlight at night. A: The best course of action would be to stay near the wreck rather than walk to the town in a snowstorm."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "adopt",
+      "translation": "qabul qilmoq, joriy etmoq",
+      "transcription": "/əˈdɑːpt/",
+      "example": "Well-researched plans should be originated and adopted by the military."
+    },
+    {
+      "term": "commit",
+      "translation": "jangga kiritmoq, jalb qilmoq",
+      "transcription": "/kəˈmɪt/",
+      "example": "A country should commit a large proportion of its resources to air defense."
+    },
+    {
+      "term": "derive",
+      "translation": "kelib chiqmoq, olmoq",
+      "transcription": "/dɪˈraɪv/",
+      "example": "Commanders have difficulty deriving military objectives from their countries' policies."
+    },
+    {
+      "term": "formulate",
+      "translation": "ishlab chiqmoq, tuzmoq",
+      "transcription": "/ˈfɔːrmjuleɪt/",
+      "example": "A nation might want to formulate purely defensive plans."
+    },
+    {
+      "term": "originate",
+      "translation": "yaratmoq, boshlab bermoq",
+      "transcription": "/əˈrɪdʒɪneɪt/",
+      "example": "My suggestion would be to originate a campaign of heavy bombings."
+    },
+    {
+      "term": "secure",
+      "translation": "xavfsiz qilmoq; qo'lga kiritmoq",
+      "transcription": "/sɪˈkjʊr/",
+      "example": "A nation which has a smaller area to secure might base its troops in forward areas."
+    },
+    {
+      "term": "simulate",
+      "translation": "soxta harakat qilmoq, taqlid qilmoq",
+      "transcription": "/ˈsɪmjuleɪt/",
+      "example": "The commander of Army X decides to simulate an attack against Army Y."
+    },
+    {
+      "term": "caution",
+      "translation": "ogohlantirmoq",
+      "transcription": "/ˈkɔːʃn/",
+      "example": "The commander has just been cautioned that the enemy outnumbers his forces."
+    },
+    {
+      "term": "ambiguous",
+      "translation": "noaniq, ikki xil tushuniladigan",
+      "transcription": "/æmˈbɪɡjuəs/",
+      "example": "National policies may be ambiguous, and this lack of clarity makes planning difficult."
+    },
+    {
+      "term": "feasible",
+      "translation": "amalga oshirsa bo'ladigan",
+      "transcription": "/ˈfiːzəbl/",
+      "example": "It would not be feasible to use military force to improve an economy."
+    },
+    {
+      "term": "global",
+      "translation": "global, umumjahon",
+      "transcription": "/ˈɡloʊbl/",
+      "example": "Military objectives may be global in scope, and thus include all countries."
+    },
+    {
+      "term": "conventional",
+      "translation": "an'anaviy",
+      "transcription": "/kənˈvenʃənl/",
+      "example": "They have large numbers of high quality conventional weapons."
+    },
+    {
+      "term": "joint",
+      "translation": "qo'shma, birgalikdagi",
+      "transcription": "/dʒɔɪnt/",
+      "example": "Other nations choose to design joint military plans."
+    },
+    {
+      "term": "mobility",
+      "translation": "harakatchanlik",
+      "transcription": "/moʊˈbɪləti/",
+      "example": "Mobility would then be a top priority for that nation."
+    },
+    {
+      "term": "concept",
+      "translation": "konsepsiya, umumiy g'oya",
+      "transcription": "/ˈkɑːnsept/",
+      "example": "The strategic concept is a broad, general idea."
+    },
+    {
+      "term": "contingency",
+      "translation": "kutilmagan holat",
+      "transcription": "/kənˈtɪndʒənsi/",
+      "example": "It is very important for their leaders to consider all contingencies."
+    },
+    {
+      "term": "opponent",
+      "translation": "raqib",
+      "transcription": "/əˈpoʊnənt/",
+      "example": "If a potential opponent has a strong air force, a country should invest in air defense."
+    },
+    {
+      "term": "priority",
+      "translation": "ustuvorlik",
+      "transcription": "/praɪˈɔːrəti/",
+      "example": "The strategic concept establishes priorities for employing armed forces."
+    },
+    {
+      "term": "ratio",
+      "translation": "nisbat",
+      "transcription": "/ˈreɪʃioʊ/",
+      "example": "The forces of Army Y outnumber his forces by a ratio of 3 to 1."
+    },
+    {
+      "term": "tactic",
+      "translation": "taktika, harbiy manyovr",
+      "transcription": "/ˈtæktɪk/",
+      "example": "A tactic is, in essence, a military maneuver."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the reading, what is the strategic concept?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "a broad, general idea which establishes priorities for employing armed forces"
+          },
+          {
+            "id": "b",
+            "text": "the specific mission or task given to a single unit"
+          },
+          {
+            "id": "c",
+            "text": "the personnel who carry out the strategy"
+          },
+          {
+            "id": "d",
+            "text": "the proportion of nuclear to conventional weapons"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Matnda strategiya uch qismga bo'linadi: objective (nima uchun), concept (qanday qilib) va force (kim bajaradi). Strategik konsepsiya - keng, umumiy g'oya.",
+      "topic_tag": "strategy"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A plan that is adopted is accepted.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. 'Adopt' - qabul qilmoq, joriy etmoq degani.",
+      "topic_tag": "strategy"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A contingency is what a planner thinks is likely to occur.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Noto'g'ri. 'Contingency' - aksincha, kutilmagan, ehtimoli kam hodisa. Shuning uchun unga tayyorgarlik rejalari tuziladi.",
+      "topic_tag": "strategy"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make a suggestion: it is noon and you are hungry. Complete the question.",
+      "payload": {
+        "text_template": "It's noon. ___ we go to lunch?",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "Shall",
+              "shall"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Taklif berish uchun so'roq gapda 'shall' + I/we ishlatiladi: Shall we go to lunch?",
+      "topic_tag": "suggestions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct suffix: \"He had to sell his business because it wasn't profit___.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "-ful"
+          },
+          {
+            "id": "b",
+            "text": "-able"
+          },
+          {
+            "id": "c",
+            "text": "-like"
+          },
+          {
+            "id": "d",
+            "text": "-ward"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "To'g'ri shakli - profitable. -able qo'shimchasi ot va fe'llardan sifat yasaydi (refund - refundable, profit - profitable).",
+      "topic_tag": "adjective_suffixes"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Choose the correct verb form: \"Neither Tom nor his friends ___ there.\"",
+      "payload": {
+        "text_template": "Neither Tom nor his friends ___ there.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "were"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "'or / nor' bilan bog'langan egalar songa ko'ra farq qilsa, kesim eng yaqin ega bilan moslashadi. Bu yerda eng yaqin ega - 'his friends' (ko'plik), shuning uchun 'were'.",
+      "topic_tag": "subject_verb_agreement"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each sentence with the sentence that means the same thing.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "The war took place in a difficult environment.",
+            "right": "The setting of the war was challenging."
+          },
+          {
+            "left": "The troops did not report for duty.",
+            "right": "The troops were missing."
+          },
+          {
+            "left": "He spoke against the concept.",
+            "right": "He was in opposition to the idea."
+          },
+          {
+            "left": "The troops simulated a retreat.",
+            "right": "The soldiers gave the appearance of going back."
+          },
+          {
+            "left": "In essence, the troops were just boys.",
+            "right": "The troops were basically all young men."
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar 'You might also say...' mashqidan: setting = sharoit/joy, missing = bedarak, in opposition to = qarshi, simulate = soxta harakat qilmoq, in essence = mohiyatan.",
+      "topic_tag": "tactics"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a correct subject-verb agreement sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Each"
+          },
+          {
+            "id": "w2",
+            "text": "of the instructors"
+          },
+          {
+            "id": "w3",
+            "text": "has"
+          },
+          {
+            "id": "w4",
+            "text": "a maximum"
+          },
+          {
+            "id": "w5",
+            "text": "of ten students"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Each' birlikdagi noaniq olmosh, shuning uchun 'of the instructors' ko'plik bo'lsa ham kesim birlikda bo'ladi: Each of the instructors has...",
+      "topic_tag": "subject_verb_agreement"
+    }
+  ]
+}

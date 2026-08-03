@@ -1,0 +1,538 @@
+{
+  "book": 29,
+  "lesson": 2,
+  "title": "No, I Don't Like It",
+  "title_uz": "Yo'q, menga bu yoqmaydi",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# No, I Don't Like It\n\nBu darsning asosiy vazifasi (function): **nima yoqishi va yoqmasligini** so'rash va aytish.\n\nGrammatikada uch mavzu bor:\n- **go + gerund** — *go fishing*, *go shopping* kabi mashg'ulot ifodalari\n- **sifat + predlog** birikmalari — *afraid of*, *interested in*, *good at*\n- **-al / -ial** qo'shimchasi bilan sifat yasash\n\nLug'at mavzulari: payvandlash (welding), kafe va mehmondorchilik, tabiatni muhofaza qilish,\nkema qurilishi va kasallik haqidagi dialog."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Metal, tools and materials\n\nQuyidagi gaplarda texnika sohasidagi yangi so'zlar bor. Rasm bo'lmasa ham, gap mazmunidan\nso'z ma'nosini topish mumkin.\n\n1. Steel coated with **tin** is used to make safe food containers.\n2. **Rivets** are found on common items, such as blue jeans pockets and kitchen utensils.\n   They are metal pins.\n3. A **torch** is used to **weld** metal.\n4. **Tubing** is an important material for carrying water and gas.\n5. **Alcohol** is used as a fuel in rocket engines.\n6. Building a **tunnel** is a dangerous job. Digging through a mountain takes a lot of **courage**.\n\n### The story of welding\n\n1. Man first learned to weld metal in order to make a larger piece of iron from several small pieces.\n2. The earliest use of welding dates back to the first use of iron as a material.\n3. A long time ago, armorers in Damascus produced welded blades for knives and swords.\n4. Forge welding was the first technique used in welding. In forge welding, the metal is heated and\n   then hammered.\n5. Welding techniques were rapidly developed during World War I, and arc welding came into wide use\n   during World War II.\n6. Many things we use every day depend on welding for their construction.\n\n*sword* = a hand weapon similar to a knife; *forge* = a place where metal is heated and hammered"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "weld",
+          "uz": "payvandlamoq"
+        },
+        {
+          "en": "torch",
+          "uz": "payvand gorelkasi, mash'al"
+        },
+        {
+          "en": "tubing",
+          "uz": "quvurlar, trubka"
+        },
+        {
+          "en": "tunnel",
+          "uz": "tunnel, yer osti yo'li"
+        },
+        {
+          "en": "courage",
+          "uz": "jasorat, mardlik"
+        },
+        {
+          "en": "brave",
+          "uz": "jasur, botir"
+        },
+        {
+          "en": "booth",
+          "uz": "kabinka, to'siqli stol"
+        },
+        {
+          "en": "resident",
+          "uz": "mahalla aholisi"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A place to meet\n\n*Reside* — yashamoq (rasmiyroq so'z), *resident* — mahalla aholisi, *neighborhood* — mahalla,\n*booth* — kafedagi devor yonidagi to'siqli stol.\n\nJessie's cafe is a popular meeting place for **residents** of the **neighborhood** to gather after\nwork. In the late afternoon, the **booths** are filled with laughing, talking people. They come to the\ncafe not only to eat and drink but also to see their friends and relax for a few minutes at the end of\nthe day. Everyone who **resides** on the west side of town knows Jessie's cafe.\n\n### \"Bring a dish\"\n\nA **host** is a person who entertains guests. He may invite them to his home for food or\nentertainment, or he may invite guests to a restaurant or theater and pay the bill. A woman who\nentertains guests is usually called a **hostess**.\n\nA popular way to entertain informally is to have a covered-dish supper. The host may ask one person to\nprepare and bring a vegetable, another person to bring a salad, another person to bring a dessert, and\nso on. Or the host may not **specify** what each person should bring, but take \"potluck\" — let each\nperson bring whatever he or she wants. Then everyone shares the food that has been prepared."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A mixture of words\n\nHar bir gapni o'qi, keyin kitobdan ko'zingni uzib, gapni takrorlab ayt.\n\n1. Mark and Mary will **announce** their engagement to marry on Friday.\n2. Part of the work was done this week; the **balance** of the job will be completed next week.\n3. Most people believe world peace depends on a **balance** of power among the stronger nations.\n4. Martin is teaching his daughter to fly. He wants to **pass on** his skill as a pilot.\n5. Bad weather will **complicate** our travel plans.\n6. A cow is not a wild animal, but a deer is.\n7. There is a close **relation** between proper diet and good health.\n8. If you want to **draw** everyone's attention, yell \"Fire!\" in a crowded room.\n9. Jack decided to quit his job and go back to college. He's ready to **get on with** his education.\n10. Some vegetables have a better **flavor** when they are cooked, and some taste better raw.\n\n### Substitute\n\nTagiga chizilgan so'zning o'rniga qutidagi mos so'zni qo'y:\n\n- My parents **live** in an apartment above a cafe. -> *reside*\n- Mr. Rogers lives in my **area**. -> *neighborhood*\n- What is the **connection** between time and money? -> *relation*\n- Alan **reads the news** on the radio. -> *announces*\n- Narrow copper **pipes** make the safest carriers for water. -> *tubing*\n- Public telephones are sometimes in a private, **enclosed space**. -> *booth*\n- They built a long **passageway** through the mountain. -> *tunnel*\n- This soup has a wonderful **taste**. -> *flavor*\n- A portable burner and a mask are necessary welding equipment. -> *torch*\n- I'm not sure of the **amount that remains** in my checking account. -> *balance*\n- Once the rain stops, they can **continue** the ball game. -> *get on with*\n- The major made the instructions **more complex**. -> *complicated*\n- Please **give the information to** the other members of your team. -> *pass it on to*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A place for animals\n\n*Wilderness* — inson tegmagan yovvoyi tabiat; *preserve* — (fe'l) asrab-avaylamoq, (ot) qo'riqxona.\n\nMany of the wild animals that live in the **wilderness** are in danger of disappearing because they\nmust compete with people for a place to live. As the population of the earth multiplies, people are\nspreading into more and more areas that have never been occupied before. Many people are working to\n**preserve** the wilderness areas of the earth. They are trying to save what is left of our natural\nenvironment.\n\nIn the southwestern United States, a retired rancher has established a **preserve** for wild animals\nthat are close relatives of the domestic horse. On 6,000 acres of private land, he raises zebras and\nsimilar wild animals from Africa and Mongolia. The ranch owner and his workers use modern technology\nto increase the size of the herd of the wild animals in his preserve.\n\n### Ship building\n\n1. Modern ships are built in large **segments**. These large parts are later welded together.\n2. For example, all of the parts **in connection with** the bow may be put together in subsections\n   which are then welded together to form the bow.\n3. This makes it possible for the workers to **get on with** the job under a roof, protected from the\n   weather.\n\n### A rare disease\n\n**A:** Why is Jenny in the hospital?\n**B:** The poor child has a rare disease. Dr. Stone said he'd only seen one or two other cases.\n**A:** She must be very ill.\n**B:** Yes, but she's been so **brave**. She never cries or complains.\n**A:** Didn't she have the measles first?\n**B:** Yes, the second infection was a complication of measles. Her brother has been reading to her\nevery afternoon to **distract** her from thinking about how sick she feels."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "specify",
+          "uz": "aniq ko'rsatmoq"
+        },
+        {
+          "en": "neighborhood",
+          "uz": "mahalla, atrof"
+        },
+        {
+          "en": "host",
+          "uz": "mezbon"
+        },
+        {
+          "en": "flavor",
+          "uz": "ta'm, xushbo'y ta'm"
+        },
+        {
+          "en": "complicate",
+          "uz": "murakkablashtirmoq"
+        },
+        {
+          "en": "announce",
+          "uz": "e'lon qilmoq"
+        },
+        {
+          "en": "distract",
+          "uz": "chalg'itmoq"
+        },
+        {
+          "en": "preserve",
+          "uz": "asrab-avaylamoq; qo'riqxona"
+        },
+        {
+          "en": "wilderness",
+          "uz": "yovvoyi tabiat, cho'l-biyobon"
+        },
+        {
+          "en": "segment",
+          "uz": "bo'lak, qism"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading Skill: Choosing the right connective\n\n**Connective** (bog'lovchi so'z) matndagi fikrlarni bir-biriga bog'laydi: *at first*, *however*,\n*besides*, *later*, *finally*. Bo'sh joyga mos bog'lovchini qo'yish uchun fikrlar orasidagi\nmunosabatni aniqla: qarama-qarshilik? qo'shimcha? ketma-ketlik?\n\n**The Pilgrims**\n\nLife for the Pilgrims was very difficult when they arrived in Cape Cod, Massachusetts in December\n1620. **At first** they had many obstacles to overcome; **however**, they were brave, courageous, and\nwere determined to settle in the area. **Besides** building their own homes, they had to grow enough\nfood in order to survive. **Later**, they were able to raise different types of crops with the help of\nthe Indians. **Finally**, at the end of a year, they were happy that they had friends, homes, and\nenough food. To celebrate this, they had a big dinner, the first Thanksgiving.\n\n*Pilgrims* — 1620-yilda Massachusetsga ko'chib kelgan ingliz mustamlakachilari.\n*Thanksgiving* — AQShda noyabr oyining to'rtinchi payshanbasida nishonlanadigan bayram."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: go + gerund\n\n**Gerund** — bu *-ing* qo'shimchali fe'l bo'lib, gapda ot vazifasini bajaradi.\n*Go* fe'li gerund bilan birga kelib, **mashg'ulot** ifodalarini hosil qiladi.\n\nExamples:\n- We **went fishing** last weekend.\n- I like to **go swimming** at the lake.\n- My family and I haven't **gone sailing** in years.\n\n### Common expressions\ngo dancing, go fishing, go jogging, go running, go mountain climbing, go shopping,\ngo sightseeing, go swimming, go walking, go window shopping, go hunting, go camping, go sailing\n\nDiqqat: bu iboralarda **to** ishlatilmaydi. *go to swimming* — noto'g'ri; *go swimming* — to'g'ri.\n\n### Practice\n- Mary loves to buy clothes. She likes to **go shopping**.\n- Chris and his friends are going to the lake to hunt ducks. They want to **go hunting**.\n- Suzanne is planning a trip to Paris. She plans to **go sightseeing**.\n- Mike dreams of **going mountain climbing** in the Rockies.\n- Beth is broke, so she can only **go window shopping** until payday.\n- To prepare for the race, Ann **goes running** every day."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Talking about activities\n\nBu dialoglarda *go + verb-ing* qurilmasi ishlatilgan.\n\n**Mary:** How was your vacation?\n**Ruth:** It was great! I spent a week at a horse farm in Kentucky. I went riding every morning, in\nthe afternoons I would go walking in the woods, and at night I went dancing.\n**Mary:** Sounds like you had a good time. Are you ready to go back to work?\n**Ruth:** No, I need another week to rest!\n\n**Beth:** What happened?\n**Sara:** I had a little accident. I went jogging on a wet street and fell and broke my leg.\n**Beth:** Next time, just go walking!\n\n**George:** Congratulations on your retirement. How will you spend your time?\n**Joe:** I love the ocean, and I want to spend all my time going sailing."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: A place for all seasons\n\n**Reading technique — limited exposure:** sarlavhani, birinchi va oxirgi xatboshini hamda\nqolgan xatboshilarning birinchi gapini o'qi. O'qituvchi vaqt beradi. Keyin savollarga javob yoz.\n\nOne of the most popular U.S. wildlife parks is The Blackwater National Wildlife Refuge located on\nMaryland's Eastern shore, less than two hours from the Washington-Baltimore area. Of the 340 wildlife\nrefuge parks in the United States, this is one of the most visited. It offers relief from the city's\natmosphere. Fields and woods replace the city's concrete and steel, and animal sounds replace the\nnoise of city traffic.\n\nAt the visitor center, exhibits indicate the wildlife groups common to the refuge, and visitors often\nwatch wildlife performances through large windows at the rear of the center. They can see geese flying\nin the sky and gracefully landing upon the man-made lakes constructed for them.\n\nThe refuge has an abundance of all types of birds year round. This is because many of them move from\nplace to place several times a year.\n\nFrom the center, visitors can take either a driving tour or a walking tour through the refuge. If\nvisitors choose not to take the tours, they can view the whole refuge from an observation tower.\n\nUpon leaving the refuge, people are thankful that areas like these are preserved for the enjoyment of\npeople and for the protection of animals.\n\n**Questions:**\n1. How many national wildlife refuges are there in the United States?\n2. Why do you think many people visit the refuge?\n3. What tells the visitors what kind of animals may be seen at the refuge?\n4. What types of tours are visitors able to take?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjective and preposition combinations\n\nBa'zi sifatlar **BE** fe'lidan keyin doim ma'lum bir predlog bilan keladi. Bunday birikmalarni\nyod olish kerak — ular qoidaga bo'ysunmaydi.\n\nExamples:\n- My son is **afraid of** lightning and thunder.\n- Don't be **worried about** the storm.\n- He was **interested in** history when he was in school.\n- Is he **absent from** school today?\n\nBa'zi birikmalardan keyin **gerund** keladi:\n- All of us are **excited about visiting** San Francisco.\n- Bill is **accustomed to eating** dinner late.\n- Mr. Price is **fond of reading** at night.\n\n### Common combinations\n- **of:** afraid of, aware of, capable of, fond of, guilty of, innocent of, proud of, scared of, tired of\n- **about:** doubtful about, enthusiastic about, excited about, glad about, happy about, sure about, upset about, worried about\n- **at:** angry at, good at, mad at\n- **in:** disappointed in, interested in, involved in, successful in\n- **with:** bored with, crowded with, familiar with, patient with, satisfied with\n- **for:** appropriate for, famous for, hungry for, prepared for, qualified for, ready for, responsible for, thirsty for\n- **from:** absent from, exhausted from, different from\n- **to:** accustomed to, dedicated to, equal to, faithful to, kind to, loyal to, married to, polite to, related to, similar to\n\n### Practice\n1. She's afraid **of** flying.\n2. His boss is always critical **of** his work.\n3. She's so patient **with** the students.\n4. The children are exhausted **from** playing outside all morning.\n5. Sgt Allen's responsible **for** locking the building at night.\n6. I'm so tired **of** eating chicken and rice.\n7. I'm really angry **at** my students.\n8. I'm thirsty **for** a big glass of cold water.\n9. I'm grateful **for** your help.\n10. American football isn't similar **to** soccer."
+    },
+    {
+      "type": "text",
+      "md": "## Function: Expressing likes and dislikes\n\nYoqish va yoqmaslikni ifodalashning turli yo'llari bor: *like*, *love*, *enjoy*, *be fond of*,\n*dislike*, *hate*, *not care for*.\n\n**Andy:** What would you like for breakfast?\n**Bill:** Nothing, thanks. I don't like to eat breakfast.\n\n**John:** Do you like to walk?\n**Mary:** Yes, I enjoy walking a lot, but I dislike being honked at by passing motorists.\n**John:** Then let's walk together. No one will honk at me.\n\n**Art:** Do you like to swim?\n**Fred:** I've never learned to.\n**Art:** I'd like to teach you how.\n**Fred:** Thanks, I'd like that.\n\n**Alan:** If there's one thing I hate, it's rude drivers on the highway.\n**Burt:** Something I dislike even more than that is people who talk during a movie.\n\n**Ted:** Would you like to go see a comedy today?\n**Sue:** I don't care for comedies. I'd like to spend a quiet afternoon at home.\n\n**Phil:** What do you like to do in your free time?\n**Mark:** I like to go fishing with my family.\n\n### What do they like?\nJadvaldagi ma'lumot asosida gap tuz:\n\n- Carol: pizza / tennis / go fishing\n- Julie: tacos / golf / go walking\n- Linda: hamburgers / swimming / go mountain climbing\n- Peter: hot dogs / football / go camping\n- David: steak / baseball / go sailing\n- James: chicken / volleyball / go hunting\n\nNamuna: *Carol likes pizza, but she doesn't like tacos. She likes to play tennis, and she likes to go fishing.*"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "weld",
+          "uz": "payvandlamoq"
+        },
+        {
+          "en": "torch",
+          "uz": "payvand gorelkasi"
+        },
+        {
+          "en": "relation",
+          "uz": "bog'liqlik, aloqa"
+        },
+        {
+          "en": "courage",
+          "uz": "jasorat"
+        },
+        {
+          "en": "preserve",
+          "uz": "asrab-avaylamoq"
+        },
+        {
+          "en": "wilderness",
+          "uz": "yovvoyi tabiat"
+        },
+        {
+          "en": "neighborhood",
+          "uz": "mahalla"
+        },
+        {
+          "en": "tunnel",
+          "uz": "tunnel"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking Skill: Stress change in related word pairs\n\nSo'zga qo'shimcha qo'shilganda bo'g'in urg'usi ko'chadi. Quyidagi dialoglarni ovoz chiqarib o'qi va\nqaysi bo'g'inga urg'u tushayotganiga e'tibor ber.\n\n**A:** Bill thinks the food we ate at lunch was contaminated.\n**B:** I think so, too. The contamination was probably caused by excessive heat.\n\n**A:** Have you ever studied about amplifiers?\n**B:** A little. I learned how different amplifiers affect amplification.\n\n**A:** Did the sergeant calibrate the distance to the target?\n**B:** Yes, the calibration had to be done over because the soldiers were missing the target.\n\n**A:** Did you read the editorial in yesterday's newspaper?\n**B:** I sure did. The editor expressed his opposition to the election.\n\n**A:** I enjoy reading history books.\n**B:** Me, too. I keep a record of historical events concerning my country.\n\n**A:** Can you identify different types of rare plants?\n**B:** Yes, plant identification is quite easy for me.\n\n**A:** Is there a limit on the amount of goods that can be exported?\n**B:** I believe that there is a limitation set by the national government."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The suffixes -al and -ial\n\n**-al** va **-ial** qo'shimchalari otga qo'shilib **sifat** yasaydi. Ma'nosi: \"…ga oid, …ga xos,\n…ga mos\".\n\n- accident -> **accidental**\n- addition -> **additional**\n- commerce -> **commercial**\n- environment -> **environmental**\n- manager -> **managerial**\n- resident -> **residential**\n- president -> **presidential**\n\n### Sentences\n1. Excuse me. It wasn't my intention to be impolite. My mistake was not **intentional**.\n2. Dr. Thomas is participating in a scientific experiment. His laboratory is planning an\n   **experimental** farm in the desert.\n3. Bill Owens has worked very hard to gain a **managerial** position.\n4. The general has a great deal of influence over his troops. He's a very **influential** leader.\n5. My father's job helps protect the environment. He's an **environmental** engineer.\n6. I've been studying music since I was a child. I have very little **musical** ability.\n\n### Choose the correct word\n1. All her paintings are (origin / **original**).\n2. It is an (experiment / **experimental**) model.\n3. His mother and father have no (parent / **parental**) control.\n4. The carpenter built an (addition / **additional**) room on the house.\n5. Drowning can be an (occupation / **occupational**) hazard.\n6. We've reserved a private (compartment / **compartmental**)... — to'g'ri javob: *compartment*, chunki bu yerda ot kerak.\n7. It was a good (education / **educational**) experience.\n8. This information is very (confidence / **confidential**)."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a description of an object, a person, or a place in less than 100 words. Begin your paragraph with a topic sentence that tells the reader what the paragraph is about, and include as many details as you can. Bu yozma topshiriqda tavsif yozasan: birinchi gap (topic sentence) mavzuni bildirsin, keyingi gaplar esa tafsilotlarni bersin. Yozishdan oldin fikrlaringni ro'yxat ko'rinishida yozib ol."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask a partner what he or she likes and dislikes using these topics: food, sports, TV programs, movies, leisure activities, and what to do after class. Use 'like / love / enjoy / be fond of' and 'dislike / hate / not care for' in your answers, and add at least one 'go + verb-ing' expression. Sherigingizdan nima yoqishi va yoqmasligini so'rang; javobda albatta bitta 'go + -ing' iborasini ishlating.",
+      "reference": "A: What do you like to do in your free time? B: I like to go fishing with my family, and I'm fond of reading at night. A: What kind of movies do you like? B: I don't care for comedies. I like historical ones. A: Do you like to swim? B: Yes, I enjoy swimming a lot, but I dislike swimming in cold water. On weekends I usually go swimming at the lake."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English and idioms\n\n### Yet and already\n**Already** — ish-harakat **tugagan**ini bildiradi. Tasdiq gaplar va savollarda ishlatiladi.\n\n- Has John **already** eaten dinner? — He has **already** eaten.\n\nAgar savolda *already* ga urg'u tushsa, so'zlovchi hayron bo'lganini bildiradi:\n- Have you eaten the entire cake **ALREADY**?\n- It's only the fifth of the month. Have you spent your pay **ALREADY**?\n\n**Yet** — ish-harakat **hali tugamagan**ini bildiradi. Savol va inkor gaplarda, odatda gap oxirida:\n- Has Mary eaten dinner **yet**? — She hasn't eaten dinner **yet**.\n- We haven't eaten any cake **yet**.\n\n### Idiom: put all one's eggs in one basket\nMa'nosi — butun kuch va mablag'ni faqat bitta rejaga tikmoq, zaxira variant qoldirmaslik.\n\n1. Don't put all your eggs in one basket, John. Get some training in computers along with your degree\n   in music so you will always be able to get a job.\n2. I really don't want to invest all my money in one area. I shouldn't put all my eggs in one basket.\n3. Bob was expecting to be hired by the trucking company, and when he didn't get the position, he had\n   to start all over. He shouldn't have put all his eggs in one basket."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "weld",
+      "translation": "payvandlamoq",
+      "transcription": "/weld/",
+      "example": "A torch is used to weld metal."
+    },
+    {
+      "term": "torch",
+      "translation": "payvand gorelkasi; mash'al",
+      "transcription": "/tɔːrtʃ/",
+      "example": "A portable torch and a mask are necessary welding equipment."
+    },
+    {
+      "term": "tubing",
+      "translation": "quvurlar, trubka",
+      "transcription": "/ˈtuːbɪŋ/",
+      "example": "He replaced the copper tubing beneath the sink with plastic."
+    },
+    {
+      "term": "tunnel",
+      "translation": "tunnel, yer osti yo'li",
+      "transcription": "/ˈtʌnl/",
+      "example": "Building a tunnel through a mountain is a dangerous job."
+    },
+    {
+      "term": "courage",
+      "translation": "jasorat, mardlik",
+      "transcription": "/ˈkɜːrɪdʒ/",
+      "example": "Digging through a mountain takes a lot of courage."
+    },
+    {
+      "term": "brave",
+      "translation": "jasur, botir",
+      "transcription": "/breɪv/",
+      "example": "She's been so brave; she never cries or complains."
+    },
+    {
+      "term": "resident",
+      "translation": "aholi vakili, shu yerda yashovchi",
+      "transcription": "/ˈrezɪdənt/",
+      "example": "The cafe is a meeting place for residents of the neighborhood."
+    },
+    {
+      "term": "neighborhood",
+      "translation": "mahalla, atrof",
+      "transcription": "/ˈneɪbərhʊd/",
+      "example": "Mr. Rogers lives in my neighborhood."
+    },
+    {
+      "term": "booth",
+      "translation": "kabinka; kafedagi to'siqli stol",
+      "transcription": "/buːθ/",
+      "example": "In the late afternoon, the booths are filled with talking people."
+    },
+    {
+      "term": "host",
+      "translation": "mezbon",
+      "transcription": "/hoʊst/",
+      "example": "A host is a person who entertains guests."
+    },
+    {
+      "term": "specify",
+      "translation": "aniq ko'rsatmoq, belgilamoq",
+      "transcription": "/ˈspesɪfaɪ/",
+      "example": "Please specify which size table you need for your computer."
+    },
+    {
+      "term": "announce",
+      "translation": "e'lon qilmoq",
+      "transcription": "/əˈnaʊns/",
+      "example": "Mark and Mary will announce their engagement on Friday."
+    },
+    {
+      "term": "complicate",
+      "translation": "murakkablashtirmoq",
+      "transcription": "/ˈkɑːmplɪkeɪt/",
+      "example": "Bad weather will complicate our travel plans."
+    },
+    {
+      "term": "distract",
+      "translation": "chalg'itmoq, diqqatini bo'lmoq",
+      "transcription": "/dɪˈstrækt/",
+      "example": "Her brother reads to her to distract her from thinking about how sick she feels."
+    },
+    {
+      "term": "relation",
+      "translation": "bog'liqlik, aloqa",
+      "transcription": "/rɪˈleɪʃn/",
+      "example": "There is a close relation between proper diet and good health."
+    },
+    {
+      "term": "flavor",
+      "translation": "ta'm, xushta'mlik",
+      "transcription": "/ˈfleɪvər/",
+      "example": "Some vegetables have a better flavor when they are cooked."
+    },
+    {
+      "term": "preserve",
+      "translation": "asrab-avaylamoq; qo'riqxona",
+      "transcription": "/prɪˈzɜːrv/",
+      "example": "Many people are working to preserve the wilderness areas of the earth."
+    },
+    {
+      "term": "wilderness",
+      "translation": "yovvoyi tabiat, inson tegmagan yer",
+      "transcription": "/ˈwɪldərnəs/",
+      "example": "The students went for a walk in the wilderness and got lost for three days."
+    },
+    {
+      "term": "segment",
+      "translation": "bo'lak, qism",
+      "transcription": "/ˈseɡmənt/",
+      "example": "Modern ships are built in large segments which are later welded together."
+    },
+    {
+      "term": "get on with",
+      "translation": "davom ettirmoq, ishga kirishmoq",
+      "transcription": "/ɡet ɑːn wɪð/",
+      "example": "He's ready to get on with his education."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Mary really likes to go ___ early in the morning.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "walk"
+          },
+          {
+            "id": "b",
+            "text": "to walk"
+          },
+          {
+            "id": "c",
+            "text": "to walking"
+          },
+          {
+            "id": "d",
+            "text": "walking"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Go' fe'lidan keyin mashg'ulot ifodalarida gerund (-ing) keladi: go walking, go fishing, go shopping.",
+      "topic_tag": "go-gerund"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Tom is good ___ soccer.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "at"
+          },
+          {
+            "id": "b",
+            "text": "with"
+          },
+          {
+            "id": "c",
+            "text": "from"
+          },
+          {
+            "id": "d",
+            "text": "of"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Good' sifati 'at' predlogi bilan keladi: be good at something — biror ishni yaxshi uddalash.",
+      "topic_tag": "adjective-preposition"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The suffix -al or -ial changes a noun into an adjective, as in 'resident -> residential'.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. -al/-ial qo'shimchasi otdan sifat yasaydi: accident -> accidental, environment -> environmental.",
+      "topic_tag": "suffix-al"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentences with the correct prepositions.",
+      "payload": {
+        "text_template": "The children are exhausted ___ playing outside, and I'm tired ___ eating chicken and rice.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "from"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "of"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "'Exhausted from' — biror ishdan charchagan; 'tired of' — biror narsadan bezgan, jonidan to'ygan.",
+      "topic_tag": "adjective-preposition"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with a word from the lesson vocabulary.",
+      "payload": {
+        "text_template": "Everyone who ___ on the west side of town knows Jessie's cafe.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "resides",
+              "lives"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "'Reside' — yashamoq (rasmiy uslub). Uchinchi shaxs birlikda -s qo'shiladi: resides.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "weld",
+            "right": "payvandlamoq"
+          },
+          {
+            "left": "wilderness",
+            "right": "yovvoyi tabiat"
+          },
+          {
+            "left": "host",
+            "right": "mezbon"
+          },
+          {
+            "left": "flavor",
+            "right": "ta'm"
+          },
+          {
+            "left": "distract",
+            "right": "chalg'itmoq"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning lug'at bo'limlaridan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence about dislikes.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "don't"
+          },
+          {
+            "id": "w3",
+            "text": "care"
+          },
+          {
+            "id": "w4",
+            "text": "for"
+          },
+          {
+            "id": "w5",
+            "text": "comedies"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Not care for' — yoqtirmaslikni yumshoq ifodalash usuli: I don't care for comedies.",
+      "topic_tag": "likes-dislikes"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "This ___ goes through the mountain.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "neighborhood"
+          },
+          {
+            "id": "b",
+            "text": "foundation"
+          },
+          {
+            "id": "c",
+            "text": "tunnel"
+          },
+          {
+            "id": "d",
+            "text": "skeleton"
+          }
+        ],
+        "correct_option_ids": [
+          "c"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Tunnel' — tog' yoki yer ostidan o'tadigan yo'l. Qolgan variantlar mos kelmaydi.",
+      "topic_tag": "vocabulary"
+    }
+  ]
+}

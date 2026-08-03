@@ -1,0 +1,554 @@
+{
+  "book": 17,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 17, Lessons 1-4\n\nBu takrorlash darsi. 17-kitobning barcha mavzularini bir joyda ko'rib chiqamiz va nazorat testini topshiramiz.\n\n**Nimalarni takrorlaymiz:**\n\n1. Odamning tashqi ko'rinishi va fe'l-atvorini tasvirlash (*appearance, personality, traits*)\n2. *look / sound / seem like* va *seem / appear to be*\n3. Majhul nisbat (*passive voice*) va \"son + ot\" birikmalari\n4. Savol-quyruqlar (*tag questions*)\n5. *although / though / even though* va ichki savollarni *to-infinitive* bilan qisqartirish\n6. *so / too* va *neither / either*\n7. Elektr mavzusidagi so'zlar, modal fe'l bilan majhul nisbat, *-en* qo'shimchasi\n8. Uy-joy va kundalik hayotga oid so'zlar"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Describing people\n\n**Appearance:** beard, mustache, glasses, bald, curly, wavy, gray, blonde, brunette, redhead, elderly, attractive, handsome.\n**Personality:** honest ↔ dishonest, hardworking ↔ lazy, responsible ↔ irresponsible, unselfish ↔ selfish, generous ↔ stingy, nice ↔ mean, friendly ↔ unfriendly, neat ↔ messy, reliable, dependable, clever.\n\n**To'g'ri javobni tanlang:**\n\n- Dennis can always be trusted. He is **an honest** person.\n- Julia always promises to do things, but she never does. She is **an irresponsible** person.\n- Max looks different since he grew **a mustache**.\n- Carl is kind, honest, and hardworking. He has good **traits**.\n- Jonathan talks to everyone. He is very **friendly**.\n- TSgt Stone is a very **disciplined** airman.\n- My friend is very reliable. I can **depend on** him for anything.\n- I lent him the money, against my better **judgment**.\n\n**Ortiqcha so'zni toping:**\n\n1. **bald** · mustache · hair · eyelashes · beard — qolganlari soch/tuk turlari, *bald* esa sochsizlikni bildiradi\n2. friendly · kind · **mean** · nice · pleasant — *mean* qolganlariga qarama-qarshi ma'noli"
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: look like, sound like, seem / appear to be\n\n**like** dan keyin ot yoki to'liq gap keladi. **to be** dan keyin sifat yoki ot keladi.\n\n**To'g'ri gapni tanlang:**\n\n1. **Victor seemed to be worried.** (❌ Victor seemed like worried.)\n2. **It looks like it's going to rain.** (❌ It looks to be it's going to rain.)\n3. **Eric appeared to be in a hurry.** (❌ Eric appeared like in a hurry.)\n4. **Jeff sounds like his brother on the phone.** (❌ Jeff sounds to be his brother.)\n5. **Robin sounds like she's sick.** (❌ Robin sounds like sick.)\n\n**Eslatma:** *It smells like someone is cooking.* · *It sounds like music.* · *She seems to be a very good teacher.* · *The dog appears to be dangerous.*"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "honest",
+          "uz": "halol"
+        },
+        {
+          "en": "irresponsible",
+          "uz": "mas'uliyatsiz"
+        },
+        {
+          "en": "generous",
+          "uz": "saxiy"
+        },
+        {
+          "en": "elderly",
+          "uz": "keksa"
+        },
+        {
+          "en": "judgment",
+          "uz": "baho, fikr"
+        },
+        {
+          "en": "trust",
+          "uz": "ishonch"
+        },
+        {
+          "en": "mustache",
+          "uz": "mo'ylov"
+        },
+        {
+          "en": "attractive",
+          "uz": "jozibali"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Passive voice and number + noun\n\n**Past BE passive:** was / were + past participle.\n\n1. Henry Ford sold the first Ford cars in 1903. → **The first Ford cars were sold in 1903.**\n2. Julie sent party invitations to everyone. → **Party invitations were sent to everyone.**\n3. Jack found a dollar on the ground. → **A dollar was found on the ground.**\n4. Sandra lost a necklace at the gym. → **A necklace was lost at the gym.**\n5. I didn't pay for dinner. → **Dinner wasn't paid for.**\n6. People found gold in California in 1848. → **Gold was found in California in 1848.**\n7. Brian didn't take your book. → **Your book wasn't taken by Brian.**\n8. The New York Mustangs won the soccer match. → **The soccer match was won by the New York Mustangs.**\n\n**Number + noun** — ot birlikda bo'ladi va defis qo'yiladi:\n\n1. Mike's house has 3 bedrooms. → It's a **three-bedroom** house.\n2. The meeting took four hours. → It was a **four-hour** meeting.\n3. John's sports car has only two doors. → It's a **two-door** car.\n4. This cake needs to be baked at 350 degrees. → Bake it in a **350-degree** oven.\n5. Bob came in third place in the race. → He's the **third-place** winner.\n6. The cooking pot holds 8 quarts of water. → It's an **eight-quart** pot.\n7. The charge to enter the museum is five dollars. → It's a **five-dollar** charge."
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Tag questions\n\nTasdiq gap → inkor quyruq; inkor gap → tasdiq quyruq. Quyruqdagi ega har doim olmosh bo'ladi.\n\n1. They didn't find their keys, **did they**?\n2. That sergeant can do 100 push-ups at one time, **can't he**?\n3. There's a parade tomorrow afternoon, **isn't there**?\n4. You're in the air force, **aren't you**?\n5. You forgot to lock the door, **didn't you**?\n6. That's not fair, **is it**?\n7. I'm meeting you at 7:00, **aren't I**?\n8. We've met before, **haven't we**?\n9. Mr. Williams won't be back until 3:00, **will he**?\n10. Jane's never been to China, **has she**?\n\n**Diqqat:** *never, nothing, nobody* kabi inkor so'zli gaplardan keyin ham tasdiq quyruq keladi."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: although / though / even though and to-infinitive phrases\n\n**Zidlov bog'lovchilari** — ikki gapni birlashtiring:\n\n1. My car isn't big enough for my family. I like it. → **Even though my car isn't big enough for my family, I like it.**\n2. SSgt Sanders went to work yesterday. He didn't feel well. → **Although he didn't feel well, SSgt Sanders went to work yesterday.**\n3. Nora doesn't like to go fishing. She always catches a lot of fish. → **Even though Nora always catches a lot of fish, she doesn't like to go fishing.**\n4. Jackie always wants to play tennis. She never wins. → **Though Jackie never wins, she always wants to play tennis.**\n5. It looks like it's going to rain. I am going to play golf. → **Even though it looks like it's going to rain, I am going to play golf.**\n6. I wasn't invited to Sarah's party. I am going anyway. → **Although I wasn't invited to Sarah's party, I am going anyway.**\n\n**Ichki savollarni to-infinitive bilan qisqartiring:**\n\n1. I didn't know whether I could go or stay. → I didn't know **whether to go or stay**.\n2. Sara didn't know how she should dress for the promotion ceremony. → Sara didn't know **how to dress** for the ceremony.\n3. Can you tell me where I can go for flu shots? → Can you tell me **where to go** for flu shots?\n4. Do you know what we can expect from the new boss? → Do you know **what to expect** from the new boss?\n5. I didn't know when I could start my new job. → I didn't know **when to start** my new job.\n\n**Ichki savol bilan javob bering:**\n\n- What time should we leave for the airport? — I'm not sure **what time we should leave**.\n- Did you see where I put my keys? — No, I didn't see **where you put your keys**.\n- Where is the main office? — I really don't know **where the main office is**.\n- Does the monthly rent include utilities? — Could you tell me **whether the monthly rent includes utilities**?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "nation",
+          "uz": "millat, davlat"
+        },
+        {
+          "en": "official",
+          "uz": "mansabdor shaxs"
+        },
+        {
+          "en": "anthem",
+          "uz": "madhiya"
+        },
+        {
+          "en": "parade",
+          "uz": "parad, yurish"
+        },
+        {
+          "en": "mandatory",
+          "uz": "majburiy"
+        },
+        {
+          "en": "precede",
+          "uz": "oldin kelmoq"
+        },
+        {
+          "en": "participate",
+          "uz": "qatnashmoq"
+        },
+        {
+          "en": "display",
+          "uz": "namoyish qilmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: so / too and neither / either\n\nIkki gapni qavs ichidagi so'z bilan birlashtiring:\n\n1. Jeremy wants to go to Helsinki. Steve wants to go to Helsinki. (so) → **Jeremy wants to go to Helsinki, and so does Steve.**\n2. I was late for work. Bradley was late for work. (too) → **I was late for work, and Bradley was too.**\n3. Roger doesn't like cold weather. Andrea doesn't like cold weather. (neither) → **Roger doesn't like cold weather, and neither does Andrea.**\n4. The electricity wasn't turned off. The gas wasn't turned off. (either) → **The electricity wasn't turned off, and the gas wasn't either.**\n5. TSgt Stevens just went home. SSgt Allen just went home. (too) → **TSgt Stevens just went home, and SSgt Allen did too.**\n6. Sam didn't watch the game. I didn't watch the game. (neither) → **Sam didn't watch the game, and neither did I.**\n7. Glass is a good insulator. Rubber is a good insulator. (so) → **Glass is a good insulator, and so is rubber.**\n8. I'm not a very good cook. My roommate isn't a very good cook. (either) → **I'm not a very good cook, and my roommate isn't either.**\n9. I never drink coffee. My wife never drinks coffee. (neither) → **I never drink coffee, and neither does my wife.**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Electricity, modal passive, and -en verbs\n\n**So'zlarni eslang:**\n\n- Electricity has many **uses**. Powering electric motors is one.\n- Wires are often made out of **copper**.\n- All metals **conduct** heat. Some do it better than others, though.\n- Diana was using her hair dryer with wet hands, so she got an electric **shock**.\n- The government program would **generate** a lot of new jobs.\n- Gold is a good **conductor** of electricity.\n- Generators are often used for the **production** of electrical power.\n- Putting a battery, light bulb, switch, and wire together makes an **electrical circuit**.\n\n**Ortiqcha so'zni toping:**\n\n1. gas · electricity · **insulator** · current · shock\n2. screw · tool · screwdriver · **circuit** · hammer\n3. aluminum · silver · gold · copper · **diamond**\n4. generator · dryer · dishwasher · garbage disposal · **mechanic**\n5. shut off · **turn on** · turn off · shut down · switch off\n\n**Modal + be + past participle** — har bir qadamni majhul nisbatda yozing:\n\n1. (have to) A subject **has to be chosen** on Monday.\n2. (ought to) Information **ought to be found** in the library.\n3. (may) An outline **may be made** if you need to.\n4. (will) A first draft **will be written**.\n5. (can) Your draft **can be checked** by someone else.\n6. (should) A second draft **should be written**.\n7. (not / have to) Pictures **don't have to be included**.\n8. (must) Your paper **must be given** to the teacher before Friday.\n\n**Sifat → fe'l (-en):**\n\n1. This meat is hard to cut. I need to **sharpen** my knife. (sharp)\n2. I don't want to eat any more candy. It'll make me **fat**. (fat)\n3. You will need to wait for the glue to **harden**. (hard)\n4. Could you **darken** the room so we can watch the movie? (dark)\n5. I can't get this nut off. Can you **loosen** it for me? (loose)\n6. Jack's car is too **wide** to go down that street. (wide)\n7. We were **saddened** by the news of her death. (sad)\n8. I don't like this tea because it's too **weak**. (weak)"
+    },
+    {
+      "type": "text",
+      "md": "## Review 8: Everyday and housing vocabulary\n\nBu so'zlar takrorlash mashqlarida uchraydi — eslab qoling.\n\n**So'z juftlarini moslashtiring:**\n\n- garbage **disposal** — oshxona chiqindi maydalagichi\n- electrical **circuit** — elektr zanjiri\n- classified **advertisement** — gazetadagi e'lon\n- furnished **apartment** — jihozlangan kvartira\n- formal **occasion** — rasmiy tadbir\n- government **official** — davlat amaldori\n\n**Gaplarni to'ldiring:**\n\n1. James moved to Los Angeles and leased a **furnished apartment**.\n2. George wants to sell his car and has decided to use the newspaper. He needs to write a **classified advertisement**.\n3. A wedding is a **formal occasion**.\n4. Sally lost her ring while she was washing the dishes. It may have fallen into the **garbage disposal**.\n5. My uncle meets many important people from other countries because of his job. He's a **government official**.\n6. Putting a battery, light bulb, switch, and wire together makes an **electrical circuit**.\n\n**Kvartira haqida savol-javob:**\n\n- When do I have to pay the rent each month? — It's due by the 30th.\n- What kind of security do you offer in this area? — We have a guard on duty from 11 p.m. to 6 a.m.\n- Is heating your home expensive? — Yes, because we use electricity. Gas would be cheaper.\n- Does the rent include the cost of utilities? — Only the water is paid for. You have to pay for the other services.\n- Will the owner furnish the apartment? — No. It's unfurnished, so we'll have to buy furniture ourselves.\n- Should we change the color of this room? — Yes, let's get some new paint and make it lighter.\n\n**Yana bir nechta gap:** Mr. Patterson takes the city bus to work. He uses **public** transportation to save money. · I like this apartment. Does the lease include **utilities**? · Frank doesn't want to buy a car, so he'll probably **lease** one."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The first Ford cars were sold in 1903.",
+        "You're in the air force, aren't you?",
+        "I didn't know when to start my new job.",
+        "Sam didn't watch the game, and neither did I.",
+        "Seat belts must be worn at all times.",
+        "He seems to be a very honest person."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a paraphrase of one of the texts from this book — for example \"A Special NCO,\" \"The Same but Different,\" or \"Man's Best Friend.\" Read the text three times, retell it in your own words to three different people, and then write your paraphrase (6-8 sentences). Do not copy the sentences from the book — use your own words. Matnni uch marta o'qing, uch kishiga o'z so'zlaringiz bilan aytib bering, keyin yozing. Yozganda ushbu kitobdagi grammatikadan foydalaning: majhul nisbat, although/even though, so/too va neither/either."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs. (1) Describe a person you know: talk about his or her appearance, character, and best qualities. Use *seem to be*, *appear to be*, and *look like*. (2) Then check information with your partner using tag questions and confirming phrases: \"Answer A is right, isn't it?\" — \"I'm not sure. Let's check.\" (3) Finally, compare yourselves: say three things you both do and three things neither of you does, using *so / too* and *neither / either*. Juftlikda ishlang: odamni tasvirlang, ma'lumotni tag question bilan tekshiring va o'zaro o'xshashliklaringizni ayting.",
+      "reference": "My best friend Andy is a tall man with brown eyes and a mustache. He wears glasses, and he's bald now, although he used to have curly hair. He seems to be very serious, but he's really friendly and unselfish. He's also reliable: if he says that he'll do something, he does it. Now let's check the answers. Answer A is right, isn't it? — I'm not sure. Let's check. Number 3 was passive, wasn't it? — Yes, it was. And we compared ourselves: I like sports, and so does my partner. I've never been to Europe, and neither has he. He doesn't drink coffee, and I don't either."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "appearance",
+      "translation": "tashqi ko'rinish",
+      "transcription": "/əˈpɪrəns/",
+      "example": "Describe your best friend's appearance and personality."
+    },
+    {
+      "term": "trait",
+      "translation": "xislat, xususiyat",
+      "transcription": "/treɪt/",
+      "example": "Carl is kind, honest, and hardworking. He has good traits."
+    },
+    {
+      "term": "honest",
+      "translation": "halol, rostgo'y",
+      "transcription": "/ˈɑːnɪst/",
+      "example": "Dennis can always be trusted. He is an honest person."
+    },
+    {
+      "term": "irresponsible",
+      "translation": "mas'uliyatsiz",
+      "transcription": "/ˌɪrɪˈspɑːnsəbl/",
+      "example": "Julia always promises to do things, but she never does. She is an irresponsible person."
+    },
+    {
+      "term": "judgment",
+      "translation": "baho, mulohaza, fikr",
+      "transcription": "/ˈdʒʌdʒmənt/",
+      "example": "I lent him the money, against my better judgment."
+    },
+    {
+      "term": "depend on",
+      "translation": "tayanmoq, ishonmoq",
+      "transcription": "/dɪˈpend ɑːn/",
+      "example": "My friend is very reliable. I can depend on him for anything."
+    },
+    {
+      "term": "nation",
+      "translation": "millat, davlat",
+      "transcription": "/ˈneɪʃn/",
+      "example": "International law says that the flags of two nations should be flown at the same height."
+    },
+    {
+      "term": "official",
+      "translation": "mansabdor shaxs; rasmiy",
+      "transcription": "/əˈfɪʃl/",
+      "example": "My uncle meets important people because he's a government official."
+    },
+    {
+      "term": "anthem",
+      "translation": "madhiya",
+      "transcription": "/ˈænθəm/",
+      "example": "Before a sports event, a special person will sing the national anthem."
+    },
+    {
+      "term": "mandatory",
+      "translation": "majburiy",
+      "transcription": "/ˈmændətɔːri/",
+      "example": "Col Jones said the meeting was mandatory. We all have to go."
+    },
+    {
+      "term": "precede",
+      "translation": "oldin kelmoq",
+      "transcription": "/prɪˈsiːd/",
+      "example": "The gathering began at 1400 and the game at 1700, so the gathering preceded the game."
+    },
+    {
+      "term": "participate",
+      "translation": "qatnashmoq",
+      "transcription": "/pɑːrˈtɪsɪpeɪt/",
+      "example": "SSgt Richmond is running in the race next Saturday. He's going to participate."
+    },
+    {
+      "term": "display",
+      "translation": "namoyish qilmoq",
+      "transcription": "/dɪˈspleɪ/",
+      "example": "All the test scores will be displayed on the bulletin board."
+    },
+    {
+      "term": "disciplined",
+      "translation": "intizomli",
+      "transcription": "/ˈdɪsəplɪnd/",
+      "example": "TSgt Stone is a very disciplined airman."
+    },
+    {
+      "term": "conductor",
+      "translation": "o'tkazgich",
+      "transcription": "/kənˈdʌktər/",
+      "example": "Gold is a good conductor of electricity."
+    },
+    {
+      "term": "generate",
+      "translation": "hosil qilmoq, yaratmoq",
+      "transcription": "/ˈdʒenəreɪt/",
+      "example": "The government program would generate a lot of new jobs."
+    },
+    {
+      "term": "shock",
+      "translation": "tok urishi",
+      "transcription": "/ʃɑːk/",
+      "example": "She was using her hair dryer with wet hands, so she got an electric shock."
+    },
+    {
+      "term": "circuit",
+      "translation": "elektr zanjiri",
+      "transcription": "/ˈsɜːrkɪt/",
+      "example": "Putting a battery, light bulb, switch, and wire together makes an electrical circuit."
+    },
+    {
+      "term": "lease",
+      "translation": "ijaraga olmoq; ijara shartnomasi",
+      "transcription": "/liːs/",
+      "example": "Frank doesn't want to buy a car, so he'll probably lease one."
+    },
+    {
+      "term": "utilities",
+      "translation": "kommunal xizmatlar",
+      "transcription": "/juːˈtɪlətiz/",
+      "example": "I like this apartment. Does the lease include utilities?"
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Julia always promises to do things, but she never does. She is ___ person.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "an irresponsible"
+          },
+          {
+            "id": "b",
+            "text": "an elderly"
+          },
+          {
+            "id": "c",
+            "text": "a neat"
+          },
+          {
+            "id": "d",
+            "text": "a friendly"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Va'dasini bajarmaydigan odam — irresponsible (mas'uliyatsiz); teskarisi responsible / reliable.",
+      "topic_tag": "personality"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Eric appeared to be in a hurry."
+          },
+          {
+            "id": "b",
+            "text": "Eric appeared like in a hurry."
+          },
+          {
+            "id": "c",
+            "text": "Eric appeared to be he was in a hurry."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "appear / seem dan keyin \"to be\" + sifat yoki ot keladi; \"like\" dan keyin esa ot yoki to'liq gap keladi.",
+      "topic_tag": "seem-appear"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite in the past BE passive.",
+      "payload": {
+        "text_template": "People found gold in California in 1848. → Gold ___ ___ in California in 1848.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "was"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "found"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Majhul nisbat o'tgan zamonda: was/were + past participle. find → found.",
+      "topic_tag": "passive-voice"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the tag question.",
+      "payload": {
+        "text_template": "Jane's never been to China, ___ ___?",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "has"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "she"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "never — inkor so'z, shuning uchun quyruq tasdiq bo'ladi; perfect zamon uchun HAVE fe'li: has she?",
+      "topic_tag": "tag-questions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Retreat\" is the daily ceremony performed at the end of the official duty day, when the flag is lowered and folded into a triangle.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "3-darsdagi \"Saluting the flag\" matnida shunday tushuntirilgan.",
+      "topic_tag": "flag-customs"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words that go together.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "garbage",
+            "right": "disposal"
+          },
+          {
+            "left": "electrical",
+            "right": "circuit"
+          },
+          {
+            "left": "classified",
+            "right": "advertisement"
+          },
+          {
+            "left": "furnished",
+            "right": "apartment"
+          },
+          {
+            "left": "government",
+            "right": "official"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu barqaror so'z birikmalari: garbage disposal, electrical circuit, classified advertisement, furnished apartment, government official.",
+      "topic_tag": "collocations"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Sam didn't watch the game, and ___.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "neither did I"
+          },
+          {
+            "id": "b",
+            "text": "so did I"
+          },
+          {
+            "id": "c",
+            "text": "neither didn't I"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikki inkor gapni birlashtirganda neither + tasdiq fe'l + ega: and neither did I (yoki: and I didn't either).",
+      "topic_tag": "neither-either"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a contrast sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Although"
+          },
+          {
+            "id": "w2",
+            "text": "he"
+          },
+          {
+            "id": "w3",
+            "text": "didn't"
+          },
+          {
+            "id": "w4",
+            "text": "feel"
+          },
+          {
+            "id": "w5",
+            "text": "well,"
+          },
+          {
+            "id": "w6",
+            "text": "he"
+          },
+          {
+            "id": "w7",
+            "text": "went"
+          },
+          {
+            "id": "w8",
+            "text": "to"
+          },
+          {
+            "id": "w9",
+            "text": "work"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "w8",
+          "w9"
+        ]
+      },
+      "points": 1,
+      "explanation": "Zidlov bog'lovchisi ma'lumot beruvchi gap bilan turadi va gap boshida kelsa, undan keyin vergul qo'yiladi.",
+      "topic_tag": "contrast-conjunctions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Change the embedded question into a to-infinitive phrase.",
+      "payload": {
+        "text_template": "Sara didn't know how she should dress for the ceremony. → Sara didn't know how ___ ___ for the ceremony.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "to"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "dress"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "should/could/can bilan kelgan ichki savol to-infinitive bilan qisqaradi: how she should dress → how to dress.",
+      "topic_tag": "infinitive-phrases"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "This cake needs to be baked at 350 degrees. Bake it in a ___ oven.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "350-degree"
+          },
+          {
+            "id": "b",
+            "text": "350-degrees"
+          },
+          {
+            "id": "c",
+            "text": "350 degrees'"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Son + ot\" birikmasida ot birlikda bo'ladi va defis qo'yiladi: a 350-degree oven, a four-hour meeting.",
+      "topic_tag": "number-noun"
+    }
+  ]
+}

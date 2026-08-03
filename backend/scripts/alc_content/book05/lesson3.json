@@ -1,0 +1,271 @@
+{
+  "book": 5,
+  "lesson": 3,
+  "title": "I'll take a trip.",
+  "title_uz": "Men sayohatga chiqaman.",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I'll take a trip. — Men sayohatga chiqaman.\n\nBu darsda kelasi zamon (**will**), aviachipta va bron qilish (reservation), aeroport so'zlari hamda ko'rsatma berish (First, Next, Then, After that) o'rganiladi.\n\n**Useful phrases:**\n- **make a reservation** — joy bron qilmoq\n- **take a trip** — sayohatga chiqmoq\n\n**New grammar:**\n- He **will** be at the library tonight.\n- **Will** he be at the library tomorrow? — No, he **won't**. He'll be in class.\n- **When will** he go to class?"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 50 preview.mp3",
+      "transcript": "What's new in Lesson 3? New vocabulary. Nouns: airline, airport, arrival, button, cuff, customer, departure, doorknob, flight, gate, graduation, handle, instructions, key, knob, lock, phone, reservation, school, sharpener, sleeve, suitcase, telephone, ticket, travel agency, travel agent, trip, twin, zipper. Verbs: arrive, call, come back, depart from, go back, graduate, meet, pack, pick up, pull, push, return, sharpen, stop, turn, turn off, turn on, will, won't. Other words: first, from, in an hour, next to, off, on, one-way, push-button, round-trip, together, tonight."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: I'll take a trip.\n\nDiana is talking on the phone. She is talking with her sister Dana. They are **twins**. Diana lives in San Antonio and Dana lives in Chicago. Dana's son Ben will **graduate** from school next week. Dana wants her sister to come to Ben's **graduation**. Diana will make an airline **reservation** to Chicago. She wants to take a **trip** to see Dana and Ben.\n\n*Diana — San Antonioda, Dana — Chikagoda yashaydi. Ben bitiruv marosimiga tayyorlanmoqda.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Making reservations\n\nDiana is calling a travel agent.\n\n**Agent:** Tip Top Travel Agency. This is Sharon. May I help you?\n**Diana:** Yes, I want to fly to Chicago.\n**Agent:** On which date?\n**Diana:** The 11th, next Tuesday.\n**Agent:** Do you need a one-way or round-trip ticket?\n**Diana:** A round-trip ticket, please.\n**Agent:** When do you want to return?\n**Diana:** I want to come back on the 12th.\n**Agent:** How many people?\n**Diana:** Only one.\n**Agent:** Texas Airlines flight 07 departs San Antonio at 8:30 a.m. and arrives at 11 a.m.\n**Diana:** Fine. I want to return to San Antonio in the late afternoon.\n**Agent:** TA flight 09 departs Chicago at 2:30 p.m. and arrives in San Antonio at 5:00 p.m.\n**Diana:** That's fine. How much is the ticket?\n**Agent:** $140.\n**Diana:** Okay. Please make a reservation for me.\n**Agent:** What is your name, please?\n**Diana:** Diana Adams.\n\n*Muhim so'zlar: one-way (bir tomonlama), round-trip (borish-kelish), depart (jo'namoq), arrive (yetib bormoq).*"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 52 vocabulary.mp3",
+      "transcript": "Making reservations. Agent: Tip Top Travel Agency. This is Sharon. May I help you? Diana: Yes, I want to fly to Chicago. Agent: On which date? Diana: The eleventh, next Tuesday. Agent: Do you need a one-way or round-trip ticket? Diana: A round-trip ticket, please. Agent: When do you want to return? Diana: I want to come back on the twelfth. Agent: Texas Airlines flight 07 departs San Antonio at 8:30 a.m. and arrives at 11 a.m. Diana: How much is the ticket? Agent: A hundred and forty dollars. Diana: Okay. Please make a reservation for me."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "airport", "uz": "aeroport"},
+        {"en": "flight", "uz": "reys, parvoz"},
+        {"en": "ticket", "uz": "chipta"},
+        {"en": "suitcase", "uz": "chamadon"},
+        {"en": "gate", "uz": "chiqish darvozasi"},
+        {"en": "arrive", "uz": "yetib bormoq"},
+        {"en": "depart", "uz": "jo'namoq"},
+        {"en": "reservation", "uz": "bron"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Talking about the future\n\nKelasi zamon **will** yordamida yasaladi. *Will* barcha shaxslar uchun bir xil.\n\n- I / You / He / She / It / We / They **will** fly tomorrow.\n- She will start, begin, leave, come, arrive, depart...\n\n**Qisqartmalar:**\n- I will → **I'll**, You will → **You'll**, He will → **He'll**, She will → **She'll**, It will → **It'll**, We will → **We'll**, They will → **They'll**\n- I will not → **I won't**, He will not → **He won't**, They will not → **They won't**\n\nMisollar:\n- I **will** watch TV. / **I'll** play basketball.\n- **I'll** listen to music. / I **will** visit friends.\n- **I'll** talk on the phone. / I **will** go to a movie."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Getting ready to go on a trip\n\nOn Tuesday, Diana **picked up** her airline ticket at the travel agency. After that, she **went back** home and **packed** her suitcases. She **called** a taxi and then took her suitcases outside. She **turned off** all the lights. She **locked** the door with her key and **turned** the doorknob to check it. The taxi **picked her up** and **stopped** at the airport.\n\n*Safarga tayyorgarlik fe'llari: pick up (olib ketmoq/olmoq), pack (yukni joylash), turn off (o'chirmoq), lock (qulflamoq), go back (qaytmoq).*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking yes/no questions with will\n\nSavol yasash uchun **will** ni ega oldiga chiqaring.\n\n- Jim **will** fly to Atlanta. → **Will** Jim fly to Atlanta?\n- Diana will go back home. → **Will Diana go back home?**\n- She'll call a taxi. → **Will she call a taxi?**\n- She'll pack her suitcase. → **Will she pack her suitcase?**\n\n**Qisqa javoblar:** Yes, he **will**. / No, he **won't**.\n\nMisollar:\n- Will Jay go to school today? — Yes, he will.\n- Will Mike see a movie? — No, he won't.\n- Will Jan and Sue depart at 8:00? — Yes, they will."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Airline flight\n\nIt is 11 a.m. Dana and her son Ben are at the Chicago airport. They want to **pick up** Diana, Dana's twin sister. There are many people at the **arrival** and **departure gates** of the airport. Diana's flight from San Antonio is arriving in Chicago on time. Dana and Ben will **meet** Diana at the arrival gate. Then, they'll return home. Tonight, they'll eat **together** in a good restaurant in Chicago.\n\n**Arrivals (kelishlar):**\n- CA115 — 0900 — Gate 15\n- NL23 — 0920 — Gate 7\n- PA079 — 1010 — Gate 5\n- SW171 — 1050 — Gate 13\n- **TA07 — 1100 — Gate 9** (Diana's flight)\n- AA011 — 1125 — Gate 4"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 59 vocabulary.mp3",
+      "transcript": "Airline flight. It is 11 a.m. Dana and her son Ben are at the Chicago airport. They want to pick up Diana, Dana's twin sister. There are many people at the arrival and departure gates of the airport. Diana's flight from San Antonio is arriving in Chicago on time. Dana and Ben will meet Diana at the arrival gate. Then, they'll return home. Tonight, they'll eat together in a good restaurant in Chicago."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role play: Make a flight reservation. Bir talaba aviakompaniya xodimi, ikkinchisi mijoz. Shahar, sana, ertalabki yoki tushdan keyingi reys, narx haqida so'rang.",
+      "reference": "Agent: West Airlines. May I help you? Customer: I want to make a reservation to Chicago. Agent: When do you want to leave? Customer: Next Saturday. Agent: Do you want a morning or afternoon flight? Customer: Morning. Agent: Flight 11 departs at 8:15 a.m. and arrives at 3:15 p.m. Customer: How much is the ticket? Agent: $235. Customer: Okay, I'll take that flight. Agent: What is your name, please?"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress patterns\n\nUrg'uli bo'g'inni eshiting va takrorlang.\n\n- Birinchi bo'g'in urg'uli: **air**line, **air**port, **but**ton, **cus**tomer, **door**knob, **grad**uate, **tel**ephone\n- Ikkinchi bo'g'in urg'uli: ar**riv**al, de**part**, de**par**ture, re**turn**\n\nGaplarda urg'u:\n1. I want to **fly** to Chi**ca**go.\n2. How **much** is the **tick**et?\n3. What **time** does it a**rrive**?\n4. Please **make** a reser**va**tion."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 62 pronunciation.mp3",
+      "transcript": "Stress patterns. Listen: airline, airport, arrival, button, customer, depart, departure, doorknob, graduate, return, telephone. Listen and repeat: I want to fly to Chicago. How much is the ticket? What time does it arrive? Please make a reservation. She'll go to graduation. I'll pack my suitcase. Where's my button? Is she a customer?"
+    },
+    {
+      "type": "audio",
+      "file": "ALC B5 L3.mp3",
+      "transcript": "Book 5 Lesson 3 pronunciation review. I want to fly to Chicago. Do you need a one-way or round-trip ticket? Flight 07 departs San Antonio at 8:30 and arrives at 11 a.m. Please make a reservation. He will be at the library tonight. Will he be at the library tomorrow? No, he won't. He'll be in class. When will he go to class?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Future tense time expressions\n\nKelasi zamon vaqt iboralari:\n\n- **next** year / month / week / weekend / Saturday\n- **tomorrow** morning / afternoon / evening / night\n- **in** two minutes / an hour / four days / a week / six months / a year\n\nMisollar:\n- We will meet Jim **tomorrow morning**.\n- Ben won't graduate from school **next month**.\n- Will Ann's plane depart **in an hour**?\n- What will you do **tomorrow afternoon**?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Information questions with will\n\nSo'roq so'zi (**Wh-**) *will* dan oldin keladi.\n\n- Statement: They **will study** tomorrow.\n- Yes/no question: **Will** they study tomorrow?\n- Information question: **When will** they study?\n\nMisollar:\n- Ray will fly to Dallas tonight. → **Who** will fly to Dallas tonight? — Ray.\n- **Where** will Ray fly tonight? — To Dallas.\n- **When** will Ray fly to Dallas? — Tonight.\n- **What** will you take? — Two suitcases.\n- **How many** tickets will you need? — One.\n- **How much** will the ticket be? — $135."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I want to fly to Chicago.",
+        "Will Diana go back home?",
+        "She will make an airline reservation.",
+        "Where will Ray fly tonight?",
+        "They will eat together in a restaurant.",
+        "He will graduate from school next week."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Giving instructions\n\nKo'rsatma berishda tartib so'zlari ishlatiladi: **First, Next, Then, After that.**\n\n**How to call on a push-button telephone**\n1. First, **pick up the receiver**.\n2. Next, **push buttons for the number**.\n3. Then, **listen for the person**.\n4. After that, **speak to the person**.\n\n**How to put on a jacket**\n1. First, **pick up the jacket**.\n2. Next, **put your arms in the sleeves**.\n3. Then, **close the zipper**.\n4. After that, **button the cuffs**.\n\n**How to sharpen a pencil**\n1. First, **put the pencil in the sharpener**.\n2. Next, **push the pencil in**.\n3. Then, **turn the handle**.\n4. After that, **take the pencil and check it**.\n\n**How to lock a door**\n1. First, **pull the doorknob to close the door**.\n2. Next, **put the key in the lock**.\n3. Then, **turn the key to lock the door**.\n4. After that, **turn the knob to check it**.\n\n**How to make food hot in a microwave**\n1. First, **put the food in the microwave**.\n2. Next, **push a button for the number of minutes**.\n3. Then, **push the start button**.\n4. After that, **open the door and take the food**."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "airport", "uz": "aeroport"},
+        {"en": "ticket", "uz": "chipta"},
+        {"en": "suitcase", "uz": "chamadon"},
+        {"en": "zipper", "uz": "zamok, molniya"},
+        {"en": "button", "uz": "tugma"},
+        {"en": "arrive", "uz": "yetib bormoq"},
+        {"en": "depart", "uz": "jo'namoq"},
+        {"en": "sleeve", "uz": "yeng"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning travel information\n\n**Scanning** — chipta, monitor va xaritadan kerakli ma'lumotni tez topish.\n\nChiptada: NAME — Samuel Jones · FROM — San Antonio · TO — Detroit · AIRLINE — West Air · FLIGHT — WA143 · DATE — 5 JUL · TIME — 1045 · TOTAL — USD 182.00\n\n**Departures:**\n- 1030 — New York — Flight 21 — Gate 100\n- **1045 — Detroit — Flight 143 — Gate 8**\n- 1100 — Chicago — Flight 03 — Gate 15\n- 1105 — Los Angeles — Flight 17 — Gate 16\n- 1115 — Phoenix — Flight 56 — Gate 12\n- 1130 — Miami — Flight 118 — Gate 7\n- 1140 — Boston — Flight 54 — Gate 11\n\n*Samuel Jonesning chiqish darvozasi — Gate 8.*"
+    },
+    {
+      "type": "writing",
+      "prompt": "Choose an action and write instructions for it with First, Next, Then, After that. Quyidagilardan birini tanlab, to'rt bosqichli ko'rsatma yozing: look up a word · make coffee · pack a suitcase · brush your teeth · wash your hair · open a door."
+    }
+  ],
+  "vocab": [
+    {"term": "trip", "translation": "sayohat", "transcription": "/trɪp/", "example": "She wants to take a trip to see Dana."},
+    {"term": "airline", "translation": "aviakompaniya", "transcription": "/ˈerlaɪn/", "example": "Diana will make an airline reservation."},
+    {"term": "airport", "translation": "aeroport", "transcription": "/ˈerpɔːrt/", "example": "The taxi stopped at the airport."},
+    {"term": "flight", "translation": "reys, parvoz", "transcription": "/flaɪt/", "example": "Flight 07 departs San Antonio at 8:30 a.m."},
+    {"term": "ticket", "translation": "chipta", "transcription": "/ˈtɪkɪt/", "example": "How much is the ticket?"},
+    {"term": "reservation", "translation": "bron, joy band qilish", "transcription": "/ˌrezərˈveɪʃn/", "example": "Please make a reservation for me."},
+    {"term": "travel agent", "translation": "sayohat agenti", "transcription": "/ˈtrævl ˈeɪdʒənt/", "example": "Diana is calling a travel agent."},
+    {"term": "arrive", "translation": "yetib bormoq", "transcription": "/əˈraɪv/", "example": "The flight arrives at 11 a.m."},
+    {"term": "depart", "translation": "jo'namoq", "transcription": "/dɪˈpɑːrt/", "example": "The plane departs from San Antonio."},
+    {"term": "arrival", "translation": "kelish", "transcription": "/əˈraɪvl/", "example": "They will meet Diana at the arrival gate."},
+    {"term": "departure", "translation": "jo'nash", "transcription": "/dɪˈpɑːrtʃər/", "example": "Where is the departure gate?"},
+    {"term": "gate", "translation": "darvoza (aeroportda)", "transcription": "/ɡeɪt/", "example": "Her gate is number nine."},
+    {"term": "suitcase", "translation": "chamadon", "transcription": "/ˈsuːtkeɪs/", "example": "She packed her suitcases."},
+    {"term": "pack", "translation": "yukni joylamoq", "transcription": "/pæk/", "example": "I'll pack my suitcase."},
+    {"term": "pick up", "translation": "olib ketmoq; olmoq", "transcription": "/pɪk ʌp/", "example": "Diana picked up her airline ticket."},
+    {"term": "turn off", "translation": "o'chirmoq", "transcription": "/tɜːrn ɔːf/", "example": "She turned off all the lights."},
+    {"term": "lock", "translation": "qulflamoq; qulf", "transcription": "/lɑːk/", "example": "She locked the door with her key."},
+    {"term": "graduate", "translation": "bitirmoq", "transcription": "/ˈɡrædʒueɪt/", "example": "Ben will graduate from school next week."},
+    {"term": "round-trip", "translation": "borish-kelish (chipta)", "transcription": "/ˌraʊnd ˈtrɪp/", "example": "A round-trip ticket, please."},
+    {"term": "one-way", "translation": "bir tomonlama", "transcription": "/ˌwʌn ˈweɪ/", "example": "Do you need a one-way ticket?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Why does Diana want to go to Chicago?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "To work at a travel agency"},
+          {"id": "b", "text": "To see her sister and her nephew's graduation"},
+          {"id": "c", "text": "To buy a new suitcase"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Diana opasi Dana va jiyani Benning bitiruv marosimiga boradi.",
+      "topic_tag": "travel"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the future form of the verb.",
+      "payload": {
+        "text_template": "He ___ be at the library tonight, but he ___ be there tomorrow.",
+        "blanks": [
+          {"id": 1, "accepted": ["will", "'ll"], "case_sensitive": false},
+          {"id": 2, "accepted": ["won't", "will not"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kelasi zamon: will + fe'l; inkor: won't (will not).",
+      "topic_tag": "future-will"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question with will.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "When"},
+          {"id": "w2", "text": "will"},
+          {"id": "w3", "text": "they"},
+          {"id": "w4", "text": "study"},
+          {"id": "w5", "text": "tomorrow?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "So'roq so'zi will dan oldin turadi: When will they study?",
+      "topic_tag": "future-will"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Diana turned on all the lights before she left her house.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri: u barcha chiroqlarni o'chirdi (turned off).",
+      "topic_tag": "travel"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the questions with the answers.",
+      "payload": {
+        "pairs": [
+          {"left": "When will you depart?", "right": "At 9:00."},
+          {"left": "What will you take?", "right": "Two suitcases."},
+          {"left": "Where will you fly?", "right": "To Nashville."},
+          {"left": "How much will the ticket be?", "right": "$135."},
+          {"left": "How many tickets will you need?", "right": "One."}
+        ]
+      },
+      "points": 1,
+      "explanation": "Har savol so'zi o'z javobini talab qiladi: when — vaqt, what — narsa, where — joy, how much — narx, how many — son.",
+      "topic_tag": "wh-questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Diana wants to fly to Chicago and come back the next day. Which ticket does she need?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a one-way ticket"},
+          {"id": "b", "text": "a round-trip ticket"},
+          {"id": "c", "text": "a morning ticket"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Qaytib kelish uchun round-trip (borish-kelish) chiptasi kerak.",
+      "topic_tag": "reservations"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the instructions for locking a door.",
+      "payload": {
+        "text_template": "First, pull the doorknob to close the door. Next, put the ___ in the lock.",
+        "blanks": [
+          {"id": 1, "accepted": ["key"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Eshikni qulflashda kalitni (key) qulfga solamiz.",
+      "topic_tag": "instructions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct future time expression: I will depart ___ an hour.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "next"},
+          {"id": "b", "text": "in"},
+          {"id": "c", "text": "tomorrow"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "*in* + vaqt oralig'i: in an hour, in two minutes, in a week.",
+      "topic_tag": "time-expressions"
+    }
+  ]
+}

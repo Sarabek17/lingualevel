@@ -1,0 +1,244 @@
+{
+  "book": 8,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 8\n\nBu takrorlash darsi. 1-4 darslardagi barcha mavzularni bir joyda jamlaymiz: yo'nalishlar va harorat, sport va sifatlar, telefon va taqqoslash darajalari, xabar qoldirish va vaqt.\n\nIn this review you will practice:\n\n- **directions**, distance, and **temperature**\n- getting **in shape**, verb + **to** + verb, **opposites**\n- **possessive pronouns**: mine, yours, hers, ours, theirs\n- the **comparative** and **superlative**: better/worse, more/less, the most/the least\n- the **telephone** and renting an **apartment**\n- **BE going to**, **may / might**, and **tell**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Directions, distance, and temperature\n\n**Word meanings:**\n\n- **temperature** — a number in degrees\n- **freeze** — change to ice\n- **grow** — get larger or taller\n- **highway** — a long, wide road\n- **block** — from one street corner to the next corner\n\n**Complete the ideas:**\n\n1. In the US, people talk about temperature in degrees **Fahrenheit**.\n2. France uses **Celsius** (centigrade) for temperatures.\n3. Celsius and **centigrade** are the same.\n4. Lines on a **thermometer** show **degrees**.\n5. In Fahrenheit, 40 degrees is cold; in Celsius, 40 degrees is hot.\n6. North, south, east, and west are **directions**.\n7. Cars and trucks travel on **roads**.\n8. San Antonio and Houston are cities in Texas. It is 197 **miles** from San Antonio to Houston. That is about 315 **kilometers**.\n\n**Giving directions on a town map:**\n\n- You are at Stetson School. Leave the school. Turn right on Adobe Road. Follow the road to Highway 1836. Turn left. Go straight for two blocks. Turn left at the corner of Longhouse Road and Highway 1836. The building is on your left.\n- Go one block south and turn left on Houston Highway. Go east one and a half blocks. The building is on your left.\n- Follow Highway 1845 north for a mile till you get to Adobe Road. Turn left again. The building is on the corner."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "direction", "uz": "yo'nalish"},
+        {"en": "highway", "uz": "katta yo'l"},
+        {"en": "thermometer", "uz": "termometr"},
+        {"en": "temperature", "uz": "harorat"},
+        {"en": "kilometer", "uz": "kilometr"},
+        {"en": "corner", "uz": "burchak"},
+        {"en": "freeze", "uz": "muzlamoq"},
+        {"en": "block", "uz": "kvartal"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Getting in shape, verb + to + verb, opposites\n\n**Fill in the story:**\n\nMy brother John wants to be in the Army, but he is **out of shape**. The sergeant told him to go to the **gym** and **work out**. John has two jobs right now and doesn't have any **free time**. Because he wants to be **healthy** and go into the Army, he makes time to **exercise**. He goes to the gym every day now. He does **push-ups** and **sit-ups**. He also plays **volleyball**. Soon he will be **in good shape**.\n\n**Verb + to + verb — write inferences:**\n\n- Jill is at the dining hall. → Jill **wants to eat** some food.\n- Jack goes to the gym every day. → Jack **likes to work out**.\n- Joe made a bad score on his test. → Joe **needs to study** more.\n- Jane is very tired. → Jane **wants to sleep**.\n- The bell rang, and the students are going to class. → They **remembered to go** to class.\n\n**Match the opposites:**\n\n- ugly — **beautiful**\n- sick — **healthy**\n- land — **take off**\n- cheap — **expensive**\n- remember — **forget**\n- easy — **difficult**\n- worse — **better**\n- more — **less**\n- west — **east**\n- least — **most**"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "out of shape", "uz": "formadan chiqqan"},
+        {"en": "work out", "uz": "mashq qilmoq"},
+        {"en": "healthy", "uz": "sog'lom"},
+        {"en": "forget", "uz": "unutmoq"},
+        {"en": "remember", "uz": "eslamoq"},
+        {"en": "cheap", "uz": "arzon"},
+        {"en": "expensive", "uz": "qimmat"},
+        {"en": "busy", "uz": "band"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Possessive pronouns\n\nEgalik olmoshlari: **mine, yours, his, hers, ours, theirs**.\n\n**Rewrite with a possessive pronoun:**\n\n1. This is Jane's hat. → It's **hers**.\n2. This is Bill's coat. → It's **his**.\n3. That picture is Jan's and Tom's. → It's **theirs**.\n4. I think these are my CDs. → I think they're **mine**.\n5. These are your tennis shoes. → They're **yours**.\n6. These are Robert's and my books. → They're **ours**.\n7. That's the girls' bedroom. → That's **theirs**.\n8. These are the students' desks. → They're **theirs**.\n\n**Complete the sentences:**\n\n1. Our room is cold. **Theirs** is hot.\n2. Their car is red. **Ours** is blue.\n3. Both of our grades were good. **Mine** was 88, and **hers** was 90.\n4. Marvin and Mary both have pets. **His** are cats. **Hers** are dogs.\n5. This isn't my pen. It's **yours**.\n6. Jane and Joe's house is on the corner. **Ours** is in the middle of the block."
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Comparatives and superlatives\n\nQisqa sifatlar: **-er / the -est**. Uzun sifatlar: **more / less** va **the most / the least**. Noto'g'ri shakllar: good → better → the best; bad → worse → the worst.\n\n**Rewrite with more, less, or a new adjective:**\n\n1. The chair is older than the sofa. → The sofa is **newer than** the chair.\n2. A mountain is higher than a hill. → A hill is **lower than** a mountain.\n3. The door is narrower than the table. → The table is **wider than** the door.\n4. Football is more exciting than baseball. → Baseball is **less exciting than** football.\n5. The red shirt is more expensive than the green shirt. → The green shirt is **less expensive than** the red shirt.\n6. This problem is more difficult than that one. → That problem is **less difficult than** this one.\n\n**Choose the correct form:**\n\n1. Which of these three questions is **the most** important?\n2. Question number four was **the least** difficult one.\n3. My Spanish is **better** than my French.\n4. This is **the worst** road in Texas.\n5. Is soccer **more** exciting than football?\n6. Which is **the best** restaurant in town?"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "operator", "uz": "operator"},
+        {"en": "apartment", "uz": "kvartira"},
+        {"en": "message", "uz": "xabar"},
+        {"en": "basement", "uz": "yerto'la"},
+        {"en": "deposit", "uz": "garov puli"},
+        {"en": "exercise", "uz": "mashq"},
+        {"en": "highway", "uz": "katta yo'l"},
+        {"en": "healthy", "uz": "sog'lom"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Telephone, apartments, and modal verbs\n\n**On the phone — complete the dialog:**\n\n**Manager:** Green Hills Apartments.\n**Ms. Black:** I'm **looking** for an apartment with two **bedrooms**. Do you have any **for rent**?\n**Manager:** Yes, we have one.\n**Ms. Black:** Does it have a **garden** and a **basement**?\n**Manager:** Yes, it does.\n**Ms. Black:** How many bathrooms does it have?\n**Manager:** The **apartment** has two baths and **rents** for $660.\n**Ms. Black:** What about a **deposit**?\n**Manager:** The **deposit** is $150. Can I show it to you today?\n**Ms. Black:** Yes. I can come after work at about 5.\n\n**may / might — match the answers:**\n\n- Let's call before we visit. → **Pat may not be home now.**\n- It's cloudy today. → **It might rain.**\n- I can't do it today, → **but I might do it tomorrow.**\n- John wants to work there, → **but he may not get the job.**\n- Does Mary have a car? → **I don't know! She might.**\n- He may be asleep. → **It's one in the morning!**\n\n**Wh-questions with BE going to:**\n\n- Mike / go (mess hall) → **Where is Mike going to go?** — Mike's going to go to the mess hall.\n- John / eat (restaurant) → **Where is John going to eat?**\n- you / fly to Los Angeles (Friday) → **When are you going to fly to Los Angeles?**\n- plane / take off (2:30 p.m.) → **When is the plane going to take off?**\n- ? / leave a message (Leslie) → **Who is going to leave a message?**\n\n**Using tell:** Teacher: John called. → Student: **Tell Mark that John called.** (him, her, the teacher, John, them, Bill, the sergeant)"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Water freezes at zero degrees Celsius.",
+        "He forgot to shut the windows.",
+        "Tell Karen that her husband called.",
+        "This isn't my pen. It's yours.",
+        "The line was busy all morning.",
+        "I might go to the gym tomorrow."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Reading — main idea and inferences\n\n**Find the main idea:**\n\nJack wants to buy a new car. He is tired of the problems with the one he has now. He looked at four new cars last week. One of them was cheap, but it didn't look good to him. He would like to buy a very good new car, but many new cars are very expensive. He thinks he may buy a Japanese car. They are sometimes cheap, and they work well.\n\n*Main idea:* **Jack is looking for a new car.**\n\n**Match statement to inference:**\n\n- Don is holding a phone. → **He's making a call.**\n- Allen missed the ball. → **He tried to hit it.**\n- The streets are wet. → **It rained.**\n- John is a doctor. → **He works at a hospital.**\n- Bill needs books and pens. → **He's a student.**\n- I see the moon and stars. → **It's night.**"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Choose one situation and role-play it with a partner, then perform it for the class. (1) You need to call a taxi. You are downtown. Ask someone to show you how to use the pay phone. (2) Answer the phone at your job. The caller wants to speak to your friend, but your friend is at work. Take a message. (3) Call your husband or wife at work. Tell him or her you must work late today and cannot pick him or her up until 7 p.m. Bitta vaziyatni tanlab, sherigingiz bilan rolli o'yin qiling va sinf oldida ko'rsating.",
+      "reference": "Hello, this is Ali. May I speak to Sergeant Kim? — I'm sorry, he's at work at the moment. May I take a message? — Yes, please. Tell him that I must work late today and I can't pick him up until 7 p.m. My number is 555-2318. — Okay, I'll tell him. He may call you back after five."
+    },
+    {
+      "type": "writing",
+      "prompt": "Put these sentences in order and write them as one paragraph with correct punctuation: (1) The manager showed her an apartment on Tuesday. (2) She moved into her apartment yesterday. (3) She called an apartment manager last week. (4) Ms. Black needed a place to live. (5) She looked in the Yellow Pages for an apartment. (6) She paid a deposit. Gaplarni to'g'ri ketma-ketlikda joylashtirib, bitta abzats qilib yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "direction", "translation": "yo'nalish", "transcription": "/dəˈrekʃən/", "example": "North, south, east, and west are directions."},
+    {"term": "highway", "translation": "katta yo'l", "transcription": "/ˈhaɪweɪ/", "example": "A highway is a long, wide road."},
+    {"term": "block", "translation": "kvartal", "transcription": "/blɑːk/", "example": "A block is from one street corner to the next corner."},
+    {"term": "temperature", "translation": "harorat", "transcription": "/ˈtemprətʃər/", "example": "A temperature is a number in degrees."},
+    {"term": "freeze", "translation": "muzlamoq", "transcription": "/friːz/", "example": "To freeze is to change to ice."},
+    {"term": "grow", "translation": "o'smoq", "transcription": "/ɡroʊ/", "example": "To grow is to get larger or taller."},
+    {"term": "out of shape", "translation": "formadan chiqqan", "transcription": "/aʊt əv ʃeɪp/", "example": "John wants to join the Army, but he is out of shape."},
+    {"term": "work out", "translation": "mashq qilmoq", "transcription": "/ˌwɜːrk ˈaʊt/", "example": "The sergeant told him to go to the gym and work out."},
+    {"term": "healthy", "translation": "sog'lom", "transcription": "/ˈhelθi/", "example": "He wants to be healthy and go into the Army."},
+    {"term": "forget", "translation": "unutmoq", "transcription": "/fərˈɡet/", "example": "Janet forgot to clean her room."},
+    {"term": "shut", "translation": "yopmoq", "transcription": "/ʃʌt/", "example": "Please shut the door. It's cold in here."},
+    {"term": "land", "translation": "qo'nmoq", "transcription": "/lænd/", "example": "The plane will land at 3:00 this afternoon."},
+    {"term": "busy", "translation": "band", "transcription": "/ˈbɪzi/", "example": "Julie didn't talk to the captain because the line was busy."},
+    {"term": "change", "translation": "mayda pul", "transcription": "/tʃeɪndʒ/", "example": "I need some change to use the pay phone."},
+    {"term": "cheap", "translation": "arzon", "transcription": "/tʃiːp/", "example": "These bananas are only fifteen cents a pound. They're cheap."},
+    {"term": "expensive", "translation": "qimmat", "transcription": "/ɪkˈspensɪv/", "example": "This coat costs a lot of money. It's expensive."},
+    {"term": "conversation", "translation": "suhbat", "transcription": "/ˌkɑːnvərˈseɪʃən/", "example": "Ted and Bob had a long conversation on the phone."},
+    {"term": "slot", "translation": "tirqish", "transcription": "/slɑːt/", "example": "To make a call on a pay phone, put coins into the slot."},
+    {"term": "for rent", "translation": "ijaraga beriladi", "transcription": "/fɔːr rent/", "example": "How much is the apartment you have for rent?"},
+    {"term": "factory", "translation": "zavod", "transcription": "/ˈfæktəri/", "example": "Dan and Linda work in a factory. They make cars there."},
+    {"term": "kind (of)", "translation": "turi, xili", "transcription": "/kaɪnd əv/", "example": "What kind of fruit do you want after dinner?"},
+    {"term": "call back", "translation": "qayta qo'ng'iroq qilmoq", "transcription": "/ˌkɔːl ˈbæk/", "example": "Sam's not here now. Can you call back?"},
+    {"term": "hold on", "translation": "kutib turmoq", "transcription": "/ˌhoʊld ˈɑːn/", "example": "Mr. Brown may not be here. Can you hold on?"},
+    {"term": "leave a message", "translation": "xabar qoldirmoq", "transcription": "/liːv ə ˈmesɪdʒ/", "example": "Col Johnson left a message for you. It's on your desk."},
+    {"term": "whom", "translation": "kimga, kimni", "transcription": "/huːm/", "example": "From whom is your letter?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Janet forgot ___ her room.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "cleaning"},
+          {"id": "b", "text": "cleans"},
+          {"id": "c", "text": "to clean"},
+          {"id": "d", "text": "cleaned"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "forget fe'lidan keyin \"to + fe'l\" keladi: forgot to clean.",
+      "topic_tag": "verb-to-verb"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "This is ___ road in Texas. (bad)",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "worse"},
+          {"id": "b", "text": "worse than"},
+          {"id": "c", "text": "the worst"},
+          {"id": "d", "text": "worst than"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Orttirma daraja: bad → the worst.",
+      "topic_tag": "superlative"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with a possessive pronoun.",
+      "payload": {
+        "text_template": "This is Jane's hat. It's ___.",
+        "blanks": [{"id": 1, "accepted": ["hers"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Jane's hat → hers (uniki, ayol kishi uchun).",
+      "topic_tag": "possessive-pronouns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "land", "right": "take off"},
+          {"left": "cheap", "right": "expensive"},
+          {"left": "remember", "right": "forget"},
+          {"left": "worse", "right": "better"},
+          {"left": "west", "right": "east"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Takrorlash darsidagi zid ma'noli so'z juftliklari.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Don is holding a phone\" means that he is making a call.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Telefonni ushlab turgan odam qo'ng'iroq qilmoqda — mantiqiy xulosa (inference).",
+      "topic_tag": "inferences"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence.",
+      "payload": {
+        "text_template": "I need some ___ to use the pay phone, or I can use a calling card.",
+        "blanks": [{"id": 1, "accepted": ["change", "coins"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Taksofon uchun mayda pul (change / coins) kerak.",
+      "topic_tag": "telephone"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question with BE going to.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "When"},
+          {"id": "w2", "text": "is"},
+          {"id": "w3", "text": "the plane"},
+          {"id": "w4", "text": "going"},
+          {"id": "w5", "text": "to"},
+          {"id": "w6", "text": "take off"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Wh-savol tartibi: so'roq so'zi + is/are + ega + going to + fe'l.",
+      "topic_tag": "be-going-to"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "From ___ is your letter?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "who"},
+          {"id": "b", "text": "what"},
+          {"id": "c", "text": "why"},
+          {"id": "d", "text": "whom"}
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "Predlogdan keyin doim \"whom\" ishlatiladi: From whom is your letter?",
+      "topic_tag": "whom"
+    }
+  ]
+}

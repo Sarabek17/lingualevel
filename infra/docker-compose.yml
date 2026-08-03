@@ -51,6 +51,9 @@ services:
     volumes:
       - media:/data/media
       - models:/data/models
+      # ALC audio manbasi — faqat `scripts.seed_alc` importi uchun (o'qishga).
+      # Papka bo'sh bo'lsa import audio bo'limlarsiz davom etadi (ogohlantirish bilan).
+      - ../alc_media:/app/alc_media:ro
     command: >
       uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2
     restart: unless-stopped

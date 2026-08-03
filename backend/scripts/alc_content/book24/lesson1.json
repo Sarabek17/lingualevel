@@ -1,0 +1,265 @@
+{
+  "book": 24,
+  "lesson": 1,
+  "title": "Amazing Buildings",
+  "title_uz": "Ajoyib binolar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Amazing Buildings\n\nBu darsda biz binolar, qurilish materiallari va metallar haqida gaplashamiz. Yangi lug'at qurilish sohasiga oid bo'lib, grammatikada gerundiy (`-ing` shakli) to'ldiruvchi sifatida va vaqt ergash gaplarini qisqartirish o'rganiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** Buildings through time, Skyscrapers, Copper\n- **Reading:** Understanding a military report, Skimming a text\n- **Skills:** Minimal pairs with a silent 'e', Working with the organization of texts\n- **Grammar:** Gerunds as direct objects, Reducing time clauses, The suffix *-ify*\n- **Speaking:** Review of question intonation\n- **Dialogs:** Asking for and giving factual information\n\n**Grammar structures:**\n\n- Joe enjoys **going** to the movies.\n- You may begin the test **when ready**.\n- The teacher **clarified** his point to the students.\n- El Morro **was built** in 1539."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\nQuyidagi so'zlar butun dars davomida uchraydi. Ularni turkumlar bo'yicha eslab qolish oson.\n\n**Nouns (otlar)**\n\n- access — kirish imkoni\n- alloy — qotishma\n- architect — me'mor\n- brass, bronze — jez, bronza\n- cement, concrete — sement, beton\n- mine, mineral, ore — kon, mineral, ruda\n- origin, source — kelib chiqish, manba\n- steel — po'lat\n\n**Verbs (fe'llar)**\n\n- construct, erect — qurmoq, tiklamoq\n- liquefy, solidify — suyultirmoq, qotmoq\n- mine, refine — qazib olmoq, tozalamoq\n- pour — quymoq\n- turn into — aylanmoq\n- utilize, vary — foydalanmoq, turlicha bo'lmoq\n\n**Other (sifat va ravishlar)**\n\n- abundant, extensive, various — mo'l-ko'l, keng ko'lamli, turli\n- actual / actually — haqiqiy / aslida\n- comparatively, relatively — nisbatan\n- fixed — mahkamlangan\n- overall — umumiy\n- pure — sof"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Skyscrapers\n\nQuyidagi matn osmono'par binolar tarixi haqida. O'qiyotganda `construct`, `erect`, `steel`, `concrete` so'zlariga e'tibor bering.\n\nFor as long as people have been constructing buildings, they have been trying to make them bigger and taller than those that were built before. With the development of skyscrapers, people have been able to construct buildings that reach heights never before imagined.\n\n### From stone to steel\n\nBefore the late nineteenth century, buildings that reached more than ten stories high were uncommon. Tall towers and other structures were built using stone or bricks which were held together by cement (a powder mixed with water which hardens when it dries). However, because of the weight of the materials and the way the buildings were constructed, they were not very comfortable or livable; they contained very few windows and too many staircases.\n\nThen, starting around 1800, factories began to produce two kinds of metal, first iron and then steel. These two metals were relatively lightweight and very strong. They were easy to work with and could support much more weight than brick or stone. The origin of the tall buildings we now call skyscrapers lies with the development of these two kinds of metals.\n\n### The secret of skyscrapers\n\nThe reason that builders are able to erect very tall skyscrapers is because of their basic design. Skyscrapers utilize a steel frame which carries the weight of the building. The vertical columns of the frame are each attached to something called a *spread footing*. This is basically a series of iron and steel plates which sit on top of a pad. A pad is a large piece of concrete which has been poured directly onto firm ground.\n\nAn additional layer of concrete is poured over the entire spread footing. When the concrete solidifies, the spread footing becomes fixed to the ground. Because the spread footing is larger at the bottom, it can support a great deal of weight. The advantage of this design is that the walls of the building support only themselves and not the entire weight of the building. This development makes it possible for the use of more windows in construction or even walls made completely of glass."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Skyscrapers (continued)\n\n### Usable space in skyscrapers\n\nMaking buildings that reach high into the sky is a great achievement, but height alone is not enough. Skyscrapers also need to be functional places where people can conveniently live and work. Luckily, other technological developments occurred around the same time as skyscrapers. For example, the skyscrapers we have today would not be possible if it weren't for the elevator. When a building reaches a height of more than six stories, climbing stairs becomes quite inconvenient. Elevators provide easy access to the many floors that a skyscraper contains. Nowadays, the elevator system is an extremely important part of overall skyscraper design. Electrical and plumbing systems, along with building safety, are other important considerations in the usability of skyscrapers.\n\n### Which is the tallest skyscraper in the world?\n\nThis question is actually not so easy to answer. This is because architects and engineers are constantly trying to erect new structures which go higher than ever before. Buildings that were once considered comparatively tall now seem small next to modern skyscrapers. The desire to construct buildings which reach higher than those built before has turned into a race which will only be determined by new technology. Experts believe that eventually skyscrapers will be built higher with the development of stronger, lighter building materials. How high into the sky will skyscrapers rise in the future? The only limit is the imagination of those who build them.\n\n### The tallest skyscrapers in the world\n\nQuyidagi ma'lumotlar kitobdagi jadvaldan olingan (bino — shahar — qurib bitkazilgan yil — balandligi).\n\n- **Burj Khalifa** — Dubai, 2010, 828 m (2,717 ft)\n- **Taipei 101** — Taipei, 2003, 509 m (1,670 ft)\n- **Petronas Towers** — Kuala Lumpur, 1998, 452 m (1,483 ft)\n- **Willis Tower** — Chicago, 1974, 442 m (1,450 ft)\n- **Empire State Building** — New York, 1931, 381 m (1,250 ft)\n- **Chrysler Building** — New York, 1930, 319 m (1,046 ft)"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "construct", "uz": "qurmoq"},
+        {"en": "erect", "uz": "tiklamoq"},
+        {"en": "architect", "uz": "me'mor"},
+        {"en": "concrete", "uz": "beton"},
+        {"en": "cement", "uz": "sement"},
+        {"en": "steel", "uz": "po'lat"},
+        {"en": "access", "uz": "kirish imkoni"},
+        {"en": "fixed", "uz": "mahkamlangan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Understanding a military report\n\nHarbiy hujjatlar qat'iy tuzilishga ega. Quyida **HAZARD REPORT** (xavf haqida bildirishnoma) namunasi keltirilgan: birinchi qismini xavfni ko'rgan kishi, ikkinchi qismini xavfsizlik bo'limi to'ldiradi.\n\n**Report No.** 217-17\n\n### I. Hazard (to be completed by person reporting hazard)\n\n- **To:** Safety Office, Texiana AFB\n- **From:** Zimmermann\n- **Description of hazard (27 Mar):** The stop sign on the south side of Peters Road, where it crosses Winslow Street, has been damaged for two days now. It looks as though the actual sign has fallen off the post and is laying in the grass. Although this intersection doesn't get a great deal of traffic, this situation presents a serious safety hazard because many people jog on Winslow Street and must cross that intersection. This problem needs to be dealt with ASAP.\n- **Recommendations:** Have the stop sign repaired and set up a temporary sign until the repair can be done.\n- **Date:** 28 Mar\n\n### II. Investigation of hazard (to be completed by Safety Office)\n\n- **Summary of investigation:** The stop sign at this intersection is damaged and needs to be replaced. The post is made of wood, and the wood is rotten where the sign was bolted to the post. The metal sign is in good condition.\n- **Actions taken:**\n  1. Called Civil Engineering to handle repairs.\n  2. Recommended replacing the wood post with a metal post and reattaching the stop sign.\n  3. Erected a temporary plastic sign in place until repairs can be made.\n- **Date:** 30 Mar\n- **Name and rank:** Juan Soto, SSgt, Safety Technician"
+    },
+    {
+      "type": "text",
+      "md": "## Skills: Minimal pairs with a silent 'e'\n\nSo'z oxiridagi **'e'** o'qilmaydi, lekin undan oldingi unlini *uzun* qiladi. Shu sababli `at` va `ate` butunlay boshqa so'zlar. Har juftlikni tinglang va takrorlang.\n\n1. at — ate\n2. tap — tape\n3. mat — mate\n4. pet — Pete\n5. pin — pine\n6. fin — fine\n7. hop — hope\n8. cod — code\n9. not — note\n10. tub — tube\n\n**Amaliyot uchun qo'shimcha juftliklar:** kit / kite, Sam / same, van / vane, quit / quite, sit / site, slid / slide, cop / cope, dud / dude, fat / fate, hid / hide, rod / rode, cap / cape."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Gerunds as direct objects\n\nGerundiy — fe'lning **-ing** shakli bo'lib, gapda ot vazifasini bajaradi va ayrim fe'llardan keyin to'ldiruvchi bo'lib keladi.\n\n**Struktura:** subject + verb + **gerund** + other\n\n- Lt Smith **enjoys watching** TV.\n- She **likes not having** the same routine every day.\n- I **don't mind waiting** in long lines.\n- He **avoids trying** new foods.\n- They **postpone studying** until late at night.\n- We **practice speaking** English with Americans.\n\n### Gerundiy talab qiladigan fe'llarni guruhlab o'rganing\n\n- **Time (vaqt):** begin, start, postpone, continue\n- **Feelings (his-tuyg'u):** love, hate, can't stand, enjoy, regret, appreciate, tolerate\n- **Thinking (fikrlash):** consider, understand, forget, remember, imagine, risk\n- **Communication (muloqot):** discuss, advise, report, recommend, suggest\n\n### Misollar\n\n- I **will continue calling** until someone answers.\n- She **regrets not going** to college.\n- We **don't miss living** in the city.\n- Can you **tolerate listening** to loud music?\n- Why do they **risk getting** sick?\n- How do I **stop gaining** so much weight? — First of all, **start eating** healthier foods.\n- The travel agent **suggested traveling** to Modena."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "utilize", "uz": "foydalanmoq"},
+        {"en": "origin", "uz": "kelib chiqish"},
+        {"en": "solidify", "uz": "qotmoq"},
+        {"en": "liquefy", "uz": "suyultirmoq"},
+        {"en": "abundant", "uz": "mo'l-ko'l"},
+        {"en": "various", "uz": "turli xil"},
+        {"en": "refine", "uz": "tozalamoq"},
+        {"en": "source", "uz": "manba"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Copper\n\nMis (copper) — insoniyat foydalangan eng qadimgi metallardan biri. Matnda `ore`, `mine`, `refine`, `alloy` so'zlari qanday ishlatilishiga e'tibor bering.\n\nMetals have played an important role in the lives of people since the beginning of history. Metals have been used in one form or another by almost every culture in the world. No other substance has been used as extensively. The ways metals are used vary widely. For instance, developments in agriculture, warfare, transportation, and architecture would not have been possible without the different metals we use. One of the earliest naturally occurring metals used by man is copper. Without copper, various technological developments that we rely on today, such as motors and computers, would not have been possible.\n\n### The history of copper\n\nMan first began to use copper around 11,000 years ago in the Middle East to make basic tools and jewelry. Scientists believe that copper was first refined about 7,000 years ago. In this process, pure forms of copper are removed from copper ore which is mined from the earth. Around the same time, people began to combine copper with other metals to make alloys. These alloys, such as brass and bronze, had qualities that pure copper didn't, and people were able to use them in new ways. Copper alloys were used to make money, lamps, and other household items. In Egypt, copper was even used as long as 5,000 years ago to construct complicated plumbing systems."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Copper (continued)\n\n### Characteristics of copper\n\nCopper is a chemical element with the symbol **Cu** and the atomic number **29**. Most copper that you see every day is brown or red. However, this color results from a chemical reaction to air. The actual color of copper in its pure solid state is pink, and liquefied copper is green. One of the most important characteristics of copper is its softness. This means that it is easy to work with and can be formed into different shapes. Another characteristic of copper is that it is an excellent conductor of both electricity as well as heat and cold.\n\n### Production and use of copper\n\nCopper is found in a variety of naturally occurring minerals, such as turquoise and malachite. These minerals are abundant in various parts of the world. However, there are four main mining sources: Zambia, the western United States, central Canada, and the Andes region of South America. Today copper ore is taken from open mines, the largest of which is located in Chile.\n\n### Key phrases\n\nMa'noni tekshirib ko'ring — quyidagi iboralar bir xil ma'noni bildiradi:\n\n- the source of something — a place where it comes from\n- to vary methods — to use different ways\n- to liquefy butter — to melt it\n- a bronze bowl — one made of metal\n- a copper ore — a natural material\n- to refine a metal — to make it pure"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "COPPER", "uz": "mis"},
+        {"en": "BRONZE", "uz": "bronza"},
+        {"en": "BRASS", "uz": "jez"},
+        {"en": "ALLOY", "uz": "qotishma"},
+        {"en": "MINERAL", "uz": "mineral"},
+        {"en": "STEEL", "uz": "po'lat"},
+        {"en": "ERECT", "uz": "tiklamoq"},
+        {"en": "PURE", "uz": "sof"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: Review of question intonation\n\nInglizchada savol turi ohangni belgilaydi. **Yes/No** savollari oxirida ovoz **ko'tariladi**, javobda esa **pasayadi**. **Wh-** (ma'lumot) savollarida ham savol, ham javob oxirida ovoz **pasayadi**.\n\n### Yes/no questions (rising intonation)\n\n**A:** Are the troops ready for combat?\n**B:** Yes, sir, they are.\n\n**A:** Has the report been sent to the commander?\n**B:** Yes, it has.\n\n**A:** Do you have a map we can use?\n**B:** No, I don't. Sorry.\n\n**A:** Were the weapon manuals passed out to the trainees?\n**B:** Yes, this morning after inspection.\n\n**A:** Will you help me install these brakes?\n**B:** Sure, I will.\n\n### Information questions (falling intonation)\n\n**A:** Who was the previous base commander?\n**B:** It was General Moore.\n\n**A:** From what direction was the plane flying?\n**B:** From the northwest.\n\n**A:** Where are the trainees going?\n**B:** They're going to target practice.\n\n**A:** When does the parade start?\n**B:** Exactly at ten.\n\n**A:** How many flying hours do you have?\n**B:** I have 250 hours."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for and giving factual information\n\nQuyidagi matn El Morro qal'asi haqida. Undan aniq faktlarni (sana, balandlik, maqsad) topishni mashq qiling.\n\nFort San Felipe del Morro, or \"El Morro,\" is located in San Juan, Puerto Rico. It was an important military installation for several hundred years, but is now a museum and major tourist attraction run by the National Park Service.\n\nEl Morro is a six-level fort (strengthened military base) which stands 145 feet above sea level. It was designed to control the entrance to San Juan Harbor. The Spanish began building El Morro in 1539 and continued to make additions and improvements over the next 400 years. The placement of El Morro at the top of a hill along the coast gives the fort an unblocked view of the harbor entrance and surrounding area. Also, the grassy section of land behind the fort rises very gradually, which made it easier to spot and engage approaching enemy forces.\n\nThe 18-foot thick stone outer walls have openings for artillery pieces. Fire support from the fort was able to protect the city and harbor from naval and land attacks. Also, the seaward-facing walls of the fort rise sharply, but are not vertical. This characteristic, combined with the triangular shape of the fort, made it more difficult for naval artillery rounds to score a direct hit and penetrate the fort walls.\n\nEl Morro was advanced for its time. After the Spanish-American War in 1898, Puerto Rico ended its relationship with Spain and began one with the US. At that time, El Morro became a US Army post. In 1961, the US Army retired El Morro, and it began its present role as a tourist attraction. Over two million people visit El Morro annually."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Ask and answer factual questions about El Morro using these question words: who, what, when, where, why, how, whose, how many, how much, how high, how long. Sherigingiz bilan navbatma-navbat kamida 5 ta savol tuzing va matndagi faktlar bilan javob bering.",
+      "reference": "A: When did the Spanish begin building El Morro? B: They began building it in 1539. A: How high is the fort? B: It stands 145 feet above sea level. A: How thick are the outer walls? B: They are 18 feet thick. A: Has El Morro always been a museum? B: No, it hasn't. It was a Spanish military installation, then a US Army post, and it became a tourist attraction in 1961. A: How many people visit El Morro? B: Over two million people visit it annually."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reducing time clauses\n\n`after`, `before`, `since`, `until`, `when`, `whenever`, `while` bog'lovchili vaqt ergash gaplarini ko'pincha **qisqartirish** mumkin — lekin faqat ikkala gapning egasi bir xil bo'lsa.\n\n### Qoida\n\n1. **BE fe'li bilan:** egani va BE fe'lini tushirib qoldiring.\n   - I receive calls while **I am** driving. -> I receive calls while **driving**.\n   - You may begin the test when **you are** ready. -> You may begin the test **when ready**.\n2. **Boshqa fe'llar bilan:** egani tushiring, fe'lni `-ing` shakliga o'tkazing.\n   - I change into my uniform after **I arrive**. -> I change into my uniform after **arriving**.\n3. **Egalar har xil bo'lsa, qisqartirib bo'lmaydi:**\n   - How long did Mr. Hays work for the company before **he** became its president? (qisqarmaydi)\n\n### Ko'proq misollar\n\n- Adrianna went back to college after **losing** her job.\n- Extra duty will be assigned whenever **necessary**.\n- While **camping** in the state park, Randy saw two bears.\n- Laura has been driving to school ever since **getting** her driver's license.\n- People should take care of their health while **still young**.\n- After **finishing** dinner, we always do the dishes right away.\n- **Until coming** to this city, I had never ridden the subway.\n- Don't back the car out of the garage **until certain** that the driveway is clear."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Skimming a text\n\n**Skimming** — matnni tez ko'zdan kechirib, asosiy mazmunni tushunish usuli. Butun matnni o'qimang: sarlavha, kirish, har bir xatboshining birinchi va oxirgi gapi hamda xulosani o'qing; rasm, jadval va izohlarga qarang; kursiv, qalin, tagi chizilgan va BOSH HARFLI so'zlarga e'tibor bering.\n\n### What time is it in Hawaii?\n\nIf you were in New York, would you know what time it is in Hawaii? To figure that out, you have to know about the time zones in the United States. A time zone is a region, usually made up of several states, which follows a standard time that is unique to that region. The US is divided into six time zones.\n\nMost Americans live in one of the four standard time zones that cover the 48 continental states from New York to California. The time zone on the east coast is called Eastern Standard Time (EST). The first time zone to the west of New York follows Central Standard Time (CST). It is one hour behind EST. West of that zone is Mountain Standard Time (MST) which is two hours behind New York. Next is the Pacific coastal region, three hours behind New York, in the Pacific Standard Time (PST) zone.\n\nA small percentage of Americans live in the last two time zones to the west that include the states of Alaska and Hawaii, both of which are separate from the continental states, as well as from each other. The standard time in Alaska (AST) is four hours behind New York. The time zone furthest from the east coast covers Hawaii and the Aleutian Islands, and is thus named Hawaii-Aleutian Standard Time (HAST). This zone is unique in that it is two hours behind its closest American time zone (the AST) instead of just one hour, making it six hours behind New York.\n\nSo now you know: If it's 12 p.m. in New York, it's 6 a.m. in Hawaii."
+    },
+    {
+      "type": "text",
+      "md": "## Skills: Working with the organization of texts\n\nMatnni **sentence outline** (gapli reja) ko'rinishida tashkil etish uni tushunish va eslab qolishga yordam beradi. Reja: TOPIC (mavzu) -> MAIN IDEA (asosiy fikr) -> I, II (asosiy qismlar) -> A, B, C (tafsilotlar).\n\n### Namuna: time zones\n\n**TOPIC:** time zones\n**MAIN IDEA:** The US is divided into six time zones.\n\n1. Most Americans live in one of the four time zones in the continental US.\n   - The east coast time zone is called Eastern Standard Time (EST).\n   - West of EST is Central Standard Time (CST), which is one hour behind EST.\n   - Mountain Standard Time (MST), west of CST, is two hours behind EST.\n   - Pacific Standard Time (PST) is three hours behind EST.\n2. Few Americans live in either of the two time zones outside the continental US.\n   - Alaska Standard Time (AST) is four hours behind EST.\n   - Hawaii-Aleutian Standard Time (HAST) is six hours behind EST.\n\n### A Unique American Car\n\nIn 1964, one of the most popular of all American cars, the Mustang, was created by the Ford Motor Company. It was designed to satisfy the demand by young drivers for a car that suited them. From that year to the present, the Mustang has remained a symbol of youth and freedom to Americans.\n\nThree characteristics made the Mustang a symbol of youth. Since the Ford Mustang was designed for young drivers, it had to be different from their parents' boring, large, and expensive family cars. Thus, it looked sporty, it was small (since young drivers had no children), and it was affordable (since they had little money).\n\nA Ford Mustang symbolizes freedom in three ways. It's a reminder of the freedom from adult worries that young people enjoy. People also think of the wild and free horses, called mustangs, that live in the American West. A third way it symbolizes freedom also comes from its name. Some people think of the tough little fighter airplane, the P-51 Mustang, which fought for the freedom of European skies during World War II.\n\nYouth and freedom. Who could have imagined years ago that a small, inexpensive car would become such an important symbol?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I'd like to clarify what the problem is\n\nBa'zi fe'llar **-ify / -fy** qo'shimchasi bilan yasaladi va *qilmoq, aylantirmoq* ma'nosini beradi: `clear` -> `clarify`, `simple` -> `simplify`, `pure` -> `purify`.\n\n### Star City Daily: Local hospital needs more nurses\n\nWigfield Hospital President, H.L. Haverton, recently spoke to reporters about the problem of not having enough nurses on the hospital staff. The president said, \"We have been able to **clarify** why the problem exists, and now we need to do something to solve it.\"\n\nThe president went on to say, \"The hospital directors have been able to **identify** two solutions. First, we need to **specify** exactly how many new nurses we need. And second, we need to **simplify** the training process for new nurses. This will make it much easier to **certify** new nurses and get them into the work force.\"\n\n### Verb — Noun — Adjective\n\n- justify — justification — just\n- simplify — simplicity — simple\n- beautify — beauty — beautiful\n- clarify — clarification — clear\n- electrify — electricity — electric\n- purify — purity — pure\n- falsify — falsification — false\n- certify — certification — certain\n\n### Misollar\n\n- PFC Smith **exemplifies** the qualities of a perfect soldier.\n- Graduating gave me a feeling of **satisfaction**.\n- Can you **notify** everyone in the office that the water is out?\n- When water freezes, it **solidifies**.\n- The police asked me to **identify** the man in the photograph.\n- Volunteers will be **beautifying** parks across the city this weekend."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Lighting the way\n\nMatnni tez ko'zdan kechiring (skimming) va mayoqlar kemalarni qanday yo'naltirganini aniqlang.\n\nIn the past, ships' crews at sea had little besides eyesight to guide them safely when they approached a coast. The problem was solved by building lighthouses, structures whose purpose was to provide information and warnings to ships traveling along the coast. Lights, sounds, and the physical characteristics of the lighthouse itself assisted in its mission of guiding ships.\n\nOne way lighthouses guided ships was by the use of a rotating light. Some lighthouses used a **fixed** light pattern, where the light did not flash, some used a **flashing** light pattern composed of a single repeated flash, and yet others used **group flashing**, where several flashes occurred in a sequence.\n\nA loud horn functioned as a replacement for the light when bad weather or technical difficulties made the light useless. A series of blasts from that horn, which could be heard in almost any weather, were sounded so that captains could take action.\n\nIn the daytime, a ship's crew identified particular lighthouses by their physical characteristics. Lighthouses had a variety of shapes, such as tall and thin, or short and wide. Additionally, the exteriors were painted with unique patterns of stripes, squares, or diamonds. By recognizing those characteristics — which were unique to each lighthouse — the captain knew his location along the coast."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The US is divided into six time zones.",
+        "Skyscrapers utilize a steel frame.",
+        "Joe enjoys going to the movies.",
+        "El Morro was built in 1539.",
+        "You may begin the test when ready.",
+        "Copper ore is mined from the earth."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short hazard report about a safety problem you have seen (a broken sign, a damaged stairway, a hole in the road). Use the four parts of the report: TO, FROM, DESCRIPTION OF HAZARD (date, time, who, what, where, how), and RECOMMENDATIONS. Kamida 6-8 gap yozing va `actual`, `erect`, `fixed`, `access` so'zlaridan kamida ikkitasini ishlating."
+    }
+  ],
+  "vocab": [
+    {"term": "construct", "translation": "qurmoq, bunyod etmoq", "transcription": "/kənˈstrʌkt/", "example": "People have been able to construct buildings that reach heights never before imagined."},
+    {"term": "erect", "translation": "tiklamoq, o'rnatmoq", "transcription": "/ɪˈrekt/", "example": "The city plans to erect a new bridge over the Delaware River."},
+    {"term": "architect", "translation": "me'mor", "transcription": "/ˈɑːrkɪtekt/", "example": "My brother wants to design buildings. He wants to become an architect."},
+    {"term": "cement", "translation": "sement", "transcription": "/sɪˈment/", "example": "Cement is a powder mixed with water which hardens when it dries."},
+    {"term": "concrete", "translation": "beton", "transcription": "/ˈkɑːnkriːt/", "example": "A pad is a large piece of concrete which has been poured onto firm ground."},
+    {"term": "steel", "translation": "po'lat", "transcription": "/stiːl/", "example": "Skyscrapers utilize a steel frame which carries the weight of the building."},
+    {"term": "access", "translation": "kirish imkoni, yo'l", "transcription": "/ˈækses/", "example": "Elevators provide easy access to the many floors that a skyscraper contains."},
+    {"term": "alloy", "translation": "qotishma", "transcription": "/ˈælɔɪ/", "example": "Bronze is an alloy of two metals."},
+    {"term": "brass", "translation": "jez, latun", "transcription": "/bræs/", "example": "There is a brass statue in front of the museum."},
+    {"term": "bronze", "translation": "bronza", "transcription": "/brɑːnz/", "example": "Alloys such as brass and bronze had qualities that pure copper didn't."},
+    {"term": "ore", "translation": "ruda", "transcription": "/ɔːr/", "example": "We are looking for any ore that contains copper."},
+    {"term": "mineral", "translation": "mineral", "transcription": "/ˈmɪnərəl/", "example": "Copper is found in naturally occurring minerals, such as turquoise and malachite."},
+    {"term": "mine", "translation": "kon; qazib olmoq", "transcription": "/maɪn/", "example": "Copper ore is mined from the earth."},
+    {"term": "refine", "translation": "tozalamoq, sof holga keltirmoq", "transcription": "/rɪˈfaɪn/", "example": "Scientists believe that copper was first refined about 7,000 years ago."},
+    {"term": "liquefy", "translation": "suyultirmoq, suyuqlikka aylantirmoq", "transcription": "/ˈlɪkwɪfaɪ/", "example": "If you leave ice in the sun, it will liquefy."},
+    {"term": "solidify", "translation": "qotmoq, qattiqlashmoq", "transcription": "/səˈlɪdɪfaɪ/", "example": "When the concrete solidifies, the spread footing becomes fixed to the ground."},
+    {"term": "utilize", "translation": "foydalanmoq", "transcription": "/ˈjuːtəlaɪz/", "example": "Are all of the students utilizing the lab?"},
+    {"term": "vary", "translation": "turlicha bo'lmoq, o'zgarib turmoq", "transcription": "/ˈveri/", "example": "The ways metals are used vary widely."},
+    {"term": "origin", "translation": "kelib chiqish, manba", "transcription": "/ˈɔːrɪdʒɪn/", "example": "Do you know the origin of this dish?"},
+    {"term": "abundant", "translation": "mo'l-ko'l, serob", "transcription": "/əˈbʌndənt/", "example": "These minerals are abundant in various parts of the world."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the text, what made it possible to build the first skyscrapers?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "stone and brick walls held together by cement"},
+          {"id": "b", "text": "the development of iron and steel"},
+          {"id": "c", "text": "glass walls and large windows"},
+          {"id": "d", "text": "wooden frames and staircases"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Matnda aytilishicha, osmono'par binolarning kelib chiqishi 1800-yillardan boshlab ishlab chiqarilgan temir va po'lat bilan bog'liq: ular yengil, mustahkam va ko'p og'irlikni ko'tara oladi.",
+      "topic_tag": "skyscrapers"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A mine is a place where ore is removed from the earth.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. `Mine` — yer ostidan ruda (ore) qazib olinadigan joy, ya'ni kon.",
+      "topic_tag": "materials"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Brass is a metal that doesn't contain any copper.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Jez (brass) — mis asosidagi qotishma; bronza (bronze) ham mis qotishmasi hisoblanadi.",
+      "topic_tag": "materials"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct gerund form: Lt Smith enjoys ___ TV in the evening.",
+      "payload": {
+        "text_template": "Lt Smith enjoys ___ TV in the evening.",
+        "blanks": [{"id": 1, "accepted": ["watching"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`enjoy` fe'lidan keyin gerundiy (-ing shakli) keladi: enjoy watching.",
+      "topic_tag": "gerunds"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Reduce the time clause: 'After we finish dinner, we always do the dishes.' -> 'After ___ dinner, we always do the dishes.'",
+      "payload": {
+        "text_template": "After ___ dinner, we always do the dishes right away.",
+        "blanks": [{"id": 1, "accepted": ["finishing"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ikkala gapning egasi bir xil bo'lgani uchun ergash gapni qisqartirish mumkin: egani tushiramiz, fe'lni -ing shakliga o'tkazamiz — after finishing.",
+      "topic_tag": "time_clauses"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "to refine a metal", "right": "to make it pure"},
+          {"left": "to liquefy butter", "right": "to melt it"},
+          {"left": "the source of something", "right": "the place where it comes from"},
+          {"left": "to vary methods", "right": "to use different ways"},
+          {"left": "a copper ore", "right": "a natural material"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu iboralar 'Copper' bo'limidagi mashqdan olingan: refine = toza holga keltirmoq, liquefy = eritmoq, source = manba, vary = turlicha usul qo'llamoq, ore = tabiiy xomashyo.",
+      "topic_tag": "materials"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence about a skyscraper.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Skyscrapers"},
+          {"id": "w2", "text": "utilize"},
+          {"id": "w3", "text": "a"},
+          {"id": "w4", "text": "steel"},
+          {"id": "w5", "text": "frame"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Inglizcha gap tartibi: ega (Skyscrapers) + kesim (utilize) + to'ldiruvchi (a steel frame).",
+      "topic_tag": "skyscrapers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Read the hazard report. Why did the hazard occur, according to the safety technician?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "The metal sign was bent."},
+          {"id": "b", "text": "The wood post was rotten."},
+          {"id": "c", "text": "A driver hit the sign."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Tekshiruv xulosasida yozilgan: belgi mahkamlangan yog'och ustun chirigan, metall belgi esa yaxshi holatda edi.",
+      "topic_tag": "military_report"
+    }
+  ]
+}

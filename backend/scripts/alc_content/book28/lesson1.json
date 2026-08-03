@@ -1,0 +1,534 @@
+{
+ "book": 28,
+ "lesson": 1,
+ "title": "I Need to Reserve a Room",
+ "title_uz": "Menga xona band qilish kerak",
+ "skill": "grammar",
+ "is_checkpoint": false,
+ "xp_reward": 15,
+ "pass_threshold": 60,
+ "sections": [
+  {
+   "type": "text",
+   "md": "# I Need to Reserve a Room — Menga xona band qilish kerak\n\nBu darsda mehmonxona xonasi, aviachipta va restoran stoli uchun **joy band qilishni** (making reservations) o'rganasiz. Shu bilan birga modal fe'llarni takrorlaysiz, *to*-substitution, chastotani ifodalash va `-ist` qo'shimchasi bilan tanishasiz.\n\n**Darsda nimalar bor:**\n- **Function** — making reservations: mehmonxona, aviakompaniya, restoran\n- **Vocabulary** — room reservations; an art contest\n- **Grammar** — modal auxiliaries (review), *to*-substitution, a(n) + time word, suffix *-ist*\n- **Reading skills** — homophones; maqolaning sarlavhasi, birinchi/oxirgi xatboshi va mavzu gaplari bo'yicha savollarga javob berish\n- **Speaking/Listening** — compound noun va modifier + noun urg'usi\n- **Writing** — write a description"
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: Reservations Desk — Band qilish bo'limi\n\nCarol Taylor konferensiya uchun mehmonxonaga qo'ng'iroq qilyapti. Dialogni o'qing va yangi so'zlarga e'tibor bering.\n\n**Charles:** Good afternoon. Holiday Hotel. Reservations desk, Charles speaking. Can I help you?\n**Carol:** I hope so. My name is Carol Taylor, and I'd like to **reserve** some rooms.\n**Charles:** Of course. What kind of rooms do you **have in mind**, and when do you need them?\n**Carol:** The last weekend in March. I want to **see about** a large meeting room for a **conference** and an exhibit. Also, our guest speakers and out-of-town committee members will need rooms Friday and Saturday nights.\n**Charles:** The conference room will have to be arranged with our sales director, but I can take care of the other reservations now. How many guests will be staying?\n**Carol:** There'll be eight people, including three couples. I think three **double** rooms and two single rooms would be best.\n**Charles:** Would you be interested in our special suites? They contain a living area with a large-screen TV and a refrigerator filled with beverages and snacks. Many other extras are also included.\n**Carol:** No, thank you. We can't afford such **luxury**. Price is important on our **limited** budget.\n**Charles:** I understand. In any case, all our rooms offer **first-class** accommodations at prices **comparable** to those at other hotels in the area.\n**Carol:** How much will it cost to rent the rooms for two nights?\n**Charles:** Well, the rate for a single room is $35.00 a day, and the rate for a double room is $49.00, so the bill will **come to** $434.00 plus tax.\n**Carol:** That's fine. Please reserve the rooms in my name. Will it be a problem if any of the guests want to **stay over** another day?\n**Charles:** Probably not, but they'll need to let us know as soon as possible. We'll send you a card to **verify** these arrangements. If the rooms haven't been **claimed** by 6:00 p.m. on Friday, the reservations may be cancelled.\n**Carol:** Thank you, Charles. I appreciate your help. Now may I speak to someone about the conference rooms, please?\n**Charles:** You're welcome, Ms. Taylor. It's been a **pleasure** to serve you. Please hold while I connect you with our sales director.\n\n*exhibit = a public showing or presentation; suite = connected rooms meant to be used together; accommodations = temporary living space*"
+  },
+  {
+   "type": "text",
+   "md": "## Key Words — Asosiy so'zlar va ma'nolari\n\nQuyidagi so'zlarni ta'riflari bilan yodda tuting.\n\n- **verify** — to make sure something is true (tasdiqlamoq)\n- **double** — twice the amount; a room with two beds (ikki barobar; ikki kishilik xona)\n- **reserve** — to keep for a purpose (band qilib qo'ymoq)\n- **claim** — to ask for or take (talab qilib olmoq)\n- **first-class** — best and most expensive (eng yaxshi va eng qimmat)\n- **pleasure** — anything that gives enjoyment (zavq, mamnuniyat)\n- **luxury** — great but unnecessary comfort (ortiqcha hashamat)\n- **have in mind** — to be thinking of (ko'zda tutmoq)\n- **stay over** — to remain for additional time (qo'shimcha qolmoq)\n- **limited** — small in amount (cheklangan)\n- **occupied** — being used by someone (band, egallangan)\n- **comparable** — nearly the same (taqqoslasa bo'ladigan)"
+  },
+  {
+   "type": "game",
+   "game_type": "word_match",
+   "pairs": [
+    {
+     "en": "reserve",
+     "uz": "band qilmoq"
+    },
+    {
+     "en": "conference",
+     "uz": "konferensiya"
+    },
+    {
+     "en": "occupied",
+     "uz": "band, egallangan"
+    },
+    {
+     "en": "double",
+     "uz": "ikki kishilik"
+    },
+    {
+     "en": "limited",
+     "uz": "cheklangan"
+    },
+    {
+     "en": "pleasure",
+     "uz": "zavq, mamnuniyat"
+    },
+    {
+     "en": "claim",
+     "uz": "talab qilib olmoq"
+    },
+    {
+     "en": "comparable",
+     "uz": "taqqoslanadigan"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## You're Just in Time! — Aynan o'z vaqtida keldingiz!\n\nCarol endi savdo direktori bilan gaplashadi. Dialogni o'qing.\n\n**Arthur:** Hello, Ms. Taylor. Sorry to keep you waiting. This is Arthur Johnson. How can I help you?\n**Carol:** I'm making arrangements for a conference scheduled for the last weekend of March, and I need to reserve a large room for a meeting and an exhibit.\n**Arthur:** How many people will attend, and how much space do you need for the exhibit?\n**Carol:** We expect about 50 people to come. I checked last year's plan, and **going by** that information, it looks as though we'll need an area of about 300 square feet to display the work of some of our local artists.\n**Arthur:** What luck! You've called **just in time**. Our largest meeting room, the Galaxy, is available then; usually it's **occupied** every weekend.\n**Carol:** Good. How much does it cost to rent the Galaxy Room?\n**Arthur:** The charge is $225.00 a day plus tax. I should **mention** also that there's a **compact** kitchen at one end of the room. It has limited space, but it's adequate for serving refreshments if you'd like. Would you care to **come by** this afternoon and see the room?\n**Carol:** Yes, that's a good idea. I need to **go by** the reservations desk, too, so I'll stop by your office after that. Would two o'clock be convenient?\n**Arthur:** That will be fine. While you're here, we can discuss the best way to set up the display area. It's usually most convenient to place the tables in rows so that viewers can walk in the **aisles** between the tables. However, we can arrange the furniture any way you'd like.\n**Carol:** That sounds great, Mr. Johnson. Thanks for all your help.\n**Arthur:** You're welcome. I'll look forward to seeing you at two.\n\n*artist = a person who is highly skilled at painting, drawing, or other creative activities*"
+  },
+  {
+   "type": "speaking",
+   "prompt": "Answer these questions about the dialog, using the new words: 1) How is Carol determining the amount of space needed for the display area? 2) Did she call too late to reserve the Galaxy Room? 3) Is the Galaxy Room used frequently? 4) Does the kitchen take up much space? 5) What other place does Carol need to visit? Javoblarda yangi so'zlarni (go by, just in time, occupied, compact, come by) ishlating.",
+   "reference": "She is going by last year's plan. No, she called just in time. Yes, it's usually occupied every weekend. No, the kitchen is compact and has limited space. She needs to go by the reservations desk, too."
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Homophones — Talaffuzi bir xil so'zlar\n\n**Homophones** — talaffuzi bir xil, lekin ma'nosi boshqa va odatda imlosi ham har xil bo'lgan so'zlar: *who's / whose*, *sale / sail*. To'g'ri so'zni tanlashni mashq qiling.\n\nNamuna: **Who's** going to go to the big **sale** downtown today?\n\n- He's **sealing** the package so it can be **sent** tomorrow.\n- The **principal** aim of the President's trip was to discuss plans for **peace** between the two countries.\n- The entire **tail** section of the plane **blew** off in the explosion.\n- All of the **patients** in that part of the hospital have the **flu**.\n- By now I'm sure that the **whole** country **knows** who was elected.\n- They had to **wait** two hours to start the game because of the **rain**."
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: Objects of Art — San'at asarlari\n\nQuyidagi e'lonni o'qing.\n\n### THE STARVING ARTISTS' CONTEST\n*Sponsored annually by the Citizens' Art Association*\n\nDo you have (hidden) talent? Are you a painter, sculptor, or photographer? If so, then enter this **contest**.\n\n- **Compete** for cash awards and scholarships.\n- First, second, and third places in all categories will be displayed for public viewing.\n- Professional **criticism** of all entries.\n- All **art** will be judged on originality, composition, and beauty.\n\nGo by, or call for information about contest rules: **Art Museum, 1010 Picasso Street, (512) 691-2648.**\n\nDon't let another day **go by**! Create an object of beauty. **Express** an idea. Deadline for all entries is March 15."
+  },
+  {
+   "type": "text",
+   "md": "## Have You Read the Bulletin About the Contest?\n\nDo'stlar tanlov haqida gaplashmoqda. Dialogni o'qing.\n\n**Kate:** Have you read the bulletin about the contest?\n**Pete:** Yes. I'm planning to enter one of my drawings. I hope the judges don't **criticize** it too much. How about you, Anne?\n**Anne:** Oh, no. I can't even draw a straight line. I could never **compete** in an art show. I wonder why they call it the starving artists' contest.\n**Kate:** Well, people usually don't make much money by selling their artwork; as a matter of fact, most of us would get pretty hungry if we had to live on our art sales. What about you, Pete? Do you still paint?\n**Pete:** Yes, I'm going to enter a picture of my twin sisters, Polly and Molly. I painted it soon after they **came down with** chicken pox. It's really very realistic, and I'm quite proud of it. I especially like to paint human faces; they **express** so much beauty and truth.\n**Anne:** People who've caught chicken pox usually feel bad and look worse. How can a realistic picture of two girls with such a disease qualify as a work of art?\n**Pete:** Well, to a certain **extent**, more truth than beauty is expressed in this particular painting. Actually, the twins haven't seen the painting yet. If it wins, they'll see it on display at the art show.\n**Anne:** Of course! Along with everybody else in town. Oh, here comes Rick. Let's stop him before he **goes by** and see if he knows about the contest. Hi, Rick.\n**Rick:** Sorry, I can't **hang around** to talk. I'm working on my latest sculpture and I haven't eaten for hours — I'm **STARVING**! See you all later.\n**Kate:** Rick's a starving artist, for sure! Good luck in the contest, Pete. It'll be interesting competing with you.\n**Anne:** Yes, VERY interesting. Good luck to you both with the contest. And good luck in explaining everything to Polly and Molly AFTER the contest, Pete!\n**Pete:** Thanks. I guess I'd better go now. We've hung around here long enough. See you later.\n\n**Yangi so'zlar:** starving = very hungry; criticize = to judge or find fault with; contest = competition; come down with = to catch (an illness); go by = to visit, pass, or follow; express = to say or show; hang around = to stay or spend time aimlessly; extent = degree or limits of something."
+  },
+  {
+   "type": "text",
+   "md": "## And the Winner Is... — G'olib esa...\n\nGazeta maqolasini o'qing.\n\n### \"RECYCLE\" FIRST IN LEAGUE CONTEST\n\nRick Martin won first place in the Starving Artists' Contest for his original work of art, a sculpture called \"Recycle.\" Mr. Tom Harris, president of the Citizens' Art Association, presented Rick with a cash prize of $200 and described the winning art object:\n\n\"It's made of metal items soldered together and painted. Rick arranged an old, twisted bicycle wheel, a tricycle seat, some cans, and a few pots and pans with **dents** in a very original way. The wheel causes artificial coins in **denominations** of one, five, and ten cents to move in a circle like **satellites** around the entire sculpture. Actually, it's pieces of **junk** and money arranged to make an interesting statement about the worth of some of our old, discarded items.\"\n\nPete Miller won second place for his painting of two girls called \"Twin Pox.\" Mr. Miller didn't stay after the ceremony. He said as he left, \"I feel like I'm coming down with a severe case of the jitters.\"\n\n*jitters = a feeling of extreme nervousness*"
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary in Use — So'zlarni gapda ishlatish\n\nYangi so'zlar gapda qanday ishlashini ko'ring.\n\n- Although Mr. Downs is a pilot, he has only **limited** flying experience.\n- Because it revolves around the earth, the moon is a **satellite**.\n- Fine paintings, statues, and other objects of **art** are exhibited in museums.\n- Three people were hurt in the accident, but the **extent** of their injuries has not yet been determined.\n- Bill collects nickels and dimes, or coins of five- and ten-cent **denominations**.\n- Military personnel **compete** with others of the same rank for promotion.\n- Several minutes **went by** before someone answered the telephone.\n- The mailman will deliver the package tomorrow, or you can **go by** the post office and pick it up today.\n- Anyone who participates in an art show must be able to accept public **criticism** of his or her work.\n- The large hailstones that fell during the storm made **dents** in all of the cars in the parking lot.\n- That old refrigerator isn't worth anything; it's just a piece of **junk**."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Review of Modals — Modal fe'llar takrori\n\n**Modal** — asosiy fe'l bilan kelib, unga maxsus ma'no beruvchi yordamchi fe'l. Modaldan keyin fe'l *to*-siz, sof shaklda keladi: *can do, will call, may rain, would know, should leave, could pay, must obey, had better go, might know.*\n\n### CAN — qobiliyat\nInkor shakli: *cannot (can't)*.\n- Can Howard repair cars? — Yes, he can fix cars as well as trucks.\n- Can't you swim? — No, I've told you before. I cannot swim.\n\n### CAN, MAY — ruxsat\n*May* rasmiy vaziyatlarda, *can* norasmiy holatda ruxsat berish uchun ishlatiladi. *May not* — *cannot*'dan qat'iyroq. *May I* — *Can I*'dan rasmiyroq.\n- May I borrow your dictionary, sir? — Certainly. You may use it as long as you like.\n- Can I use your car tonight, Sis? — No, you may not. You never put any gas in it.\n\n### COULD, WOULD, WILL — muloyim iltimos\nUchalasi ham deyarli bir xil ma'noda; *could* biroz ehtimollik tusini beradi. Ko'pincha *please* qo'shiladi.\n- Could you move your car, please? I can't get mine out. — Yes, I'll be glad to.\n- Miss, would you please tell me the time? — Certainly. It's 6:46.\n- Will you help me with this math problem? — I will if I can.\n\n### MAY, MIGHT — ehtimollik\n*May* — *might*'ga qaraganda ko'proq ishonch bildiradi.\n- I may see him tonight. Why? — I know someone who may want to buy his car.\n- Where are you going on your vacation? — I'm not sure. We might go to Hong Kong.\n\n### SHOULD, OUGHT TO, HAD BETTER — maslahat\nSavol va inkorda odatda *should* va *had better* ishlatiladi.\n- That report should be ready by tomorrow. — Then I guess I ought to stay until I finish it.\n- You'd better hurry. You only have ten minutes to get to the airport.\n- You don't look well. Hadn't you better see a doctor?\n\n*Should* va *ought to* kutilayotgan holatni ham bildiradi:\n- I ought to be finished with it in five more minutes.\n- Shouldn't Pierre be here by now? — Yes. It's already 8:15.\n\n### MUST, HAVE TO — zaruriyat\n*Must* kuchliroq va ko'proq qonun-qoidalarga tegishli; o'tgan zamonda *had to* ishlatiladi. **Diqqat:** *must not* — taqiq, *not have to* — zarurat yo'qligi.\n- How should I report this accident? — First, you must fill out this form.\n- I hated to miss it, but I had to finish a report for one of my classes.\n- Put out that cigarette. You mustn't smoke near jet fuel.\n- Are you going to the luncheon? — No. We don't have to, and I have a lot of work to do.\n\n### MUST — ehtimollik/xulosa\n- I just saw some men taking the furniture out of the Millers' house. — Oh, they must be moving.\n- I sure am hungry. — Me, too. It must be time for lunch."
+  },
+  {
+   "type": "text",
+   "md": "## You Must Finish This Before You Can Leave — Amaliyot\n\nModal fe'llar bilan to'ldirilgan dialoglarni o'qing va urg'uga e'tibor bering.\n\n**Hank:** We're going to have a beautiful day.\n**Rick:** Yes. We **should** have good weather for the ball game.\n\n**Al:** **Can** you hear that noise coming from the computer?\n**Ed:** No. I **can't** hear anything.\n\n**Saleswoman:** **May** I help you, sir?\n**Mr. Clark:** Yes. **Would** you please help me pick out a blouse for my wife?\n\n**Gary:** **Will** you be at the meeting in the colonel's office?\n**Todd:** Oh, no! I forgot all about it. I'd **better** hurry.\n\n**Paul:** Do you and your wife have plans for this weekend?\n**Will:** I'm not sure, but we **might** go to the lake on Saturday if the weather's nice.\n\n**Lt Low:** When **should** I be at the airport?\n**Ms. Poe:** You **ought to** be at the airport two hours before your flight leaves.\n\n**Maj Bird:** Where is Sgt Ash?\n**Sgt Farr:** He **must** have had car trouble, sir. He's usually here early.\n\n**Dale:** Isn't our report due tomorrow?\n**Jack:** No. We **don't have to** turn it in until next Tuesday."
+  },
+  {
+   "type": "game",
+   "game_type": "sentence_builder",
+   "sentences": [
+    "I would like to reserve some rooms.",
+    "How much does it cost to rent the room?",
+    "We can hold the room until six.",
+    "I need to make a reservation.",
+    "The conference room is available then."
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Where to Stay Along the Way — Yo'lda qayerda qolish mumkin\n\nMaqolaning sarlavhasi, birinchi va oxirgi xatboshisi hamda har bir xatboshining birinchi (mavzu) gapini o'qing, so'ng savollarga javob bering.\n\nWhen you travel in the United States you will soon realize that the quality of the places available for you to stay on your trip varies greatly. The amount of money you are willing or able to pay and the services you desire will control your decisions. Your choices of hotel rooms will range from luxury and business classes to economy class. There are also alternative places to stay for those who can't or don't want to spend the night in a hotel.\n\nFor those with money to burn, **luxury class** rooms provide maximum comfort and service. Many hotels provide separate check-in, check-out, and elevator services for their luxury guests so they don't have to stand in line. Room service is available 24 hours a day. The room itself is very large with a separate living room and one or two bedrooms. The hotel provides toothbrushes, toothpaste, shampoo, razors, perfume, aftershave lotion, and mouthwash; even a bathrobe and hair dryer are provided.\n\nUnlike the luxury traveler, the **business traveler** is usually concerned about the cost of the room, although he also wants to be comfortable. Business class rooms are designed to provide a convenient, homelike environment at a reasonable cost. There is usually one large, well-lit room with a desk and several chairs where the client can work. Phone service, television, and laundry service are included in the price of the room.\n\nThe same people who stay in a business class room while working will often choose to go **economy class** when they are the ones who have to pay the bill. Economy rooms are generally clean but quite small. Nothing is provided for the traveler except soap and towels. There may also be an extra charge for use of the telephone and television. However, people are often willing to put up with a little inconvenience as long as they can save money.\n\nThose who don't have enough money even to stay at economy hotels are said to be on a **\"shoestring\" budget**. Yet it's not necessary to stay at home because of limited funds. If you are traveling by car, you might put some camping equipment in the trunk and stay at one of the many inexpensive campgrounds. Or you could sleep in the car, using the restroom facilities at public rest areas. If you have relatives or friends living in an interesting place, you might save a lot of expense by calling them and mentioning that you'd like to come for a visit.\n\nNo matter what your budget is, if you want to travel you can always find the means to do it. Even if you're living on a shoestring, the beautiful sights you see can make up for any discomforts you experience in getting to your destination. After all, getting there is half the fun!\n\n*money to burn = more money than one needs; live on a shoestring = exist on a small amount of money*\n\n**Savollar:** What is this article about? What are the different types of rooms you can stay in? What two factors will determine where a traveler stays? What does it mean to be on a shoestring budget?"
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: The Sea Voyagers — Dengiz sayyohlari\n\nBu maqolani ham sarlavha, birinchi/oxirgi xatboshi va mavzu gaplari bo'yicha o'qing, so'ng savollarga javob bering.\n\nWhen people in the western world think of great ocean navigators, they commonly think of the Vikings, Ferdinand Magellan, or Christopher Columbus. However, the ancient Polynesians, who originated in the Pacific islands of Samoa and Tonga, might very well have been the greatest navigators of all time. Before the Vikings or Columbus ever sailed, the Polynesians had already discovered every habitable island in the Mid Pacific from New Guinea to Easter Island. The Polynesians accomplished all these voyages in small handmade canoes tied together with coconut fibers and fitted with sails made of woven leaves. Even more amazing is the fact that they had no navigational instruments.\n\nFor example, the Polynesians did not need a compass because the **stars** told them with unerring accuracy the direction in which they were traveling at night. These sailors knew the positions of 150 rising and setting stars. To reach his destination the navigator would steer towards the star on the horizon that rose over the island to which he wished to go.\n\nJust as the stars were the compass of the Polynesian, the patterns formed by the ocean **waves** were his navigational charts. The navigator knew that the ocean waves traveled in predictable ways. Their size, frequency, and direction all provided valuable information. Even on dark, cloudy nights, the navigator could tell from the angle at which the waves hit his canoe the direction in which he was traveling.\n\nThe day sky, filled with **birds and clouds**, also gave unmistakable signs to the Polynesians. Seabirds left their island nests during the day to hunt for fish and returned at night, so sailors who met these birds in the evening could follow them home. Because land was warmer than the ocean, clouds that formed over islands were large and stationary, while those over the open sea were smaller and moved with the wind.\n\nLike the color of the clouds, the **color of the sea** and the objects floating in it were helpful navigational indicators. Deep water was blue, while shallow water over a reef was green. If the sailor saw wood floating in water he knew that land lay on his windward side.\n\nWith the sun, moon, stars, and ocean as his unerring guides, the Polynesian set sail fearlessly, unlike the early European sailors, who feared sailing off the end of the world. Today, only on a few out-of-the-way islands do Polynesians still practice their ancient navigational art. However, nothing can change their place in history as some of the best navigators the world has known.\n\n**Savollar:** What is this article about? What did the Polynesians use to guide them at sea? What did they use instead of a compass at night? Compared to early European sailors, were the Polynesians more or less afraid?"
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: To-Substitution — Infinitiv o'rniga *to*\n\nBa'zi qurilmalardan keyin butun infinitiv iborani takrorlamaslik uchun faqat **to** so'zini qoldiramiz. Bu *to*-substitution deyiladi.\n\n**1. Infinitiv to'ldiruvchi oladigan fe'llardan keyin:**\n- Frank has asked me to help him, but I really don't want **to** *(help him)*.\n- We weren't able to watch the whole movie, but we tried **to** *(watch the whole movie)*.\n\n**2. BE fe'lidan keyingi sifatlardan keyin:**\n- Jim isn't here to show you what to do, but I'll be glad **to** *(show you what to do)*.\n- Did you drive your car in Los Angeles? — No, I was afraid **to** *(drive my car in Los Angeles)*.\n\n**Inkor shakli — *not to*:**\n- He wants to leave early, but I'll try to persuade him **not to** *(leave early)*.\n\n**Dialoglarda:**\n- Did Capt Reynolds understand what the colonel said? — He seemed **to**.\n- How would you like to fly to Dallas with us? — I don't think I can afford **to**.\n- Have you signed up for the photography course yet? — No. I decided **not to**.\n- Would you help me with this math problem? — Sure. I'd be glad **to**.\n- Is Richard going to Washington next month? — He doesn't know yet, but he hopes **to**.\n- Why were you driving 70 in a 55 mile per hour zone? — Sorry, sir. I didn't mean **to**."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: a(n) + Time Word — Chastotani ifodalash\n\nIngliz tilida takrorlanishni bildirish uchun *once* yoki *twice*, yoxud **a(n) + vaqt so'zi** birikmasi ishlatiladi.\n\n- once a day\n- twice a month\n- three times an hour\n- four times a year\n- several times a week\n\nBu iboralar **How often?** savoliga javob beradi va gap oxirida keladi.\n- How often do you go to the library? — I go about **three times a week**.\n\n**Dialoglar:**\n- How often should my son see the dentist? — We recommend that children your son's age see the dentist **two times a year**.\n- How often do you eat hamburgers? — Oh, I eat hamburgers **several times a week**.\n- Do you see Geraldine often? — We meet for lunch **twice a week**.\n- How often is the sun directly over the equator? — It passes over the equator **twice a year**.\n- Will I get paid every week? — No, you'll be paid **once a month**.\n\n**Mashq (namunaviy javoblar):**\n- I'm supposed to take this medicine **twice a day**.\n- You have to pay your car insurance **twice a year**.\n- Spring comes only **once a year**.\n- The phone in our office rings **several times an hour**.\n- I usually put gas in my car **three or four times a month**."
+  },
+  {
+   "type": "text",
+   "md": "## Function: Making Reservations — Joy band qilish\n\nBizga kerak bo'lgan narsa (masalan, mehmonxona xonasi) o'z vaqtida bo'sh bo'lishiga ishonch hosil qilmoqchi bo'lsak, uni oldindan band qilib qo'yamiz. Mehmonxona xonasidan tashqari restoran stoli, ijaraga mashina, samolyot, poyezd va teatr o'rindiqlarini ham band qilamiz. Buni yozma yoki shaxsan qilish mumkin, lekin odatda telefon orqali qilinadi.\n\n**Qo'ng'iroq maqsadini bildiruvchi qoliplar:**\n- I **want / need / would like ('d like) to reserve** a room / a car / a table / a seat...\n- I **want / need / would like to make a reservation (reservations) for** the concert / five people / six o'clock / December 31.\n\n**Band qilish odatda bir necha bosqichdan iborat:**\n1. Nima kerakligini aytish\n2. Ma'lumot so'rash va berish\n3. Kelishuvga erishish\n\nBa'zan narxni oldindan bilamiz, ba'zan esa qaror qilishdan oldin so'rashimiz kerak. Agar tashkilot biz so'raganini aynan bera olmasa va boshqa variant taklif qilsa, uni ham muloyim qabul qilamiz yoki muloyim rad etamiz."
+  },
+  {
+   "type": "text",
+   "md": "## Reserving a Hotel Room — Mehmonxona xonasini band qilish\n\nBu dialogda mehmonxona xonasini band qilishda ishlatiladigan odatiy gap va savollar bor.\n\n**Clerk:** Good afternoon. Hilltop Hotel.\n**Mr. Parks:** I'd like to make a reservation, please.\n**Clerk:** Let me connect you with our reservation desk, sir.\n**Ms. Frank:** Reservations. May I help you?\n**Mr. Parks:** Yes, this is Steve Parks. I need to reserve a room with two double beds for next Friday and Saturday nights.\n**Ms. Frank:** How many people will be in your party, sir?\n**Mr. Parks:** Four. Two adults and two children.\n**Ms. Frank:** I'm sorry, I don't have a double room available then. However, I can give you two adjoining rooms. One has a king size bed and the other has twin beds.\n**Mr. Parks:** How much will that cost?\n**Ms. Frank:** $79.00 a night.\n**Mr. Parks:** All right. I'll take the rooms. Do I need to mail you a deposit or give you a credit card number?\n**Ms. Frank:** Not unless you plan to arrive after 6:00. We can hold the room for you until then without payment.\n**Mr. Parks:** We plan to be there by then, but you know how it is when you're traveling with children. We may be a little late.\n**Ms. Frank:** In that case, just give us a call. We can save the rooms for you if we know when to expect you.\n\n*party = group*"
+  },
+  {
+   "type": "text",
+   "md": "## Making an Airline Reservation — Aviachiptani band qilish\n\nAviakompaniya agenti va mijoz o'rtasidagi dialogni o'qing.\n\n**Agent:** East-West Airways, Myra Davis speaking.\n**Roger:** This is Roger Neal. Can you please tell me how much it costs to fly from Los Angeles to Hong Kong?\n**Agent:** One-way or round-trip?\n**Roger:** Round-trip.\n**Agent:** The first class round-trip fare is $4,482, and the business class fare is $2,402. There's also an economy fare of $1,486, but certain restrictions apply to that.\n**Roger:** The economy fare sounds good. What are the restrictions?\n**Agent:** You must stay at least six days and purchase your ticket in advance. Also, the number of seats at that price is limited. When will you be traveling?\n**Roger:** Next month. I'd like to leave on the 15th and return on the 31st.\n**Agent:** We have a flight that leaves Los Angeles at 2:00 p.m. on the 15th and arrives in Hong Kong at 4:00 on the 16th. The return flight leaves Hong Kong at 9:00 a.m. on the 31st and gets back at 10:00 the same day.\n**Roger:** Are they nonstop?\n**Agent:** No, both flights stop in Tokyo for about three hours. According to the computer, there are still seats available on those flights at the lowest fare. Would you like me to make reservations for you?\n**Roger:** Yes, please.\n**Agent:** You have reservations on Flight 78 from Los Angeles to Hong Kong on the 15th, returning on the 31st on Flight 21. The tickets must be paid for on or before the 8th.\n**Roger:** I won't need to confirm my reservations, will I?\n**Agent:** Yes, passengers with reservations on international flights should call to confirm them 72 hours in advance.\n**Roger:** All right. Thank you for your help."
+  },
+  {
+   "type": "speaking",
+   "prompt": "Work with a partner. Student A is a customer, Student B is a clerk at the Seaside Motel. Make a reservation for three people for the Labor Day weekend: say how long you plan to stay, ask about rooms and prices, choose one room or two adjoining rooms, and say when you will arrive. Keyin rollarni almashtirib, restoran (Rose Garden Restaurant) uchun stol band qilishni mashq qiling: sana va vaqt, odamlar soni, chekiladigan/chekilmaydigan bo'lim, stol yoki bo'kslarni tanlang.",
+   "reference": "Clerk: Good morning, Seaside Motel. — Student: This is Aziz. I'd like to make a reservation for three people for the Labor Day weekend. Do you have any rooms available then? — Clerk: Let me check. How long do you plan to stay? — Student: Only two days, Saturday and Sunday. — Clerk: Would you prefer one room or two rooms that adjoin each other? — Student: How much does each one cost? — Clerk: One room with two double beds is $42.00, and adjoining rooms are $75.00. — Student: In that case, I'll take the one room with two double beds. — Clerk: We can hold it for you until 6:00. When do you plan to get here? — Student: We should arrive about four o'clock."
+  },
+  {
+   "type": "text",
+   "md": "## Speaking/Listening: Stress Patterns — Urg'u qoliplari\n\n**Compound noun** — bir butun bo'lib ishlaydigan ikki yoki undan ortiq so'z. U bir so'z, defis bilan yoki ajratib yozilishi mumkin. Compound noun aytilganda **birinchi** so'z asosiy urg'uni oladi.\n\n- **FRENCH** teacher (noun + noun) — fransuz tili o'qituvchisi\n- **DARK**room (adjective + noun) — fotosurat yuviladigan xona\n- **MOVING** van (gerund + noun) — ko'chirish uchun yuk mashinasi\n\nAniqlovchi (modifier) otdan oldin kelganda esa asosiy urg'u **otga** tushadi.\n\n- French **TEACH**er — fransuz millatiga mansub o'qituvchi\n- dark **ROOM** — qorong'i xona\n- moving **VAN** — harakatlanayotgan yuk mashinasi\n\n**Mashq juftliklari (compound noun / modifier + noun):**\n- DOUBLE u / double U\n- SAFEguard / safe GUARD\n- QUICKstep / quick STEP\n- SWIMMING team / swimming TEAM\n- HIGH school / high SCHOOL\n- HOTplate / hot PLATE\n- FLYING instructor / flying INSTRUCTOR\n- BLACKboard / black BOARD\n- SHORTcake / short CAKE\n- HANDYman / handy MAN\n\nNamuna: **BLUE**bird (qush turi) va blue **BIRD** (ko'k rangli qush) — ma'no urg'uga qarab o'zgaradi."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: The Suffix *-ist* — *-ist* qo'shimchasi\n\n**-ist** qo'shimchasi so'zlarga qo'shilib, \"biror ishni qiluvchi, yaratuvchi yoki unga amal qiluvchi shaxs\" yoki \"kasbi shu bo'lgan kishi\" ma'nosidagi ot yasaydi.\n\n- violin + -ist = **violinist** (one who plays a violin)\n- type + -ist = **typist** (one whose profession is typing)\n- biology + -ist = **biologist** (one whose profession is biology)\n\n**Imlo:** so'z oxiridagi *e* yoki *y* harfi *-ist* qo'shilishidan oldin tushib qoladi. Ishonchingiz komil bo'lmasa, lug'atdan tekshiring.\n\n**Dialoglar:**\n- Didn't your sister study biology in college? — Yes. Now she's a **biologist** at a medical laboratory.\n- Do you know what medicine I can take for this cold? — You should ask the **pharmacist** at the pharmacy.\n- Doesn't Bill's father own an industrial plant? — Yes. I suppose you could call him an **industrialist**.\n- Have you read this article about the economy? — Yes. It was written by a friend of mine who's an **economist**.\n- Who will accompany you on the piano when you sing? — Gretchen will be the **accompanist**.\n\n**Yana misollar:** receptionist, tourist, pianist, cartoonist, violinist, chemist, humanist, individualist, environmentalist.\n\n**Ta'rifdan so'z yasang:**\n- Someone who writes novels — a **novelist**\n- One who goes up in a balloon — a **balloonist**\n- A member of a panel — a **panelist**\n- Someone who takes advantage of all opportunities — an **opportunist**\n- One who operates, makes, or repairs machines — a **machinist**\n- A person who makes copies of other people's work — a **copyist**\n- Writers known for the use of humor — **humorists**\n- A musician who performs on a guitar — a **guitarist**\n- People who ride motorcycles — **motorcyclists**"
+  },
+  {
+   "type": "game",
+   "game_type": "crossword",
+   "pairs": [
+    {
+     "en": "reserve",
+     "uz": "band qilmoq"
+    },
+    {
+     "en": "verify",
+     "uz": "tasdiqlamoq"
+    },
+    {
+     "en": "luxury",
+     "uz": "hashamat"
+    },
+    {
+     "en": "contest",
+     "uz": "tanlov, musobaqa"
+    },
+    {
+     "en": "compete",
+     "uz": "musobaqalashmoq"
+    },
+    {
+     "en": "starving",
+     "uz": "juda och"
+    },
+    {
+     "en": "junk",
+     "uz": "keraksiz narsa"
+    },
+    {
+     "en": "extent",
+     "uz": "daraja, hajm"
+    }
+   ]
+  },
+  {
+   "type": "writing",
+   "prompt": "Write a description of less than 100 words of an object or a place your instructor assigns (for example, your classroom, a hotel room, or a work of art). Include as many details as you can. Tavsifda rang, o'lcham, shakl va joylashuvni bildiruvchi so'zlardan foydalaning; darsdagi yangi so'zlarni (compact, limited, first-class, luxury, comparable) ishlatishga harakat qiling."
+  },
+  {
+   "type": "text",
+   "md": "## Enrichment: Troublesome English — *make* fe'li\n\n*Make* fe'li juda ko'p ma'noda ishlatiladi. Asosiylari:\n\n1. **To fix or prepare:** My sister makes a good chocolate cake.\n2. **To construct or build:** Tom enjoys making furniture.\n3. **To lay and ignite:** You should use dry wood to make a fire.\n4. **To produce:** The tie he's wearing really makes a difference.\n5. **To gain a place on:** Brian made the soccer team.\n6. **To reach or travel to:** Don made it to Dallas in four hours.\n7. **To maintain speed:** He made good time in his new car.\n8. **To catch:** He got to the airport in time to make his flight.\n9. **To arrange for:** We made reservations at the Rex Hotel.\n10. **To set in order:** Gary doesn't like to make his bed.\n11. **To score:** Alice made 100 on the math test.\n12. **To acquire by effort:** Ed made many new friends while he was traveling in Europe.\n13. **To gain the rank of:** Lou made captain last month.\n14. **To gain by working:** Harry doesn't make much money.\n15. **To cause to do something:** The teacher made some of the students stay after school.\n\n**Boshqalar:** make mistakes, make friends, make progress, make an impression, make an effort.\n\n### Idiom: HIT THE ROAD\n**Ma'nosi:** to leave or to go (yo'lga tushmoq, jo'namoq).\n- I'd better hit the road now, if I'm going to get home by 8:00.\n- Okay, we're ready. Let's hit the road.\n- They finally hit the road about midnight."
+  }
+ ],
+ "vocab": [
+  {
+   "term": "reserve",
+   "translation": "band qilmoq, oldindan buyurtma bermoq",
+   "transcription": "/rɪˈzɜːrv/",
+   "example": "I'd like to reserve some rooms for the last weekend in March."
+  },
+  {
+   "term": "verify",
+   "translation": "tasdiqlamoq, to'g'riligini aniqlamoq",
+   "transcription": "/ˈverɪfaɪ/",
+   "example": "We'll send you a card to verify these arrangements."
+  },
+  {
+   "term": "claim",
+   "translation": "talab qilib olmoq, egallamoq",
+   "transcription": "/kleɪm/",
+   "example": "If the rooms haven't been claimed by 6:00 p.m., the reservations may be cancelled."
+  },
+  {
+   "term": "stay over",
+   "translation": "qo'shimcha kun qolmoq, qo'nib qolmoq",
+   "transcription": "/ˌsteɪ ˈoʊvər/",
+   "example": "Some of the guests may want to stay over another day."
+  },
+  {
+   "term": "conference",
+   "translation": "konferensiya, anjuman",
+   "transcription": "/ˈkɑːnfərəns/",
+   "example": "I need a large meeting room for a conference and an exhibit."
+  },
+  {
+   "term": "luxury",
+   "translation": "hashamat, ortiqcha qulaylik",
+   "transcription": "/ˈlʌkʃəri/",
+   "example": "We can't afford such luxury on our limited budget."
+  },
+  {
+   "term": "comparable",
+   "translation": "taqqoslasa bo'ladigan, deyarli teng",
+   "transcription": "/ˈkɑːmpərəbl/",
+   "example": "Our prices are comparable to those at other hotels in the area."
+  },
+  {
+   "term": "limited",
+   "translation": "cheklangan, kam miqdordagi",
+   "transcription": "/ˈlɪmɪtɪd/",
+   "example": "Price is important on our limited budget."
+  },
+  {
+   "term": "occupied",
+   "translation": "band, egallangan",
+   "transcription": "/ˈɑːkjupaɪd/",
+   "example": "Usually the Galaxy Room is occupied every weekend."
+  },
+  {
+   "term": "double",
+   "translation": "ikki kishilik; ikki barobar",
+   "transcription": "/ˈdʌbl/",
+   "example": "There are two beds in a double room."
+  },
+  {
+   "term": "first-class",
+   "translation": "birinchi toifali, eng yaxshi",
+   "transcription": "/ˌfɜːrst ˈklæs/",
+   "example": "All our rooms offer first-class accommodations."
+  },
+  {
+   "term": "pleasure",
+   "translation": "zavq, mamnuniyat",
+   "transcription": "/ˈpleʒər/",
+   "example": "It's been a pleasure to serve you."
+  },
+  {
+   "term": "contest",
+   "translation": "tanlov, musobaqa",
+   "transcription": "/ˈkɑːntest/",
+   "example": "Have you read the bulletin about the art contest?"
+  },
+  {
+   "term": "compete",
+   "translation": "musobaqalashmoq, raqobat qilmoq",
+   "transcription": "/kəmˈpiːt/",
+   "example": "I could never compete in an art show."
+  },
+  {
+   "term": "criticism",
+   "translation": "tanqid",
+   "transcription": "/ˈkrɪtɪsɪzəm/",
+   "example": "An artist must be able to accept public criticism of his work."
+  },
+  {
+   "term": "starving",
+   "translation": "juda och, ochlikdan holsiz",
+   "transcription": "/ˈstɑːrvɪŋ/",
+   "example": "I haven't eaten for hours — I'm starving!"
+  },
+  {
+   "term": "extent",
+   "translation": "daraja, hajm, chegara",
+   "transcription": "/ɪkˈstent/",
+   "example": "The extent of their injuries has not yet been determined."
+  },
+  {
+   "term": "junk",
+   "translation": "keraksiz narsa, chiqindi",
+   "transcription": "/dʒʌŋk/",
+   "example": "That old refrigerator is just a piece of junk."
+  },
+  {
+   "term": "denomination",
+   "translation": "pul birligining nominal qiymati",
+   "transcription": "/dɪˌnɑːmɪˈneɪʃn/",
+   "example": "Bill collects coins of five- and ten-cent denominations."
+  },
+  {
+   "term": "come down with",
+   "translation": "(kasallikka) chalinmoq",
+   "transcription": "/ˌkʌm daʊn wɪð/",
+   "example": "I painted it soon after they came down with chicken pox."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq_single",
+   "prompt": "What did Carol Taylor need to reserve at the Holiday Hotel?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Rooms for her guests and a meeting room for a conference"
+     },
+     {
+      "id": "b",
+      "text": "A table for dinner and a rental car"
+     },
+     {
+      "id": "c",
+      "text": "Two seats on an international flight"
+     },
+     {
+      "id": "d",
+      "text": "A luxury suite with a large-screen TV"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Carol mehmonlar uchun xonalar va konferensiya hamda ko'rgazma uchun katta yig'ilish xonasini band qilmoqchi edi.",
+   "topic_tag": "reservations"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "So'zni to'ldiring: xona hozir hech kim tomonidan ishlatilmayapti.",
+   "payload": {
+    "text_template": "No one is using the room right now; it's not ___.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "occupied"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*Occupied* — band, egallangan degani. Xona bo'sh bo'lsa, u *not occupied* bo'ladi.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "true_false",
+   "prompt": "In the compound noun FRENCH teacher (a teacher who teaches French), the primary stress falls on the first word.",
+   "payload": {
+    "answer": true
+   },
+   "points": 1,
+   "explanation": "Compound noun'da asosiy urg'u birinchi so'zga tushadi; modifier + noun bo'lsa, urg'u otga tushadi (French TEACHer).",
+   "topic_tag": "stress-patterns"
+  },
+  {
+   "type": "matching",
+   "prompt": "So'zlarni o'zbekcha ma'nosi bilan moslang.",
+   "payload": {
+    "pairs": [
+     {
+      "left": "verify",
+      "right": "tasdiqlamoq"
+     },
+     {
+      "left": "luxury",
+      "right": "hashamat"
+     },
+     {
+      "left": "starving",
+      "right": "juda och"
+     },
+     {
+      "left": "junk",
+      "right": "keraksiz narsa"
+     },
+     {
+      "left": "extent",
+      "right": "daraja, hajm"
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "Bu so'zlar dars lug'atidan olingan.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Choose the correct modal: \"Put out that cigarette. You ___ smoke near jet fuel.\"",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "mustn't"
+     },
+     {
+      "id": "b",
+      "text": "don't have to"
+     },
+     {
+      "id": "c",
+      "text": "might not"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "*Must not (mustn't)* taqiqni bildiradi; *don't have to* esa zarurat yo'qligini anglatadi.",
+   "topic_tag": "modals"
+  },
+  {
+   "type": "ordering",
+   "prompt": "So'zlarni to'g'ri tartibda joylashtiring (chastota ifodasi gap oxirida keladi).",
+   "payload": {
+    "items": [
+     {
+      "id": "w1",
+      "text": "I"
+     },
+     {
+      "id": "w2",
+      "text": "eat"
+     },
+     {
+      "id": "w3",
+      "text": "hamburgers"
+     },
+     {
+      "id": "w4",
+      "text": "several"
+     },
+     {
+      "id": "w5",
+      "text": "times"
+     },
+     {
+      "id": "w6",
+      "text": "a"
+     },
+     {
+      "id": "w7",
+      "text": "week"
+     }
+    ],
+    "correct_order": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "points": 1,
+   "explanation": "Chastota iboralari (several times a week) gap oxirida keladi: I eat hamburgers several times a week.",
+   "topic_tag": "frequency"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "To-substitution: infinitiv iborani takrorlamang.",
+   "payload": {
+    "text_template": "Frank has asked me to help him, but I really don't want ___.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "to"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*to help him* iborasi o'rniga faqat *to* qoldiriladi — bu to-substitution.",
+   "topic_tag": "to-substitution"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "One whose profession is typing is called a ___.",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "typist"
+     },
+     {
+      "id": "b",
+      "text": "typer"
+     },
+     {
+      "id": "c",
+      "text": "typeist"
+     },
+     {
+      "id": "d",
+      "text": "typian"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "*-ist* qo'shilishidan oldin oxirgi *e* tushib qoladi: type + -ist = typist.",
+   "topic_tag": "suffix-ist"
+  }
+ ]
+}

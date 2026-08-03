@@ -28,13 +28,42 @@ _ALLOWED: dict[str, MediaKind] = {
 }
 
 
+# libmagic MPEG kadr sinxronini topishi uchun ID3 tegidan (muqova rasmi bilan
+# bir necha o'n KB bo'lishi mumkin) oshib ketadigan buferga muhtoj.
+_SNIFF_BYTES = 256 * 1024
+
+
+def _signature_mime(head: bytes) -> str | None:
+    """Magic bayt imzosi bo'yicha tur — libmagic 'octet-stream' degan holatlar uchun."""
+    if head[:3] == b"ID3" or (len(head) > 1 and head[0] == 0xFF and head[1] & 0xE0 == 0xE0):
+        return "audio/mpeg"
+    if head[:4] == b"RIFF" and head[8:12] == b"WAVE":
+        return "audio/wav"
+    if head[:4] == b"OggS":
+        return "audio/ogg"
+    if head[:4] == b"\x1aE\xdf\xa3":  # Matroska/WebM
+        return "video/webm"
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+        return "image/webp"
+    if head[4:8] == b"ftyp":
+        return "video/mp4"
+    if head[:8] == b"\x89PNG\r\n\x1a\n":
+        return "image/png"
+    if head[:3] == b"\xff\xd8\xff":
+        return "image/jpeg"
+    return None
+
+
 def _sniff_mime(head: bytes, fallback: str) -> str:
     try:
         import magic
 
-        return magic.from_buffer(head, mime=True)
+        detected = magic.from_buffer(head, mime=True)
     except Exception:
-        return fallback
+        detected = fallback
+    if detected in ("application/octet-stream", "text/plain", "", None):
+        return _signature_mime(head) or fallback
+    return detected
 
 
 class MediaService:
@@ -56,7 +85,7 @@ class MediaService:
                 "Fayl juda katta", details={"max_mb": settings.max_upload_mb}
             )
 
-        content_type = _sniff_mime(data[:2048], declared_content_type)
+        content_type = _sniff_mime(data[:_SNIFF_BYTES], declared_content_type)
         kind = _ALLOWED.get(content_type)
         if kind is None:
             raise ValidationError(

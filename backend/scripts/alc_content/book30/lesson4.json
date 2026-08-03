@@ -1,0 +1,476 @@
+{
+  "book": 30,
+  "lesson": 4,
+  "title": "I Know How You Must Feel",
+  "title_uz": "Qanday his qilayotganingizni tushunaman",
+  "skill": "speaking",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I Know How You Must Feel\n\nBu darsda hamdardlik bildirish va unga javob qaytarishni o'rganamiz. Lug'at ikki mavzuni qamrab oladi: ta'ziya-hamdardlik hamda davlat boshqaruvi (konstitutsiya, senator, hokim). Grammatikada perfekt gerundiy va perfekt infinitiv, ot vazifasidagi sifatlar va olmoshlar moslashuvi ko'rib chiqiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** sympathy and condolence; government\n- **Grammar:** perfect infinitives (*to have + past participle*) and perfect gerunds (*having + past participle*); adjectives used as nouns; pronoun and possessive adjective agreement\n- **Function:** expressing and responding to sympathy\n- **Speaking:** suprasegmentals — thought groups and rising/falling terminal juncture\n- **Reading:** previewing a text (SQ3R-type approach)\n\n**Asosiy tuzilmalar:**\n\n- The thief regretted **having stolen** the money.\n- The class seems **to have been dismissed** early.\n- Caring for **the poor** is one of the responsibilities of religion.\n- Anyone who comes into the building must identify **himself or herself**."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\n**Verbs (fe'llar)**\n\n- burn/burnt/burnt down — yonib kul bo'lmoq\n- deserve — loyiq bo'lmoq, haqqi bo'lmoq\n- pass — qabul qilmoq (qonunni); vafot etmoq (*pass away*)\n- run/ran/run for — nomzodini qo'ymoq\n- send/sent/sent for — chaqirtirmoq, chaqirib olmoq\n- set/set/set about — kirishmoq, boshlamoq\n\n**Nouns (otlar)**\n\n- accord — kelishuv, rozilik\n- amendment — tuzatish (qonunga)\n- condolence — ta'ziya\n- constitution — konstitutsiya\n- democracy — demokratiya\n- king / queen — qirol / qirolicha\n- mayor — shahar hokimi\n- office — lavozim, mansab\n- religion — din\n- senator — senator\n- service — marosim; xizmat\n- sympathy — hamdardlik\n\n**Other (sifat va iboralar)**\n\n- astonished / astonishing — hayratlangan / hayratlanarli\n- shocked / shocking — larzaga kelgan / larzaga soladigan\n- tragic — fojiali\n- religious — diniy\n- in connection with — ...bilan bog'liq ravishda\n- with respect to — ...ga nisbatan, ...haqida\n- for lack of — ...yetishmagani sababli\n- for the sake of — ...uchun, ...xotirasi uchun\n- back on one's feet — oyoqqa turmoq, sog'ayib ketmoq\n- give/gave/given a ring — qo'ng'iroq qilmoq\n- It's a shame that... / What a shame that... — afsuski..."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Everyone offered their sympathy\n\nAt the religious service following the death of her husband George, Ellie May Jones received many expressions of condolence from her friends. Later she also received many letters of sympathy from friends and relatives who were too far away from Hicksville to attend George's funeral service. Here is one of the letters which arrived several months later, from Ellie's sister, whom she hasn't seen for years.\n\n*funeral = a ceremony honoring someone who has died*\n\n### Agnes's letter\n\nDear Ellie May,\n\nI was shocked to hear of George's death. How tragic that the barn burned down with George in it! He didn't deserve such a terrible end. Is it true that George died for the sake of some animals? How astonishing!\n\nIt's a shame that he didn't hire licensed electricians to wire the barn. His life was tragically shortened for lack of a professional wiring job. What a shame that George didn't recognize what could happen by being stingy!\n\nI tried to give you a ring as soon as I learned of George's tragic passing away, but I was not able to reach you by phone. Perhaps you have moved. Please don't hesitate to send for me if I can help you get back on your feet. I'm sure that your religion has been a comfort to you in dealing with your shocking loss.\n\nWrite soon and tell me all the news in connection with your new life without George.\n\nYour loving sister,\nAgnes\n\n### True or false?\n\n- A forest fire burns down trees. — **T**\n- If something funny happens, we say it is tragic. — **F**\n- Sometimes one's religion can be comforting in times of trouble. — **T**\n- When a person who has been sick gets well, we say she's back on her feet. — **T**\n- When you answer the phone, you give someone a ring. — **F**\n- We write a letter of condolence to someone who gets a promotion. — **F**\n- If someone is injured in a car wreck, send for an ambulance. — **T**\n- We say \"It's a shame\" when something makes us happy. — **F**\n- If you get what you deserve, you have received fair treatment. — **T**\n- An astonishing sight usually attracts a crowd. — **T**\n\n### Bir xil ma'noli so'zni toping\n\n- The news was astonishing. -> The news was **shocking**.\n- Ellie May will recover in no time. -> Ellie May will **be back on her feet** in no time.\n- The religious ceremony was held in the auditorium. -> The religious **service** was held in the auditorium.\n- Agnes couldn't telephone Ellie May. -> Agnes couldn't **give** Ellie May **a ring**.\n- It's a shame that the barn was destroyed by fire. -> It's a shame that the barn **burned down**.\n- For want of transportation, they walked home. -> **For lack of** transportation, they walked home.\n- Capt Harris did research in relation to the history of the battalion. -> ...**in connection with** the history of the battalion.\n- Ben stopped smoking for the good of his health. -> Ben stopped smoking **for the sake of** his health."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "sympathy",
+          "uz": "hamdardlik"
+        },
+        {
+          "en": "condolence",
+          "uz": "ta'ziya"
+        },
+        {
+          "en": "tragic",
+          "uz": "fojiali"
+        },
+        {
+          "en": "shocked",
+          "uz": "larzaga kelgan"
+        },
+        {
+          "en": "astonishing",
+          "uz": "hayratlanarli"
+        },
+        {
+          "en": "deserve",
+          "uz": "loyiq bo'lmoq"
+        },
+        {
+          "en": "burn down",
+          "uz": "yonib kul bo'lmoq"
+        },
+        {
+          "en": "send for",
+          "uz": "chaqirtirmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Kings, queens and the Constitution\n\n### Kings and queens\n\nKing is the title given to a man who governs a country with complete authority. But in some countries, the king's power is limited by a constitution (a body of laws). When a king dies, the position of king is passed on to his son or another of his close relatives. If a king has a daughter but no sons, she replaces her father. She is called a queen. This title also refers to the wife of a king.\n\n### The Constitution\n\nThe Constitution is the fundamental law of the United States. The oldest working constitution in the world, it has provided a structure for American government for over 200 years. It clearly states that the powers of government are given by the people and that certain rights, defined in the first ten amendments (changes) and called the Bill of Rights, cannot be taken away. These rights belong to everyone from birth.\n\nTwenty-seven amendments to the Constitution have been added since it was written in 1787. The 22nd Amendment, passed in 1951, limits to eight the number of years anyone can hold the office of President. This means that a person can run for President only two times.\n\nIn a democracy, the people of the country are often represented by elected officials. Article 1 of the Constitution establishes a legislative body called the Senate and says that each state will elect two Senators to serve for six years. The Senate is responsible for passing laws. There is no limit with respect to the number of times someone may run for the office of Senator.\n\n### Savollar\n\n1. What is a constitution?\n2. What is an amendment?\n3. What is the job of a senator?\n4. What is a democracy?\n5. If someone wants to be elected to a political office, what must they first do?\n6. What is another way to say \"concerning\"?\n7. If a law is accepted by the legislature, what do we say about the law?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Law is her profession\n\nMary Alice has been in public office since the year she graduated from law school. She set about earning a place in government while the ink on her diploma was still wet. She was elected to the city council when she was 24 and became mayor of Johnson City two years later. She ran for the office of state senator after filling the office of mayor (the head of the city government) for just three years. Mary Alice comes from a family of energetic folks.\n\nThe older residents of Johnson City were surprised, even astonished, when Mary Alice ran for senator. They had hardly gotten used to having Mary Alice run the Johnson City government, when she was on her way to the state capital to write laws for the whole state. They remembered her as a pretty young girl who was chosen rodeo queen while she was a junior in high school.\n\nIn the Senate, Mary Alice wrote an amendment to the state constitution with respect to the salaries of state judges and legislators. It was passed by the voters because more than two-thirds of them were in accord with Mary Alice's amendment.\n\n*ink = a liquid writing material*\n\n### Savol tuzing\n\nQuyidagi gaplarga savol tuzing va tagi chizilgan so'zlar o'rniga yangi lug'atdan foydalaning.\n\n1. She **began to earn** a place in government soon after law school. -> When did she **set about** earning a place in government?\n2. Mary Alice was **the head of the city government** for three years. -> How long was Mary Alice **mayor**?\n3. More than two-thirds of the voters **agreed with** her amendment. -> How many voters were **in accord with** her amendment?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Perfect gerunds and perfect infinitives\n\n**Perfect gerundiy** va **perfect infinitiv** asosiy fe'ldan OLDIN sodir bo'lgan harakat yoki holatni bildiradi. Ular *have* fe'lining gerundiy/infinitiv shakli + sifatdosh (past participle) yordamida yasaladi va aniq yoki majhul nisbatda bo'ladi.\n\n### Active voice\n\n**Perfect gerund: having + past participle**\n\n- She was angry about **having missed** her flight.\n- John was concerned about **having misplaced** his keys.\n\n**Perfect infinitive: to have + past participle**\n\n- The student wanted **to have completed** the homework before midnight.\n- The patient claimed **to have taken** all the medicine.\n\n### Passive voice\n\n**Perfect gerund: having been + past participle**\n\n- He was embarrassed about **having been arrested**.\n- The man could not tolerate **having been judged** guilty.\n\n**Perfect infinitive: to have been + past participle**\n\n- The class seems **to have been dismissed** early.\n- The pills appear **to have been put** in the refrigerator.\n\n### Misollar\n\n1. Thomas is thankful for **having been allowed** to drive his dad's BMW to Mexico City.\n2. Mary makes many mistakes in grammar in spite of **having graduated** from college with a four point average.\n3. The thief regretted **having stolen** the money.\n4. **Having eaten** too much caused Bill to become sick.\n5. We are lucky **to have had** good weather all week.\n6. I would have given my life **to have saved** hers.\n7. Tom appears **to have been injured** in the football game.\n8. The books **to have been reprinted** were found in the closet.\n\n### Sam\n\nSam hopes **to have completed** all the work on his current project by the end of the week. If he does that, he expects to receive a bonus in his paycheck. He had planned **to have finished** the work before this week. But that didn't happen. **Having caught** the flu caused him to get far behind in his work. He's sorry about not **having been able** to earn the bonus.\n\n### To'ldiring\n\n- Sylvia never complained in spite of **having been denied** a promotion.\n- The captain disliked **having been interrupted**.\n- The boy admitted **having eaten** the candy.\n- The students were pleased **to have been given** a holiday.\n- Floyd now appears **to have been** a spy all along."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "SYMPATHY",
+          "uz": "hamdardlik"
+        },
+        {
+          "en": "TRAGIC",
+          "uz": "fojiali"
+        },
+        {
+          "en": "DESERVE",
+          "uz": "loyiq bo'lmoq"
+        },
+        {
+          "en": "SENATOR",
+          "uz": "senator"
+        },
+        {
+          "en": "MAYOR",
+          "uz": "shahar hokimi"
+        },
+        {
+          "en": "SERVICE",
+          "uz": "marosim"
+        },
+        {
+          "en": "RELIGION",
+          "uz": "din"
+        },
+        {
+          "en": "AMENDMENT",
+          "uz": "tuzatish"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Function: Expressing and responding to sympathy\n\nHamdardlik bildirish — boshqa odamning qayg'usini bo'lishish. Kimdir baxtsiz hodisaga uchraganda, moliyaviy zarar ko'rganda, yaqinini yo'qotganda, kasal bo'lganda yoki umidi puchga chiqqanda hamdardlik bildiramiz.\n\n### Hamdardlik bildirish\n\n- I am (was) sorry about... / I was sorry to hear about...\n- I'm sorry that... / I'm so sorry to hear about... / I'm so sorry that...\n- I was shocked to hear about...\n- Too bad that...\n- I want you to know how sorry I am about...\n- I can't tell you how sorry I am that...\n\n### Tushunish bildirish\n\n- I know your feelings. / I know how you feel.\n- I understand how you (must) feel.\n- I understand what you're going through.\n\n### Yordam taklif qilish\n\n- Is there anything I can do for you?\n- Please let me know if there is anything I can do.\n- I'll be more than glad to help you.\n- Please call if you need me. / I'll be here if you need me.\n- Please don't hesitate to call on me if there's something I can do.\n- If I can help you in any way, let me know / just call / just ask.\n\n### Javob qaytarish\n\n- Thanks a lot. / Thank you very much.\n- I'll call if I need you. Thanks.\n- It's very nice of you to offer to help.\n- Thanks for your support.\n- I appreciate your thoughtfulness (kindness, concern, understanding).\n- Thank you for your kindness.\n- Thanks for being so kind (thoughtful, understanding).\n\n### Dialoglar\n\n**Joe:** I was really sorry to hear about your accident. Is there anything I can do for you?\n**Jerry:** Thanks, Joe. I appreciate your concern. I think everything's going to be all right. If not, I'll let you know.\n\n**Mary:** I was truly sorry to hear about your aunt. She was a wonderful person, and I'll really miss her. I'll be here if you need me.\n**Jean:** Thank you very much.\n\n**Dot:** I understand what you're going through. My brother passed away two years ago, and it was hard to accept his sudden passing. Is there anything I can do for you?\n**Lil:** Thanks for being here for me, Dot. I appreciate your thoughtfulness.\n\n**Jerry:** I understand how you must feel. You should have gotten that promotion.\n**Joe:** It's kind of you to say that, Jerry. Thanks for your support.\n\n**Betty:** Too bad that your vacation had to be postponed. I know how much you wanted to go to Australia. Maybe next year, huh?\n**Jill:** Yeah, I hope so. Thanks for being so kind.\n\n**Jack:** I understand how angry you must feel. Five thousand dollars is a lot of money to lose on a deal like that. Is there anything I can do for you?\n**Jim:** It's nice of you to offer to help. Maybe you know the name of a good lawyer I could contact.\n**Jack:** Here. You can call Dave Lang. He's very good.\n**Jim:** Thanks, Jack. I appreciate your kindness."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Thought groups and intonation\n\nGapni ma'noli guruhlarga bo'lib, pauza bilan o'qing. Ovoz darak gap va wh-savol oxirida pasayadi, yes/no savol oxirida ko'tariladi.\n\n1. The tornado destroyed many buildings. *(pasayadi)*\n2. Even though there was a flaw in the material, / Mary decided to keep the blouse. *(pasayadi / pasayadi)*\n3. Could you empty the trash after dinner? *(ko'tariladi)*\n4. Unless they open the doors, / we won't be able to start class on time.\n5. Is Mr. Stevens the new supervisor? *(ko'tariladi)*\n6. He didn't hear the alarm, / so he was late for work.\n7. David washed the car, / but he didn't wax it.\n8. Will he plant the corn if the rain stops? *(ko'tariladi)*\n9. Where did you buy your new car? *(pasayadi)*\n10. Do you want coffee, / or do you prefer tea? *(ko'tariladi / pasayadi)*\n\n### O'zingiz o'qing\n\n1. What course of action did they take to solve the problem?\n2. When we were in Austin, we visited the state capitol.\n3. The students listened to the tapes, and then completed the written exercises.\n4. It was raining very hard, yet he refused to take an umbrella.\n5. Although they advertised the car in the classified section, they were unable to sell it.\n6. If this treatment doesn't help, they'll have to call in a specialist.\n7. He had to learn three languages, or the company wouldn't hire him.\n8. Did the instructor encourage the students to participate in class?\n9. Tim likes to play soccer, but he doesn't like to play American football."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjectives used as nouns\n\nSifatlar ba'zan **ot** vazifasida ishlatilib, shu belgiga ega odamlar guruhini bildiradi: *the poor* (kambag'allar). Millatni bildiruvchi, odatda **-ese** yoki **-ish** bilan tugaydigan sifatlar ham shunday ishlatiladi: *the Chinese, the English*. Bunday holda ular doim **ko'plik** kesim oladi.\n\n### Misollar\n\n1. \"The beautiful people\" refers to **the young** and **the wealthy**, who seem always to lead exciting lives.\n2. Caring for **the poor** is one of the responsibilities of religion.\n3. He spends a lot of his time visiting **the sick** since he retired from the military.\n4. An old saying states, \"Only **the good** die young.\"\n5. Our national song calls the United States \"the land of **the free** and the home of **the brave**.\"\n6. After the battle, **the dead** were buried and **the wounded** were sent home.\n7. The fire fighters had a difficult time reaching the fire because of **the curious** who crowded around the accident scene.\n8. **The missing** in action are the cause of many tears back home.\n\n### Shunday ishlatiladigan sifatlar\n\nbeautiful, blind, brave, clever, courageous, dead, deaf (hearing-impaired), disabled, elderly, famous, great, guilty, handicapped, homeless, hungry, injured, innocent, intelligent, living, poor, proud, rich, sick, strong, ugly, uneducated, unemployed, uninformed, weak, wealthy, wounded, young\n\n### Abstract qualities\n\nSifatlar mavhum tushunchani bildirish uchun ham ot bo'lib keladi: *good, evil, absurd, expected, impossible, mysterious, obvious, possible, supernatural, unexpected, unknown*.\n\n1. A sign in a printing shop reads: \"**The possible** we do in an hour; **the impossible** takes a little longer.\"\n2. The radio play takes as its subject the world of **the supernatural**.\n3. Most people try to prepare for **the unexpected** by keeping some extra cash on hand.\n4. The class is producing a drama from the theater of **the absurd**.\n5. In \"Julius Caesar\": \"**The evil** men do lives after them; **the good** is oft interred with their bones.\"\n6. \"**The long** and **the short** of it\" means the core of the matter.\n7. \"From **the sublime** to **the ridiculous**\" means from a high point to a low point."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Pronoun and possessive adjective agreement\n\nOlmoshlar va egalik sifatlari o'zi ishora qilayotgan ot yoki noaniq olmosh bilan **son, shaxs va jins** jihatidan moslashishi kerak.\n\n### Pronoun forms\n\n**Birlik:** I / me / my / mine / myself; you / you / your / yours / yourself; she / her / her / hers / herself; he / him / his / his / himself; it / it / its / — / itself\n\n**Ko'plik:** we / us / our / ours / ourselves; you / you / your / yours / yourselves; they / them / their / theirs / themselves\n\n### Misollar\n\n1. Just one breath of mustard gas can burn the lining of a soldier's lungs and cause painful blisters to form on **his or her** face and body.\n2. Anyone who comes into the building must identify **himself or herself**.\n3. Betty is from Chicago, where **she** has lived for many years.\n4. The major bought **his** wife a watch for **her** birthday.\n5. Would you please help **yourself** to refreshments?\n6. Someone has left **his or her** car in the colonel's space.\n\n### Tornado Tom\n\n**Reporter:** General, would you please comment on your recent campaign in the desert? What was your basic strategy?\n**Gen Tom:** Our military didn't want the enemy to know what **we** were planning, and so, first of all, we took out **his** air force.\n**Reporter:** What do you mean, you \"took out his air force\"?\n**Gen Tom:** I mean **we** destroyed 90% of **his** planes. And after **we** had taken out **his** ability to see what **we** were doing, **we** moved **our** armored divisions to the west and north.\n**Gen Tom:** Now, **he** was expecting **us** to make an amphibious landing on the seacoast. And to sustain that belief, **we** had massed **our** ships off the coast.\n**Reporter:** If **he** had pulled out **his** chemical weapons, how would you have responded?\n**Gen Tom:** We expected that **he** might use chemical weapons, and so **we** were prepared for **their** use against **our** troops.\n\n*amphibious = using boats that can operate on sea and land*\n\n### Her Highness, the Queen\n\nQuyidagi xatboshida takrorlangan otlarni olmoshlar bilan almashtiring:\n\nThe queen of Xanadu, Awa, has been the head of **her** country since the death of **her** husband, Cane. While **he** was king, **she** made many decisions of state, so it seemed only natural that **she** should rule after **his** death. **She** was a strong queen, and all of **her** people loved **her** and supported **her** loyally."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: College admissions policies\n\nAvval matnni ko'zdan kechiring: sarlavha, har bir xatboshining bosh gapi va oxiridagi savollar. So'ng to'liq o'qib, savollarga javob bering.\n\nColleges and universities are categorized into four levels based on their requirements for admission.\n\nSome community and four-year state colleges have an **open-door policy**. They admit anyone who applies and offer remedial courses to those who are deficient in one or more academic areas.\n\nThe majority of colleges have admission policies that are **minimally selective**. They admit high school graduates who have earned a minimum of twelve academic units. College entrance scores are used to place students in appropriate courses, but are not required for admission. These students usually have entrance scores that run below the average national samples of college-bound students. The dropout rate is sometimes as high as sixty to seventy percent among first and second year students.\n\nAnother two hundred to three hundred colleges follow **selective** admissions policies. They expect students to have earned at least sixteen units of academic work which include the required English, mathematics, science and social studies courses. Students accepted to these colleges are ranked in the upper half of their secondary school classes. Their college entrance scores are above average, and the dropout rate is less than twenty percent.\n\nAbout one hundred universities have a **competitive** admissions policy. They select the applicants in much the same way as the selective colleges do, but they require higher college entrance scores. Most of the students applying to these universities rank in the top ten percent of all college-bound students. The competition is so great that each applicant finds himself competing against five other equally qualified students. Because many students qualify academically, the universities have found it necessary to consider non-intellectual factors such as an applicant's participation in community activities. Interestingly enough, the dropout rate at these universities is below five percent.\n\n### Savollar\n\n1. What type of college will a student most likely apply to if he has been out of school for several years and wants to take a basic algebra course?\n2. What kind of admissions policy does a university have if students are placed in courses based on their college entrance scores?\n3. What kind of college is a student attending if he was selected on the basis of above average entrance scores and ranked in the upper half of his high school class?\n4. What kind of college or university do intelligent, highly motivated students apply to?\n\n### Enrichment: desert / dessert\n\nBu ikki so'z o'xshash ko'rinadi, lekin ma'nosi va urg'usi boshqacha:\n\n- **desert** (de-SERT) — fe'l, \"tashlab ketmoq\": *The soldiers who deserted their post were put in prison.*\n- **desert** (DES-ert) — ot, \"cho'l\": *It very seldom rains in the desert.*\n- **dessert** (des-SERT) — ot, \"shirinlik\": *I usually eat fruit for dessert.*\n\n**Idiom: pick up the pieces** — og'ir yo'qotishdan keyin o'zini qo'lga olib, hayotni davom ettirmoq. *Ellie May is picking up the pieces of her life now that her husband, George, is dead.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I was sorry to hear about your accident.",
+        "Is there anything I can do for you?",
+        "The thief regretted having stolen the money.",
+        "Caring for the poor is a responsibility.",
+        "Each state will elect two senators.",
+        "She ran for the office of state senator."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, act out a dialog for each situation: (1) Your best friend's mother just died. (2) Your brother had a terrible accident and destroyed his car. (3) Your cousin fell and broke his arm and is in the hospital. (4) Your best friend's dad was not promoted to captain. (5) Your neighbor hurt his back and cannot work for six weeks. Bir kishi hamdardlik bildirsin va yordam taklif qilsin, ikkinchisi javob qaytarsin. Har safar YANGI ibora ishlating.",
+      "reference": "A: I was shocked to hear about your mother. I understand what you're going through. Is there anything I can do for you? B: Thank you very much. I appreciate your concern. A: Please don't hesitate to call on me if there's something I can do. B: It's very nice of you to offer to help. I'll call if I need you. A: Too bad that your father wasn't promoted. I know how disappointed he must feel. B: Thanks for being so kind. He'll try again next year."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short letter of sympathy (8-10 sentences) to a friend who has lost a family member, like Agnes's letter in this lesson. Xatda kamida beshta yangi so'z yoki iborani ishlating: condolence, tragic, shocked, deserve, for the sake of, in connection with, back on one's feet, give a ring, It's a shame that... Xatni 'Dear ...' bilan boshlab, yordam taklifi bilan yakunlang."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "sympathy",
+      "translation": "hamdardlik",
+      "transcription": "/ˈsɪmpəθi/",
+      "example": "She received many letters of sympathy from friends and relatives."
+    },
+    {
+      "term": "condolence",
+      "translation": "ta'ziya",
+      "transcription": "/kənˈdoʊləns/",
+      "example": "Ellie May Jones received many expressions of condolence from her friends."
+    },
+    {
+      "term": "tragic",
+      "translation": "fojiali",
+      "transcription": "/ˈtrædʒɪk/",
+      "example": "I tried to give you a ring as soon as I learned of George's tragic passing away."
+    },
+    {
+      "term": "shocked",
+      "translation": "larzaga kelgan, hayratda qolgan",
+      "transcription": "/ʃɑːkt/",
+      "example": "Tony was shocked when he learned his son was involved in the accident."
+    },
+    {
+      "term": "astonishing",
+      "translation": "hayratlanarli",
+      "transcription": "/əˈstɑːnɪʃɪŋ/",
+      "example": "An astonishing sight usually attracts a crowd."
+    },
+    {
+      "term": "deserve",
+      "translation": "loyiq bo'lmoq, haqqi bo'lmoq",
+      "transcription": "/dɪˈzɜːrv/",
+      "example": "He didn't deserve such a terrible end."
+    },
+    {
+      "term": "burn down",
+      "translation": "yonib kul bo'lmoq",
+      "transcription": "/ˌbɜːrn ˈdaʊn/",
+      "example": "How tragic that the barn burned down with George in it!"
+    },
+    {
+      "term": "send for",
+      "translation": "chaqirtirmoq, chaqirib olmoq",
+      "transcription": "/ˈsend fɔːr/",
+      "example": "Please don't hesitate to send for me if I can help you."
+    },
+    {
+      "term": "give a ring",
+      "translation": "qo'ng'iroq qilmoq",
+      "transcription": "/ˌɡɪv ə ˈrɪŋ/",
+      "example": "I tried to give you a ring, but I was not able to reach you by phone."
+    },
+    {
+      "term": "back on one's feet",
+      "translation": "oyoqqa turmoq, sog'ayib ketmoq",
+      "transcription": "/ˌbæk ɑːn wʌnz ˈfiːt/",
+      "example": "Follow the doctor's advice, and you'll soon be back on your feet."
+    },
+    {
+      "term": "for the sake of",
+      "translation": "...uchun, ...xotirasi uchun",
+      "transcription": "/fɔːr ðə ˈseɪk əv/",
+      "example": "Ben stopped smoking for the sake of his health."
+    },
+    {
+      "term": "for lack of",
+      "translation": "...yetishmagani sababli",
+      "transcription": "/fɔːr ˈlæk əv/",
+      "example": "His life was shortened for lack of a professional wiring job."
+    },
+    {
+      "term": "in connection with",
+      "translation": "...bilan bog'liq ravishda",
+      "transcription": "/ɪn kəˈnekʃn wɪð/",
+      "example": "Tell me all the news in connection with your new life."
+    },
+    {
+      "term": "religion",
+      "translation": "din",
+      "transcription": "/rɪˈlɪdʒən/",
+      "example": "I'm sure that your religion has been a comfort to you."
+    },
+    {
+      "term": "service",
+      "translation": "marosim; xizmat",
+      "transcription": "/ˈsɜːrvɪs/",
+      "example": "The religious service was held in the auditorium."
+    },
+    {
+      "term": "constitution",
+      "translation": "konstitutsiya",
+      "transcription": "/ˌkɑːnstɪˈtuːʃn/",
+      "example": "The Constitution is the fundamental law of the United States."
+    },
+    {
+      "term": "amendment",
+      "translation": "tuzatish (qonunga)",
+      "transcription": "/əˈmendmənt/",
+      "example": "Twenty-seven amendments have been added since it was written in 1787."
+    },
+    {
+      "term": "democracy",
+      "translation": "demokratiya",
+      "transcription": "/dɪˈmɑːkrəsi/",
+      "example": "In a democracy, the people are often represented by elected officials."
+    },
+    {
+      "term": "senator",
+      "translation": "senator",
+      "transcription": "/ˈsenətər/",
+      "example": "Each state will elect two senators to serve for six years."
+    },
+    {
+      "term": "mayor",
+      "translation": "shahar hokimi",
+      "transcription": "/ˈmeɪər/",
+      "example": "She became mayor of Johnson City two years later."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"Tell Ellie how sorry I am that her husband died. Give her my ___.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "condolences"
+          },
+          {
+            "id": "b",
+            "text": "religions"
+          },
+          {
+            "id": "c",
+            "text": "amendments"
+          },
+          {
+            "id": "d",
+            "text": "services"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Condolences' - ta'ziya. Yaqinini yo'qotgan odamga 'Give her my condolences' deb hamdardlik bildiriladi.",
+      "topic_tag": "sympathy"
+    },
+    {
+      "type": "true_false",
+      "prompt": "We write a letter of condolence to someone who gets a promotion.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Noto'g'ri. Ta'ziya xati (letter of condolence) qayg'uli hodisa, ayniqsa yaqin kishining vafoti munosabati bilan yoziladi. Lavozimga ko'tarilgan odamni tabriklaymiz.",
+      "topic_tag": "sympathy"
+    },
+    {
+      "type": "true_false",
+      "prompt": "When a person who has been sick gets well, we say she's back on her feet.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. 'Back on one's feet' - sog'ayib, oyoqqa turmoq.",
+      "topic_tag": "idioms"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a perfect gerund: \"The thief regretted ___ stolen the money.\"",
+      "payload": {
+        "text_template": "The thief regretted ___ stolen the money.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "having"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Perfekt gerundiy: having + sifatdosh. U asosiy fe'ldan oldin sodir bo'lgan harakatni bildiradi.",
+      "topic_tag": "perfect_gerund"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a passive perfect infinitive: \"The class seems ___ ___ been dismissed early.\"",
+      "payload": {
+        "text_template": "The class seems ___ ___ been dismissed early.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "to"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "have"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Majhul perfekt infinitiv: to have been + sifatdosh (to have been dismissed).",
+      "topic_tag": "perfect_infinitive"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each situation with an appropriate expression of sympathy.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "Mark's watch was stolen.",
+            "right": "Too bad that your watch was stolen."
+          },
+          {
+            "left": "Tom's uncle passed away.",
+            "right": "I was shocked to hear about your uncle's death."
+          },
+          {
+            "left": "John failed the test.",
+            "right": "Too bad you didn't pass the test. I understand how disappointed you must feel."
+          },
+          {
+            "left": "Lt Rios has a terrible headache.",
+            "right": "I'm so sorry that you have a headache."
+          },
+          {
+            "left": "Tim's flight was canceled.",
+            "right": "I understand how disappointed you must feel."
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Har bir vaziyatga mos hamdardlik iborasi tanlanadi: yo'qotish uchun 'I was shocked to hear...', kichikroq noqulaylik uchun 'Too bad that...'.",
+      "topic_tag": "sympathy"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct form: \"In this country ___ receive monetary assistance.\"",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "people poor"
+          },
+          {
+            "id": "b",
+            "text": "the poor"
+          },
+          {
+            "id": "c",
+            "text": "the people poor"
+          },
+          {
+            "id": "d",
+            "text": "poor"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Sifat ot vazifasida kelganda 'the' bilan ishlatiladi va ko'plik kesim oladi: the poor receive.",
+      "topic_tag": "adjectives_as_nouns"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make an expression of sympathy.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "was"
+          },
+          {
+            "id": "w3",
+            "text": "sorry"
+          },
+          {
+            "id": "w4",
+            "text": "to hear"
+          },
+          {
+            "id": "w5",
+            "text": "about"
+          },
+          {
+            "id": "w6",
+            "text": "your accident"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "Standart qolip: I was sorry to hear about + hodisa. Bu hamdardlik bildirishning eng keng tarqalgan iborasi.",
+      "topic_tag": "sympathy"
+    }
+  ]
+}

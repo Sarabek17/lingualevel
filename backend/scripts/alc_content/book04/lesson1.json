@@ -1,0 +1,284 @@
+{
+  "book": 4,
+  "lesson": 1,
+  "title": "Sports and Games",
+  "title_uz": "Sport va o'yinlar",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Sports and Games — Sport va o'yinlar\n\nBu darsda sport turlari va o'yinlar haqida gaplashishni, o'tgan zamon (simple past) qoidali fe'llarini, *-ed* qo'shimchasining talaffuzini, o'tgan zamon vaqt iboralarini hamda inkor gaplar va savollarni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — sport, o'yinlar va Amerika shaharlari\n- Dialogs — birga sport o'ynashga taklif qilish\n- Grammar — simple past (qoidali fe'llar), inkor gaplar, yes/no savollar\n- Pronunciation — *-ed* qo'shimchasi: /t/, /d/, /ɪd/\n- Vocabulary — o'tgan zamon vaqt iboralari; *Let's go downtown*\n- Reading — jadval va grafikdan ma'lumot topish\n- Listening — eslatma yozish va diktant"
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary — Yangi so'zlar\n\nAvval darsning yangi so'zlari bilan tanishing.\n\n**Otlar (nouns):** *ball, baseball, basketball, break, city (cities), downtown, football (pro football), game, restaurant, show, soccer, sport, team, tennis, town, visit*\n\n**Fe'llar (verbs):** *clean → cleaned (up), cook → cooked, do → did, end → ended, like → liked (to), live → lived, play → played, start → started (to), visit → visited*\n\n**Boshqa so'zlar:** *again, all, long, downtown*\n\n**Shaharlar:** *Chicago, Dallas, Georgetown, Houston, Los Angeles, New York, San Antonio, Washington*\n\n**Foydali iboralar:**\n- I visited two American cities. How about you?\n- I didn't visit New York City. What about you?\n- Did you watch a baseball game? — Yes, I did. / No, I didn't.\n- How's it going?\n- Let's get together. How about Saturday?"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 1, new vocabulary (2).mp3",
+      "transcript": "Lesson 1, new vocabulary. Nouns: ball, baseball, basketball, break, city, cities, downtown, football, game, restaurant, show, soccer, sport, team, tennis, town, visit. Verbs: clean, cleaned up; cook, cooked; do, did; end, ended; like, liked; live, lived; play, played; start, started; visit, visited. Other words: again, all, long, downtown."
+    },
+    {
+      "type": "text",
+      "md": "## Talking about sports and games — Sport haqida suhbat\n\nJoe va Paul qayerdan ekanliklari va sport haqida suhbatlashmoqda. Dialogni o'qing va yangi so'zlarga e'tibor bering.\n\n**Joe:** Where are you from?\n**Paul:** Germany. How about you?\n**Joe:** I'm from Georgetown. I lived there for 20 years. Now I live in Chicago.\n**Paul:** Georgetown? I visited three American cities last year: New York, Washington, and Chicago. Is Georgetown near them?\n**Joe:** No, it's a town in Texas. It's near San Antonio, Houston, and Dallas. Did you like Chicago?\n**Paul:** Yes, I liked the restaurants there. I want to go there again. Hey, I know Dallas. They play pro football there."
+    },
+    {
+      "type": "audio",
+      "file": "page 3, vocabulary (1).mp3",
+      "transcript": "Joe: Where are you from? Paul: Germany. How about you? Joe: I'm from Georgetown. I lived there for 20 years. Now I live in Chicago. Paul: Georgetown? I visited three American cities last year: New York, Washington, and Chicago. Is Georgetown near them? Joe: No, it's a town in Texas. It's near San Antonio, Houston, and Dallas. Did you like Chicago? Paul: Yes, I liked the restaurants there. I want to go there again. Hey, I know Dallas. They play pro football there."
+    },
+    {
+      "type": "text",
+      "md": "## More about sports — Suhbat davomi\n\nJoe va Paul jamoalar va o'zlari o'ynaydigan sport turlari haqida gaplashishda davom etadi.\n\n**Joe:** The Cowboys. They're the football team from Dallas. Do you watch football?\n**Paul:** Yes. I like to watch baseball and basketball on TV, too.\n**Joe:** I like to watch the Los Angeles Lakers. Did you go to a baseball game in New York or Chicago?\n**Paul:** Oh, yes. I watched a Mets game in New York. It started at 1:00 and ended at 7:00! I have a ball from that game. I also watched soccer on a visit to Chicago.\n**Joe:** Does Chicago have a soccer team?\n**Paul:** Yes, it's the Chicago Fire. It's a good team, too.\n\n**Joe:** So, Chicago has a soccer team. I didn't know that. Do you play sports, too?\n**Paul:** Yes, soccer. I play tennis, too. I like it. How about you?\n**Joe:** I also play tennis. Let's get together and play sometime.\n**Paul:** OK. How about next Saturday?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "soccer", "uz": "futbol"},
+        {"en": "team", "uz": "jamoa"},
+        {"en": "city", "uz": "shahar"},
+        {"en": "town", "uz": "shaharcha"},
+        {"en": "game", "uz": "o'yin"},
+        {"en": "ball", "uz": "to'p"},
+        {"en": "restaurant", "uz": "restoran"},
+        {"en": "downtown", "uz": "shahar markazi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Inviting someone to play sports — Sportga taklif qilish\n\nDialoglarni tinglang, takrorlang va sherigingiz bilan rol o'ynang.\n\n**1-dialog**\n**Paul:** I play basketball on Sundays.\n**Joe:** Where do you play?\n**Paul:** Outside the barracks.\n**Joe:** Are the games good?\n**Paul:** Yes, they're great. Play with us when we play again.\n\n**2-dialog**\n**Sam:** Do you play sports?\n**Martin:** Yes, golf and tennis. How about you?\n**Sam:** I play tennis. Let's play together someday.\n**Martin:** OK. How about Sunday?\n**Sam:** Sunday's fine.\n\n**3-dialog**\n**Jennifer:** Do you play golf?\n**Jim:** No, I'm sorry, I don't. I play tennis.\n**Jennifer:** I like to play tennis, too.\n**Jim:** Let's play sometime. How about Saturday?\n**Jennifer:** All right. Let's play at 10 a.m. on Saturday.\n**Jim:** Okay."
+    },
+    {
+      "type": "audio",
+      "file": "page 9, dialogs.mp3",
+      "transcript": "Dialog 1. Paul: I play basketball on Sundays. Joe: Where do you play? Paul: Outside the barracks. Joe: Are the games good? Paul: Yes, they're great. Play with us when we play again. Dialog 2. Sam: Do you play sports? Martin: Yes, golf and tennis. How about you? Sam: I play tennis. Let's play together someday. Martin: OK. How about Sunday? Sam: Sunday's fine. Dialog 3. Jennifer: Do you play golf? Jim: No, I'm sorry I don't. I play tennis. Jennifer: I like to play tennis, too. Jim: Let's play sometime. How about Saturday? Jennifer: All right. Let's play at 10 a.m. on Saturday. Jim: Okay."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Invite a classmate to play a sport together. Ask what sports they play and agree on a day and time. Sherigingizni birga sport o'ynashga taklif qiling: qaysi sport turini o'ynashini so'rang va kun-vaqtni kelishib oling.",
+      "reference": "A: Do you play sports? B: Yes, golf and tennis. How about you? A: I play tennis. Let's play together someday. B: OK. How about Sunday? A: Sunday's fine."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The simple past tense — O'tgan zamon (qoidali fe'llar)\n\nQoidali fe'llarning o'tgan zamon shakli barcha shaxslar uchun bir xil: fe'lga *-ed* qo'shiladi.\n\n- I / You / He / She / It / We / They **walked** to school.\n- Paul **visited** New York last year.\n- The game **started** at 1:00 and **ended** at 7:00.\n\n**Imlo qoidalari:**\n- Ko'pchilik fe'llarga *-ed* qo'shiladi: talk → talked, play → played, clean → cleaned, answer → answered\n- Fe'l *-e* bilan tugasa, faqat *-d*: circle → circled, shave → shaved\n- Qisqa unli + undosh bo'lsa, undosh ikkilanadi: stop → stopped, occur → occurred, prefer → preferred\n- Undosh + *y* bo'lsa, *y → i* va *-ed*: study → studied, dry → dried, try → tried\n\nHozirgi va o'tgan zamonni solishtiring:\n- Paul **visits** New York every year. → Paul **visited** New York last year.\n- Paul **visits** New York every day. → Paul **visited** New York yesterday.\n- Paul **visits** New York every week. → Paul **visited** New York two weeks ago."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: -ed qo'shimchasining talaffuzi\n\n*-ed* qo'shimchasi uch xil tovush bilan o'qiladi:\n\n- **/d/** — jarangli tovushdan keyin: *learned, cleaned, spelled, played, answered*\n- **/t/** — jarangsiz tovushdan keyin: *watched, cooked, dressed, mapped, washed*\n- **/ɪd/** — *t* yoki *d* tovushidan keyin: *visited, started, ended, wanted, repeated*\n\nMisollar:\n- Dan **learned** a new lesson yesterday. (/d/)\n- John **cooked** a meal yesterday evening. (/t/)\n- The movie **started** at 8:00. (/ɪd/)\n- I **visited** my brother on the weekend. (/ɪd/)"
+    },
+    {
+      "type": "audio",
+      "file": "page 13, pronunciation.mp3",
+      "transcript": "Listen to the past tense marker -ed. The /d/ sound: learned it, cleaned it, spelled it, played it, answered it. The /t/ sound: watched it, cooked it, dressed it, mapped it, washed it. The /id/ sound: visited it, started it, ended it, wanted it, repeated it."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "played", "uz": "o'ynadi"},
+        {"en": "visited", "uz": "tashrif buyurdi"},
+        {"en": "cooked", "uz": "ovqat pishirdi"},
+        {"en": "started", "uz": "boshlandi"},
+        {"en": "ended", "uz": "tugadi"},
+        {"en": "lived", "uz": "yashadi"},
+        {"en": "cleaned", "uz": "tozaladi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Time expressions — O'tgan zamon vaqt iboralari\n\nO'tgan zamon haqida gapirganda *yesterday*, *last* va *ago* ishlatiladi.\n\n- **yesterday:** yesterday, yesterday morning, yesterday afternoon, yesterday evening, yesterday at 6:30\n- **last:** last night, last week, last weekend, last month, last year, last Saturday\n- **ago:** two minutes ago, an hour ago, four days ago, a week ago, six months ago, a year ago\n\nMisollar:\n- We studied Book Three **last** week.\n- We studied Book Two three weeks **ago**.\n- I talked to Mr. Johnson **yesterday** morning.\n- Jim talked to Mr. Johnson two hours **ago**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Negative past tense — Inkor gaplar\n\nInkor gap **did not (didn't) + fe'lning asosiy shakli** bilan yasaladi. Fe'ldan *-d/-ed* olib tashlanadi!\n\n- Paul visited Chicago. → Paul **didn't visit** New York City.\n- Tom **didn't clean** his room last Saturday.\n- Linda **did not cook** dinner last night.\n- George **didn't play** basketball yesterday.\n- Jack **didn't live** in New York two years ago.\n- My English class **didn't start** at 7:30 this morning.\n- Mark **didn't visit** Los Angeles last month."
+    },
+    {
+      "type": "text",
+      "md": "## Let's go downtown — Shahar markaziga boramiz\n\nJoe va Susan kechqurungi rejalari haqida telefonda gaplashmoqda.\n\n**Joe:** Hi, Susan. This is Joe. How are you?\n**Susan:** Hello, Joe. I'm fine. How's it going?\n**Joe:** Well, I worked all day long. I want a break. Let's go downtown tonight. I want to see a show.\n**Susan:** Okay. I'm really hungry, but I don't want to cook. I just played tennis for two hours. It was a very long game.\n**Joe:** All right. Let's go to a restaurant, too. Let's go at seven.\n**Susan:** That's fine. I want to take a shower and clean up. See you at seven.\n\n*All day long* — «kun bo'yi». Shunga o'xshash iboralar: *all morning long, all night long, all week long, all year long*."
+    },
+    {
+      "type": "audio",
+      "file": "page 20, vocabulary.mp3",
+      "transcript": "Joe: Hi, Susan. This is Joe. How are you? Susan: Hello, Joe. I'm fine. How's it going? Joe: Well, I worked all day long. I want a break. Let's go downtown tonight. I want to see a show. Susan: Okay. I'm really hungry, but I don't want to cook. I just played tennis for two hours. It was a very long game. Joe: All right. Let's go to a restaurant, too. Let's go at seven. Susan: That's fine. I want to take a shower and clean up. See you at seven."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past tense yes/no questions — O'tgan zamonda savollar\n\nSavol yasash uchun **Did** egadan oldin qo'yiladi va fe'ldan *-d/-ed* olib tashlanadi.\n\n- You liked Chicago. → **Did** you **like** Chicago?\n\nSavol-javob misollari:\n- **Did** Paul visit American cities last year? — Yes, he **did**. He visited two US cities.\n- **Did** he visit Los Angeles? — No, he **didn't**.\n- **Did** Paul play tennis? — No, he didn't play tennis.\n- **Did** the Mets game start at 1 p.m.? — Yes, it did.\n- **Did** the game end at 5 p.m.? — No, it didn't. It ended at 7:00."
+    },
+    {
+      "type": "text",
+      "md": "## Reading — O'qish: matn, jadval va grafik\n\nMatnni o'qing va o'tgan zamon fe'llarini toping (matnda 12 ta o'tgan zamon fe'li bor).\n\nPaul visited two American cities last year. They were New York and Chicago. He liked the restaurants and shows in New York. He watched a baseball game there. The team was the New York Mets. The game started at 1:00 and ended at 7:00. In Chicago, he watched a soccer game. The team was the Chicago Fire. Chicago was very nice. He liked the city, but he didn't like the weather there.\n\nKitobda yana **scanning and graphing** mashqi bor: AQSh shaharlari (New York, Los Angeles, Chicago) aholisi jadvalini va professional sportchilar maoshlari jadvalini ustunli grafikka o'tkazasiz."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5 sentences about your activities last weekend. Use the simple past tense: watched, played, visited, studied, worked, listened. O'tgan hafta oxirida qilgan ishlaringiz haqida o'tgan zamonda 5 ta gap yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Paul visited two American cities last year.",
+        "The game started at one o'clock.",
+        "I played tennis for two hours.",
+        "He didn't like the weather there.",
+        "Did you watch a baseball game?",
+        "Joe worked all day long."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Listening — Eslatma yozish va diktant\n\nO'qituvchingiz aytgan raqamlar va oziq-ovqat nomlarini eslatma (notes) qilib yozing, so'ng eshitgan gaplaringizni diktant sifatida yozing."
+    },
+    {
+      "type": "audio",
+      "file": "page 28, listening.mp3",
+      "transcript": "Taking notes and dictation. Listen to the instructions. Write notes about the numbers and food words you hear. Then listen and write the sentences you hear."
+    },
+    {
+      "type": "audio",
+      "file": "ee-1, ex a (2).mp3",
+      "transcript": "End-of-lesson exercise A. Listen and complete the exercise reviewing Lesson 1: the simple past tense with regular verbs and vocabulary about sports and games."
+    }
+  ],
+  "vocab": [
+    {"term": "ball", "translation": "to'p", "transcription": "/bɔːl/", "example": "I have a ball from that game."},
+    {"term": "baseball", "translation": "beysbol", "transcription": "/ˈbeɪsbɔːl/", "example": "Did you watch a baseball game?"},
+    {"term": "basketball", "translation": "basketbol", "transcription": "/ˈbæskɪtbɔːl/", "example": "I play basketball on Sundays."},
+    {"term": "break", "translation": "tanaffus, dam", "transcription": "/breɪk/", "example": "I worked all day long. I want a break."},
+    {"term": "city", "translation": "shahar", "transcription": "/ˈsɪti/", "example": "New York is a very big city."},
+    {"term": "downtown", "translation": "shahar markazi", "transcription": "/ˌdaʊnˈtaʊn/", "example": "Let's go downtown tonight."},
+    {"term": "football", "translation": "amerika futboli", "transcription": "/ˈfʊtbɔːl/", "example": "They play pro football in Dallas."},
+    {"term": "game", "translation": "o'yin", "transcription": "/ɡeɪm/", "example": "The game started at 1:00 and ended at 7:00."},
+    {"term": "restaurant", "translation": "restoran", "transcription": "/ˈrɛstərɑːnt/", "example": "I liked the restaurants there."},
+    {"term": "show", "translation": "tomosha, shou", "transcription": "/ʃoʊ/", "example": "I want to see a show."},
+    {"term": "soccer", "translation": "futbol", "transcription": "/ˈsɑːkər/", "example": "I watched soccer on a visit to Chicago."},
+    {"term": "sport", "translation": "sport turi", "transcription": "/spɔːrt/", "example": "Do you play sports?"},
+    {"term": "team", "translation": "jamoa", "transcription": "/tiːm/", "example": "The Chicago Fire is a good team."},
+    {"term": "tennis", "translation": "tennis", "transcription": "/ˈtɛnɪs/", "example": "Let's play tennis on Saturday."},
+    {"term": "town", "translation": "shaharcha", "transcription": "/taʊn/", "example": "Georgetown is a town in Texas."},
+    {"term": "visit", "translation": "tashrif buyurmoq", "transcription": "/ˈvɪzɪt/", "example": "Paul visited two American cities last year."},
+    {"term": "play", "translation": "o'ynamoq", "transcription": "/pleɪ/", "example": "I played tennis for two hours."},
+    {"term": "cook", "translation": "ovqat pishirmoq", "transcription": "/kʊk/", "example": "I don't want to cook tonight."},
+    {"term": "start", "translation": "boshlanmoq", "transcription": "/stɑːrt/", "example": "The game started at 1:00."},
+    {"term": "end", "translation": "tugamoq", "transcription": "/ɛnd/", "example": "The movie ended at 10:30 last night."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"play\" fe'lining o'tgan zamon shaklini tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "played"},
+          {"id": "b", "text": "plaied"},
+          {"id": "c", "text": "plays"},
+          {"id": "d", "text": "playd"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Qoidali fe'lga -ed qo'shiladi: play → played.",
+      "topic_tag": "simple_past"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni fe'lning o'tgan zamon shakli bilan to'ldiring.",
+      "payload": {
+        "text_template": "Paul ___ two American cities last year.",
+        "blanks": [
+          {"id": 1, "accepted": ["visited"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Last year\" o'tgan zamonni bildiradi: visit → visited.",
+      "topic_tag": "simple_past"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: The Mets game started at 1:00 and ended at 7:00.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Matnga ko'ra o'yin soat 1:00 da boshlanib, 7:00 da tugagan.",
+      "topic_tag": "reading_comprehension"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"wanted\" so'zidagi -ed qanday o'qiladi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "/d/"},
+          {"id": "b", "text": "/t/"},
+          {"id": "c", "text": "/ɪd/"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "t va d tovushlaridan keyin -ed /ɪd/ deb o'qiladi: wanted, started, ended.",
+      "topic_tag": "ed_pronunciation"
+    },
+    {
+      "type": "matching",
+      "prompt": "So'zlarni tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "soccer", "right": "futbol"},
+          {"left": "team", "right": "jamoa"},
+          {"left": "town", "right": "shaharcha"},
+          {"left": "downtown", "right": "shahar markazi"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Sport va shahar so'zlari: soccer — futbol, team — jamoa, town — shaharcha, downtown — shahar markazi.",
+      "topic_tag": "sports_vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlarni to'g'ri tartibda joylashtirib savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Did"},
+          {"id": "w2", "text": "you"},
+          {"id": "w3", "text": "watch"},
+          {"id": "w4", "text": "a"},
+          {"id": "w5", "text": "baseball"},
+          {"id": "w6", "text": "game?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "O'tgan zamon savoli: Did + ega + fe'l asosiy shakli — Did you watch a baseball game?",
+      "topic_tag": "past_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'g'ri vaqt iborasi bilan to'ldiring.",
+      "payload": {
+        "text_template": "We studied Book Two three weeks ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["ago"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Muddat + ago: three weeks ago — uch hafta oldin.",
+      "topic_tag": "time_expressions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Inkor gapni to'ldiring: George ___ play basketball yesterday.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "don't"},
+          {"id": "b", "text": "doesn't"},
+          {"id": "c", "text": "didn't"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "O'tgan zamonda inkor didn't + fe'l asosiy shakli bilan yasaladi.",
+      "topic_tag": "past_negative"
+    }
+  ]
+}

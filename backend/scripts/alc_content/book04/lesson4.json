@@ -1,0 +1,279 @@
+{
+  "book": 4,
+  "lesson": 4,
+  "title": "Pencils in 10 Colors",
+  "title_uz": "10 xil rangdagi qalamlar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Pencils in 10 Colors — 10 xil rangdagi qalamlar\n\nBu darsda ranglar, yil fasllari, narx so'rash (*How much...?*), *What + ot* bilan savol tuzish va ko'rsatish olmoshlari (*this, that, these, those*) bilan tanishasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — 10 xil rang, do'kondan xarid qilish\n- Vocabulary — yilning to'rt fasli va oylar\n- Grammar — *What + noun* bilan savollar; *How much...?* bilan narx so'rash\n- Grammar — *this / that / these / those*\n- Vocabulary — musiqa tinglash uchun qurilmalar\n- Pronunciation — reduksiyalangan bo'g'inlarda /ə/ tovushi; *can* va *can't* farqi\n- Reading & Writing — alifbo tartibi, tinish belgilari\n- Grammar — noqoidali fe'llar takrori"
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary — Yangi so'zlar\n\n**Ranglar (colors):** *black, blue, brown, gray, green, orange, pink, purple, red, white, yellow*\n\n**Fasllar (seasons):** *spring, summer, fall (autumn), winter*; havo: *warm, cool*\n\n**Otlar:** *clerk, color(s), dance, headphones, headset, music, season, store*\n\n**Fe'llar:** *cost → cost, dance, help, record, sell → sold, take → took (sotib olmoq; olib bormoq)*\n\n**Yangi grammatik tuzilmalar:**\n- How much is the book? / How much does the pen cost?\n- What color is your car? / What movie did he see?\n- I don't like this shirt. I like that shirt.\n\n**Foydali iboralar:** *ma'am, Here you are., That looks good., the day after tomorrow, the day before yesterday, over here, over there*"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 4, new vocabulary (3).mp3",
+      "transcript": "Lesson 4, new vocabulary. Nouns: autumn, clerk, color, colors, dance, fall, headphones, headset, music, season, spring, store, summer, winter. Verbs: cost, cost; dance; help; record; sell, sold; take, took. Other words: black, blue, brown, cool, gray, green, orange, pink, purple, red, warm, white, yellow."
+    },
+    {
+      "type": "text",
+      "md": "## Buying pencils in 10 different colors — Rangli qalam sotib olish\n\nJan va Jeff do'konga bormoqda. Dialogni o'qing.\n\n**Jan:** I have homework. My teacher wants a bar graph in color. Do you have pencils in different colors?\n**Jeff:** No, I don't.\n**Jan:** I can buy a box of colored pencils at the store.\n**Jeff:** Can I go with you? I have to buy paper and a pen for class.\n**Jan:** Okay. Let's go now.\n\n*At the store...*\n**Jan:** Look over here. Here's a box with ten different colors.\n**Jeff:** That looks good.\n**Jan:** Yes, it has black, blue, brown, green, orange, pink, purple, red, white, and yellow.\n**Jeff:** Are those the right colors?\n**Jan:** Yes, these colors are all right. I'm going to take this box.\n\n**Jan:** Ma'am, how much are these?\n**Clerk:** They're $4.95 for the box, ma'am.\n**Jan:** All right. Here's $20.00.\n**Clerk:** I'm sorry, ma'am. I don't have change. Do you have a $5.00 bill?\n**Jan:** Let me look. Yes, here you are.\n**Clerk:** $4.95 from $5.00. Your change is a nickel.\n**Jan:** Thank you, ma'am."
+    },
+    {
+      "type": "audio",
+      "file": "page 85, dialogs.mp3",
+      "transcript": "Jim: Look. Here's a box of ten colors. Jeff: That looks good. Jim: Yes, it has black, blue, brown, green, orange, pink, purple, red, white, and yellow. Jeff: Are those the right colors? Jim: Yes, they are. Jan: Ma'am, how much are these? Clerk: They're four ninety-five for the box, ma'am. Jan: All right. Here's twenty dollars. Clerk: I'm sorry, ma'am. I don't have change. Do you have a five-dollar bill? Jan: Let me look. Yes, here you are."
+    },
+    {
+      "type": "text",
+      "md": "## Colors — Ranglar\n\nRang so'rash: **What color is ...?** — «... qanday rangda?»\n\n- red — qizil\n- orange — to'q sariq\n- yellow — sariq\n- green — yashil\n- blue — ko'k\n- purple — binafsha\n- pink — pushti\n- brown — jigarrang\n- gray — kulrang\n- black — qora\n- white — oq\n\nSinf xonasi haqida gaplar:\n- The bulletin board is brown. The TV is black. The walls are pink.\n- The chairs are blue. The door is gray. The board is white.\n- The book is blue, red, and yellow. The teacher's pen is red.\n\nSavol-javob: *Is the table brown or black?* — *What color is the table?* — *It's brown.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "red", "uz": "qizil"},
+        {"en": "blue", "uz": "ko'k"},
+        {"en": "green", "uz": "yashil"},
+        {"en": "yellow", "uz": "sariq"},
+        {"en": "black", "uz": "qora"},
+        {"en": "white", "uz": "oq"},
+        {"en": "brown", "uz": "jigarrang"},
+        {"en": "gray", "uz": "kulrang"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## The four seasons — Yilning to'rt fasli\n\n- It's cold in the **winter**. December, January, and February are the winter months. (qish)\n- It's warm in the **spring**. March, April, and May are the spring months. (bahor)\n- It's hot in the **summer**. June, July, and August are the summer months. (yoz)\n- It's cool in the **fall**. September, October, and November are the fall months. (kuz)\n\nAmerikaliklar *fall* o'rniga **autumn** so'zini ham ishlatadi.\n\n**Kun va oy iboralari:**\n- Today is Wednesday, yesterday was Tuesday, and tomorrow is Thursday.\n- **The day before yesterday** was Monday. (avvalgi kun)\n- **The day after tomorrow** is Friday. (indinga)\n- The month before this month was January. The month after this month is March.\n- The season before winter is fall. The season after winter is spring."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with What + noun — *What* + ot bilan savollar\n\n*What* dan keyin ot qo'yib aniq savol beriladi.\n\n**Jim:** What day was yesterday?\n**Jeff:** Yesterday was Friday. I went to a game last night.\n**Jim:** What game did you see?\n**Jeff:** I went to a basketball game.\n**Jim:** What teams played?\n**Jeff:** The San Antonio Spurs and the Los Angeles Lakers.\n**Jim:** What was the score?\n**Jeff:** The Spurs won 104 to 96.\n**Jim:** What time did the game finish?\n**Jeff:** It finished at 10:30. It was a good game.\n\nBoshqa namunalar: *What country are you from? What city do you live in? What languages do you speak? What color is your car? What sports do you play? What TV shows do you watch?*"
+    },
+    {
+      "type": "audio",
+      "file": "page 92, grammar.mp3",
+      "transcript": "Jim: What day was yesterday? Jeff: Yesterday was Friday. I went to a game last night. Jim: What game did you see? Jeff: I went to a basketball game. Jim: What teams played? Jeff: The San Antonio Spurs and the Los Angeles Lakers. Jim: What was the score? Jeff: The Spurs won 104 to 96. Jim: What time did the game finish? Jeff: It finished at 10:30. It was a good game."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Interview a classmate with What + noun questions: country, city, languages, job, car, color, sports, TV shows. Sinfdoshingizdan What + ot shaklidagi savollar bilan intervyu oling va javoblarini yozib boring.",
+      "reference": "A: What country are you from? B: I'm from Uzbekistan. A: What languages do you speak? B: I speak Uzbek, Russian, and English. A: What sports do you play? B: I play soccer and tennis. A: What color is your car? B: It's silver."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: How much...? — Narx so'rash\n\nNarx so'rashning ikki yo'li bor:\n\n- **How much is/are** + narsa? → *How much is the blue shirt?* — It's $29.00.\n- **How much does/did** + narsa + **cost**? → *How much does the white shirt cost?* — It's $32.00.\n\nKo'plikda:\n- How much **are** these black shoes? — They cost $110.00.\n- How much **do** the shoes cost? / How much **were** your pants? — They were $9.99.\n\nO'tgan zamonda:\n- How much **did** your new jacket **cost**? — It was $399.00.\n- How much **was** your old jacket? — It was just $99.00.\n\n**Dialog:**\n**Jack:** Hi, Bob. Did you sell your car?\n**Bob:** Sure, I did. I sold it to my brother.\n**Jack:** Great. Say, you know David, right? He bought a new car.\n**Bob:** Really? What color is his car?\n**Jack:** It's silver. He got it for $13,000.\n**Bob:** Say that again! $30,000 or $13,000? How much did it cost?\n**Jack:** It was just $13,000. That's a good price for a very nice car."
+    },
+    {
+      "type": "audio",
+      "file": "page 96, grammar.mp3",
+      "transcript": "Repeat these questions and answers. How much is the blue shirt? It's twenty-nine dollars. How much does the white shirt cost? It's thirty-two dollars. How much are these black shoes? They cost one hundred ten dollars. How much did your new jacket cost? It was three hundred ninety-nine dollars. How much was your old jacket? It was just ninety-nine dollars. How much did your white slacks cost? The cost was forty-nine dollars. How much were your pants? They were nine ninety-nine."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: this / that / these / those — Ko'rsatish olmoshlari\n\n| yaqin / uzoq | birlik | ko'plik |\n\n- **Yaqin (near):** *this* (bu) → *these* (bular)\n- **Uzoq (far):** *that* (anavi) → *those* (anavilar)\n\n**Dialog 1:**\n**Tom:** Look here. I like this car. Let's take it.\n**Jan:** This car is black, and it's too small. I want to go in a big red car.\n**Tom:** OK. Look over there. Those cars are big. These cars over here are small.\n\n**Dialog 2:**\n**Meg:** Who lives in those buildings over there?\n**Harry:** I don't know. I like these buildings. They're new.\n**Meg:** I don't like them. I like old buildings. I like this building over here.\n**Harry:** Do you want to live in this building?\n**Meg:** Yes, I want to live in this building. It's nice, big, and old.\n\nMisollar:\n- **This** hat over here belongs to John.\n- **These** socks are blue. I want the black socks over there.\n- **Those** books over there belong to me.\n- **That** dress over there is very nice."
+    },
+    {
+      "type": "audio",
+      "file": "page 98, grammar.mp3",
+      "transcript": "Listen and repeat. Then role play a dialog with a partner. Clerk: Hello. May I help you? Frank: Yes, thank you. Do you have this shirt in blue? Clerk: Yes, we do. Right over here. Here you are. Frank: Thank you. How much does it cost? Clerk: It's forty-two ninety-five, sir. Sally: How much do these black pants cost? Clerk: Sixty-five dollars, ma'am. Sally: Do you sell shoes in this store? Clerk: Yes, ma'am, we do. Women's shoes are over there. Sally: Thank you very much. Clerk: You're welcome."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "winter", "uz": "qish"},
+        {"en": "spring", "uz": "bahor"},
+        {"en": "summer", "uz": "yoz"},
+        {"en": "fall", "uz": "kuz"},
+        {"en": "store", "uz": "do'kon"},
+        {"en": "clerk", "uz": "sotuvchi"},
+        {"en": "music", "uz": "musiqa"},
+        {"en": "season", "uz": "fasl"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Listening to music — Musiqa tinglash\n\nQurilmalar: *radio, cassette tape, tape recorder, CD player, CD Walkman, compact discs (CDs), headphones / headset, television, video cassette recorder (VCR)*.\n\nMatnni o'qing:\n\nTammy is a clerk in a music store downtown. The store sells good music on CDs and cassettes. They also sell CD and cassette players. They sell very good headphones and headsets, too.\n\nYesterday, Barbara went to the music store. She wanted to buy some music for dancing. The store had hundreds of CDs and cassettes. It was difficult to choose. Tammy likes to go to dances, so she helped Barbara make her selection. Barbara listened to her new CD in the car going home. She really liked the music. It was a good choice.\n\nBarbara likes music. She always takes her CD player and headphones to work to listen to music. She likes to put in a CD and put on her headset. She can work well with the music on. Sometimes she records music from the radio with her tape recorder. She bought her tape recorder at the music store downtown. It cost $29.95. There is also a small CD Walkman in the store. It costs $49.99. Barbara wants to buy it, too."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: /ə/ in reduced syllables — Zaif bo'g'inlar\n\nUrg'usiz bo'g'inlarda unli tovush zaiflashib **/ə/** deb talaffuz qilinadi.\n\nUrg'usiz (reduced) birinchi bo'g'inli so'zlar: *about, ago, again, asleep, awake, before, select, o'clock*. Urg'uli birinchi bo'g'inli so'zlar: *Dallas, Houston*.\n\nIboralarda ham zaif bo'g'inlar bor: *the spring, the fall, a day, at the store, I'm from New York, Bob can swim, 10 to 2, coffee and tea, How about you?, When does class end?*\n\n**Diqqat:** tez nutqda **can** zaif (/kən/) aytiladi, **can't** esa aniq va urg'uli (/kænt/). Shu farqni eshitishga o'rganing.\n\nSavollarda: *Can I buy this book, please? / Can I have coffee, please? / Can you tell me the time, please? / Can you help me, please?*"
+    },
+    {
+      "type": "audio",
+      "file": "page 102, pronunciation.mp3",
+      "transcript": "Listen to the sentences. Did you hear can or can't? He can't speak Russian. I can speak English. She can't fly a plane. I can speak Russian. He can drive a car. I can't fly a plane. Listen and repeat the questions. Can I buy this book, please? Can I have coffee, please? Can I ask you a question? Can you tell me the time, please? Can you give me the time, please? Can you help me, please?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading & Writing: Alphabetizing and punctuation\n\n**Alifbo tartibi.** So'zlarni tartibga soling:\n- downtown, doctor, door, dollar, does → *doctor, does, dollar, door, downtown*\n- cook, coffee, color, correct, come → *coffee, color, come, cook, correct*\n- test, Texas, tennis, tell, tea → *tea, tell, tennis, test, Texas*\n\n**Tinish belgilari.** Quyidagi xatboshini to'g'ri tinish belgilari bilan yozing:\n\nJoe likes to play soccer. He doesn't like to play baseball or football. He plays soccer with his friends on Saturday mornings from 9 to 12. Joe likes to watch soccer games on television, too. Last Saturday a good soccer game between France and Spain was on TV. Joe started to watch, but he fell asleep after just 15 minutes."
+    },
+    {
+      "type": "audio",
+      "file": "page 104, writing.mp3",
+      "transcript": "Listen. Then write the paragraph with correct punctuation. Joe likes to play soccer. He doesn't like to play baseball or football. He plays soccer with his friends on Saturday mornings from 9 to 12. Joe likes to watch soccer games on television, too. Last Saturday a good soccer game between France and Spain was on TV. Joe started to watch, but he fell asleep after just 15 minutes."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reviewing irregular past tense verbs — Noqoidali fe'llar takrori\n\nHozirgi va o'tgan zamonni farqlang:\n\n- hear → heard, say → said, have → had, do → did, sell → sold\n- leave → left, sleep → slept, buy → bought, bring → brought, put → put\n- speak → spoke, read → read, cost → cost, fly → flew, go → went\n- see → saw, eat → ate, drink → drank, choose → chose, drive → drove\n\nTo'g'ri shaklni tanlang (mashq namunalari):\n- The Smiths **bought** a new car the day before yesterday.\n- Capt Jones and his wife **fly** to New York every winter.\n- They **drove** downtown last night.\n- He **eats** lunch at a Chinese restaurant every day.\n- We **spoke** to our old friends last week.\n- She always **goes** to baseball games on Saturdays.\n- Capt Jones **took** his book to class yesterday.\n- The student **left** his books in Lab 5. Someone took them."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5 sentences about things you bought: say what it was, what color it was, and how much it cost. Sotib olgan narsalaringiz haqida 5 ta gap yozing: nima, qanday rangda va qancha turgani (How much did it cost?).",
+      "reference": "I bought a blue jacket last week. It cost $45.00."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "How much does the white shirt cost?",
+        "What color is your car?",
+        "These colors are all right.",
+        "It is cold in the winter.",
+        "He bought a new car yesterday.",
+        "Those cars over there are big."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "ee-19, ex a (1).mp3",
+      "transcript": "End-of-lesson exercise A. Listen and complete the exercise reviewing Lesson 4: colors, seasons, asking about prices with How much, and the demonstratives this, that, these, and those."
+    }
+  ],
+  "vocab": [
+    {"term": "color", "translation": "rang", "transcription": "/ˈkʌlər/", "example": "What color is your car?"},
+    {"term": "black", "translation": "qora", "transcription": "/blæk/", "example": "The TV is black."},
+    {"term": "blue", "translation": "ko'k", "transcription": "/bluː/", "example": "The chairs are blue."},
+    {"term": "brown", "translation": "jigarrang", "transcription": "/braʊn/", "example": "The bulletin board is brown."},
+    {"term": "gray", "translation": "kulrang", "transcription": "/ɡreɪ/", "example": "The door is gray."},
+    {"term": "green", "translation": "yashil", "transcription": "/ɡriːn/", "example": "I have a green pencil."},
+    {"term": "orange", "translation": "to'q sariq", "transcription": "/ˈɔːrɪndʒ/", "example": "The box has an orange pencil."},
+    {"term": "pink", "translation": "pushti", "transcription": "/pɪŋk/", "example": "The walls are pink."},
+    {"term": "purple", "translation": "binafsha rang", "transcription": "/ˈpɜːrpl/", "example": "She likes the purple pencil."},
+    {"term": "red", "translation": "qizil", "transcription": "/red/", "example": "The teacher's pen is red."},
+    {"term": "white", "translation": "oq", "transcription": "/waɪt/", "example": "The board is white."},
+    {"term": "yellow", "translation": "sariq", "transcription": "/ˈjeloʊ/", "example": "The book is blue, red, and yellow."},
+    {"term": "season", "translation": "fasl", "transcription": "/ˈsiːzn/", "example": "The season after winter is spring."},
+    {"term": "spring", "translation": "bahor", "transcription": "/sprɪŋ/", "example": "It's warm in the spring."},
+    {"term": "summer", "translation": "yoz", "transcription": "/ˈsʌmər/", "example": "It's hot in the summer."},
+    {"term": "fall", "translation": "kuz", "transcription": "/fɔːl/", "example": "It's cool in the fall."},
+    {"term": "winter", "translation": "qish", "transcription": "/ˈwɪntər/", "example": "It's cold in the winter."},
+    {"term": "store", "translation": "do'kon", "transcription": "/stɔːr/", "example": "I can buy colored pencils at the store."},
+    {"term": "clerk", "translation": "sotuvchi, xodim", "transcription": "/klɜːrk/", "example": "Tammy is a clerk in a music store."},
+    {"term": "cost", "translation": "turmoq (narx)", "transcription": "/kɔːst/", "example": "How much does it cost?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Narxni so'rash uchun qaysi savol to'g'ri?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "How much does the white shirt cost?"},
+          {"id": "b", "text": "How much the white shirt costs?"},
+          {"id": "c", "text": "How many does the white shirt cost?"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Narx savoli: How much + does/did + ega + cost?",
+      "topic_tag": "prices"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Ko'rsatish olmoshi bilan to'ldiring.",
+      "payload": {
+        "text_template": "___ books over there belong to me.",
+        "blanks": [
+          {"id": 1, "accepted": ["Those", "those"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Uzoqdagi ko'plik narsalar uchun those ishlatiladi (over there).",
+      "topic_tag": "demonstratives"
+    },
+    {
+      "type": "matching",
+      "prompt": "Fasllarni tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "winter", "right": "qish"},
+          {"left": "spring", "right": "bahor"},
+          {"left": "summer", "right": "yoz"},
+          {"left": "fall", "right": "kuz"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Yilning to'rt fasli: winter — qish, spring — bahor, summer — yoz, fall (autumn) — kuz.",
+      "topic_tag": "seasons"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: June, July, and August are the summer months.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Iyun, iyul va avgust — yoz oylari.",
+      "topic_tag": "seasons"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bugun payshanba bo'lsa, \"the day after tomorrow\" qaysi kun?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Friday"},
+          {"id": "b", "text": "Saturday"},
+          {"id": "c", "text": "Wednesday"},
+          {"id": "d", "text": "Tuesday"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "The day after tomorrow — indinga, ya'ni payshanbadan keyin shanba.",
+      "topic_tag": "time_expressions"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlarni to'g'ri tartibda joylashtirib savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "What"},
+          {"id": "w2", "text": "color"},
+          {"id": "w3", "text": "is"},
+          {"id": "w4", "text": "your"},
+          {"id": "w5", "text": "car?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "What + ot (color) + to be + ega: What color is your car?",
+      "topic_tag": "what_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fe'lning to'g'ri shaklini yozing.",
+      "payload": {
+        "text_template": "The Smiths ___ a new car the day before yesterday. (buy)",
+        "blanks": [
+          {"id": 1, "accepted": ["bought"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "The day before yesterday — o'tgan zamon: buy → bought.",
+      "topic_tag": "irregular_past"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: Barbara is a clerk in a music store.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Matnga ko'ra do'kondagi sotuvchi — Tammy; Barbara esa xaridor.",
+      "topic_tag": "reading_comprehension"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "book": 24,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 24\n\nBu takroriy dars 1-4 darslarning barcha lug'ati va grammatikasini bir joyga jamlaydi. Bu **nazorat darsi** (checkpoint): o'tish uchun kamida 70% to'plash kerak.\n\n**Nimalarni takrorlaymiz:**\n\n- **Lug'at:** qurilish materiallari va metallar (Lesson 1), aviatsiya (Lesson 2), atrof-muhit (Lesson 3), tibbiyot (Lesson 4)\n- **Grammatika:**\n  1. Gerunds as direct objects; gerunds in three sentence positions\n  2. To-infinitive as direct object\n  3. Reducing time clauses\n  4. The suffix *-ify*; the suffixes *-ent / -ant*\n  5. It's important that ... (bare infinitive)\n  6. Tag questions\n  7. Four ways to express the future\n  8. Indefinite words with some-, any-, no-\n  9. Verbs of perception + bare infinitive / present participle\n  10. Reported speech with the past perfect\n- **Ko'nikmalar:** skimming, sentence outline, writing a paragraph from notes"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 1: materials and metals (Lesson 1)\n\nTo'g'ri so'zni tanlang:\n\n1. The **origin** of the Nile River is not in Egypt.\n2. They will **erect** a new bridge downtown.\n3. The weather in San Antonio can **vary** from day to day.\n4. The earth's average temperature is **actually** increasing every year.\n5. Copper and tin are mixed to make **bronze**, a useful alloy for making tools.\n6. Bridges are made from **concrete** because it's a strong material made from sand, cement, water, and rocks.\n\n### Sinonimlar\n\n- Frozen snow will **liquefy** if the temperature increases. = melt\n- The men are **mining** in the mountain looking for copper. = digging\n- A mixture of copper and tin can be used to make pots and lamps. -> It is **an alloy**.\n- Water is present in great quantities on the earth. = **abundant**\n- This week's book quiz was **relatively** easy. = comparatively\n- Gold and silver are found in an unmixed state in the ground. = **pure**\n\n### The suffix -ify\n\n1. What **identification** do you need to apply for a passport?\n2. Please **clarify** the instructions to the class.\n3. Liquids **solidify** when they are put in a cold place.\n4. Never **falsify** information on important documents.\n5. The soldiers carry an adequate **quantity** of ammunition.\n6. Be **specific** when giving directions."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "erect", "uz": "tiklamoq, qurmoq"},
+        {"en": "alloy", "uz": "qotishma"},
+        {"en": "abundant", "uz": "mo'l-ko'l"},
+        {"en": "clarify", "uz": "aniqlashtirmoq"},
+        {"en": "propel", "uz": "oldinga itarmoq"},
+        {"en": "penetrate", "uz": "kirib bormoq"},
+        {"en": "undergo", "uz": "boshdan kechirmoq"},
+        {"en": "dismiss", "uz": "javob bermoq, chiqarib yubormoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review 2: aviation (Lesson 2)\n\n### Sinonimlar\n\n1. Airplanes can travel at a high **velocity**. (speed)\n2. Max **cross-checks** his flight instruments before he takes off. (compares)\n3. I am planning our trip to **ensure** that nothing bad happens. (make certain)\n4. The small plane **dived** quickly to avoid the passenger jet. (moved downward quickly)\n5. The instruments give the pilot **precise** information about what the airplane is doing. (exact)\n\n### To'g'ri so'zni tanlang\n\n1. The **needle** indicated that the fuel tank was almost empty.\n2. The missile was **shot** from the plane.\n3. Wear a mask to protect your **face**.\n4. I've **lost track of** your phone number. Could you give it to me again?\n5. The **bumpy** flight made me feel sick.\n6. Cross-check the information to make sure that it is **precise**.\n7. Losing her job was a complete **disaster** for Kelly and her family.\n8. Mr. Jones asked his secretary to **keep track of** his phone messages while he was gone.\n\n### Ortiqcha so'zni toping (odd one out)\n\n- exact, ~~bumpy~~, accurate, precise, correct\n- tail, wing, ~~missile~~, windscreen, flap\n- ~~velocity~~, fuselage, propeller, windscreen, turbine\n- compass, attitude indicator, fuel gauge, altimeter, ~~needle~~\n- dive, propel, maneuver, navigate, ~~drive~~\n- ensure, ~~lose track of~~, cross-check, concentrate, keep track of"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: gerunds and to-infinitives\n\n### Gerund as direct object\n\nBa'zi fe'llardan keyin **gerundiy** keladi: justify, deny, include, mind, recommend, consider, imagine, miss.\n\n- I can't justify **paying** $100 for his coat.\n- The man denied **stealing** the money.\n- A soldier's responsibility includes **guarding** the base.\n- I don't mind **washing** the dishes.\n- The teacher recommends **talking to** a native speaker.\n- My sister is considering **buying** a new car.\n- Can you imagine not **having** a phone?\n- The children miss **going** to the park.\n\n### Gerunds in three positions\n\n- **preposition + gerund:** I have apologized for **talking** too loudly.\n- **gerund as subject:** **Riding** a bicycle is difficult for her. / **Studying** too much gives me a headache.\n- **it + BE + adjective + gerund:** It's dangerous **swimming** alone. / It's not easy **learning** a new language. / It's beneficial **exercising** every day.\n\n### To-infinitive as direct object\n\n- The doctor tried **to cure** my cold.\n- The patient is prepared **to undergo** surgery.\n- Engineers have decided **to erect** a new tower.\n- The teacher failed **to concentrate** on the lesson.\n- Did you remember **to cross out** the wrong answers?\n- Mary promised not **to ignore** my messages.\n- Surgeons need **to concentrate** during an operation."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: the future and time clauses\n\n### BE going to / will\n\n1. It **will be / is going to be** windy this afternoon.\n2. I **will see / am going to see** my teacher later today.\n3. After graduation, he **will join / is going to join** the Marines.\n4. The library **won't open / isn't going to open** this weekend.\n5. Don't pick up that heavy box! You **will hurt / are going to hurt** yourself.\n\n### Simple present va present progressive (jadval bo'yicha)\n\nO'zgarmas jadval uchun **simple present**, kelishilgan reja uchun **present progressive**:\n\n- At 8:30 a.m. on Thursday, I **am taking** my son to the doctor.\n- Monday at noon, I **have** a meeting.\n- On Wednesday at 7:30 p.m., I **have** math class.\n- Friday at 4 p.m., I **am going** to the barber.\n- Friday at 7:30 p.m., I **fly** to Dallas.\n- Monday at 8:30 a.m., I **am seeing** the dentist.\n\n### Reducing time clauses\n\nIkkala gapning egasi bir xil bo'lsa, vaqt ergash gapini qisqartiring:\n\n1. After **finishing** my homework, I listened to my CDs.\n2. When **in the military**, I traveled to many countries.\n3. Bill will feel better after **undergoing** surgery.\n4. While **eating** dinner, I read the newspaper.\n5. Do gases turn into liquids when **condensing**?\n6. When **at the movies**, I saw my former teacher.\n7. Ever since **cutting** his hair, Joe feels cooler.\n8. When **looking** out the window, Mary saw something on the plane's wing.\n\n### Reported speech with the past perfect\n\nPast perfect fe'li o'zlashtirma gapda o'zgarmaydi:\n\n- \"I hadn't even driven a mile when I got a flat tire.\" -> He said that he **had not even driven** a mile when he got a flat tire."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "velocity", "uz": "tezlik"},
+        {"en": "precise", "uz": "aniq"},
+        {"en": "condense", "uz": "kondensatsiyalanmoq"},
+        {"en": "ignore", "uz": "e'tibor bermaslik"},
+        {"en": "origin", "uz": "kelib chiqish"},
+        {"en": "bronze", "uz": "bronza"},
+        {"en": "cure", "uz": "davolamoq"},
+        {"en": "bumpy", "uz": "silkitadigan, notekis"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: sentence patterns\n\n### It's + adjective + that + bare infinitive\n\n- It's **mandatory** that a pilot **check** his plane before taking off.\n- It's **essential** that Cecilia **study** for tomorrow's test.\n- It's **critical** that someone **fix** the x-ray machine.\n- It's **important** that I **tell** the director about these students.\n- It's **urgent** that the plane's flap **not be** broken during the flight.\n\nSavol shakli: **Is it + adjective + that ...?**\n\n- Is it necessary that Tony attend the meeting? — Yes, it's necessary that Tony attend the meeting.\n- Is it important that I call Carl immediately? — No, it isn't important that you call Carl immediately.\n- Is it essential that I go see a doctor? — Yes, it's essential that you go see a doctor soon.\n\n### Tag questions\n\n1. You can reduce your fever with the medication, **can't you**?\n2. Nothing has happened, **has it**?\n3. Luke was sick yesterday, **wasn't he**?\n4. Pilots take many aviation courses, **don't they**?\n5. It rained a lot yesterday, **didn't it**?\n6. The units won't utilize all the ammunition, **will they**?\n7. Somebody bought the house next door, **didn't they**?\n8. Joe is still confined to bed, **isn't he**?\n9. They aren't digging a new mine here, **are they**?\n10. Mike used to be a teacher, **didn't he**?\n\n### Indefinite words\n\n1. I don't have to go **anywhere** today.\n2. Did **someone** check the compass?\n3. **Nobody** wants to leave the party.\n4. **Something** is wrong with the flaps of the plane.\n5. I don't want **anything** special for my birthday.\n6. Did **anyone** see where the patient's chart is?\n7. I can't find my grandmother's diamond ring **anywhere**.\n8. Let's book a vacation **someplace** warm.\n9. I'm not going **anywhere** with you!\n10. I put the book **somewhere** in the room.\n\n### Verbs of perception\n\n1. I felt the flu shot **penetrate** the muscle of my arm.\n2. I smelled the chicken **cooking** in the oven.\n3. John saw two men **helping** the elderly man cross the street.\n4. My mom heard the children **playing** outside.\n5. Major Blake observed the trainees **practice** with the weapons.\n6. I noticed the policeman **giving** someone a traffic ticket.\n7. We watched the mechanics **repair** the plane's landing gear.\n8. I felt the rain **hitting** my face.\n\n### Adjectives with -ent / -ant\n\n1. We all have **different** opinions.\n2. Joe will **assist** Mark on the team.\n3. This message is **urgent**.\n4. Is this towel **absorbent** enough to soak up the water?\n5. The colonel **insists** that we have the ceremony this Saturday.\n6. Is this coat water **resistant**?\n7. Carefully **observe** how the sergeant cleans his weapon.\n8. I'm **hesitant** about asking for a pay raise.\n9. This was an **excellent** meal.\n10. Do you **tolerate** lazy people?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: writing a sentence outline\n\nMatnni o'qing va gapli reja (sentence outline) tuzishni mashq qiling.\n\n### Presidents' Day\n\nUS Presidents George Washington and Abraham Lincoln are remembered for their honesty and great service to the nation; thus, many Americans observe a special day in February to honor their leadership.\n\nGeorge Washington's honesty and service are legendary. According to one story, as a child he secretly cut down an expensive cherry tree. After finding what was left of the tree, his father angrily questioned him. Washington told his father everything, beginning with the words, \"I cannot tell a lie.\" Much later in his service as an army general, he helped the US win independence from England. He then served as the country's first president from 1789 to 1797.\n\nAbraham Lincoln, nicknamed \"Honest Abe,\" is also an example of honesty and service. During his career as a lawyer, a client paid him twenty-five dollars, but Lincoln gave back ten of it because he said the original payment was too much. Later, when Lincoln served as president (1861-1865), he guided the US through a civil war that could have destroyed the country, but didn't destroy it because of his leadership.\n\nToday, the third Monday of February is set aside as an official holiday called \"Presidents' Day.\" This holiday is observed by Americans to honor both Washington and Lincoln for their great integrity and service to the nation.\n\n### Sentence outline\n\n**MAIN IDEA:** US Presidents Washington and Lincoln are remembered for their honesty and great service to the nation.\n\n1. George Washington's honesty and service are legendary.\n   - As a child he admitted cutting down a cherry tree, saying \"I cannot tell a lie.\"\n   - As an army general he helped the US win independence from England.\n   - He served as the country's first president from 1789 to 1797.\n2. Abraham Lincoln is also an example of honesty and service.\n   - As a lawyer he returned ten dollars because the payment was too much.\n   - As president he guided the US through a civil war without letting it destroy the country."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: skimming a text\n\nMatnni tez ko'zdan kechiring va mavzu, asosiy fikr hamda muhim tafsilotlarni toping.\n\n### A Tale of Two Animals\n\nIn the US, it is common to use animals as symbols, especially in sports and politics. Many sports teams have animal names, such as the Bears, the Lions, and the Mustangs. But the longest and most important tradition of using animal symbols is in politics. Each of the two major political groups in the US is represented by an animal. The donkey is the symbol of the Democratic Party, while the elephant represents the Republican Party. For Democrats, the donkey means they are hard-working, fearless, and energetic. For Republicans, their elephant shows they are calm, smart, and strong.\n\nHow and when did those animals become symbols of these two important groups? The origin of the symbols is mostly due to the strong political opinions and artistic ability of one man, Thomas Nast, in the mid-1800s. He drew political cartoons in which he often used animals as symbols. The drawings appeared in a weekly magazine. His cartoons made it easier for the general public to understand the complex political situations of the time. Consequently, Nast's work was popular, and his symbols became well-known.\n\nThe first symbol to appear in Nast's drawings was the donkey. In the early 1870s, Nast disagreed with the policies of a certain group of Democrats. He drew a cartoon of a donkey that was kicking recklessly to show how he felt about them. The public started to connect this animal with the Democratic Party, which began using it as their symbol.\n\nA few years later, Nast disapproved of some Republican voters whom he thought were acting confused and fearful. In his opinion, they had no reason to feel weak. To show his opinion, he drew a cartoon of an elephant (Republicans) scared by a lion — but the elephant didn't notice that the 'lion' was just a powerless donkey (Democrats) wearing a lion skin. The Republicans quickly accepted the elephant as their symbol.\n\nIn this way, the donkey and the elephant became symbols for two political parties. Though the times have greatly changed since the 1800s, and both the Democratic and Republican Parties have changed in the process, the symbols have remained the same."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "SURGEON", "uz": "jarroh"},
+        {"en": "COCKPIT", "uz": "uchuvchilar kabinasi"},
+        {"en": "GRAVITY", "uz": "tortishish kuchi"},
+        {"en": "CONCRETE", "uz": "beton"},
+        {"en": "MINERAL", "uz": "mineral"},
+        {"en": "FERTILE", "uz": "unumdor"},
+        {"en": "ERRATIC", "uz": "beqaror"},
+        {"en": "TOLERANT", "uz": "bag'rikeng"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Choose one topic from Book 24 (skyscrapers, copper, aircraft instruments, the greenhouse effect, dangers to our earth, or the USNS Comfort). Step 1: write notes. Step 2: organize them into a sentence outline with a MAIN IDEA and two or three supporting points. Step 3: write one paragraph of 8-10 sentences. Abzasda kamida bitta gerundiy, bitta to-infinitiv va bitta qisqartirilgan vaqt ergash gapi bo'lsin."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Student A describes a part of an aircraft, a building material, or a part of the body without naming it; Student B guesses the word. Then switch roles. Kamida 6 ta so'zni o'ynang. Savol berishda tag question va idrok fe'llaridan ham foydalaning.",
+      "reference": "A: This is the part of the plane where a pilot sits. B: Is it the fuselage? A: No. Try again. B: Oh ... the cockpit! A: Right! Now it's your turn. B: This is a strong material made from sand, cement, water, and rocks. Bridges are made from it, aren't they? A: Yes, they are. It's concrete."
+    }
+  ],
+  "vocab": [
+    {"term": "erect", "translation": "tiklamoq, qurmoq", "transcription": "/ɪˈrekt/", "example": "They will erect a new bridge downtown."},
+    {"term": "origin", "translation": "kelib chiqish, manba", "transcription": "/ˈɔːrɪdʒɪn/", "example": "The origin of the Nile River is not in Egypt."},
+    {"term": "alloy", "translation": "qotishma", "transcription": "/ˈælɔɪ/", "example": "Copper and tin are mixed to make bronze, a useful alloy for making tools."},
+    {"term": "liquefy", "translation": "suyultirmoq, eritmoq", "transcription": "/ˈlɪkwɪfaɪ/", "example": "Frozen snow will liquefy if the temperature increases."},
+    {"term": "abundant", "translation": "mo'l-ko'l, serob", "transcription": "/əˈbʌndənt/", "example": "Water is abundant on the earth."},
+    {"term": "clarify", "translation": "aniqlashtirmoq, tushuntirmoq", "transcription": "/ˈklærəfaɪ/", "example": "Please clarify the instructions to the class."},
+    {"term": "falsify", "translation": "soxtalashtirmoq", "transcription": "/ˈfɔːlsɪfaɪ/", "example": "Never falsify information on important documents."},
+    {"term": "velocity", "translation": "tezlik", "transcription": "/vəˈlɑːsəti/", "example": "Airplanes can travel at a high velocity."},
+    {"term": "cross-check", "translation": "solishtirib tekshirmoq", "transcription": "/ˈkrɔːs tʃek/", "example": "Max cross-checks his flight instruments before he takes off."},
+    {"term": "keep track of", "translation": "kuzatib bormoq, hisobini yuritmoq", "transcription": "/ˌkiːp ˈtræk əv/", "example": "Mr. Jones asked his secretary to keep track of his phone messages."},
+    {"term": "precise", "translation": "aniq, ravshan", "transcription": "/prɪˈsaɪs/", "example": "The instruments give the pilot precise information."},
+    {"term": "bumpy", "translation": "silkitadigan, notekis", "transcription": "/ˈbʌmpi/", "example": "The bumpy flight made me feel sick."},
+    {"term": "propel", "translation": "oldinga itarmoq", "transcription": "/prəˈpel/", "example": "The engines propel the aircraft forwards."},
+    {"term": "ignore", "translation": "e'tibor bermaslik", "transcription": "/ɪɡˈnɔːr/", "example": "Mary promised not to ignore my messages."},
+    {"term": "penetrate", "translation": "kirib bormoq, teshib o'tmoq", "transcription": "/ˈpenətreɪt/", "example": "I felt the flu shot penetrate the muscle of my arm."},
+    {"term": "condense", "translation": "kondensatsiyalanmoq, quyuqlashmoq", "transcription": "/kənˈdens/", "example": "Do gases turn into liquids when they condense?"},
+    {"term": "undergo", "translation": "boshdan kechirmoq (operatsiyani)", "transcription": "/ˌʌndərˈɡoʊ/", "example": "Bill will feel better after undergoing surgery."},
+    {"term": "cure", "translation": "davolamoq, tuzatmoq", "transcription": "/kjʊr/", "example": "The doctor tried to cure my cold."},
+    {"term": "dismiss", "translation": "javob bermoq, chiqarib yubormoq", "transcription": "/dɪsˈmɪs/", "example": "After the briefing, the commander dismissed the airmen."},
+    {"term": "tolerant", "translation": "bag'rikeng, sabrli", "transcription": "/ˈtɑːlərənt/", "example": "The doctors are tolerant and respectful of their differences."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct verb form: I felt the flu shot ___ the muscle of my arm.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "penetrate"},
+          {"id": "b", "text": "penetrated"},
+          {"id": "c", "text": "to penetrate"},
+          {"id": "d", "text": "penetrates"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Idrok fe'li (felt) dan keyin to'ldiruvchi + bare infinitive keladi. Harakat boshidan oxirigacha his qilingani uchun `penetrate` shakli to'g'ri.",
+      "topic_tag": "verbs_of_perception"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the tag question: Nothing has happened, ___?",
+      "payload": {
+        "text_template": "Nothing has happened, ___?",
+        "blanks": [{"id": 1, "accepted": ["has it"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ega `nothing` bo'lgani uchun tagda `it` ishlatiladi; gap inkor ma'noda bo'lgani uchun tag tasdiq: has it?",
+      "topic_tag": "tag_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Reduce the time clause: 'Bill will feel better after he undergoes surgery.' -> Bill will feel better after ___ surgery.",
+      "payload": {
+        "text_template": "Bill will feel better after ___ surgery.",
+        "blanks": [{"id": 1, "accepted": ["undergoing"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ikkala gapning egasi bir xil (Bill), shuning uchun egani tushirib, fe'lni -ing shakliga o'tkazamiz: after undergoing.",
+      "topic_tag": "time_clauses"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence with the bare infinitive after an adjective of importance.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It's mandatory that a pilot checks his plane before taking off."},
+          {"id": "b", "text": "It's mandatory that a pilot check his plane before taking off."},
+          {"id": "c", "text": "It's mandatory that a pilot to check his plane before taking off."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "`It's mandatory / important / essential that ...` qurilishida THAT ergash gapida fe'l asos shaklda qoladi — uchinchi shaxs birlikda ham `-s` qo'shilmaydi.",
+      "topic_tag": "subjunctive"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the US, the donkey is the symbol of the Republican Party and the elephant is the symbol of the Democratic Party.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri, aksincha: eshak (donkey) — Demokratik partiya, fil (elephant) — Respublikachilar partiyasi ramzi. Ikkala ramz ham Tomas Nastning karikaturalaridan kelib chiqqan.",
+      "topic_tag": "reading_skimming"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its synonym or definition.",
+      "payload": {
+        "pairs": [
+          {"left": "velocity", "right": "speed"},
+          {"left": "cross-check", "right": "compare data or information"},
+          {"left": "abundant", "right": "present in great quantities"},
+          {"left": "liquefy", "right": "melt"},
+          {"left": "precise", "right": "exact"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu sinonimlar 1- va 2-darslarning takroriy mashqlaridan olingan.",
+      "topic_tag": "vocabulary_review"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a correct sentence with an indefinite word.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Let's"},
+          {"id": "w2", "text": "book"},
+          {"id": "w3", "text": "a"},
+          {"id": "w4", "text": "vacation"},
+          {"id": "w5", "text": "someplace"},
+          {"id": "w6", "text": "warm"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "`some-` shakli tasdiq gaplarda ishlatiladi, sifat esa noaniq so'zdan keyin keladi: someplace warm.",
+      "topic_tag": "indefinite_words"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make an adjective from the verb: Is this coat water ___? (resist)",
+      "payload": {
+        "text_template": "Is this coat water ___?",
+        "blanks": [{"id": 1, "accepted": ["resistant"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`resist` fe'liga `-ant` qo'shimchasi qo'shilib sifat yasaladi: water resistant (suv o'tkazmaydigan).",
+      "topic_tag": "ent_ant_adjectives"
+    }
+  ]
+}

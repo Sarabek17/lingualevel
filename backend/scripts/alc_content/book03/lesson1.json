@@ -1,0 +1,232 @@
+{
+  "book": 3,
+  "lesson": 1,
+  "title": "He Gets Up Early",
+  "title_uz": "U erta turadi",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# He Gets Up Early — U erta turadi\n\nBu darsda kundalik ish-harakatlar, sodda hozirgi zamon (*simple present tense*), kunning qismlari va taklif bildirishni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — talaba hayoti va kundalik ishlar (daily activities)\n- Grammar — simple present: darak, inkor, yes/no savollar va javoblar\n- Pronunciation — *he/she/it* uchun **-s** talaffuzi va so'z urg'usi\n- Vocabulary — kunning qismlari: *morning, noon, evening, midnight*\n- Dialog — taklif qilish: *Let's go to lunch.*\n- Reading — so'z turkumlari (word skills)"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 1, New vocabulary (1).mp3",
+      "transcript": "Lesson 1, new vocabulary. Nouns: afternoon, class, evening, lesson, midnight, morning, night, noon, shower, snack. Verbs: do, does, don't, doesn't, get dressed, get up, shave, shower, sleep, swim, want. Other words: after, a.m., at midnight, at night, at noon, before, early, every, for, hungry, in the morning, in the afternoon, in the evening, late, p.m., thirsty. Useful phrases: take a shower, go to bed."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Student life — Talaba hayoti\n\nMatnni o'qing. Pvt Garcia va uning do'stlarining kundalik tartibi bilan tanishing.\n\nPvt Garcia doesn't sleep late. He gets up at 6:00 a.m. every day. He takes a shower, shaves, and gets dressed. Then he eats breakfast in the dining hall before he goes to class. After class, he eats a snack, and he goes to the gym at 3:00 p.m. He studies his lesson in the evening, and he goes to bed at midnight.\n\nPvt Garcia's friends get up early in the morning, too. They shower, shave, and get dressed, too. They go to the mess hall at 6:45 every morning. After breakfast, they go to class.\n\nAt noon, the students go to lunch. They don't go to the gym right after class in the afternoon. They go to the library. Then they swim at 4:00. They eat a snack and study their lessons in the evening. They go to bed before midnight.\n\n**Daily activities — kundalik ishlar:**\n- get up — turmoq\n- take a shower — dush qabul qilmoq\n- shave — soqol olmoq\n- get dressed — kiyinmoq\n- go to class — darsga bormoq\n- study — o'qimoq, dars tayyorlamoq\n- swim — suzmoq\n- sleep — uxlamoq\n- go to bed — uxlashga yotmoq"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "get up", "uz": "o'rnidan turmoq"},
+        {"en": "shave", "uz": "soqol olmoq"},
+        {"en": "get dressed", "uz": "kiyinmoq"},
+        {"en": "swim", "uz": "suzmoq"},
+        {"en": "sleep", "uz": "uxlamoq"},
+        {"en": "snack", "uz": "yengil tamaddi"},
+        {"en": "hungry", "uz": "och"},
+        {"en": "thirsty", "uz": "chanqagan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Simple present tense — Sodda hozirgi zamon\n\nMuntazam bajariladigan ishlar haqida gapirganda *simple present* ishlatiladi.\n\n**He / She / It dan keyin fe'lga -s qo'shiladi:**\n- She get**s** up at 6:00 a.m. every day.\n- He eat**s** breakfast in the dining hall every morning.\n- She eat**s** a snack every afternoon.\n- He studie**s** his lesson every evening.\n\n**I / You / We / They dan keyin -s qo'shilmaydi:**\n- They get up early.\n- They go to the mess hall at 6:45 every morning.\n- They swim at 4:00 every afternoon.\n- They study their lessons every evening.\n\n**before / after / every:**\n- He eats breakfast **before** he goes to class. (oldin)\n- **After** class, he eats a snack. (keyin)\n- Tuesday is the day **after** Monday and the day **before** Wednesday.\n- He goes to the gym **every** day. (har)"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: -s talaffuzi (he, she, it)\n\n*He/she/it* bilan fe'l oxiridagi **-s** uch xil o'qiladi. Tinglang va takrorlang.\n\n- /s/ — He ea**ts**. He ge**ts** up.\n- /z/ — He sha**ves**. She stud**ies**.\n- /əz/ — He wat**ches**. She practi**ces**.\n\nO'rniga qo'yib ayting:\n- Pvt Garcia gets up in the morning. → Pvt Garcia **eats** in the morning.\n- Pvt Garcia shaves every day. → Pvt Garcia **studies** every day.\n- Pvt Garcia practices every weekend. → Pvt Garcia **watches TV** every weekend."
+    },
+    {
+      "type": "audio",
+      "file": "page 9, pronunciation.mp3",
+      "transcript": "Listen to the final sounds: /s/ — he eats, he gets up; /z/ — he shaves, she studies; /əz/ — he watches, she practices. Substitute the new word or phrase: Pvt Garcia gets up in the morning. Pvt Garcia eats in the morning. Pvt Garcia shaves every day. Pvt Garcia studies every day. Pvt Garcia practices every weekend. Pvt Garcia watches TV every weekend."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress patterns — Urg'u\n\nInglizcha so'zlarda bitta bo'g'in kuchli (urg'uli) aytiladi. Tinglang, takrorlang va urg'uli bo'g'inni belgilang.\n\n- **Birinchi bo'g'in urg'uli:** EAR-ly, EVE-ning, EV-ery, LES-son, MID-night, MOR-ning, SHOW-er, DOES-n't, AF-ter, THIRS-ty, HUN-gry\n- **Ikkinchi bo'g'in urg'uli:** be-FORE, cor-RECT, to-MOR-row, ba-NA-na, me-CHAN-ic, re-COR-der\n- **Oxirgi bo'g'in urg'uli:** af-ter-NOON"
+    },
+    {
+      "type": "audio",
+      "file": "page 10 , pronunciation.mp3",
+      "transcript": "Listen and repeat. Mark the stressed syllable: after, afternoon, before, doesn't, early, evening, every, lesson, midnight, morning, shower, thirsty, hungry, correct, answer, banana, barracks, homework, dispensary, tomorrow, husband, Saturday, recorder, daughter, million, mechanic, salad."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Negative simple present — Inkor shakl\n\n**He / She / It bilan does not (doesn't):**\n- Pvt Garcia **doesn't** sleep late.\n- Linda **does not** eat breakfast in the mess hall.\n\n**I / You / We / They bilan do not (don't):**\n- Pvt Garcia's friends **don't** sleep late.\n- We **do not** eat lunch in the mess hall.\n\nMisollar:\n- He gets up at 6:00 a.m. → He **doesn't get up** at 6:30.\n- They eat in the mess hall. → They **don't eat** in the dining hall."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Parts of the day — Kunning qismlari\n\n- **noon** = 12 o'clock in the middle of the day (tush payti)\n- **midnight** = 12 o'clock at night (yarim tun)\n- **morning** = the early part of day before noon (ertalab)\n- **afternoon** = from 12 noon to 6 p.m. (tushdan keyin)\n- **evening** = from afternoon to about midnight (kechqurun)\n- **night** = after the day and before the morning (tun)\n\nPredloglarga e'tibor bering: **in** the morning / afternoon / evening, lekin **at** noon / night / midnight / 6 o'clock.\n\n**early / late:**\n- Bill's class is at 7:30. He goes to class at 7:15. → Bill goes to class **early**.\n- Tom's class is at 7:30. He goes to class at 7:35. → Tom goes to class **late**."
+    },
+    {
+      "type": "audio",
+      "file": "page 13, vocabulary.mp3",
+      "transcript": "Parts of the day. Noon is 12 o'clock in the middle of the day. Midnight is 12 o'clock at night. Morning is the early part of the day before noon. Afternoon is from 12 noon to 6 p.m. Evening is from afternoon to about midnight. Night is after the day and before the morning. In the morning, in the afternoon, in the evening, at noon, at night, at midnight, at 6 o'clock."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "morning", "uz": "ertalab"},
+        {"en": "afternoon", "uz": "tushdan keyin"},
+        {"en": "evening", "uz": "kechqurun"},
+        {"en": "night", "uz": "tun"},
+        {"en": "noon", "uz": "tush payti"},
+        {"en": "midnight", "uz": "yarim tun"},
+        {"en": "early", "uz": "erta"},
+        {"en": "late", "uz": "kech"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Making suggestions — Taklif qilish\n\nDialogni tinglang va takrorlang. Taklif uchun *Let's ...* ishlatiladi.\n\n**Hank:** Do you eat lunch in your room?\n**Stephen:** No, I don't. I eat in the mess hall. Do you eat in your room?\n**Hank:** No, I eat in the dining hall, too. Do you swim after class?\n**Stephen:** Yes, I do. I swim after I eat a snack. I go swimming at 4:00.\n**Hank:** Well, it's noon, and I'm hungry now. Let's go to lunch.\n**Stephen:** Okay, let's go. I'm both hungry and thirsty."
+    },
+    {
+      "type": "audio",
+      "file": "page 17, dialog.mp3",
+      "transcript": "Hank: Do you eat lunch in your room? Stephen: No, I don't. I eat in the mess hall. Do you eat in your room? Hank: No, I eat in the dining hall, too. Do you swim after class? Stephen: Yes, I do. I swim after I eat a snack. I go swimming at 4:00. Hank: Well, it's noon, and I'm hungry now. Let's go to lunch. Stephen: Okay, let's go. I'm both hungry and thirsty."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play a short dialog with a partner: suggest going to lunch together using \"Let's ...\". Sherigingiz bilan qisqa dialog tuzing — \"Let's ...\" yordamida tushlikka borishni taklif qiling.",
+      "reference": "A: Are you hungry? B: Yes, I am. A: Me, too. Let's go to the snack bar. B: Okay, let's go."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Yes/No questions and answers — Savol va javoblar\n\n**I / You / We / They bilan Do:**\n- The students eat breakfast every day. → **Do** the students eat breakfast every day?\n- You go to the library on Friday. → **Do** you go to the library on Friday?\n\n**He / She / It bilan Does (fe'l -s siz qoladi!):**\n- Pvt Garcia eats breakfast every day. → **Does** Pvt Garcia eat breakfast every day?\n- Betty drinks coffee every afternoon. → **Does** Betty drink coffee every afternoon?\n\n**Qisqa va to'liq javoblar:**\n- Do you drink coffee? — Yes, I **do**. / Yes, I drink coffee.\n- Do you drink coffee? — No, I **don't**. / No, I don't drink coffee.\n- Does Stephen study every night? — Yes, he **does**. / No, he **doesn't**."
+    },
+    {
+      "type": "text",
+      "md": "## Talking about food for different meals — Turli mahallarda ovqat\n\n**Hank:** Today I want chicken for lunch.\n**Stephen:** Not me! I don't eat chicken, beef, or fish. I want a salad for lunch.\n**Hank:** Salads are good for dinner. Hey, there's a table. Let's sit over there.\n**Stephen:** Okay. What do you want to drink for lunch?\n**Hank:** It's a hot day, and I'm very thirsty. I just want to drink water.\n**Stephen:** I'm just going to drink water today, too.\n\nMisollar (*for* — «...uchun / ...ga»):\n- They eat eggs **for breakfast**. They don't eat eggs for lunch.\n- Stephen eats fruit for breakfast. He doesn't eat beef for breakfast.\n- Hank eats salad **for dinner**. He doesn't eat salad for lunch."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Word skills — So'z turkumlari\n\nBir turkumga (category) kiradigan so'zlarni toping. Bitta so'z boshqalardan farq qiladi.\n\n- *breakfast, lunch, dinner* — bular **meals** (ovqatlanish mahallari). *Desk* bu turkumga kirmaydi.\n- *Tuesday, Friday, Monday, Wednesday* — hafta kunlari.\n- *beef, lamb, eggs, chicken* — oziq-ovqat.\n- *dime, nickel, quarter* — tangalar.\n\nAlifbo tartibi (alphabetize): *after, before, class, doesn't, early* — so'zlar birinchi harfiga qarab tartiblanadi."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5 sentences about what you do every day. Use before, after, and every (example: I take a shower before class. I study every evening.). Har kuni qiladigan ishlaringiz haqida 5 ta gap yozing — before, after va every so'zlarini ishlating."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He gets up at six every day.",
+        "They go to class after breakfast.",
+        "She studies her lesson in the evening.",
+        "I don't eat lunch in my room.",
+        "Does he go to bed at midnight?",
+        "Let's go to the mess hall."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Performance Check — Yakuniy tekshiruv\n\nDars lug'atini takrorlang. Gaplarni mos so'z bilan to'ldiring:\n\n1. I eat eggs for **breakfast**.\n2. I watch TV **before** I go to bed.\n3. I eat fruit for a **snack**.\n4. Hank wants some water. He's **thirsty**.\n5. **Let's** have fish for lunch.\n6. Pvt Garcia **gets up** at 6 a.m.\n\nJohn nima qilishini kun qismi bilan bog'lang: John shaves — in the morning; John studies — in the evening; John swims — in the afternoon; John sleeps — at night.\n\nEndi diktantni tinglang va eshitgan so'zingizni yozing."
+    },
+    {
+      "type": "audio",
+      "file": "page 24, ex B.mp3",
+      "transcript": "Exercise B. Write the word you hear. Words from the new vocabulary of Lesson 1: morning, afternoon, evening, night, noon, midnight, snack, shower, early, thirsty."
+    },
+    {
+      "type": "audio",
+      "file": "ee-1, ex A (1).mp3",
+      "transcript": "Enabling Exercise 1, Exercise A. Listen to the sentences about daily activities in the simple present tense and repeat: He gets up early every day. He takes a shower, shaves, and gets dressed. They go to class after breakfast. Does he study in the evening? Yes, he does."
+    }
+  ],
+  "vocab": [
+    {"term": "get up", "translation": "o'rnidan turmoq", "transcription": "/ɡɛt ˈʌp/", "example": "Pvt Garcia gets up at 6:00 a.m. every day."},
+    {"term": "get dressed", "translation": "kiyinmoq", "transcription": "/ɡɛt ˈdrɛst/", "example": "He takes a shower, shaves, and gets dressed."},
+    {"term": "shave", "translation": "soqol olmoq", "transcription": "/ʃeɪv/", "example": "They shower, shave, and get dressed, too."},
+    {"term": "shower", "translation": "dush", "transcription": "/ˈʃaʊər/", "example": "He takes a shower every morning."},
+    {"term": "sleep", "translation": "uxlamoq", "transcription": "/sliːp/", "example": "Pvt Garcia doesn't sleep late."},
+    {"term": "swim", "translation": "suzmoq", "transcription": "/swɪm/", "example": "They swim at 4:00 every afternoon."},
+    {"term": "snack", "translation": "yengil tamaddi", "transcription": "/snæk/", "example": "After class, he eats a snack."},
+    {"term": "morning", "translation": "ertalab", "transcription": "/ˈmɔːrnɪŋ/", "example": "They get up early in the morning."},
+    {"term": "afternoon", "translation": "tushdan keyin", "transcription": "/ˌæftərˈnuːn/", "example": "They go to the library in the afternoon."},
+    {"term": "evening", "translation": "kechqurun", "transcription": "/ˈiːvnɪŋ/", "example": "He studies his lesson in the evening."},
+    {"term": "night", "translation": "tun", "transcription": "/naɪt/", "example": "They don't shave at night."},
+    {"term": "noon", "translation": "tush payti", "transcription": "/nuːn/", "example": "At noon, the students go to lunch."},
+    {"term": "midnight", "translation": "yarim tun", "transcription": "/ˈmɪdnaɪt/", "example": "He goes to bed at midnight."},
+    {"term": "early", "translation": "erta", "transcription": "/ˈɜːrli/", "example": "He gets up early every day."},
+    {"term": "late", "translation": "kech", "transcription": "/leɪt/", "example": "The bus is late today."},
+    {"term": "hungry", "translation": "och", "transcription": "/ˈhʌŋɡri/", "example": "I'm hungry now. Let's go to lunch."},
+    {"term": "thirsty", "translation": "chanqagan", "transcription": "/ˈθɜːrsti/", "example": "I'm both hungry and thirsty."},
+    {"term": "before", "translation": "oldin", "transcription": "/bɪˈfɔːr/", "example": "He eats breakfast before he goes to class."},
+    {"term": "after", "translation": "keyin", "transcription": "/ˈæftər/", "example": "After class, he eats a snack."},
+    {"term": "every", "translation": "har (bir)", "transcription": "/ˈɛvri/", "example": "He goes to the gym every day."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Pvt Garcia ___ up at 6:00 a.m. every day.",
+      "payload": {"options": [{"id": "a", "text": "get"}, {"id": "b", "text": "gets"}, {"id": "c", "text": "getting"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "He/she/it bilan simple present fe'liga -s qo'shiladi: he gets.",
+      "topic_tag": "simple_present"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Inkor shaklni yozing.",
+      "payload": {"text_template": "Stephen ___ eat chicken, beef, or fish.", "blanks": [{"id": 1, "accepted": ["doesn't", "does not"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "He bilan inkor: doesn't (does not) + fe'lning asosiy shakli.",
+      "topic_tag": "negative_present"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Noon is 12 o'clock at night.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noon — kunduzgi soat 12 (tush payti). Tungi 12 — midnight.",
+      "topic_tag": "parts_of_day"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Tuesday is the day ___ Monday.",
+      "payload": {"options": [{"id": "a", "text": "before"}, {"id": "b", "text": "after"}, {"id": "c", "text": "every"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Seshanba dushanbadan KEYIN keladi — after Monday.",
+      "topic_tag": "before_after"
+    },
+    {
+      "type": "matching",
+      "prompt": "Kun qismlarini tarjimasi bilan bog'lang.",
+      "payload": {"pairs": [{"left": "morning", "right": "ertalab"}, {"left": "noon", "right": "tush payti"}, {"left": "evening", "right": "kechqurun"}, {"left": "midnight", "right": "yarim tun"}]},
+      "points": 1,
+      "explanation": "Kunning qismlari: morning — ertalab, noon — tush payti, evening — kechqurun, midnight — yarim tun.",
+      "topic_tag": "parts_of_day"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan savol tuzing.",
+      "payload": {"items": [{"id": "w1", "text": "Does"}, {"id": "w2", "text": "he"}, {"id": "w3", "text": "get"}, {"id": "w4", "text": "up"}, {"id": "w5", "text": "early?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5"]},
+      "points": 1,
+      "explanation": "He/she/it bilan savol Does bilan boshlanadi: Does he get up early?",
+      "topic_tag": "yes_no_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Qisqa javobni yozing.",
+      "payload": {"text_template": "Do you drink coffee? — No, I ___.", "blanks": [{"id": 1, "accepted": ["don't", "do not"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "I bilan inkor qisqa javob: No, I don't.",
+      "topic_tag": "short_answers"
+    },
+    {
+      "type": "true_false",
+      "prompt": "We use \"does\" to make questions with he, she, and it.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: he/she/it bilan savolda does, I/you/we/they bilan do ishlatiladi.",
+      "topic_tag": "yes_no_questions"
+    }
+  ]
+}

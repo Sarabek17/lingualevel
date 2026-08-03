@@ -1,0 +1,259 @@
+{
+  "book": 27,
+  "lesson": 3,
+  "title": "You're to Be Careful",
+  "title_uz": "Siz ehtiyot bo'lishingiz kerak",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# You're to Be Careful\n\nBu darsda **majburiyat va majburiyatning yo'qligi** haqida so'rash va gapirishni o'rganamiz. Lug'at mavzusi — **portlovchi moddalar** (explosives) va ular bilan ishlashdagi xavfsizlik qoidalari.\n\n**Darsda nimalar bor:**\n\n- **Function:** Inquiring about and expressing obligation and nonobligation\n- **Grammar:** `be to` — zaruriyat, majburiyat va kelasi zamon; embedded questions (noun clauses); *whoever / whomever / whatever / wherever / whenever / whichever / however*\n- **Skills:** Selecting the appropriate homophone; providing answers from an outline; repeating and reading reduced auxiliaries\n\n**Asosiy strukturalar:**\n\n- You **are to** report to the sergeant by noon. (= you are required to)\n- The plane **is to** leave at noon. (= is scheduled to)\n- I don't know **how he did it**.\n- Do you know **if he is going**?\n- You may leave **whenever** you're ready."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\n**Verbs (fe'llar)**\n\n- be to — majbur bo'lmoq, rejalashtirilgan bo'lmoq\n- blow up — portlatmoq, portlab ketmoq\n- classify — tasniflamoq, turkumlarga ajratmoq\n- corrode — yemirmoq, zanglatmoq (metallni)\n- detonate — portlatmoq, portlamoq\n- deviate — chetga chiqmoq, og'ishmoq\n- retain — saqlab qolmoq, o'zida ushlab turmoq\n- set off — portlatmoq, ishga tushirmoq\n- shatter — chil-chil qilmoq, parchalamoq\n- turn over — ag'darmoq; topshirmoq\n- wind up — o'ramoq; yakunlamoq; oxiri bir joyda paydo bo'lmoq\n\n**Nouns (otlar)**\n\n- bit — parcha, ozgina; parma uchi\n- composition — tarkib\n- compound — birikma\n- contact — kontakt, aloqa nuqtasi\n- corrosion — korroziya, zang\n- diagram — chizma, sxema\n- dynamite — dinamit\n- explosive — portlovchi modda\n- fuse — pilik, portlatgich shnuri\n- impact — zarba, urilish\n- interval — oraliq, tanaffus\n- kit — to'plam (masalan, first aid kit)\n\n**Other (sifat va iboralar)**\n\n- absolute — mutlaq, so'zsiz\n- composite — aralash, qo'shma\n- instantaneous — bir onda sodir bo'ladigan\n- in accordance with — muvofiq ravishda\n- in the event of — sodir bo'lgan taqdirda\n- whoever / whomever — kim bo'lmasin\n- whatever — nima bo'lmasin\n- wherever — qayerda bo'lmasin\n- whichever — qaysi biri bo'lmasin\n- however — qanday qilib bo'lmasin"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Explosives, Part I\n\n**Explosives** are substances that change to a gaseous form with great speed and force — that is, they explode. Chemical reaction causes them to release pressure and heat in all directions. One of the characteristics used to **classify** explosives is the velocity with which these changes take place.\n\nExplosives are classified as **low** or **high**. Low explosives change from a solid to a gaseous state slowly over a sustained period (up to 400 meters per second). They burn rapidly but do not **detonate** unless they are in a closed container. Low explosives are used when a pushing effect is needed.\n\nThe detonation of high explosives, on the other hand, is almost **instantaneous** (1,000 to 8,500 meters per second). The force created by high explosives is powerful enough to break large objects apart. High explosives are therefore used when a **shattering** effect is needed.\n\nBlack powder is an example of a low explosive. It was used for centuries for both gunpowder and blasting. However, it produces relatively little energy. Now it is used mainly in fireworks and in **fuses** — lengths of cord used to ignite explosive devices.\n\nNitroglycerin is one of the most powerful high explosives. However, it is not used in military explosives because of a serious defect: it is very dangerous to handle and store. Dropping or striking nitroglycerin can cause it to explode upon **impact**. Extremely high or low temperatures can also cause it to **blow up**.\n\n### Talk about explosives\n\n1. What do we call substances that explode? — They are called explosives.\n2. What are the two classes of explosives? — They are classified as low and high.\n3. Under what condition will low explosives detonate? — Only when they are in a closed container.\n4. How rapid is the detonation of high explosives? — It is almost instantaneous.\n5. What are fuses used for? — They are used to ignite explosive devices.\n6. Why isn't nitroglycerin used in military explosives? — Because it is very dangerous to handle and store."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Explosives, Part II\n\nTNT (trinitrotoluene) and **dynamite** are other examples of high explosives. TNT can be used alone or as part of a **composite** explosive. It is the most common military explosive and is the one used to rate other military high explosives.\n\nThere are two types of dynamite, standard and military. Their **composition** and uses differ. Standard dynamite's main ingredient is nitroglycerin. It is widely used for mining, tunneling and road building.\n\nMilitary dynamite is a **compound**, or composite, of TNT and RDX, another powerful explosive. It is only 60% as powerful as commercial dynamite but is more stable and therefore safer. It is used by the armed forces for offensive as well as defensive purposes.\n\nPicric acid is similar to TNT but **corrodes** metal and thus forms dangerous chemical compounds. Picric acid explosives in metal containers should be checked out on a regular basis. Containers showing signs of **corrosion** or rust should not be used. They **are to be** moved to a safe area and destroyed.\n\n### True or false?\n\n1. Concrete is a composite material. — **True**\n2. Dynamite burns but does not explode. — **False**\n3. Some chemicals can corrode metal. — **True**\n4. Corrosion is usually a beneficial process. — **False**\n5. A compound has more than one ingredient. — **True**\n6. The words *composition* and *mixture* have approximately the same meaning. — **True**\n7. If your boss says you're to do something, you don't need to do it. — **False**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "explosive", "uz": "portlovchi modda"},
+        {"en": "detonate", "uz": "portlatmoq"},
+        {"en": "classify", "uz": "tasniflamoq"},
+        {"en": "shatter", "uz": "chil-chil qilmoq"},
+        {"en": "fuse", "uz": "pilik, shnur"},
+        {"en": "impact", "uz": "zarba, urilish"},
+        {"en": "corrode", "uz": "yemirmoq, zanglatmoq"},
+        {"en": "instantaneous", "uz": "bir onda sodir bo'ladigan"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Completion practice: This is classified as a completion exercise\n\nQuyidagi gaplarni to'g'ri so'z bilan to'ldirish mashqi. Javoblar qalin berilgan — ularni o'qib, so'zlarning ishlatilishini yodda tuting.\n\n1. **Explosives** are often used to demolish buildings that are no longer useful.\n2. It was hard to determine the cause of the accident, since the aircraft exploded upon **impact**.\n3. The student was only performing an experiment; he didn't intend to **blow up** the chemistry lab.\n4. Trying to light a firecracker that has a short **fuse** is dangerous.\n5. The firefighter's response to the ringing alarm was very fast. It was almost **instantaneous**.\n6. An explosive device that fails to **detonate** when it should is called a *dud*.\n7. The force of the explosion in the fireworks factory **shattered** the windows in buildings for miles around.\n8. The types of rocks brought back from the moon were familiar to scientists, who were able to **classify** them quickly."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: More homophones\n\n`to / too / two` va `there / their / they're` — talaffuzi bir xil, ma'nosi butunlay boshqa so'zlar. Quyidagi paragrafda to'g'ri variantlar qalin berilgan.\n\nColonel Green and Major Davis traveled **to** **their** next assignment together. It took them **two** days to get **there**. They thought they would have fun on this trip, but it was **too** long and tiring to be enjoyable. They went by military air, and **there** were many unplanned stops along the way. **Their** backs were aching from sitting so long. Unfortunately, they won't be able to rest until **they're** finished with the assignment.\n\n**Eslatma:** `to` — yo'nalish predlogi yoki infinitiv belgisi; `too` — juda, ham; `two` — ikki. `there` — u yerda; `their` — ularning; `they're` — they are."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Safety precautions\n\nPortlovchi moddalarni foydali qiladigan kuch ularni juda xavfli ham qiladi. Xavfsizlik qoidalari haqidagi matnni o'qing.\n\nThe power which makes explosives so useful for military and industrial purposes also makes them very dangerous. Any project involving explosives must be carried out **in accordance with** established safety rules. To **deviate** from the regulations or standard operating procedures could be fatal.\n\nThe responsibility for preparing, placing and firing an explosive should not be divided. One person should be given **absolute** authority and allowed to **retain** it until the project has been completed. None of the responsibility for supervision should be **turned over** to others.\n\nAll personnel should move to a safe distance before an explosion is **set off**. Those who must remain fairly close to it should be protected from flying debris. Caution is especially important **in the event of** a misfire. Since the explosion could occur after a brief **interval**, wait at least 30 minutes before approaching the site.\n\n### Do the exercise in accordance with the directions\n\n**A:** Are the company's actions legal?\n**B:** Yes, they're **in accordance with** the law.\n\n**A:** Are you still the head of the committee?\n**B:** No, I've **turned** the job **over** to someone else.\n\n**A:** Is smoking allowed in this area?\n**B:** No, it might **set off** an explosion.\n\n**A:** Will the game be played if the weather is bad?\n**B:** Yes, **in the event of** rain it'll be indoors.\n\n**A:** I missed the sale. Will there be another one?\n**B:** Yes, they're held at regular **intervals**.\n\n**A:** Did the builder follow the architect's design?\n**B:** No, he **deviated** from it a little.\n\n**A:** Should I throw away this cancelled check?\n**B:** No, you'd better **retain** it for your records.\n\n**A:** Are you sure he stole your money?\n**B:** Yes, I have **absolute** proof that he did it."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Electric detonation and everyday meanings\n\n### Electric detonation\n\nThe **diagram** shows the components of an electric detonation system. Current flows from the **contacts** on top of the machine through the firing wire to the blasting cap. The current **sets off** the blasting cap, which in turn detonates the explosive. The firing wire is **wound** around a reel attached to a winding device. The wire can be let out and taken up by turning the handle on top of the reel.\n\n### The scissors are in the sewing kit\n\nBu so'zlarning kundalik ma'nolari ham bor — dialoglarga e'tibor bering.\n\n**Ron:** What do you keep in your sewing **kit**?\n**Ann:** Needles, thread, buttons, a tape measure, and a pair of scissors.\n\n**Customer:** How much does this coffee pot cost? I can't find the price tag.\n**Saleswoman:** **Turn** the coffee pot **over**. The tag's on the bottom.\n\n**Jane:** Will you be on leave next week?\n**John:** Yes, my vacation **is to** start Monday.\n\n**Ben:** My watch has stopped. I wonder if it's broken.\n**Sue:** Do you need to **wind** it?\n**Ben:** No, it doesn't have to be **wound**. It has a battery.\n\n**Ken:** I feel awful, but I can't stay home and rest. I have too much work to do.\n**Kay:** You'd better take care of yourself, or you'll **wind up** in the hospital.\n\n**Tim:** This is one of the most boring meetings I've ever attended.\n**Ben:** I agree. I wish the boss would **wind up** the discussion so we could go home.\n\n### Underline the correct word\n\n1. The **diagram** showed how to assemble the device.\n2. That rug is reversible. You can **turn it over** and use the other side.\n3. We landed in New York, but our luggage **wound up** in Chicago.\n4. Do you always carry a first aid **kit** in your car?\n5. We've been talking for over an hour. It's time to **wind up** this conversation.\n6. Capt Brown **is to be** promoted to major Friday.\n7. The car won't start. Perhaps there's a faulty electrical **contact** somewhere.\n8. The tape needs to be **wound** on the other reel."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "dynamite", "uz": "dinamit"},
+        {"en": "corrosion", "uz": "korroziya, zang"},
+        {"en": "interval", "uz": "oraliq"},
+        {"en": "compound", "uz": "birikma"},
+        {"en": "diagram", "uz": "chizma, sxema"},
+        {"en": "retain", "uz": "saqlab qolmoq"},
+        {"en": "deviate", "uz": "chetga chiqmoq"},
+        {"en": "absolute", "uz": "mutlaq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using be to\n\n**Be to** iborasi *be required to* (majbur bo'lmoq), *be supposed to* (kerak bo'lmoq) yoki *be scheduled to* (rejalashtirilgan bo'lmoq) ma'nolarini beradi. U zaruriyat, majburiyat yoki kelasi zamonni ifodalaydi.\n\n- You **were supposed to** study Lesson Two last night. = You **were to** study Lesson Two last night.\n- The plane **is scheduled to** leave at noon. = The plane **is to** leave at noon.\n\n### Read these sentences\n\n1. Aren't the basic trainees to report to Sergeant Black?\n2. Is the doctor to be notified if the patient's fever rises?\n3. The rain forests are to have better protection because of the new law.\n4. The commandant is to visit Greece in the fall, isn't he?\n5. The bus is to arrive in a few minutes.\n6. She is to be named president of the organization tomorrow.\n7. The store is to open on alternate Sundays.\n8. The doctor is not to be called except in an emergency.\n\n### Make sentences with be to\n\n- all the waitresses / wear uniforms -> All the waitresses **are to** wear uniforms.\n- students / do homework daily -> Students **are to** do their homework daily.\n- secretaries / type letters / by noon -> The secretaries **are to** type the letters by noon.\n- employees / not leave early -> Employees **are not to** leave early anymore.\n- promotions / announced / today? -> **Are** the promotions **to be** announced today?\n- children / not swim / in deep water -> Children **are not to** swim in deep water.\n- new textbooks / arrive / next week -> The new textbooks **are to** arrive next week.\n- students / take the exam / Friday? -> **Are** the students **to** take the exam Friday?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: A volcanic eruption\n\nQuyidagi reja (outline) bo'yicha savollarga javob topishni mashq qiling. Rejani tez ko'zdan kechirish — **scanning** deyiladi.\n\n**A. Mount Saint Helens**\n\n1. Volcano\n2. Located in the USA, in Washington state\n3. Silent for 123 years\n\n**B. Erupted May 1980**\n\n1. Force of explosion felt over 200 miles away\n2. Eruption lasted 9 hours\n3. From the volcano's center:\n   - Steam\n   - Poisonous gases\n   - Rocks as big as buses\n   - Ash (rock powder): twelve miles high; rained ash for 90 minutes; covered the ground three feet deep\n\n**C. Presently continues to make noises (active)**\n\n### Find the answers\n\n1. What is the outline about? — It is about the eruption of Mount Saint Helens.\n2. Where did the eruption occur? — In Washington state, in the USA.\n3. How long did the eruption last? — It lasted nine hours.\n4. In 90 minutes, how deep was the volcanic ash? — It covered the ground three feet deep.\n5. Is the volcano active or inactive? — It is still active."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Embedded questions\n\nSavol boshqa gap ichiga **joylashtirilishi** mumkin. Bunday savol **noun clause** (ot ergash gap) bo'lib qoladi va **embedded question** deyiladi.\n\n1. Savol so'zi bilan boshlangan ot ergash gap — embedded question-word question.\n   - How did he do it? -> I don't know **how he did it**.\n2. `if` yoki `whether` bilan boshlangan ot ergash gap — embedded yes-no question.\n   - Is he going? -> Do you know **if he is going**?\n3. Savol joylashtirilganda **so'z tartibi o'zgaradi**: yordamchi fe'l ega oldiga chiqmaydi.\n   - How did he do it? (savol so'zi — yordamchi — ega — fe'l)\n   - I don't know how **he did** it. (savol so'zi — ega — fe'l)\n4. Ot ergash gap **ega** yoki **to'ldiruvchi** bo'lib kelishi mumkin.\n   - Ega: **What he did** is not yet known. / **How he got there** is not important.\n   - To'ldiruvchi: I don't know **what I can do**. I wonder **if he's coming today**. Do you know **whether or not class is over**?\n\n### Dialogs\n\n**Ann:** When is he supposed to arrive?\n**Joe:** I don't know when he's supposed to arrive.\n\n**Sam:** What can I do about these failing grades?\n**Sue:** What you can do is study more!\n\n**Ken:** Do you know where you're going next?\n**Kay:** No, only the commander knows where I'm going on my next assignment.\n\n**Ben:** Has the telephone been repaired yet?\n**Bob:** I'm not sure whether it has or not.\n\n**Dan:** Do you know if Jim passed his quiz?\n**Jan:** Whether or not he did isn't as important as whether or not he learned something.\n\n### I wonder...\n\n- Does the instructor need help? -> I wonder **whether the instructor needs help**.\n- Where is Hal? -> I don't know **where Hal is**.\n- What is Sally's telephone number? -> I don't know **what Sally's telephone number is**.\n- Should I wait for him? -> I wonder **if I should wait for him**.\n- Why was Adam absent yesterday? -> I don't know **why Adam was absent yesterday**.\n- When can I go on leave? -> I wonder **when I can go on leave**."
+    },
+    {
+      "type": "text",
+      "md": "## Function: Obligations\n\n**Obligation** — burch, mas'uliyat yoki talab. Majburiyatning ikki turi bor: o'zimiz zimmamizga olganlarimiz va qonun hamda ijtimoiy odatlar yuklaganlari.\n\n### Majburiyatni ifodalovchi fe'llar\n\nbe to, need to, have got to, must, promise (to), be required to, should, have to, be supposed to\n\n### Majburiyat borligini bildirish\n\n- He has an obligation to....\n- She said that she'd....\n- I'm under an obligation to....\n- They're responsible for....\n- I told him I'd....\n- We're committed to....\n- It's my responsibility to....\n\n### Majburiyat yo'qligini bildirish\n\n- You don't need to....\n- I'm under no obligation to....\n- No one expects you to....\n- I never told him that I'd....\n- They haven't made any promises.\n- I didn't want to commit myself.\n- That's not your responsibility.\n- That's really not her job.\n\n### Dialogs\n\n**Jim:** Is tomorrow's meeting mandatory?\n**Ben:** No, we're not required to go.\n\n**Carl:** You're supposed to be in class now, aren't you?\n**Mike:** No, I don't have to be there until 9:30.\n\n**Lt Hill:** When should I sign in at my next base?\n**Maj Doe:** You're to report for duty on March 15.\n\n**Beth:** What time do we need to be at the restaurant?\n**Alan:** I told the Millers we'd meet them there at noon.\n\n**John:** Do you have any commitments for the weekend?\n**Bill:** Yes, I promised my son I'd take him fishing.\n\n**Ed:** Is the secretary responsible for making the coffee?\n**Al:** I guess not. She says it's not in her job description.\n\n### Restate the signs\n\n- *No shoes, no shirt, no service.* (must) -> You **must** wear shoes and a shirt in order to be served.\n- *Hostess on duty: please wait to be seated.* (be to) -> You **are to** wait for the hostess to seat you.\n- *Non-smoking area.* (should not) -> You **should not** smoke in this area.\n- *No pets allowed.* (be supposed to) -> You **aren't supposed to** bring pets inside.\n- *Employees must wash hands before returning to work.* (be required to) -> Employees **are required to** wash their hands.\n- *Cash or personal checks only.* (have got to) -> You **have got to** pay with cash or a personal check."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "DYNAMITE", "uz": "dinamit"},
+        {"en": "EXPLOSIVE", "uz": "portlovchi modda"},
+        {"en": "DETONATE", "uz": "portlatmoq"},
+        {"en": "CLASSIFY", "uz": "tasniflamoq"},
+        {"en": "SHATTER", "uz": "chil-chil qilmoq"},
+        {"en": "IMPACT", "uz": "zarba"},
+        {"en": "FUSE", "uz": "pilik"},
+        {"en": "CORRODE", "uz": "yemirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking skill: Reductions\n\nTez nutqda yordamchi fe'llar qanday eshitilishiga e'tibor bering va gaplarni tabiiy tezlikda o'qing.\n\n1. **How have** you been? (\"howv\")\n2. **When did you** leave? (\"whenju\")\n3. You **ought to** study more. (\"oughta\")\n4. He **might have** called. (\"mighta\")\n5. I **should have** gone with you. (\"shoulda\")\n\n### Let's talk\n\n**A:** Where have you been? (\"wherv\")\n**B:** I've been at home. (\"ahbeen\")\n\n**A:** When did you leave? (\"whenju\")\n**B:** At three, but I should have left at two. (\"shoulda\")\n\n**A:** He ought to see a doctor. (\"oughta\")\n**B:** He might have seen one already. (\"mighta\")"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: -ever words\n\n**-Ever** bilan tugagan so'zlar *any* (har qanday) ma'nosini beradi.\n\n- We will follow **whoever** leads. = We will follow anyone who leads.\n- Give the key to **whomever** you can. = Give the key to anyone you can.\n- **Whatever** you decide will be fine. = Anything you decide will be fine.\n- **Wherever** you want to go is all right with me. = Anywhere you want to go is all right with me.\n- You may leave **whenever** you're ready. = You may leave any time you're ready.\n- **Whichever** car you buy, you'll enjoy. = Any car you buy, you'll enjoy.\n- He can travel **however** he pleases. = He can travel any way he pleases.\n\n### We're having a party!\n\n**Ned:** Who did you and Paul invite to the party?\n**Ted:** A lot of people — some I don't even know. But **whoever** comes will be welcome.\n**Ned:** May I invite a friend, too?\n**Ted:** Of course. You can invite **whomever** you like.\n\n**Fred:** What will you serve at the party?\n**Jed:** Ed has charge of the refreshments. **Whatever** he serves will be all right with me.\n**Fred:** Where will he set up the refreshment table?\n**Jed:** He'll set it up **wherever** he can, I guess.\n\n**Dan:** I'm supposed to bring either a cake or drinks. Which is needed the most?\n**Gus:** Bring **whichever** you want to bring; I think we have plenty of both.\n**Dan:** Maybe I should check with Ed.\n**Gus:** Good. You can check with him **whenever** you have time.\n\n**Hal:** How are we supposed to dress?\n**Cal:** You can dress **however** you want to. It's not a formal party.\n\n### Change the sentences\n\n- Dan dresses any way he pleases. -> Dan dresses **however** he pleases.\n- The boss can leave work any time he pleases. -> The boss can leave work **whenever** he pleases.\n- Anyone who cares to can send a get well card to Mary. -> **Whoever** cares to can send a get well card to Mary.\n- His employees feel free to say anything they want to say. -> His employees feel free to say **whatever** they want to say.\n- You can give the ticket to anyone the teacher selects. -> You can give the ticket to **whomever** the teacher selects.\n- There were no reserved seats, so we could sit any place we wanted. -> ...so we could sit **wherever** we wanted.\n- You can change the room around any way you please. -> You can change the room around **however** you please."
+    },
+    {
+      "type": "text",
+      "md": "## Writing skill: Fireworks\n\nEshitgan matningizdan qayd (notes) oling va rejani to'ldiring. Keyin qaydlarni to'liq gaplarga aylantiring — bu **sentence outline** deyiladi.\n\n**FIREWORKS**\n\n**A.** Fireworks are minor explosives that produce colored sparks and usually make a loud noise.\n\n1. ...\n2. The element that produces the explosion and loud noise is gunpowder.\n\n**B.** (fireworks tarixi)\n\n1. At that time gunpowder wasn't used as a weapon.\n2. ...\n\n**C.** Today, fireworks come in various designs.\n\n1. ...\n2. ...\n3. ...\n4. ...\n5. The flower pot looks like a plant growing in a pot.\n\n**D.** (xavf-xatar)\n\n1. Faces have been injured.\n2. ...\n\nQayd olayotganda to'liq gap yozmang — faqat kalit so'zlar, raqamlar va belgilarni (=, &) ishlating. Keyin har bir qaydni to'liq gapga aylantiring."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write six sentences about your own obligations as a student or as a member of the armed forces. Use a different expression in each sentence: be to, be required to, be supposed to, have got to, must, need to. Then write two more sentences about things you are NOT obliged to do, using 'I'm under no obligation to...' and 'That's not my responsibility.' Har bir gap haqiqiy majburiyat haqida bo'lsin (masalan: uniform, dars, navbatchilik, hujjat topshirish)."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Ask and answer questions about obligations using be to, need to, have got to, must, be required to, should, have to and be supposed to. Talk about customs and courtesies, proper uniform wear, personal conduct, job responsibilities, and training. Kamida 5 ta savol-javob tuzing va javoblarda majburiyat iboralarini almashtirib turing.",
+      "reference": "A: What time are you to report for duty tomorrow? B: I'm to report at 0600. A: Do we have to salute senior officers here? B: Yes, under certain circumstances every airman has an obligation to salute senior officers. A: Are we required to wear the dress uniform at the ceremony? B: Yes, we're supposed to wear it, and we've got to polish our shoes, too. A: Do you need to attend the meeting on Friday? B: No, I'm under no obligation to attend; no one expects me to be there."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English\n\n### in the front of vs. in front of\n\n**in the front of** — ichki qismning old tomonida; **in front of** — biror narsaning oldida (tashqarisida).\n\n- The woman is **in the front of** the car. (U mashinaning old qismida — ichkarida.)\n- The man is **in front of** the car. (U mashinadan tashqarida, uning oldida.)\n\nHar ikkalasidan keyin odatda to'ldiruvchi keladi:\n\n- The tree is **in front of** the house.\n- The chairs were put **in the front of** the room.\n- He is standing **in front of** her.\n- My car is **in front of** yours.\n\n### Idiom: have a short fuse\n\n**Ma'nosi:** tez achchig'i chiqadigan, jahldor bo'lmoq (so'zma-so'z: kaltа pilikli).\n\n1. Sally is usually very patient, but she really seems to have a short fuse today.\n2. If Max didn't have such a short fuse, he wouldn't get into so many fights.\n3. Unless you want to get yelled at, don't ask the drill sergeant any stupid questions; he has a very short fuse."
+    }
+  ],
+  "vocab": [
+    {"term": "explosive", "translation": "portlovchi modda", "transcription": "/ɪkˈsploʊsɪv/", "example": "Explosives are substances that change to a gaseous form with great speed and force."},
+    {"term": "detonate", "translation": "portlatmoq, portlamoq", "transcription": "/ˈdetəneɪt/", "example": "Low explosives do not detonate unless they are in a closed container."},
+    {"term": "classify", "translation": "tasniflamoq, turkumlarga ajratmoq", "transcription": "/ˈklæsɪfaɪ/", "example": "Did you know that tomatoes are classified as a fruit?"},
+    {"term": "instantaneous", "translation": "bir onda sodir bo'ladigan", "transcription": "/ˌɪnstənˈteɪniəs/", "example": "The detonation of high explosives is almost instantaneous."},
+    {"term": "shatter", "translation": "chil-chil qilmoq, parchalamoq", "transcription": "/ˈʃætər/", "example": "The force of the explosion shattered the windows for miles around."},
+    {"term": "fuse", "translation": "pilik, portlatgich shnuri", "transcription": "/fjuːz/", "example": "Trying to light a firecracker that has a short fuse is dangerous."},
+    {"term": "impact", "translation": "zarba, urilish", "transcription": "/ˈɪmpækt/", "example": "The aircraft exploded upon impact."},
+    {"term": "blow up", "translation": "portlatmoq, portlab ketmoq", "transcription": "/ˌbloʊ ˈʌp/", "example": "He didn't intend to blow up the chemistry lab."},
+    {"term": "compound", "translation": "birikma", "transcription": "/ˈkɑːmpaʊnd/", "example": "Military dynamite is a compound of TNT and RDX."},
+    {"term": "composite", "translation": "qo'shma, aralash", "transcription": "/kəmˈpɑːzət/", "example": "TNT can be used alone or as part of a composite explosive."},
+    {"term": "composition", "translation": "tarkib", "transcription": "/ˌkɑːmpəˈzɪʃn/", "example": "The composition and uses of the two types of dynamite differ."},
+    {"term": "corrode", "translation": "yemirmoq, zanglatmoq", "transcription": "/kəˈroʊd/", "example": "Picric acid corrodes metal and forms dangerous chemical compounds."},
+    {"term": "corrosion", "translation": "korroziya, zang", "transcription": "/kəˈroʊʒn/", "example": "Containers showing signs of corrosion should not be used."},
+    {"term": "deviate", "translation": "chetga chiqmoq, og'ishmoq", "transcription": "/ˈdiːvieɪt/", "example": "To deviate from the safety regulations could be fatal."},
+    {"term": "in accordance with", "translation": "muvofiq ravishda", "transcription": "/ɪn əˈkɔːrdns wɪð/", "example": "Any project involving explosives must be carried out in accordance with safety rules."},
+    {"term": "absolute", "translation": "mutlaq, so'zsiz", "transcription": "/ˈæbsəluːt/", "example": "One person should be given absolute authority."},
+    {"term": "retain", "translation": "saqlab qolmoq", "transcription": "/rɪˈteɪn/", "example": "You'd better retain the cancelled check for your records."},
+    {"term": "turn over", "translation": "ag'darmoq; topshirmoq", "transcription": "/ˌtɜːrn ˈoʊvər/", "example": "I've turned the job over to someone else."},
+    {"term": "interval", "translation": "oraliq, tanaffus", "transcription": "/ˈɪntərvl/", "example": "Since the explosion could occur after a brief interval, wait at least 30 minutes."},
+    {"term": "set off", "translation": "portlatmoq, ishga tushirmoq", "transcription": "/ˌset ˈɔːf/", "example": "All personnel should move to a safe distance before an explosion is set off."},
+    {"term": "wind up", "translation": "yakunlamoq; oxiri biror joyda paydo bo'lmoq", "transcription": "/ˌwaɪnd ˈʌp/", "example": "Take care of yourself, or you'll wind up in the hospital."},
+    {"term": "kit", "translation": "to'plam, jamlanma", "transcription": "/kɪt/", "example": "Do you always carry a first aid kit in your car?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Our class ___ to take the test during the fifth hour tomorrow.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "is"},
+          {"id": "b", "text": "must"},
+          {"id": "c", "text": "will"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "`be to` strukturasi: is/are/was/were + to + fe'l. Bu yerda `is to take` — rejalashtirilgan majburiyat. `must` va `will` dan keyin `to` ishlatilmaydi.",
+      "topic_tag": "be_to"
+    },
+    {
+      "type": "true_false",
+      "prompt": "If your boss says you're to do something, you don't need to do it.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. `be to` — majburiyatni bildiradi: *you're to do it* = *you are required to do it*, ya'ni bajarish shart.",
+      "topic_tag": "be_to"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Embed the question in the answer: 'How did he do it?'",
+      "payload": {
+        "text_template": "I don't know how ___ it.",
+        "blanks": [{"id": 1, "accepted": ["he did"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Savol boshqa gap ichiga joylashtirilganda so'z tartibi o'zgaradi: yordamchi fe'l ega oldiga chiqmaydi — how he did it.",
+      "topic_tag": "embedded_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Choose the correct homophone: to / too / two.",
+      "payload": {
+        "text_template": "It took them ___ days to get there, and the trip was ___ long to be enjoyable.",
+        "blanks": [
+          {"id": 1, "accepted": ["two"], "case_sensitive": false},
+          {"id": 2, "accepted": ["too"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`two` — 2 raqami; `too` — juda, ortiqcha; `to` — yo'nalish predlogi yoki infinitiv belgisi.",
+      "topic_tag": "homophones"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each explosives term with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "fuse", "right": "a cord used to ignite an explosive device"},
+          {"left": "detonate", "right": "to explode with great force"},
+          {"left": "corrode", "right": "to eat away metal little by little"},
+          {"left": "interval", "right": "a short period of time between two events"},
+          {"left": "compound", "right": "a mixture with more than one ingredient"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu ta'riflar 'Explosives' va 'Safety precautions' bo'limlaridagi matnlardan olingan.",
+      "topic_tag": "explosives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "I told him to go ___ he wanted to.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "whatever"},
+          {"id": "b", "text": "wherever"},
+          {"id": "c", "text": "whichever"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Joy haqida gap ketganda `wherever` (= anywhere) ishlatiladi. `whatever` — narsa, `whichever` — tanlov uchun.",
+      "topic_tag": "ever_words"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence about safety.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "You"},
+          {"id": "w2", "text": "are"},
+          {"id": "w3", "text": "to"},
+          {"id": "w4", "text": "report"},
+          {"id": "w5", "text": "to"},
+          {"id": "w6", "text": "the"},
+          {"id": "w7", "text": "sergeant"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "`be to` strukturasi: ega + are + to + fe'l. Ma'nosi: siz serjantga hisobot berishingiz shart.",
+      "topic_tag": "be_to"
+    },
+    {
+      "type": "true_false",
+      "prompt": "High explosives are used when a shattering effect is needed.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Matnda aytiladi: past portlovchilar itaruvchi (pushing) ta'sir uchun, yuqori portlovchilar esa parchalovchi (shattering) ta'sir uchun ishlatiladi.",
+      "topic_tag": "explosives"
+    }
+  ]
+}

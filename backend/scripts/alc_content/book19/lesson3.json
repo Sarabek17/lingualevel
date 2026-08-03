@@ -1,0 +1,464 @@
+{
+  "book": 19,
+  "lesson": 3,
+  "title": "A Call to Duty",
+  "title_uz": "Burchga chorlov",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# A Call to Duty\n\nBu darsda harbiy rahbarlik, o'quv mashg'ulotlari va muvaffaqiyat mavzusidagi so'zlarni o'rganamiz. Grammatikada *have / get + object + past participle*, o'tmish shart mayli (*past IF conditional*) va *-able / -ible* qo'shimchalari bilan ishlaymiz.\n\n**Language function:** talk about hypothetical situations in the past.\n\n- If I had been in Karl's situation, I might have handled it differently.\n- If Gary hadn't had a map, he wouldn't have found Lea's house.\n\n**Grammar structures**\n\n- Josh had his car repaired.\n- Brenda got her silver rings polished.\n- If I had come earlier, I could have bought tickets.\n- I achieved my goal. The goal was achievable."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: US Noncommissioned Officer academies\n\nAQSh armiyasidagi serjantlar (NCO) qanday tayyorlanishi haqidagi matn. Qalin so'zlarga e'tibor bering.\n\nNoncommissioned officers (NCOs) are the enlisted leaders of the US military. They become leaders through years of on-the-job experience and **educational** training at NCO academies. An NCO academy's **mission** is to produce leaders who are prepared to **assume** greater **responsibility** in their units. The academies offer courses that strengthen the NCOs' leadership **capabilities** and raise their technical **skills**.\n\nGenerally, there are a variety of courses which are available to NCOs according to their level: junior, mid-career, and senior. Through these demanding courses, NCOs **obtain** the knowledge they need to **guide** their soldiers properly and provide strong leadership.\n\n**JUNIOR NCOs** who have 3 to 5 years of experience attend academies to increase their technical and fighting skills. Consequently, their daily **routine** includes several hours of classroom instruction in addition to outdoor training exercises.\n\n**MID-CAREER NCOs** who have 6 to 9 years of experience learn how to **develop** their unit's capabilities. They learn how to judge their soldiers' strengths and weaknesses, take advantage of the strengths, and overcome the weaknesses.\n\n**SENIOR NCOs** with 10 to 15 years of experience sharpen their ability to make prompt, effective, and **confident** decisions. **Self-confidence** is an important characteristic of senior NCOs because they routinely make decisions that affect hundreds of soldiers.\n\n**Interview: back to college in your thirties**\n\n**Jay (university advisor):** Tell me, Scott, why did you decide to return to college in your early 30s?\n**Scott (returning student):** Well, I'd been working for a software company for years. I couldn't stand doing the same thing every day, so I got really tired of the daily **routine**. Also, I wasn't making much money though I had **assumed responsibility** for a great number of projects. In addition, my boss never promoted me although I believe I had more technical **skills** than my co-workers.\n**Jay:** Why do you suppose your boss wouldn't promote you?\n**Scott:** I guess he doubted my **capabilities**. Therefore, I decided that I'd better go back to college and **obtain** a higher degree.\n**Jay:** What's your career goal now?\n**Scott:** I plan to start my own company and produce **educational** computer games.\n**Jay:** Sounds great. And it's the university's **mission** to help you reach that goal. Let's look through the course catalog, and I'll **guide** you through the course selection."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A training exercise briefing\n\nKomandir ertangi mashg'ulot haqida ko'rsatma bermoqda. Matnni o'qing va yangi so'zlarni belgilang.\n\nListen up! Tomorrow we have a day-long training exercise. You must be there. **Attendance** is mandatory.\n\nDuring this training exercise, you'll be given an assignment that will test your leadership **capabilities**. Here's what you'll have to do: your **mission** will be to get to a specific location in the shortest amount of time possible. We will put you in 2-man teams. To **accomplish** the assignment quickly and correctly, you will have to work together to be **successful**. The two of you must develop a **sensible** strategy. If you **object to** your partner's plan, you will need to decide on another strategy, one that **makes sense** to both of you.\n\n**Quite a few** of you have performed difficult training exercises in the past, but let me warn you that this will be different from anything you've ever experienced. This is not a **routine** exercise. There will be a few surprises. You'll need to **adjust to** the changes around you and change your strategies as needed. **Once** you have finished the mission, you're going to have to explain how you accomplished it; you'll have to **account for** your decisions.\n\nMaps and more specific information will be available in the morning. Tomorrow will be **quite a** long day, so be sure you get **sufficient** rest. Any questions?\n\n**Word study**\n\n- If everyone must be present, then **attendance** is mandatory.\n- A specific military assignment is called a **mission**.\n- A strategy that you understand **makes sense** to you.\n- If you disagree with a plan, you **object to** it.\n- A regular exercise is a **routine** exercise.\n- Enough time to complete something is **sufficient** time.\n- A very long day is **quite a** long day.\n- When something changes, you must **adjust to** the change.\n\n**Choose the right word**\n\n1. My son will be able to drive **once** he passes his driving tests.\n2. Jim couldn't **account for** the missing money.\n3. Out of 30 students, only 17 passed the test. **Quite a few** failed.\n4. Protecting the country is the chief **mission** of soldiers.\n5. More information can be **obtained** from our website.\n6. Buying a sports car when you are broke certainly wasn't a **sensible** decision.\n7. If we want to **accomplish** our assignments, we need to work together."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "mission",
+          "uz": "vazifa, missiya"
+        },
+        {
+          "en": "attendance",
+          "uz": "davomat"
+        },
+        {
+          "en": "capability",
+          "uz": "qobiliyat, imkoniyat"
+        },
+        {
+          "en": "routine",
+          "uz": "kundalik tartib"
+        },
+        {
+          "en": "obtain",
+          "uz": "qo'lga kiritmoq"
+        },
+        {
+          "en": "accomplish",
+          "uz": "uddalamoq, bajarmoq"
+        },
+        {
+          "en": "sufficient",
+          "uz": "yetarli"
+        },
+        {
+          "en": "sensible",
+          "uz": "oqilona"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I got my shoes shined\n\n*have* va *get* fe'llari + object + **past participle** — ish boshqa odam tomonidan bajarilganini bildiradi. Bu qurilmada *have* va *get* bir xil ma'noni beradi.\n\n**Structure:** subject + have / get + object + **past participle**\n\n**Dialog**\n\n**Josh:** Hey, back from vacation, Chris? How was it?\n**Chris:** Great! I **had** all of my meals **prepared**. I **got** my room **cleaned**, my clothes **washed**, and my shoes **shined**. I didn't have to do anything but read, play tennis, and relax by the swimming pool. And all this was free!\n**Josh:** Where is this perfect vacation place? I'd like to **have** everything **done** for free for me, too.\n**Chris:** Well, I'm not sure my mom would be so nice to you!\n\n**Examples**\n\n1. Cody got his prescription **filled** at the pharmacy.\n2. I'm having leather boots **sent** to me from Spain.\n3. Nicole has already had her wedding dress **made**.\n4. I haven't gotten my refrigerator **fixed** yet.\n5. Are you going to get your eyes **examined** by Dr. Colson?\n6. How often do you have your hair **cut**?\n7. Where will Capt Brown get his uniform **ironed**?\n\n**Active → passive-like structure**\n\n- The city government had the fire department barricade the flooded streets. → The city government had the flooded streets **barricaded**.\n- Jim had the mechanic fix the flat tire on his car. → Jim had the flat tire **fixed**.\n- Lisa will have a company install a new air conditioner. → Lisa will have a new air conditioner **installed**.\n\n**Where can I get it done?**\n\n**A:** Where can I get a stereo system installed in my car?\n**B:** At the automotive service center.\n**A:** Where can I have extra keys made?\n**B:** At the business center.\n**A:** Where can my wife have her hair done?\n**B:** At the beauty shop."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: An award letter\n\nQuyida AQSh Havo kuchlari mukofot varaqasi matni berilgan. Rasmiy uslubdagi so'zlarga e'tibor bering.\n\n**THE UNITED STATES AIR FORCE**\n\nTo all who shall see this certificate, be it known that the Secretary of the Air Force has awarded the **Achievement Medal** to Technical Sergeant Gary Thompson for excellent achievement while serving with the 37th Communications Squadron.\n\nTSgt Thompson has **achieved** this honor for his **success** as a supervisor. Because of his leadership and **guidance**, he was able to **obtain** excellent performance from his subordinates who had complete **confidence** in him. In addition to his role as a supervisor, he also **succeeded** in designing better **techniques** for managing information systems. TSgt Thompson should be **congratulated** for his service to the United States Air Force.\n\n**Word meanings**\n\n- **to congratulate** — to tell someone you are happy for them\n- **once** — after a specific time or event has passed\n- **to achieve** — to reach a goal\n- **technique** — a certain way of doing something\n- **guidance** — advice or leadership for others\n- **success** — a favorable end or result\n\n**Sports club news**\n\nIt's time to **congratulate** Joel Dixon for being named \"Young Swimmer of the Year.\" His coach, Greg Moore, says Dixon is his best athlete, one who has **achieved** great success because of his hard work and perfect **attendance** at training practice. Coach Moore guided Dixon in developing special swimming **techniques** which allowed him to win every race. The young champion says he couldn't have accomplished so much without his coach's **guidance**. Coach Moore has a lot of **confidence** in Dixon and is positive he will **succeed** at the professional level once he graduates."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "GUIDANCE",
+          "uz": "rahnamolik, yo'l-yo'riq"
+        },
+        {
+          "en": "CONFIDENCE",
+          "uz": "ishonch"
+        },
+        {
+          "en": "TECHNIQUE",
+          "uz": "uslub, texnika"
+        },
+        {
+          "en": "SUCCEED",
+          "uz": "muvaffaqiyat qozonmoq"
+        },
+        {
+          "en": "ACHIEVE",
+          "uz": "erishmoq"
+        },
+        {
+          "en": "OBTAIN",
+          "uz": "olmoq, qo'lga kiritmoq"
+        },
+        {
+          "en": "MISSION",
+          "uz": "vazifa"
+        },
+        {
+          "en": "SENSIBLE",
+          "uz": "oqilona"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past IF conditional — not real in the past\n\nO'tmishda sodir bo'lmagan vaziyat haqida gapirish uchun ishlatiladi.\n\n**Structure:** If + subject + **had (not)** + past participle, subject + **would / could / might (not) have** + past participle\n\n*If*-bo'lagi gapning boshida ham, oxirida ham kelishi mumkin. Agar *if* boshda tursa, vergul qo'yiladi.\n\n**Dialog**\n\n**Sue:** Hi, Terri. Hi, Matt. How was your vacation?\n**Terri:** Not great. The night before we left, we forgot to set the alarm clock. If we **had set** the alarm, we **might not have gotten up** late.\n**Matt:** That's right. If we **had known** the airport parking lot was already full, we **could have taken** a taxi.\n**Terri:** We ran to the check-in counter. When we got there, I realized I'd left my wallet at home. If I **hadn't left** my wallet at home, we **wouldn't have missed** our flight.\n**Matt:** I'm telling you, we **would have had** more fun if we **hadn't gone** anywhere at all!\n\n**Key rule:** ijobiy fe'l inkorga, inkor fe'l ijobiyga aylanadi — bu vaziyat aslida sodir bo'lmaganini ko'rsatadi.\n\n- Real: Eric **bought** my car, so I **didn't sell** it to Matt.\n- Not real: If Eric **hadn't bought** my car, I **would have sold** it to Matt.\n\n**More examples**\n\n1. If I **had seen** Pat, I **could have said** hello.\n2. If Jonathan **had asked** Marie a few hours earlier, she **might have gone** to the movies with him.\n3. I **could have visited** the Johnsons in their new home if I **hadn't lost** the directions.\n4. It rained yesterday, so we didn't go to the beach. → If it **hadn't rained**, we **would have gone** to the beach.\n5. Nora forgot to call her father, so he was upset. → If Nora **hadn't forgotten** to call, her father **might not have been** upset.\n\n**Questions**\n\n- Could Billy **have fixed** his bike if his dad **hadn't helped**?\n- Would Ted **have seen** the doctor if he **had waited**?\n- If Lea **had graduated**, would her dad **have given** her a car?"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Josh had his car repaired.",
+        "I got my shoes shined.",
+        "Attendance at the exercise is mandatory.",
+        "We must develop a sensible strategy.",
+        "If I had known, I would have helped.",
+        "She achieved great success at work."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adding -able and -ible to make adjectives\n\n*-able* va *-ible* qo'shimchalari sifat yasaydi va \"biror ish qilinishi mumkin\" degan ma'noni beradi.\n\n**Verb / noun → adjective**\n\n- accept → **acceptable**\n- afford → **affordable**\n- reason → **reasonable**\n- respect → **respectable**\n- collect → **collectible**\n- refund → **refundable**\n\n**Spelling rules**\n\n- *-y* bilan tugaydigan so'zlarda *-y* → *i*: rely → **reliable**\n- *-e* bilan tugaganda *-e* tushib qoladi: believe → **believable**, sense → **sensible**\n- Ba'zi so'zlar noqoidali: permit → **permissible**, eat → **edible**\n\n**Practice**\n\n1. John doesn't have enough money to buy that sports car. It just isn't **affordable** for him right now.\n2. Paul will always help you if you ask him. He is a very **reliable** friend.\n3. Don't throw away those stamps. They are very **collectible**.\n4. The soldiers' story about losing the truck was just not **believable**.\n5. Is it **permissible** to smoke in this restaurant?\n6. Smoking cigarettes isn't a very **sensible** thing to do.\n7. Wear a jacket and a tie if you want to look **respectable** for the meeting.\n8. Using the Internet during work hours is simply not **acceptable**.\n\n**More pairs**\n\n- enjoy → **enjoyable**: We had a great time at your party. It was really an enjoyable evening.\n- repair → **repairable**: The mechanic doesn't think that the engine is repairable.\n- win → **winnable**: Today's game is still winnable for us.\n- understand → **understandable**: Luis writes English well, but when he speaks, he's not very understandable."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Are all of the sentences about the main idea?\n\nYaxshi yozilgan paragrafda:\n\n- faqat bitta mavzu bo'ladi;\n- aniq asosiy fikr gapi (*main idea sentence*) bo'ladi;\n- barcha gaplar shu asosiy fikrni tushuntiradi yoki rivojlantiradi.\n\n**Paragraph #1 (good)**\n\nSome people treat their cats and dogs just like children. They buy their pets the best food, make sure they have excellent medical care, take them to the best schools for training, and sometimes even dress them in the current clothing fashions. Because of all this attention, it's possible for pets to become very spoiled, just like children that always get what they want. It's important to remember that, just like children, pets need discipline as well as love to be happy and healthy.\n\n**Paragraph #2 (has a problem)**\n\nPet health insurance is becoming more popular for a good reason. Veterinary visits, tests, and treatments can become costly very quickly, and many people can't afford these services for their pets. *Dogs are the most popular pet in America.* One way to help pay these bills is to buy health insurance. For a small monthly fee, pet health insurance can make sure that money is not a problem if the family pet has an accident or becomes ill.\n\nKursiv bilan berilgan gap asosiy fikrga aloqador emas — uni olib tashlash kerak.\n\n**Find the sentence that doesn't belong**\n\n**A special kind of soldier.** The Green Berets are Special Forces soldiers who perform a variety of the most dangerous missions. Some of these assignments require them to fight terrorists, go behind enemy lines, and rescue military personnel and civilians who are in danger. They are also trained to make special types of jumps from airplanes. *My brother, who has a dangerous job as a firefighter, is a skydiver, too.* Green Berets often are assigned to go into other countries to train foreign soldiers.\n\n**An uncommon ship.** The Coast Guard's Eagle is the only active sailing ship in the US military services. Germany originally built the Eagle to train their naval cadets, but the US took the ship as a war prize after World War II. It is now located at the Coast Guard Academy in Connecticut where it serves as a working classroom for around 175 Coast Guard cadets each year. *Around 30% of each cadet class is female.* The cadets practice acting as officers, and the Eagle gives them their first taste of life at sea."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Review\n\nBir o'zakdan yasalgan so'zlarni eslab qoling — imtihonda ko'p uchraydi.\n\n- **achieve** (v) — achievement (n) — achievable (adj)\n- **accomplish** (v) — accomplishment (n)\n- **adjust** (v) — adjustment (n) — adjustable (adj)\n- **confidence** (n) — confident (adj) — confidently (adv)\n- **develop** (v) — development (n) — developmental (adj)\n- **educate** (v) — education (n) — educational (adj)\n- **obtain** (v) — obtainable (adj)\n- **routine** (n, adj) — routinely (adv)\n- **make sense** — sense (n) — sensible (adj) — sensibly (adv)\n- **succeed** (v) — success (n) — successful (adj) — successfully (adv)\n\n**Choose the best word**\n\n1. I'd like to **congratulate** you on the birth of your son.\n2. Children need their parents' **guidance** to learn how to behave properly.\n3. The fact that the best player was sick **accounts** for why the team lost the game.\n4. While Sam doesn't **object to** his children watching TV, he thinks they should only watch one hour a day.\n5. I have a doctor's appointment today for a **routine** checkup.\n6. When you travel, it's a **sensible** idea to keep your passport in a safe place.\n7. Don't invite more people to the party because we won't have **sufficient** food.\n8. If you want to pass a test, a good **technique** is to do the easy questions first."
+    },
+    {
+      "type": "speaking",
+      "prompt": "You and your friends are staying at a hotel on the coast when a hurricane warning is announced. The storm will last three days and nobody can leave. You have only $40 in cash and there is one small store: deck of cards $4, box of matches $1, raincoat and boots $20, 6 cans of soup $6, 3 chocolate bars $3, 1 dozen eggs $5, candles $10, batteries $9, flashlight $10, bread $3, cheese $15. Decide together what to buy and explain why. Guruhda muhokama qilib, tanlovingizni ingliz tilida asoslang.",
+      "reference": "We decided to buy matches for one dollar, because we can use them to light candles. Then we bought candles for ten dollars, since the electricity could go out for three days. We also chose six cans of soup and bread, so we would have sufficient food, and three chocolate bars with the money that was left. If we had had more money, we would have bought a flashlight and batteries as well."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5-6 sentences about a goal you have achieved. Use at least four of these words: achieve, accomplish, obtain, confidence, guidance, technique, sufficient, succeed, routine. Erishgan bir maqsadingiz haqida yozing va darsdagi so'zlardan kamida to'rttasini ishlating."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "attendance",
+      "translation": "davomat, hozir bo'lish",
+      "transcription": "/əˈtendəns/",
+      "example": "You must be there tomorrow. Attendance is mandatory."
+    },
+    {
+      "term": "capability",
+      "translation": "qobiliyat, imkoniyat",
+      "transcription": "/ˌkeɪpəˈbɪləti/",
+      "example": "The courses strengthen the NCOs' leadership capabilities."
+    },
+    {
+      "term": "confidence",
+      "translation": "ishonch",
+      "transcription": "/ˈkɑːnfɪdəns/",
+      "example": "His subordinates had complete confidence in him."
+    },
+    {
+      "term": "self-confidence",
+      "translation": "o'ziga ishonch",
+      "transcription": "/ˌself ˈkɑːnfɪdəns/",
+      "example": "Self-confidence is an important characteristic of senior NCOs."
+    },
+    {
+      "term": "guidance",
+      "translation": "rahnamolik, yo'l-yo'riq",
+      "transcription": "/ˈɡaɪdns/",
+      "example": "Children need their parents' guidance to learn how to behave properly."
+    },
+    {
+      "term": "mission",
+      "translation": "vazifa, missiya",
+      "transcription": "/ˈmɪʃn/",
+      "example": "An NCO academy's mission is to produce leaders."
+    },
+    {
+      "term": "routine",
+      "translation": "kundalik tartib; odatiy",
+      "transcription": "/ruːˈtiːn/",
+      "example": "Their daily routine includes several hours of classroom instruction."
+    },
+    {
+      "term": "technique",
+      "translation": "uslub, texnika",
+      "transcription": "/tekˈniːk/",
+      "example": "He designed better techniques for managing information systems."
+    },
+    {
+      "term": "accomplish",
+      "translation": "bajarmoq, uddalamoq",
+      "transcription": "/əˈkɑːmplɪʃ/",
+      "example": "To accomplish the assignment quickly, you will have to work together."
+    },
+    {
+      "term": "account for",
+      "translation": "hisob bermoq, izohlab bermoq",
+      "transcription": "/əˈkaʊnt fɔːr/",
+      "example": "Jim checked his bank account, but he couldn't account for the missing money."
+    },
+    {
+      "term": "achieve",
+      "translation": "erishmoq",
+      "transcription": "/əˈtʃiːv/",
+      "example": "TSgt Thompson has achieved this honor for his success as a supervisor."
+    },
+    {
+      "term": "adjust (to)",
+      "translation": "moslashmoq",
+      "transcription": "/əˈdʒʌst/",
+      "example": "You'll need to adjust to the changes around you."
+    },
+    {
+      "term": "assume responsibility",
+      "translation": "mas'uliyatni o'z zimmasiga olmoq",
+      "transcription": "/əˈsuːm rɪˌspɑːnsəˈbɪləti/",
+      "example": "NCOs are prepared to assume greater responsibility in their units."
+    },
+    {
+      "term": "congratulate",
+      "translation": "tabriklamoq",
+      "transcription": "/kənˈɡrætʃuleɪt/",
+      "example": "I'd like to congratulate you on the birth of your son."
+    },
+    {
+      "term": "obtain",
+      "translation": "olmoq, qo'lga kiritmoq",
+      "transcription": "/əbˈteɪn/",
+      "example": "NCOs obtain the knowledge they need to guide their soldiers properly."
+    },
+    {
+      "term": "object (to)",
+      "translation": "e'tiroz bildirmoq",
+      "transcription": "/əbˈdʒekt/",
+      "example": "If you object to your partner's strategy, decide on another one."
+    },
+    {
+      "term": "succeed",
+      "translation": "muvaffaqiyat qozonmoq",
+      "transcription": "/səkˈsiːd/",
+      "example": "He will succeed at the professional level once he graduates."
+    },
+    {
+      "term": "sensible",
+      "translation": "oqilona, aql bilan qilingan",
+      "transcription": "/ˈsensəbl/",
+      "example": "The two of you must develop a sensible strategy."
+    },
+    {
+      "term": "sufficient",
+      "translation": "yetarli",
+      "transcription": "/səˈfɪʃnt/",
+      "example": "Tomorrow will be a long day, so be sure you get sufficient rest."
+    },
+    {
+      "term": "quite a few",
+      "translation": "ancha ko'p, anchagina",
+      "transcription": "/ˌkwaɪt ə ˈfjuː/",
+      "example": "Quite a few of you have performed difficult training exercises in the past."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "I'd like to ___ you on the birth of your son.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "congratulate"
+          },
+          {
+            "id": "b",
+            "text": "accomplish"
+          },
+          {
+            "id": "c",
+            "text": "develop"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*congratulate somebody on something* — biror voqea munosabati bilan tabriklamoq.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the text, senior NCOs are the ones who have only 3 to 5 years of experience.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Noto'g'ri. 3-5 yillik tajribaga ega bo'lganlar — junior NCOs; senior NCOs 10-15 yillik tajribaga ega.",
+      "topic_tag": "military"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the past participle of the verb in brackets.",
+      "payload": {
+        "text_template": "Josh had his car ___ at the garage. (repair)",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "repaired"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*have / get + object + past participle* qurilmasida fe'lning uchinchi shakli ishlatiladi.",
+      "topic_tag": "have get + past participle"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its definition.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "congratulate",
+            "right": "to tell someone you are happy for them"
+          },
+          {
+            "left": "once",
+            "right": "after a specific time or event has passed"
+          },
+          {
+            "left": "achieve",
+            "right": "to reach a goal"
+          },
+          {
+            "left": "technique",
+            "right": "a certain way of doing something"
+          },
+          {
+            "left": "guidance",
+            "right": "advice or leadership for others"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar mukofot varaqasi va sport yangiliklari matnida uchraydi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "got"
+          },
+          {
+            "id": "w3",
+            "text": "my"
+          },
+          {
+            "id": "w4",
+            "text": "shoes"
+          },
+          {
+            "id": "w5",
+            "text": "shined"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5"
+        ]
+      },
+      "points": 1,
+      "explanation": "Tartib: subject + get + object + past participle.",
+      "topic_tag": "have get + past participle"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the past IF conditional sentence.",
+      "payload": {
+        "text_template": "If I ___ known about the meeting, I would have come earlier.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "had"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "O'tmish shart mayli: If + had + past participle, ... would have + past participle.",
+      "topic_tag": "past if conditional"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Don't invite more people to the party because we won't have ___ food.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "educational"
+          },
+          {
+            "id": "b",
+            "text": "sufficient"
+          },
+          {
+            "id": "c",
+            "text": "general"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "*sufficient* = yetarli. Boshqa variantlar ovqat haqida gapirganda mos kelmaydi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which adjective is formed correctly from the verb *rely*?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "reliable"
+          },
+          {
+            "id": "b",
+            "text": "relyable"
+          },
+          {
+            "id": "c",
+            "text": "reliible"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "*-y* bilan tugagan so'zlarda *-y* harfi *i* ga aylanadi: rely → reliable.",
+      "topic_tag": "-able / -ible adjectives"
+    }
+  ]
+}

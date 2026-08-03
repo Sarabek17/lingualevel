@@ -1,0 +1,248 @@
+{
+  "book": 10,
+  "lesson": 1,
+  "title": "Vending Machines",
+  "title_uz": "Savdo avtomatlari",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Vending Machines\n\nBu darsda savdo avtomatlaridan (vending machines) foydalanishni, ko'rsatma so'rash va berishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **vending machines** and the things they sell\n- ask for and give **instructions** on how to use a machine\n- use *no* before a noun\n- use **how + to-infinitive**: *Sam knows how to swim.*\n- use **BE supposed to**: *You're supposed to wear your seat belt.*\n- use time clauses with *before, after, when, while,* and *until*\n\n**Useful phrases:**\n\n- Can you tell me how to use this machine?\n- Will you teach me how to operate this machine?\n- How does this machine work?\n- First, insert money into the slot. Then, make your selection. After that, take your selection from the machine. Last, don't forget to get your change."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Vending machines\n\nMatnni o'qing va savdo avtomati qanday ishlashini tushunib oling. Qalin so'zlar — darsning yangi lug'ati.\n\n**Vending machines** sell drinks, snacks, and other small things. When you want to buy something, you put a bill or coins into the machine, and you get the thing you selected out of it. Vending machines are **everywhere**. You usually see them in places where there are **no** stores. You find them in hospitals, airports, hotels, schools, and also in buildings on military bases.\n\nA vending machine **operates** without a clerk. You usually need to **insert** some coins into the machine before you can make your **selection**. Some machines take a dollar bill or sometimes a larger bill. Vending machines can usually give back change after you make your selection. When you make a mistake or your coins get **stuck**, a vending machine will always have a **button** to push, a **knob** to pull, or a **lever** to turn to get your money back.\n\nThere are many different kinds of vending machines. The ones you find most often sell **popular** food and drinks that large numbers of people like. But there are vending machines for other things, too. There are machines for cold drinks, hot drinks, foods like ice cream and microwave dinners, cigarettes, newspapers, stamps, and postcards. The most popular snacks sold in vending machines are sweet or salty foods like **candy bars**, cookies, **chips**, **chewing gum**, and nuts. You name it, you can usually find a vending machine that sells it."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "vending machine", "uz": "savdo avtomati"},
+        {"en": "insert", "uz": "solmoq, kiritmoq"},
+        {"en": "selection", "uz": "tanlov, tanlangan mahsulot"},
+        {"en": "button", "uz": "tugma"},
+        {"en": "lever", "uz": "dastak, richag"},
+        {"en": "knob", "uz": "dumaloq murvat"},
+        {"en": "tray", "uz": "lagancha, tovoqcha"},
+        {"en": "stuck", "uz": "tiqilib qolgan"},
+        {"en": "candy bar", "uz": "shokolad batonchasi"},
+        {"en": "chewing gum", "uz": "saqich"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: How to get a snack from a vending machine\n\nQuyidagi qadamlar to'g'ri tartibda berilgan. *First, next, then, after that, now, and then, finally* — ketma-ketlikni ko'rsatuvchi bog'lovchi so'zlarga e'tibor bering.\n\n**HOW TO USE A VENDING MACHINE**\n\n1. **First,** look at the window and choose the snack you want to buy.\n2. **Next,** read the price, letter, and number of your snack.\n3. **Then,** insert a bill or coins in the correct slot.\n4. **After that,** make your selection by pushing the letter and number buttons for the snack you want.\n5. **Now,** take your snack from the big opening at the bottom of the machine.\n6. **And then,** push down on the coin return lever to get your change.\n7. **Finally,** take your change. It will be in the tray at the bottom of the machine.\n\n**Asking about the machine:**\n\n**Student 1:** I want some cookies. Which buttons should I push?\n**Student 2:** You should push A2.\n**Student 1:** And how much do the corn chips cost?\n**Student 2:** They're 55 cents. They're A1."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Getting a hot or cold drink\n\nSovuq va issiq ichimliklar haqidagi matn. Yangi so'zlar: *soda, soft drink, diet drink, dispense, favorite, out of*.\n\nWhen you're thirsty on a hot day, it's nice to find a vending machine that sells cold **soft drinks**. People also call these drinks **sodas** or **soda pop**, and they are very popular. You can often find machines that **dispense** water and different kinds of juice in bottles, too. People usually have a **favorite** drink and select the same one all the time. Some people like **diet drinks** better than drinks with sugar in them. Diet drinks are popular with people who are trying to stay in shape.\n\nThere are vending machines that sell hot drinks like coffee, tea, and hot chocolate. The machine lets coffee drinkers select different kinds of coffee. Customers can choose to have their coffee black - with nothing in it - or with **cream**, sugar, or both cream and sugar. On a cold day, popular hot drinks sell fast. When the machine is **out of** your favorite hot drink, you may have to make **another** selection."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "machine", "uz": "mashina, uskuna"},
+        {"en": "insert", "uz": "solmoq"},
+        {"en": "button", "uz": "tugma"},
+        {"en": "dispense", "uz": "berib chiqarmoq"},
+        {"en": "stuck", "uz": "tiqilib qolgan"},
+        {"en": "exact", "uz": "aniq, roppa-rosa"},
+        {"en": "favorite", "uz": "sevimli"},
+        {"en": "operate", "uz": "ishlatmoq"},
+        {"en": "opening", "uz": "teshik, ochiq joy"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: What do you do when your coin gets stuck?\n\nAvtomat ishlamay qolganda nima qilish kerak? Uchta dialogni o'qing.\n\n**Jim:** This vending machine doesn't work. I inserted my coins in the slot, but I didn't hear them drop.\n**Tim:** To get your money back, you're supposed to push the coin return lever.\n**Jim:** I tried, but my change didn't drop into the coin return tray.\n**Tim:** The coins are sticking somewhere in the machine. Call the number on the machine, and tell the company about your stuck coins.\n\n---\n\n**Sue:** This machine isn't working. I inserted the exact change, but nothing happened.\n**Deb:** Did the coins drop?\n**Sue:** Yes, but the machine didn't dispense my drink.\n**Deb:** A red light is on next to the push button. That means the soda you selected is sold out. You'll have to make another selection.\n\n---\n\n**Nancy:** Did you get your chips?\n**Paul:** No, I inserted a dollar bill into the slot and pulled the knob for my selection, but nothing dropped into the opening.\n**Nancy:** Maybe your selection is sold out.\n**Paul:** No, it's stuck. The machine won't dispense it. I tried to pull other knobs, too, but all selections are stuck. I think I'll try to push the machine to make my selection drop.\n**Nancy:** No, don't push the machine! It might fall on you. The machine is **out of order**. Push the coin return lever or button to get your money back."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *no* before a noun\n\n*No* so'zi otdan oldin kelib \"umuman yo'q\" ma'nosini beradi. Sanaladigan otlar bilan ko'plik, sanalmaydigan otlar bilan birlik shakl ishlatiladi.\n\n**COUNT NOUNS** - sanash mumkin bo'lgan otlar (birlik yoki ko'plik):\n\n- There are **no sodas** in the machine.\n- There are **no drinks** left.\n- There are **no candy bars** today.\n\n**NONCOUNT NOUNS** - sanab bo'lmaydigan otlar (ko'plik shakli yo'q):\n\n- We have **no coffee**.\n- We have **no cream**.\n- We have **no chewing gum**.\n\n**Answering with *no*:**\n\n- How much sugar is in a diet drink? - There's **no sugar** in a diet drink.\n- How many vending machines are in the library? - There are **no vending machines** in the library.\n- How much change was in the coin return tray? - There was **no change** in the tray."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *how* + to-infinitive\n\n*How to* + fe'lning boshlang'ich shakli \"qanday qilishni\" ma'nosini beradi: *how to operate, how to drive, how to make*.\n\n**Structure:** subject + verb + (object) + **how to** + simple verb\n\n- Mr. Smith is teaching us **how to speak** English.\n- Bob **forgot how to fix** the car.\n- Sue **asked me how to get** there.\n- The sergeant will **show** the soldiers **how to salute**.\n- Ann **asked** the teller **how to open** a bank account.\n\nBu qurilma bilan ishlatiladigan fe'llar: *forget, find out, know, learn, remember, show, teach, tell, ask*.\n\n**Who knows what?**\n\n- A teacher knows how to help students learn.\n- A soldier knows how to march and salute.\n- A doctor knows how to help sick people.\n- A barber knows how to cut hair.\n- A pilot knows how to fly a plane.\n- A mechanic knows how to fix cars.\n- A teller knows how to count money.\n\n**Negative and questions:**\n\n- Tony forgot how to dance. - Tony **didn't forget** how to dance.\n- Tony forgot how to dance. - **Did** Tony **forget** how to dance?\n\n*Diqqat: to'g'ri tartib — tell **me how to** do it (emas: tell how me to do it).*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "First insert money into the slot.",
+        "Then make your selection.",
+        "The machine is out of order.",
+        "Do you know how to swim?",
+        "You are supposed to wear your seat belt.",
+        "Push the coin return lever."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Giving instructions\n\nKir yuvish mashinasidan foydalanish bo'yicha ko'rsatma. Bog'lovchi so'zlarni yodda tuting: *first, next, after that, last*.\n\n**First,** lift the top of the washing machine, put the clothes into the big opening at the top, and add the **detergent**.\n\n**Next,** look at the knobs on the front of the machine. Turn them to the correct water level and temperature, and start the machine.\n\n**After that,** wait **until** the machine stops. Then, take out your clothes - they will be wet - and put them into the **dryer**.\n\n**Last,** turn the knobs on the front of the dryer to the correct drying time and air temperature, and wait **while** your clothes dry.\n\n**Transitional words:** first, then, next, after that, finally, last, lastly."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using BE supposed to\n\n*BE supposed to* — \"kerak, shart, majbur\" ma'nosini beradi (must, have to, should). *BE not supposed to* — \"mumkin emas\" (must not, may not, should not).\n\n**What should I know about driving in the US?**\n\n- You're supposed to be 16 years old or older to drive.\n- You're supposed to have car insurance.\n- You're supposed to wear your seat belt.\n- You're supposed to obey all traffic laws.\n- You're **not** supposed to drive without a license.\n- You're **not** supposed to talk on the phone while you drive.\n- You're **not** supposed to drink and drive.\n\n**Questions and answers:**\n\n**Instructor:** Are you supposed to wear your hat inside?\n**Student:** No, I'm not supposed to wear my hat inside.\n**Instructor:** Where are you supposed to wear your hat?\n**Student:** I'm supposed to wear my hat outside.\n\n**More examples from the book:**\n\n- Capt Jones told Sgt Smith to mail the letter today. Sgt Smith **is supposed to mail** the letter today.\n- Dr. Brown told John to take his medicine and stay in bed. John **is supposed to stay** in bed for one week.\n- Mom told her son to brush his teeth. The son **is supposed to brush** his teeth before he goes to bed."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for and giving instructions\n\nMashinadan qanday foydalanishni so'rash va tushuntirish. Takrorlashni so'rash iboralariga ham e'tibor bering.\n\n**John:** Can you tell me how to get some stamps?\n**Ann:** Insert your bill in the slot. Make your selection. The stamps will drop into the tray.\n**John:** Please repeat that.\n**Ann:** You're supposed to insert the money first, and then push the button. After that, you can take your stamps from the opening at the bottom.\n\n**How to ask for help:**\n\n- How do you operate this machine?\n- Can you show me how this machine works?\n- Can you teach me how to use this machine?\n- Do you know how to operate this machine?\n\n**How to ask for repetition:**\n\n- Say again?\n- Can you explain that again?\n- Can you repeat that?\n- Would you say that again, please?\n\n**How to check for comprehension:**\n\n- Do you want me to say that again?\n- Do you want me to repeat that?\n- Would you like me to say that again?\n\n---\n\n**Cathy:** Do you know where I can get something to eat?\n**Larry:** There's a vending machine with sandwiches in the next building.\n**Cathy:** Can you come with me and show me how to use it?\n**Larry:** It's easy. Insert the money, make your selection by letter and number, and open the window for your sandwich."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using adverb clauses of time\n\nVaqt ergash gaplari *before, after, when, while, until* bilan boshlanadi. Ergash gap oldin kelsa, undan keyin vergul qo'yiladi.\n\n**Peter:** Can you give me some advice on flying?\n**Paula:** **Before** you leave for the airport, put your ticket and passport in your pocket. Check in at the ticket counter **when** you arrive at the airport. **After** you check your baggage, have a seat and wait for your flight. Get on the plane **when** the airline calls your flight number. **While** you're in the air, keep your seat belt fastened. Don't get off the plane **until** it lands.\n\n**Two ways to say the same thing:**\n\n- **While you're in the air,** keep your seat belt fastened.\n- Keep your seat belt fastened **while you're in the air.**\n\n**More examples:**\n\n- John watched TV **before** he went to bed. (First, he watched TV. Then, he went to bed.)\n- **After** Mary ate dinner, she went to the library.\n- The children woke up **when** the phone rang.\n- **While** Jerry wrote the letter, he listened to the radio.\n- We stayed in class **until** we finished the lesson."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Tell the class how to do one of these things: use a pay phone, use a washing machine, buy a soda from a vending machine, or make your favorite sandwich. Use first, next, then, after that, and finally. Sherikingiz bilan navbat bilan gapiring: bittangiz ko'rsatma so'raysiz, ikkinchingiz tushuntirasiz. Kamida 5 ta qadam ayting.",
+      "reference": "How do you buy a soda from a vending machine? First, look at the window and choose your drink. Next, insert your coins in the slot. Then, push the button of your selection. After that, take your soda from the opening at the bottom. Finally, don't forget to take your change from the tray."
+    },
+    {
+      "type": "writing",
+      "prompt": "Combine the two sentences into one complex sentence with *with* or *for*. Example: Bill went to the store. He bought some sodas. -> Bill went to the store for some sodas. Ikki gapni bitta qilib yozing: maqsad uchun *for*, qo'shimcha narsa/hamroh uchun *with* ishlatiladi. (1) Rosa bought some flowers. She gave them to her friend. (2) Tom dropped two quarters in the slot. He wanted a candy bar. (3) Our favorite drink is coffee. We like to add cream and sugar. (4) We went to the library. We had to get some books."
+    }
+  ],
+  "vocab": [
+    {"term": "vending machine", "translation": "savdo avtomati", "transcription": "/ˈvendɪŋ məˈʃiːn/", "example": "Vending machines sell drinks, snacks, and other small things."},
+    {"term": "machine", "translation": "mashina, uskuna", "transcription": "/məˈʃiːn/", "example": "This machine isn't working."},
+    {"term": "operate", "translation": "ishlatmoq, boshqarmoq", "transcription": "/ˈɑːpəreɪt/", "example": "A vending machine operates without a clerk."},
+    {"term": "insert", "translation": "solmoq, kiritmoq", "transcription": "/ɪnˈsɜːrt/", "example": "Insert your bill in the slot."},
+    {"term": "selection", "translation": "tanlov, tanlangan mahsulot", "transcription": "/sɪˈlekʃən/", "example": "Make your selection by pushing the letter and number buttons."},
+    {"term": "button", "translation": "tugma", "transcription": "/ˈbʌtən/", "example": "A red light is on next to the push button."},
+    {"term": "lever", "translation": "dastak, richag", "transcription": "/ˈlevər/", "example": "Push the coin return lever to get your money back."},
+    {"term": "knob", "translation": "dumaloq murvat, tutqich", "transcription": "/nɑːb/", "example": "I pulled the knob for my selection."},
+    {"term": "tray", "translation": "lagancha, tovoqcha", "transcription": "/treɪ/", "example": "Your change will be in the tray at the bottom of the machine."},
+    {"term": "coin return", "translation": "tanga qaytargich", "transcription": "/kɔɪn rɪˈtɜːrn/", "example": "My change didn't drop into the coin return tray."},
+    {"term": "dispense", "translation": "berib chiqarmoq", "transcription": "/dɪˈspens/", "example": "The machine didn't dispense my drink."},
+    {"term": "stuck", "translation": "tiqilib qolgan", "transcription": "/stʌk/", "example": "My coin is stuck. What do I do now?"},
+    {"term": "out of order", "translation": "buzuq, ishlamayapti", "transcription": "/aʊt əv ˈɔːrdər/", "example": "The machine is out of order."},
+    {"term": "exact", "translation": "aniq, roppa-rosa", "transcription": "/ɪɡˈzækt/", "example": "I inserted the exact change, but nothing happened."},
+    {"term": "favorite", "translation": "sevimli, eng yoqadigan", "transcription": "/ˈfeɪvərɪt/", "example": "People usually have a favorite drink."},
+    {"term": "popular", "translation": "ommabop, mashhur", "transcription": "/ˈpɑːpjələr/", "example": "On a cold day, popular hot drinks sell fast."},
+    {"term": "opening", "translation": "teshik, ochiq joy", "transcription": "/ˈoʊpənɪŋ/", "example": "Take your snack from the big opening at the bottom."},
+    {"term": "candy bar", "translation": "shokolad batonchasi", "transcription": "/ˈkændi bɑːr/", "example": "The most popular snacks are candy bars and chips."},
+    {"term": "chewing gum", "translation": "saqich", "transcription": "/ˈtʃuːɪŋ ɡʌm/", "example": "We have no chewing gum."},
+    {"term": "detergent", "translation": "kir yuvish vositasi", "transcription": "/dɪˈtɜːrdʒənt/", "example": "Put the clothes in the machine and add the detergent."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Your coin is stuck in the machine. What are you supposed to do first?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Push the coin return lever."},
+          {"id": "b", "text": "Push the machine."},
+          {"id": "c", "text": "Insert another dollar bill."},
+          {"id": "d", "text": "Open the window at the bottom."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Pulni qaytarib olish uchun coin return lever (tanga qaytargich dastagi) bosiladi. Mashinani itarish xavfli.",
+      "topic_tag": "vending-machines"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A vending machine operates without a clerk.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Savdo avtomati sotuvchisiz ishlaydi - pulni o'zingiz solasiz va tanlaysiz.",
+      "topic_tag": "vending-machines"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the instructions.",
+      "payload": {
+        "text_template": "First, ___ your coins in the slot. Then, make your ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["insert", "put", "drop"], "case_sensitive": false},
+          {"id": 2, "accepted": ["selection"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Avval tangani solasiz (insert), keyin tanlov qilasiz (make your selection).",
+      "topic_tag": "instructions"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "dispense", "right": "berib chiqarmoq"},
+          {"left": "stuck", "right": "tiqilib qolgan"},
+          {"left": "favorite", "right": "sevimli"},
+          {"left": "opening", "right": "teshik"},
+          {"left": "exact", "right": "aniq"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Dars lug'atidagi asosiy so'zlar va ularning tarjimalari.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Can"},
+          {"id": "w2", "text": "you"},
+          {"id": "w3", "text": "tell"},
+          {"id": "w4", "text": "me"},
+          {"id": "w5", "text": "how"},
+          {"id": "w6", "text": "to"},
+          {"id": "w7", "text": "use"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri tartib: Can you tell me how to use ... . \"me\" so'zi \"how to\" dan OLDIN keladi.",
+      "topic_tag": "how-to-infinitive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Will you tell how me to do it?"},
+          {"id": "b", "text": "Will you tell me how to do it?"},
+          {"id": "c", "text": "Will you tell me how do it?"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri tuzilma: tell + kimga + how to + fe'l. Shuning uchun \"tell me how to do it\".",
+      "topic_tag": "how-to-infinitive"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use BE supposed to. Complete the sentence about driving in the US.",
+      "payload": {
+        "text_template": "You're not ___ to drive without a license.",
+        "blanks": [
+          {"id": 1, "accepted": ["supposed"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"BE not supposed to\" - \"mumkin emas\" degani. Guvohnomasiz mashina haydash mumkin emas.",
+      "topic_tag": "be-supposed-to"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct time word: \"Don't get off the plane ___ it lands.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "until"},
+          {"id": "b", "text": "before"},
+          {"id": "c", "text": "while"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Until\" - \"...gunga qadar\" ma'nosini beradi: samolyot qo'nmagunicha tushmang.",
+      "topic_tag": "time-clauses"
+    }
+  ]
+}

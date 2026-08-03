@@ -1,0 +1,234 @@
+{
+  "book": 13,
+  "lesson": 3,
+  "title": "What's Your Size?",
+  "title_uz": "Sizning o'lchamingiz qanday?",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# What's Your Size?\n\nBu darsda kiyim o'lchamlari, do'kondagi savdo, chegirma va soliq haqida gaplashamiz. Grammatikada -er/-or qo'shimchali otlar, ko'chirma gapdagi modal fe'llar va ajraladigan phrasal verb'larni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- ask about and give **sizes** and **measurements**\n- shop for clothes: *try on*, *fit*, *dressing room*, *receipt*\n- talk about **sales**, **discounts**, **bargains**, and **tax**\n- make nouns with **-er / -or**: *A person who teaches is a **teacher**.*\n- use **modals in reported speech**: *He said he **might** still fly.*\n- use **separable phrasal verbs**: *Jim is going to hang his clothes **up**.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Finding the right size\n\nHarry sport kurtka sotib olmoqchi. Do'kon xodimi (*clerk*) unga o'lchov olishni taklif qiladi.\n\n**Sale sign:** 40% and 60% off men's clothing — 40% off regular prices for suits and jackets, 60% off regular prices for shirts and pants.\n\n**Harry:** I'm interested in buying a sports jacket. They're 40 **percent** off, right?\n**Clerk:** Yes, they certainly are. Do you know your **size**, sir?\n**Harry:** I'm sorry, but I don't. I think I usually wear a **medium** jacket.\n**Clerk:** Well, sir, if you don't mind, I'd like to **measure** you. Our jackets are very well made, and we have exact sizes, not just small, medium, and large. When I know your **measurements**, I'll be able to **fit** you better. Clothes that fit well always look best. A good fit usually feels better, too.\n**Harry:** What measurements do you need?\n**Clerk:** I need to measure your sleeve **length**, around your chest, and the length from your shoulder to your **waist**. I'd also like to get a pants measurement. You may want to buy some other **items** during our sale today, perhaps a **pair** of pants or a shirt. For the pants, I'll take your waist measurement and leg length.\n\n**Foydali gaplar:**\n\n- May I help you, sir? — Yes, I want to buy a pair of pants, but I don't know my size.\n- Let's measure your waist and check the length. Then we'll know what size you wear.\n- In the US, body measurements are usually in **inches**; in other countries they are often in **centimeters**. 1 in. = 2.54 cm."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "size", "uz": "o'lcham"},
+        {"en": "waist", "uz": "bel"},
+        {"en": "length", "uz": "uzunlik"},
+        {"en": "fit", "uz": "mos kelmoq (kiyim)"},
+        {"en": "sale", "uz": "chegirma savdosi"},
+        {"en": "discount", "uz": "chegirma"},
+        {"en": "receipt", "uz": "chek"},
+        {"en": "tax", "uz": "soliq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Measuring recruits for their first uniforms\n\nHarbiy xizmatga kelgan yangi askarlar (*recruits*) uchun forma tanlanadi. Forma yaxshi o'tirishi shart, shuning uchun har bir kishi diqqat bilan o'lchanadi.\n\n**WOMEN'S SIZES.** To find out a woman's size, the military takes three measurements: around the **bust**, the **waist**, and the **hips**. A bust measurement is around the widest part of a woman's back and chest, taken under the arms. For the hip measurement, they put the tape measure around the widest part of the body below the waist. Some sizes for women are 6, 8, 10, 12, or 14. A woman who is 67 inches tall and measures 38-28-38 probably fits in size 8 or 10.\n\n**MEN'S SIZES.** For shirts, the military measures the circumference of the neck for the shirt collar and the length of the arm for the sleeve. The recruit must hold his arm straight out at shoulder height, and they measure from the center of the back to the wrist. For pants, they first take a waist measurement, and then they measure the length of the inside of the leg down to the ankle. This is called the **inseam**. For example, a man 67 inches tall might wear shirt size 15½–32 (neck-arm) and pants size 30-32 (waist-inseam).\n\n**ALTERATIONS.** Uniforms don't always fit exactly right. Pants are often too long or too short. A **tailor** can change or alter them. A tailor is a person who can **sew** an item of clothing to make it shorter or longer, looser or tighter. Alterations for the first uniform are **free** — that is, there is no charge.\n\n**Do'kondagi suhbat:**\n\n**Allen:** Can you help me? I need to buy a shirt to go with my uniform.\n**Clerk:** Certainly, sir. What size do you wear?\n**Allen:** I don't know. They measured me before, but I've forgotten what my measurements are.\n**Clerk:** Okay, then, we'll find out. First, I'm going to measure your neck, and then the length of your arms. Let's see, that's 16 inches for the neck and 32 for your arm length.\n**Allen:** I guess that means that a size 16-32 shirt should fit me quite well."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: A person who teaches is a teacher\n\nBa'zi fe'llarga **-er** yoki **-or** qo'shib, \"buni qiladigan odam\" yoki \"buni bajaradigan narsa\" ma'nosidagi ot yasaladi.\n\n**Odamlar (someone who):**\n\n- A person who teaches is a **teacher**.\n- A person who serves food in a restaurant is a **server**.\n- A person who collects stamps is a **stamp collector**.\n- Ken drives a truck. He's a truck **driver**.\n- Lora carries the mail. She's a mail **carrier**.\n- Julie instructs children. She's an **instructor**.\n- Al just began learning French. He's a **beginner**.\n\n**Narsalar (something which):**\n\n- An appliance which makes coffee is a **coffee maker**.\n- A tool which opens cans is a **can opener**.\n- This appliance washes dishes. It's a **dishwasher**.\n- Use this to dry your hair. It's a **hair dryer**.\n- This tool sharpens pencils. It's a pencil **sharpener**.\n- You can freeze food with this. It's a **freezer**.\n\n**Ko'proq so'zlar:** traveler, owner, shopper, dancer, reporter, gardener, swimmer, operator, speaker, reader, buyer, seller, sailor, mover, climber; heater, recorder, toaster, marker, hanger, timer, refrigerator."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Coats on sale at 50% off\n\nSid qishki palto izlamoqda. Chegirma (*discount*) va soliq (*tax*) haqidagi suhbatni o'qing.\n\n**Sid:** Hi! Your sign says you're having a sale and giving a **discount** of 50 percent.\n**Clerk:** That's right. Our year-end sale started today. We have some good **deals** at low prices. I'd be happy to fit you with a winter coat. What's your size, sir?\n**Sid:** I wear a 40.\n**Clerk:** **Try on** this coat. The **fabric** is 100% wool. It'll keep you wonderfully warm. This coat just went **on sale** today at 50% **off** the regular price. It was $500, now it's $250.\n**Sid:** I see. You've **reduced** the price by half because winter's half over. Will your prices **decrease** more?\n**Clerk:** I doubt that we'll discount our coats much more. Our prices are already quite low. You know, you really should buy now because our state's sales **tax** is going up soon. The **percentage** the state adds will **increase** from 6% to 7.5% on January 1st. This year you pay $30 in sales tax on a $500 coat. Next year, you'll pay $37.50.\n**Sid:** The price you're asking for this coat is $250 plus 6 percent tax. That **amounts to** $265. That's too expensive for me, but thanks for your help.\n\n**Savollar:** What kind of sale is the store having? By how much is the store reducing its coat prices? What is the price of the coat after the 50% discount? How much will the sales tax increase next year?"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "bargain", "uz": "arzon narx, savdolashmoq"},
+        {"en": "receipt", "uz": "chek"},
+        {"en": "discount", "uz": "chegirma"},
+        {"en": "fabric", "uz": "mato"},
+        {"en": "waist", "uz": "bel"},
+        {"en": "medium", "uz": "o'rtacha o'lcham"},
+        {"en": "percent", "uz": "foiz"},
+        {"en": "measure", "uz": "o'lchamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using modals in reported speech\n\nBirovning gapini boshqa odamga yetkazganda ba'zi modal fe'llar (va olmoshlar) o'zgaradi.\n\n**Capt Lane:** It's cloudy, but I **may** still fly.\n**Lt Gray:** The captain said (that) he **might** still fly.\n\n**O'zgarishlar jadvali:**\n\n- may → **might**\n- might → **might** (o'zgarmaydi)\n- can → **could**\n- could → **could** (o'zgarmaydi)\n- am / is / are able to → **was / were able to**\n\n**Misollar:**\n\n- Randall: \"You might want to wait for better weather.\" → He told us that we **might** want to wait for better weather.\n- Ms. Kap: \"Your teacher may not come because he's sick.\" → She said that our teacher **might not** come because he **was** sick.\n- Sgt Bag: \"Private, you can go to the library when I return.\" → He said I **could** go to the library when he **returned**.\n- Mr. Dell: \"The new secretary isn't able to type fast.\" → He told me the new secretary **wasn't able to** type fast.\n- Lt Cort: \"My men are able to do anything I ask them to do.\" → He said his men **were able to** do anything he asked them to do.\n- Lt Pinn: \"Captain, can we take a break now?\" — \"Not now, Lieutenant.\" → He said we **couldn't** take a break now."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: That woman drives a hard bargain!\n\nMaria arzon palto qidirmoqda. *Bargain* — ham \"arzon topilma\", ham \"savdolashmoq\" degani.\n\n**Maria:** Excuse me. Your sign says you have coats **for sale**. Is that right?\n**Clerk:** Yes, ma'am. But all our coats are **irregular**. There's something wrong with every one of them. That's why they're 75% off the regular store price.\n**Maria:** Oh, I see.\n**Clerk:** They are a **bargain** if you can **sew**. Take a look at these coats. They're made of beautiful **cloth**. The fabric's 100% wool, but the sleeves are much too long. If you can sew, it'll be easy to shorten them. The department store was selling the coats for $400 each, but nobody bought them because of the extra long sleeves. We're selling them for $100. **Try** one **on**. We have a **dressing room** with mirrors in the back.\n\n*Maria returns from the dressing room carrying a coat.*\n\n**Maria:** This coat's nice, but sewing the sleeves is too much trouble. I'll have to take it to a tailor, and that will cost more money. But I can offer to pay $40.\n**Clerk:** Ma'am, that's 90% less than the department store price! I usually don't bargain with customers, but I'll take your offer of $40. I really need to sell these winter coats fast.\n**Maria:** I'm pleased to get a bargain. With 6% sales tax, I guess that **amounts to** $42.40. Here's my check.\n**Clerk:** Ma'am, you drive a hard bargain! Let me give you a **receipt** for the sale. Do you need a pair of **jeans**? We reduced them by 33%.\n\n**So'z ma'nolari:** fabric = material or cloth used to make clothes · for sale = offered at a price · sew = to use string and a needle to fasten pieces of cloth · jeans = a kind of pants · percent = one part in a hundred · irregular = not of a normal shape or size · receipt = a sales slip\n\n**Chekni o'qish (Clyde's Clothes Shop):** 5 cotton T-shirts at $6.00 = $30.00 · wool slacks $24.00 with a 25% sale discount = $18.00 · silk tie $100.00 with a 75% discount = $25.00 · sub-total $73.00 · total tax at 5% = $2.25 · **TOTAL $75.25**. Please keep your receipt for returns and exchanges."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using separable phrasal verbs\n\nBa'zi phrasal verb'lar ikkiga ajraladi. OT ikki qism orasiga ham, keyin ham qo'yiladi; OLMOSH esa DOIM ikki qism orasiga qo'yiladi.\n\n- He turned **on** the radio. = He turned the radio **on**. → He turned **it on**. (\"He turned on it\" — NOTO'G'RI)\n- Don't wake **up** the baby. = Don't wake the baby **up**. → Don't wake **her up**.\n- Dan paid **back** Greg. = Dan paid Greg **back**. → Dan paid **him back**.\n- John tried **on** two suits. = John tried two suits **on**. → John tried **them on**.\n\n**Ko'p ishlatiladigan phrasal verb'lar:** turn on / turn off · put on / take off · try on · hang up · look up · write down · pick up · throw out · take out · fill out · turn down · talk over · think over · pay back · wake up · do over · put out\n\n**Misollar:**\n\n- The student took out his book. → He took **it out**.\n- Linda hung up her clean clothes. → She hung **them up**.\n- Jim's ready to come home. Ted will pick **him up** soon.\n- Peggy doesn't understand those words. She has to look **them up**.\n- Andy's homework was wrong. He had to do **it over**.\n- When is Jeff going to pick up his sister? — He's going to pick **her up** on Thursday."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "May I help you, sir?",
+        "I'd like to try on these jeans.",
+        "What size do you wear?",
+        "The dressing room is over here.",
+        "These wool slacks are on sale.",
+        "Please keep your receipt for returns."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking a salesperson for help\n\nDo'kondagi to'rtta qisqa suhbat. Ularni sherigingiz bilan o'qing.\n\n**1.**\n**Clerk:** May I help you?\n**Customer:** Yes, thank you. I'd like to buy a pair of jeans.\n**Clerk:** What size do you need?\n**Customer:** I'm not sure. I have a 27 waist, but I think I need a 33 length.\n**Clerk:** I'm sorry, sir. We don't have that size. Would you like to try a 28-33?\n\n**2.**\n**Customer:** Could you help me, please?\n**Clerk:** Certainly. What can I do for you?\n**Customer:** I'd like to try on this pair of slacks.\n**Clerk:** Of course. Please follow me. Our dressing room's over here.\n\n**3.**\n**Customer:** Excuse me. How much do these wool slacks cost?\n**Clerk:** They're on sale for $29.99.\n**Customer:** That's a bargain! I'll take them.\n\n**4.**\n**Clerk:** Can I help you, sir?\n**Customer:** Yes, I'd like to buy a long-sleeved cotton shirt.\n**Clerk:** What size do you want?\n**Customer:** I need a 15½ collar and 37 sleeve.\n**Clerk:** I'm sorry, sir. All our cotton shirts come only in small, medium, and large sizes. You might try medium. I think it'll fit you well.\n\n**Almashtirib mashq qiling:** Excuse me, please. May I try on this **silk blouse**? → (wool / coat) Excuse me, please. May I try on this **wool coat**?"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. One of you is a clerk in a clothing store, the other is a customer who wants to buy a shirt for a friend (measurements 16½-37, light blue). The store has only full sizes and no blue shirts. Use: *May I help you? What size do you wear? Could I try it on? Is it on sale? How much is the tax?* Sherigingiz bilan do'kondagi suhbatni o'ynang: o'lcham, chegirma va kiyib ko'rish haqida so'rang.",
+      "reference": "Clerk: May I help you, ma'am? Customer: Yes, please. I'd like to buy a shirt for a friend. His measurements are 16½-37, and I'd like a light blue one. Clerk: I'm sorry, but we only have full sizes, and we don't have any blue shirts. We have a nice white cotton shirt in size 17. It's on sale at 40 percent off. Customer: That's a good deal. Could he try it on later and bring the receipt if it doesn't fit? Clerk: Certainly. Please keep your receipt for returns and exchanges."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 6-8 sentences about a good bargain you found (or would like to find). Say what the item was, what the regular price was, what the discount was in percent, how much you paid, and how much tax you paid. Use: *on sale, discount, percent off, reduce, bargain, deal, receipt, amount to*. O'zingiz topgan arzon xarid haqida yozing: narx, chegirma foizi, soliq va yakuniy summani ko'rsating."
+    }
+  ],
+  "vocab": [
+    {"term": "size", "translation": "o'lcham", "transcription": "/saɪz/", "example": "Do you know your size, sir?"},
+    {"term": "fit", "translation": "mos kelmoq, o'tirmoq (kiyim)", "transcription": "/fɪt/", "example": "Clothes that fit well always look best."},
+    {"term": "measure", "translation": "o'lchamoq", "transcription": "/ˈmeʒər/", "example": "I'd like to measure your sleeve length."},
+    {"term": "measurement", "translation": "o'lchov, o'lcham", "transcription": "/ˈmeʒərmənt/", "example": "For a jacket, the clerk takes three different measurements."},
+    {"term": "waist", "translation": "bel", "transcription": "/weɪst/", "example": "A leather belt around your waist looks nice with wool slacks."},
+    {"term": "length", "translation": "uzunlik", "transcription": "/leŋθ/", "example": "When you buy pants, you need to know the length of your leg."},
+    {"term": "medium", "translation": "o'rtacha (o'lcham)", "transcription": "/ˈmiːdiəm/", "example": "I think I usually wear a medium jacket."},
+    {"term": "item", "translation": "buyum, mahsulot", "transcription": "/ˈaɪtəm/", "example": "You may want to buy some other items during our sale."},
+    {"term": "pair", "translation": "juft", "transcription": "/per/", "example": "I'd like to buy a pair of jeans."},
+    {"term": "fabric", "translation": "mato", "transcription": "/ˈfæbrɪk/", "example": "The fabric is 100% wool."},
+    {"term": "sew", "translation": "tikmoq", "transcription": "/soʊ/", "example": "A tailor can sew an item of clothing to make it shorter."},
+    {"term": "try on", "translation": "kiyib ko'rmoq", "transcription": "/traɪ ɑːn/", "example": "I'd like to try on this pair of slacks."},
+    {"term": "sale", "translation": "chegirma savdosi, sotuv", "transcription": "/seɪl/", "example": "Our year-end sale started today."},
+    {"term": "discount", "translation": "chegirma", "transcription": "/ˈdɪskaʊnt/", "example": "The store is giving a discount of 50 percent."},
+    {"term": "bargain", "translation": "arzon topilma; savdolashmoq", "transcription": "/ˈbɑːrɡɪn/", "example": "That's a bargain! I'll take them."},
+    {"term": "deal", "translation": "kelishuv, foydali xarid", "transcription": "/diːl/", "example": "We have some good deals at low prices."},
+    {"term": "receipt", "translation": "chek", "transcription": "/rɪˈsiːt/", "example": "Please keep your receipt for returns and exchanges."},
+    {"term": "tax", "translation": "soliq", "transcription": "/tæks/", "example": "The state's sales tax is going up soon."},
+    {"term": "percent", "translation": "foiz", "transcription": "/pərˈsent/", "example": "The jackets are 40 percent off."},
+    {"term": "irregular", "translation": "nuqsonli, oddiy shakl yoki o'lchamda emas", "transcription": "/ɪˈreɡjələr/", "example": "All our coats are irregular, so they're 75% off."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "This appliance washes dishes. What is it?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a dishwasher"},
+          {"id": "b", "text": "a dishwashor"},
+          {"id": "c", "text": "a dishwashing"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Fe'lga -er qo'shib \"buni bajaradigan narsa/odam\" ma'nosidagi ot yasaladi: wash → washer, dishwasher.",
+      "topic_tag": "er-or-nouns"
+    },
+    {
+      "type": "true_false",
+      "prompt": "All the coats in Maria's store are irregular, and that is why they cost 75% less than the regular price.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Paltolarning hammasi nuqsonli (irregular), shuning uchun ular 75% chegirma bilan sotiladi.",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the reported speech. (Lt Lash: \"Sergeant, you can leave early.\")",
+      "payload": {
+        "text_template": "She said I ___ leave early because I was finished.",
+        "blanks": [{"id": 1, "accepted": ["could"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ko'chirma gapda can → could ga o'zgaradi.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each vocabulary item with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "fabric", "right": "material or cloth used to make clothes"},
+          {"left": "receipt", "right": "a sales slip"},
+          {"left": "irregular", "right": "not of a normal shape or size"},
+          {"left": "percent", "right": "one part in a hundred"},
+          {"left": "jeans", "right": "a kind of pants"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Do'kon va kiyim bilan bog'liq asosiy so'zlarning ma'nolari.",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Jim"},
+          {"id": "w2", "text": "is"},
+          {"id": "w3", "text": "going"},
+          {"id": "w4", "text": "to"},
+          {"id": "w5", "text": "hang"},
+          {"id": "w6", "text": "his clothes"},
+          {"id": "w7", "text": "up"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Ajraladigan phrasal verb bilan ot ikki qism orasiga tushishi mumkin: hang his clothes up.",
+      "topic_tag": "phrasal-verbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Rewrite with a pronoun: \"Jack didn't look up the telephone number.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Jack didn't look it up."},
+          {"id": "b", "text": "Jack didn't look up it."},
+          {"id": "c", "text": "Jack didn't up look it."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Olmosh DOIM phrasal verb'ning ikki qismi orasiga qo'yiladi: look it up.",
+      "topic_tag": "phrasal-verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blanks with words about sales.",
+      "payload": {
+        "text_template": "This coat just went on ___ today at 50% ___ the regular price.",
+        "blanks": [
+          {"id": 1, "accepted": ["sale"], "case_sensitive": false},
+          {"id": 2, "accepted": ["off"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"on sale\" — chegirmada sotilmoqda; \"50% off the regular price\" — oddiy narxdan 50% arzon.",
+      "topic_tag": "sales-and-discounts"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mr. Dell said: \"The new secretary isn't able to type fast.\" What did he tell you?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He told me the new secretary wasn't able to type fast."},
+          {"id": "b", "text": "He told me the new secretary isn't able to type fast."},
+          {"id": "c", "text": "He told me the new secretary couldn't be able to type fast."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ko'chirma gapda \"is/are able to\" → \"was/were able to\" ga aylanadi.",
+      "topic_tag": "reported-speech"
+    }
+  ]
+}

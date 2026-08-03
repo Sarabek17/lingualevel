@@ -1,0 +1,217 @@
+{
+  "book": 6,
+  "lesson": 1,
+  "title": "How's the weather?",
+  "title_uz": "Ob-havo qanday?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# How's the weather? — Ob-havo qanday?\n\nBu darsda ob-havo haqida gapirishni, *How + BE* bilan savol berishni va *think (that) + gap* qurilmasi orqali o'z fikringizni aytishni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — ob-havo so'zlari: *sunny, cloudy, rainy, windy, snowy*\n- Grammar — *How + BE* savollari: *How's the weather? How was your trip?*\n- Vocabulary — fasllar va ob-havo o'zgarishlari\n- Writing — bosh harflar va tinish belgilari\n- Reading — matndan kerakli javobni tez topish (scanning)\n- Grammar — *think (that) + noun clause*: fikr bildirish\n- Speaking — o'z fikringizni aytish"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How's the weather? — Ob-havo qanday?\n\nOb-havoni tasvirlaydigan asosiy gaplarni o'rganamiz. Har bir holatni rasmdagidek tasavvur qiling.\n\n- **It's a nice, sunny day.** The sky is clear. The sun is shining.\n- **It's a wet, rainy day.** The sun is behind the clouds. It's cloudy.\n- **It's raining.** It's wet and cold. People wear raincoats and take umbrellas on rainy days.\n- **It's a windy day.** The wind is blowing, but the sky is clear and the sunshine is warm.\n- **It's a cold, snowy day.** Children like to play in the snow.\n\nO'zbekcha izoh: *It's sunny* — quyoshli, *it's cloudy* — bulutli, *it's rainy* — yomg'irli, *it's windy* — shamolli, *it's snowy* — qorli."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "weather", "uz": "ob-havo"},
+        {"en": "sky", "uz": "osmon"},
+        {"en": "sun", "uz": "quyosh"},
+        {"en": "cloud", "uz": "bulut"},
+        {"en": "rain", "uz": "yomg'ir"},
+        {"en": "snow", "uz": "qor"},
+        {"en": "wind", "uz": "shamol"},
+        {"en": "umbrella", "uz": "soyabon"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking questions with How + BE\n\n*How + BE* savollari holat va taassurot so'raydi: **How's it going?** (Ishlar qalay?), **How was your trip?** (Safaringiz qanday o'tdi?). Quyidagi suhbatda Sara Kaliforniyaga qilgan safari haqida gapiradi.\n\n**Bruce:** Hi, Sara. How's it going?\n**Sara:** Just fine, Bruce. I was in California for two weeks.\n**Bruce:** Oh, really? I want to go there, too! How was your trip?\n**Sara:** It was great!\n**Bruce:** How's the weather in California?\n**Sara:** Well, it was different. It was sunny in San Diego and cloudy in San Francisco.\n**Bruce:** Did you get wet?\n**Sara:** No, it was cloudy, but it didn't rain. It was dry.\n**Bruce:** And how was the food in the two cities?\n**Sara:** I don't think so different. I had fish for dinner every evening. It was very good.\n**Bruce:** Did you eat a lot of fruit there?\n**Sara:** Sure did! It was delicious. I had strawberries, grapes, and an orange every day.\n**Bruce:** That sounds great! And how was your flight?\n**Sara:** It wasn't bad. I think I'll fly with Bluesky Airlines again.\n\n**Savol namunalari:**\n- How's your family today?\n- How was the movie last night?\n- How was the food at the mess hall?"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Discuss the weather with a classmate: How's the weather in your country? What about the weather where you live? O'z shahringiz va mamlakatingiz ob-havosini tasvirlab bering.",
+      "reference": "How's the weather in your country? — It's hot, dry, and sunny in summer. In winter it gets cold and it snows. Today it's a little windy, but the sky is clear."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: More about the weather — Fasllar va ob-havo\n\nOb-havo fasllar bilan o'zgaradi. *A shower* — qisqa yomg'ir, *a storm* — bo'ron.\n\n- **Spring:** A shower is a short rain. We have a lot of showers in spring. That's when the weather gets warm.\n- **Summer:** In summer the weather gets dry and hot. The sky stays clear, and it doesn't rain.\n- **Fall:** After summer comes fall. The weather gets cloudy and stormy again. It starts to get cool.\n- **Winter:** There is another weather change in winter. It gets cold and can snow.\n- **Storms:** Rain and wind together make a rainstorm. Storms can have rain, wind, or snow.\n\nO'zbekcha izoh: *get* fe'li bu yerda «bo'lib qolmoq» ma'nosida: *it gets cold* — havo soviydi, *the weather gets warm* — havo isiydi."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "WEATHER", "uz": "ob-havo"},
+        {"en": "UMBRELLA", "uz": "soyabon"},
+        {"en": "RAINCOAT", "uz": "yomg'irpo'sh"},
+        {"en": "STORM", "uz": "bo'ron"},
+        {"en": "SHOWER", "uz": "qisqa yomg'ir"},
+        {"en": "SUNSHINE", "uz": "quyosh nuri"},
+        {"en": "CLOUD", "uz": "bulut"},
+        {"en": "WIND", "uz": "shamol"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite this paragraph with capital letters, apostrophes, question marks, and periods: \"bruce took a trip to new york last month the weather wasnt very good it was cold and rainy bruce didnt have his coat he was very upset what did bruce do he bought a nice brown raincoat then he was dry and warm\" — Matnni bosh harflar va tinish belgilari bilan to'g'rilab qayta yozing."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning for answers — Javobni tez topish\n\n*Scanning* — matnni to'liq o'qimasdan, kerakli ma'lumotni (ism, raqam, vaqt) ko'z yugurtirib tez topish. Vizit kartochka, telejadval yoki e'lonlardan javob topishda shu usul ishlatiladi.\n\n**Business card misoli:**\n\n- Store: *All Ashore Swimsuits*\n- Name: *Jennifer Smith*\n- Address: *1234 Main Street, San Antonio, TX*\n- Phone: *(210) 555-1212*\n\n**Scanning savollari:**\n- What's the name of the store? — All Ashore Swimsuits.\n- What's the phone number? — (210) 555-1212.\n- Whose business card is it? — Jennifer Smith's.\n- What's the store's address? — 1234 Main Street, San Antonio, TX.\n\nO'zbekcha izoh: savolda nima so'ralayotganini aniqlang (ism? raqam? vaqt?), so'ng matndan faqat o'sha turdagi ma'lumotni qidiring."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary & Grammar: think (that) + noun clause — Fikr bildirish\n\nBruce wants to join the Navy. He has to take a test. He's **thinking about** the test. He wants a good **score**. Bruce took his test. His score was 98! He **thinks** that's a very good **grade**.\n\n*think (that) + gap* — «... deb o'ylayman» qurilmasi. *that* ko'pincha tushib qoladi.\n\n- \"It's warm inside,\" Mary said. → **Mary thinks (that) it's warm inside.**\n- \"It was cold in New York,\" said Dick. → **Dick thought (that) it was cold in New York.**\n- Ted doesn't like the new book. → **Ted doesn't think (that) the new book is good.**\n\n**Savol shakllari:**\n- Did Mary think that the weather was nice?\n- When does Susan think it'll snow?\n- How many languages does Mary think John can speak?\n- Do you think that Mr. Brown's a good teacher?\n\nO'zbekcha izoh: savol tuzganda yordamchi fe'l (*do/does/did*) faqat *think* fe'liga qo'yiladi, ichki gap o'z tartibida qoladi."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Answer with \"I think ...\": It's cold today. Where is my hat? / I'll visit Spain in September. How will the weather be? — Savollarga *I think* bilan javob bering.",
+      "reference": "I think your hat is in the closet. I think you can wear your raincoat and carry your umbrella, too. I think the weather in Spain will be warm and sunny in September."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The sun is shining today.",
+        "Do you think it will rain?",
+        "People wear raincoats on rainy days.",
+        "There was a bad storm last night.",
+        "I think it'll be a sunny day."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Making a box outline — Reja tuzish\n\nParagrafni o'qib, uning asosiy g'oyasi va tafsilotlarini quti-reja (box outline) shaklida yozish matnni tushunishga yordam beradi.\n\n**Misol paragraf:** My family eats three meals a day. We have eggs and orange juice for breakfast. We eat soup or a sandwich and fruit for lunch. We have meat and potatoes for dinner.\n\n**Outline:**\n- Main idea: *My family eats three meals a day.*\n- Breakfast: eggs, orange juice\n- Lunch: soup or a sandwich, fruit\n- Dinner: meat, potatoes\n\nO'zbekcha izoh: avval asosiy g'oyani (birinchi gap), so'ng har bir tafsilotni alohida katakka yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "weather", "translation": "ob-havo", "transcription": "/ˈwɛðər/", "example": "How's the weather today?"},
+    {"term": "sky", "translation": "osmon", "transcription": "/skaɪ/", "example": "The sky is clear."},
+    {"term": "sun", "translation": "quyosh", "transcription": "/sʌn/", "example": "The sun is shining."},
+    {"term": "cloud", "translation": "bulut", "transcription": "/klaʊd/", "example": "There wasn't a cloud in the sky."},
+    {"term": "rain", "translation": "yomg'ir", "transcription": "/reɪn/", "example": "Do you think it'll rain?"},
+    {"term": "snow", "translation": "qor", "transcription": "/snoʊ/", "example": "Children like to play in the snow."},
+    {"term": "wind", "translation": "shamol", "transcription": "/wɪnd/", "example": "The wind is blowing."},
+    {"term": "storm", "translation": "bo'ron", "transcription": "/stɔːrm/", "example": "There was a bad storm last night."},
+    {"term": "shower", "translation": "qisqa yomg'ir", "transcription": "/ˈʃaʊər/", "example": "A shower is a short rain."},
+    {"term": "umbrella", "translation": "soyabon", "transcription": "/ʌmˈbrɛlə/", "example": "Take an umbrella on rainy days."},
+    {"term": "raincoat", "translation": "yomg'irpo'sh", "transcription": "/ˈreɪnkoʊt/", "example": "She's wearing a raincoat."},
+    {"term": "sunshine", "translation": "quyosh nuri", "transcription": "/ˈsʌnʃaɪn/", "example": "The sunshine is warm."},
+    {"term": "score", "translation": "ball, natija", "transcription": "/skɔːr/", "example": "His score was 98!"},
+    {"term": "grade", "translation": "baho", "transcription": "/ɡreɪd/", "example": "He thinks that's a very good grade."},
+    {"term": "change", "translation": "o'zgarish", "transcription": "/tʃeɪndʒ/", "example": "There was a change in the weather."},
+    {"term": "think", "translation": "o'ylamoq (thought)", "transcription": "/θɪŋk/", "example": "I think it'll be a sunny day."},
+    {"term": "shine", "translation": "porlamoq (shone)", "transcription": "/ʃaɪn/", "example": "The sun is shining."},
+    {"term": "cloudy", "translation": "bulutli", "transcription": "/ˈklaʊdi/", "example": "It's cloudy, but it isn't raining."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct question: \"___ the weather in California?\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "How's"},
+          {"id": "b", "text": "Who's"},
+          {"id": "c", "text": "Where's"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ob-havo holatini so'rash uchun How + BE ishlatiladi: How's the weather?",
+      "topic_tag": "how_be_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence.",
+      "payload": {
+        "text_template": "It's raining. People wear raincoats and take ___ on rainy days.",
+        "blanks": [{"id": 1, "accepted": ["umbrellas", "an umbrella", "umbrella"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Yomg'irli kunda odamlar yomg'irpo'sh kiyib, soyabon olib yurishadi.",
+      "topic_tag": "weather_vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A shower is a long rain.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Shower — qisqa yomg'ir: \"A shower is a short rain.\"",
+      "topic_tag": "weather_vocabulary"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the weather words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "sunny", "right": "quyoshli"},
+          {"left": "cloudy", "right": "bulutli"},
+          {"left": "windy", "right": "shamolli"},
+          {"left": "snowy", "right": "qorli"}
+        ]
+      },
+      "points": 1,
+      "explanation": "-y qo'shimchasi otdan sifat yasaydi: sun→sunny, cloud→cloudy, wind→windy, snow→snowy.",
+      "topic_tag": "weather_vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Do"},
+          {"id": "w2", "text": "you"},
+          {"id": "w3", "text": "think"},
+          {"id": "w4", "text": "it"},
+          {"id": "w5", "text": "will"},
+          {"id": "w6", "text": "rain?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Think bilan savol: Do you think + ichki gap o'z tartibida — Do you think it will rain?",
+      "topic_tag": "think_noun_clause"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bruce's score on the test was 98. He thinks that's a very good ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "storm"},
+          {"id": "b", "text": "grade"},
+          {"id": "c", "text": "umbrella"},
+          {"id": "d", "text": "cloud"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Score — ball (98), grade — shu ballning bahosi. 98 out of 100 — juda yaxshi baho.",
+      "topic_tag": "score_grade"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite as one sentence with think.",
+      "payload": {
+        "text_template": "\"It's warm inside,\" Mary said. → Mary ___ that it's warm inside.",
+        "blanks": [{"id": 1, "accepted": ["thinks"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "He/she bilan hozirgi zamonda think fe'liga -s qo'shiladi: Mary thinks (that)...",
+      "topic_tag": "think_noun_clause"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In summer the weather gets dry and hot, and the sky stays clear.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Kitobda aytilgan: yozda ob-havo quruq va issiq bo'ladi, osmon ochiq qoladi.",
+      "topic_tag": "seasons"
+    }
+  ]
+}

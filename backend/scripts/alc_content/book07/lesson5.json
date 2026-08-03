@@ -1,0 +1,249 @@
+{
+  "book": 7,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 7, Lessons 1-4\n\nBu takrorlash darsi. 1-4 darslardagi barcha mavzular birlashtiriladi: shakllar va chiziqlar, matematik amallar, uy va hovli, uy ichidagi mebel va jihozlar, hamda grammatika.\n\nIn this review you will practice:\n\n- **shapes and lines**: circle, square, triangle, rectangle, radius, diameter\n- **math words**: add, subtract, multiply, divide, total\n- **home words**: yard, fence, gate, roof, garage, furniture, appliances\n- **grammar**: adjectives before nouns, one/the other, both, some/any, comparatives and superlatives, use ... for / use ... to"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Shapes, lines, and math facts\n\nQuyidagi faktlarni eslab qoling — takrorlash mashqlaridan olingan.\n\n- A **circle** is round. You draw it with one **curved** line.\n- A **triangle** has three **sides**.\n- A **diameter** divides a circle into two **halves**.\n- The **radius** of a circle is half of the diameter.\n- To find a **total**, you **add**.\n- Subtract 5 from 9 to get 4.\n- Multiply 1 quart by 4 to get one gallon.\n- Divide 20 into 240 and it equals 12.\n\n**Math words by symbol:**\n\n1. 5 + 2 → plus, add, total\n2. 7 − 5 → minus, subtract, from\n3. 6 × 3 → times, multiplied by, multiply\n4. 10 ÷ 3 → divided by, divide, into"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "circle", "uz": "doira"},
+        {"en": "triangle", "uz": "uchburchak"},
+        {"en": "radius", "uz": "radius"},
+        {"en": "total", "uz": "jami"},
+        {"en": "subtract", "uz": "ayirmoq"},
+        {"en": "divide", "uz": "bo'lmoq"},
+        {"en": "half", "uz": "yarim"},
+        {"en": "opposite", "uz": "qarama-qarshi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Adjectives before nouns\n\nBir necha gapni bitta gapga birlashtiring — sifatlar otdan oldin keladi.\n\n- This book is for you. It is big. → **This big book is for you.**\n- We saw a movie yesterday. It was good. → **We saw a good movie yesterday.**\n- Joe is writing an e-mail to his wife. It's long. → **Joe is writing a long e-mail to his wife.**\n- The glass is green. It's on the table. The table is red. → **The green glass is on the red table.**\n- The airplane is small. It flew over the ocean. The ocean is big. → **The small airplane flew over the big ocean.**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: both / other, some / any\n\nJek va Dayana haqidagi mashqlar bilan takrorlang.\n\n**both / other:**\n\n1. Jack and Diane are teachers. **Both** work at the same school.\n2. One is a math teacher, and the **other** is a science teacher.\n3. There are two dogs on the street. One is big, but the **other** is small.\n4. San Antonio and Houston are **both** in Texas.\n\n**some / any:** *some* — tasdiq gapda, *any* — inkor gapda.\n\n1. The house needs new curtains. Diane will buy **some** for the living room first.\n2. Jack and Diane need beds, too. Right now they're sleeping on the floor because they don't have **any**.\n3. Diane wants new cabinets in the kitchen. Jack is going to make **some**.\n4. Diane wants to help, but Jack says he doesn't need **any**."
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Comparative and superlative\n\nSodda shakl → taqqoslash shakli → orttirma shakl:\n\n- big → **bigger than** → **the biggest**\n- early → **earlier than** → **the earliest**\n- easy → **easier than** → **the easiest**\n- large → **larger than** → **the largest**\n- long → **longer than** → **the longest**\n- new → **newer than** → **the newest**\n- nice → **nicer than** → **the nicest**\n- pretty → **prettier than** → **the prettiest**\n- short → **shorter than** → **the shortest**\n\n**Diane's letter:**\n\nDear Mom,\n\nWe got to San Antonio at 2:00 p.m. Today's trip was **shorter than** last month's trip. Work starts next week. The trip to work will be **easier than** it was in Houston. We will go in Jack's truck because it's **newer than** my car.\n\nOur new house is **bigger than** our old house in Houston. It's **the largest** of all the houses on our street, and it's **the prettiest**. We will put new furniture in the second bedroom. It will be **the nicest** room in the house.\n\nLove,\nDiane"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "furniture", "uz": "mebel"},
+        {"en": "refrigerator", "uz": "muzlatgich"},
+        {"en": "backyard", "uz": "orqa hovli"},
+        {"en": "cabinet", "uz": "shkaf"},
+        {"en": "diameter", "uz": "diametr"},
+        {"en": "rectangle", "uz": "to'rtburchak"},
+        {"en": "seldom", "uz": "kamdan-kam"},
+        {"en": "appliance", "uz": "maishiy texnika"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: use ... for / use ... to\n\nJek va Dayana yangi uyda narsalarni joylashtirmoqda. Dialogni to'ldirilgan holda o'qing.\n\n**Diane:** Jack, what are you going to **use** this pot **for**?\n**Jack:** I'm going to **use** it **to** cook the beans for our barbecues. We can keep it in this cabinet.\n**Diane:** Okay, what can we **use** this cabinet **for**?\n**Jack:** Let's **use** it **to** keep all our new dishes in.\n**Diane:** That's a good idea. What about this blue rug?\n**Jack:** The dog can **use** it **for** sleeping.\n\nEsda tuting: *use ... **for** + fe'l-ing* = *use ... **to** + fe'lning boshlang'ich shakli*."
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Topic, main idea, and pronoun references\n\n**Topic** — paragraf nima haqida; **main idea** — barcha gaplar birgalikda aytayotgan asosiy fikr.\n\nJack and Diane's new house is very nice. It has three bedrooms, two bathrooms, a living room, and a dining room. The kitchen is very large and has a big window. The garage is big and they can keep both vehicles in there. The yard is very nice and big. Fluffy can play on the grass, and Diane can grow flowers and vegetables there.\n\n- Topic: *Jack and Diane's new house*\n- Main idea: *Jack and Diane have a nice new house.*\n\n**Pronoun references:**\n\n1. Jack and Diane have a problem with their refrigerator. They may have to buy a new **one**. (one = a refrigerator)\n2. The school is near Jack and Diane's house. They will drive to **it** together every day. (it = the school)\n3. Fluffy will run and play in the backyard. He'll have a doghouse **there**, too. (there = in the backyard)"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs. One student gets a drawing of shapes (circles, squares, triangles, lines) and describes it; the other student must draw the same picture without looking. Use location words: above, below, next to, around, in front of, on the left/right. Juftlikda ishlang: bir talaba rasmni tasvirlaydi, ikkinchisi ko'rmasdan chizadi.",
+      "reference": "In the center of the page, draw a large circle. Above the circle, draw a small triangle. Next to the triangle, on the right, draw a square. Draw a straight line below the circle, from the left side to the right side of the page."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short letter (6-8 sentences) to a friend about a new home. Use at least three comparative or superlative forms (bigger than, the largest, the nicest) and at least one \"use ... for / use ... to\" sentence. Yangi uy haqida do'stingizga xat yozing: kamida uchta taqqoslash shakli va bitta \"use ... to\" gapi bo'lsin."
+    }
+  ],
+  "vocab": [
+    {"term": "shape", "translation": "shakl", "transcription": "/ʃeɪp/", "example": "A triangle is a shape with three sides."},
+    {"term": "diameter", "translation": "diametr", "transcription": "/daɪˈæmɪtər/", "example": "A diameter divides a circle into halves."},
+    {"term": "radius", "translation": "radius", "transcription": "/ˈreɪdiəs/", "example": "The radius of a circle is half of the diameter."},
+    {"term": "total", "translation": "jami", "transcription": "/ˈtoʊtl/", "example": "To find a total, you add."},
+    {"term": "subtract", "translation": "ayirmoq", "transcription": "/səbˈtrækt/", "example": "Subtract 5 from 9 to get 4."},
+    {"term": "opposite", "translation": "qarama-qarshi", "transcription": "/ˈɑːpəzɪt/", "example": "Hot is the opposite of cold."},
+    {"term": "gate", "translation": "darvoza", "transcription": "/ɡeɪt/", "example": "Open the gate to go into the backyard."},
+    {"term": "backyard", "translation": "orqa hovli", "transcription": "/ˈbækjɑːrd/", "example": "Fluffy will run and play in the backyard."},
+    {"term": "furniture", "translation": "mebel", "transcription": "/ˈfɜːrnɪtʃər/", "example": "I don't need any new furniture."},
+    {"term": "appliance", "translation": "maishiy texnika", "transcription": "/əˈplaɪəns/", "example": "A refrigerator is a kitchen appliance."},
+    {"term": "drawer", "translation": "tortma", "transcription": "/drɔːr/", "example": "This desk has six large drawers."},
+    {"term": "curtain", "translation": "parda", "transcription": "/ˈkɜːrtn/", "example": "Drapes are like curtains."},
+    {"term": "fan", "translation": "ventilyator", "transcription": "/fæn/", "example": "It's hot in here. I'll turn on the fan."},
+    {"term": "seldom", "translation": "kamdan-kam", "transcription": "/ˈseldəm/", "example": "I seldom eat at the snack bar."},
+    {"term": "often", "translation": "tez-tez", "transcription": "/ˈɔːfn/", "example": "I also talk to my wife often."},
+    {"term": "describe", "translation": "tasvirlamoq", "transcription": "/dɪˈskraɪb/", "example": "Describe the drawing to your partner."},
+    {"term": "compare", "translation": "solishtirmoq", "transcription": "/kəmˈper/", "example": "Compare and contrast the two words."},
+    {"term": "understand", "translation": "tushunmoq", "transcription": "/ˌʌndərˈstænd/", "example": "Yes, I understood him."},
+    {"term": "narrow", "translation": "tor", "transcription": "/ˈnæroʊ/", "example": "This street is too narrow."},
+    {"term": "high", "translation": "baland", "transcription": "/haɪ/", "example": "I can't reach it. The shelf is too high."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "A diameter divides a circle into ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "halves"},
+          {"id": "b", "text": "tops"},
+          {"id": "c", "text": "problems"},
+          {"id": "d", "text": "errors"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Diametr doirani ikkita teng yarimga (halves) bo'ladi.",
+      "topic_tag": "shapes"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bill: This is a nice desk. Tim: Yes, it has six large ___ .",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "drawers"},
+          {"id": "b", "text": "carpets"},
+          {"id": "c", "text": "books"},
+          {"id": "d", "text": "errors"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Stolda tortmalar (drawers) bo'ladi.",
+      "topic_tag": "furniture"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with both or other.",
+      "payload": {
+        "text_template": "Jack and Diane are teachers. ___ work at the same school. One is a math teacher, and the ___ is a science teacher.",
+        "blanks": [
+          {"id": 1, "accepted": ["Both", "both"], "case_sensitive": false},
+          {"id": 2, "accepted": ["other"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikkalasi ham — both; ikkinchisi — the other.",
+      "topic_tag": "both-other"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the comparative or superlative form.",
+      "payload": {
+        "text_template": "Our new house is ___ than our old house. It's the ___ of all the houses on our street.",
+        "blanks": [
+          {"id": 1, "accepted": ["bigger", "larger"], "case_sensitive": false},
+          {"id": 2, "accepted": ["largest", "biggest"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikkitani solishtirganda -er than, ko'plikdan ajratganda the -est.",
+      "topic_tag": "comparative-superlative"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the beginning of each math fact to its end.",
+      "payload": {
+        "pairs": [
+          {"left": "To find a total,", "right": "you add."},
+          {"left": "A triangle", "right": "has three sides."},
+          {"left": "A circle", "right": "is round."},
+          {"left": "The radius of a circle", "right": "is half of the diameter."},
+          {"left": "Subtract 5 from 9", "right": "to get 4."}
+        ]
+      },
+      "points": 1,
+      "explanation": "Takrorlash mashqidagi matematik faktlar.",
+      "topic_tag": "math-facts"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Use this pot for cooking beans\" and \"Use this pot to cook beans\" mean the same thing.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "\"use ... for + -ing\" va \"use ... to + fe'l\" bir xil ma'noni beradi.",
+      "topic_tag": "purpose"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with some or any.",
+      "payload": {
+        "text_template": "Diane will buy ___ new curtains for the living room. They're sleeping on the floor because they don't have ___ beds.",
+        "blanks": [
+          {"id": 1, "accepted": ["some"], "case_sensitive": false},
+          {"id": 2, "accepted": ["any"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Tasdiqda some, inkorda any.",
+      "topic_tag": "some-any"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make one sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The"},
+          {"id": "w2", "text": "small"},
+          {"id": "w3", "text": "airplane"},
+          {"id": "w4", "text": "flew"},
+          {"id": "w5", "text": "over"},
+          {"id": "w6", "text": "the"},
+          {"id": "w7", "text": "big ocean"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Sifatlar otdan oldin: the small airplane, the big ocean.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Read: \"Jack and Diane's new house has three bedrooms, a big kitchen, a big garage, and a nice yard.\" What is the MAIN IDEA?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Jack and Diane have a nice new house."},
+          {"id": "b", "text": "Jack and Diane have a big garage."},
+          {"id": "c", "text": "Fluffy likes the yard of the new house."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Barcha gaplar yangi uyning yaxshiligini ko'rsatadi — asosiy fikr shu.",
+      "topic_tag": "main-idea"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bill: Please put this on the top shelf. Tim: I can't. The shelf is too ___ .",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "high"},
+          {"id": "b", "text": "low"},
+          {"id": "c", "text": "light"},
+          {"id": "d", "text": "rear"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Yuqoridagi javonga yetib bo'lmasa, u juda baland (high) demakdir.",
+      "topic_tag": "opposites"
+    }
+  ]
+}

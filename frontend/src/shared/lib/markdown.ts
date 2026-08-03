@@ -39,7 +39,8 @@ export function renderMarkdown(src: string): string {
 
   const flushParagraph = () => {
     if (paragraph.length) {
-      out.push(`<p>${inline(paragraph.join(' '))}</p>`);
+      // Bitta yangi qator = <br> (dialog replikalari alohida qatorda turishi uchun)
+      out.push(`<p>${paragraph.map(inline).join('<br>')}</p>`);
       paragraph = [];
     }
   };

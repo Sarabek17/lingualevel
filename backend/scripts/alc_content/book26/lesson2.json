@@ -1,0 +1,528 @@
+{
+  "book": 26,
+  "lesson": 2,
+  "title": "I Think He Should Resign",
+  "title_uz": "Menimcha, u iste'foga chiqishi kerak",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I Think He Should Resign\n\nIn this lesson you will learn the language of newspapers, how to ask for and give an opinion, the difference between the **simple past** and the **present perfect**, how to make adjectives with the suffix **-ous**, and how to review the **prepositions of time**.\n\n**Bu darsda:** gazeta va matbuot lug'ati, fikr so'rash va fikr bildirish iboralari, *simple past* va *present perfect* zamonlari farqi, *-ous* qo'shimchasi bilan otdan sifat yasash va vaqt predloglari takrorlanadi.\n\n### Language function\nAsking for and giving opinions.\n\n- **A:** What's your opinion about free medical care for everyone?\n- **B:** As far as I'm concerned, it shouldn't be free for everyone. It should only be free for the poor."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Read All About It!\n\nThere are two newspapers in my town, and each one **publishes** two daily papers, morning and afternoon, in addition to weekend papers on Saturdays and Sundays. I don't **subscribe** to either for a daily paper, so if I want a newspaper during the week, I have to stop at the newsstand and pick one up. However, since I do subscribe for the weekend editions, on Saturdays and Sundays the papers are delivered to my home.\n\nI have a particular way of reading the paper, especially on weekends. I like to read the **comics** first. Ever since I can remember, I've enjoyed reading the funnies. They always make me laugh. Then I look at the newspaper's **editorial**. I don't always agree with the opinions stated on the editorial page, but it's good to know how other people feel about items in the news. And I always like to **be up on** the latest news events and what others think about them.\n\nIn yesterday's editorial, there was a thoughtful article by the **editor** of the paper. He wrote that he **opposes** the proposed law that would tax certain educational groups, stating many reasons why he is against it. He was **objective** about the subject, stating both sides of the argument, but from his **viewpoint**, there are more disadvantages than advantages. He was very good at **putting across** his ideas, because his article was clear and easy to follow.\n\nMy favorite **column** is the one I read next. The **author** of this column sees the humorous side of everyday things and that's what he writes about. His story today was about a man who has **been charged with** stealing 10,000 cookies, and who, because of this, will go before judge and jury next week. This writer usually draws a funny **cartoon** to go along with his article, and today's picture really made me laugh.\n\nLast of all, I read the **amusement** section to see what movies and plays are in town, and what special events are going on. That's how I **come up with** ideas on what to do each weekend.\n\n**Izoh:** *publish* — nashr etmoq, *subscribe* — obuna bo'lmoq, *editorial* — tahririyat maqolasi, *column* — gazetadagi doimiy rukn, *be up on* — xabardor bo'lmoq, *put across* — fikrni tushunarli yetkazmoq."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "publish",
+          "uz": "nashr etmoq"
+        },
+        {
+          "en": "subscribe",
+          "uz": "obuna bo'lmoq"
+        },
+        {
+          "en": "editor",
+          "uz": "muharrir"
+        },
+        {
+          "en": "editorial",
+          "uz": "tahririyat maqolasi"
+        },
+        {
+          "en": "column",
+          "uz": "gazeta rukni; ustun"
+        },
+        {
+          "en": "cartoon",
+          "uz": "karikatura"
+        },
+        {
+          "en": "author",
+          "uz": "muallif"
+        },
+        {
+          "en": "viewpoint",
+          "uz": "nuqtai nazar"
+        },
+        {
+          "en": "objective",
+          "uz": "xolis, obyektiv"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Listening Skill: The Man Whose Life's Work Was to Serve Others\n\nYou will hear a passage about Albert Schweitzer twice. The first time, listen and select the **main idea**. The second time, listen for **supporting details** and write one detail in each space.\n\nChoose the main idea:\n- a. Schweitzer wrote a book about the life of J.S. Bach.\n- b. Schweitzer raised the money he needed to study medicine by giving concerts.\n- c. Schweitzer had several successful careers in which he served mankind.\n- d. Schweitzer married the nurse, Helene Bresslau.\n\nThen write three supporting details that you heard.\n\n**Izoh:** *Main idea* — matnning asosiy g'oyasi, *supporting details* — uni qo'llab-quvvatlovchi tafsilotlar. Bitta tafsilot (masalan, kitob yozgani) asosiy g'oya bo'la olmaydi — u faqat tafsilot."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: May I Quote You, Governor?\n\n**Reporter:** Governor Flores, thank you for taking this time to speak to me. As **governor** and therefore head of the state, I know you are a very busy man. I understand that your Secretary of Education has threatened to **resign** if the **Legislature** doesn't **come across** some way to get more money for special education programs.\n**Governor:** Yes, she did say she would quit. But fortunately, I have **thought up** a way to get the extra money.\n**Reporter:** What **sort** of plan did you **come up with**?\n**Governor:** Well, as you know, I have always placed great **emphasis** on education. And because I think this is so important, I've asked each member of the Legislature to **chip in** one week's pay.\n**Reporter:** Since these lawmakers have also **emphasized** the need to keep our educational programs going, I **assume** they've agreed to your plan.\n**Governor:** Yes, they have. Perhaps it seems a **strange** way to get the money, but it worked and they were all happy to do it. And by everyone contributing money, it won't create a **hardship** on any one person.\n**Reporter:** I see what you mean. I know you've always **stressed** the importance of working together with the Legislature.\n**Governor:** Absolutely. It would be a great **handicap** to me not to have such a good working relationship with the lawmakers.\n**Secretary:** Governor Flores, I'm sorry to **break in on** you like this, but your 10 o'clock appointment is here.\n**Governor:** That's quite all right, Mrs. Thompson. That must be my publisher. I'm writing a book about my life in politics and I'm down to the last **chapter**. That seems to be the hardest one to put on paper.\n\n**Izoh:** *resign* — iste'foga chiqmoq, *chip in* — birgalikda pul yig'moq, *assume* — taxmin qilmoq, *hardship* — moddiy qiyinchilik, *handicap* — to'siq, nuqson, *break in on* — suhbatni bo'lmoq."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "resign",
+          "uz": "iste'foga chiqmoq"
+        },
+        {
+          "en": "assume",
+          "uz": "taxmin qilmoq"
+        },
+        {
+          "en": "emphasize",
+          "uz": "ta'kidlamoq"
+        },
+        {
+          "en": "chip in",
+          "uz": "birgalikda pul yig'moq"
+        },
+        {
+          "en": "governor",
+          "uz": "gubernator"
+        },
+        {
+          "en": "legislature",
+          "uz": "qonunchilik palatasi"
+        },
+        {
+          "en": "hardship",
+          "uz": "qiyinchilik"
+        },
+        {
+          "en": "handicap",
+          "uz": "nuqson, to'siq"
+        },
+        {
+          "en": "oppose",
+          "uz": "qarshi chiqmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Simple Past vs. Present Perfect\n\n**The simple past** is used to express:\n- an action that occurred at a **specific time** in the past — *Al arrived ten days ago.* / *I woke up at 7:30 this morning.*\n- a single past action, or a repeated past action in a **completed** time period — *He called me twice this morning.* / *They visited us once when we lived in New York.*\n\n**The present perfect** is used to express:\n- an action which began in the past and has **continued up to the present** — *I have worked here since 1986.* / *Up to now we have always bought new cars.*\n- an action which occurred at an **unspecified** time in the past — *They have already taken the test.* / *Have you ever eaten Chinese food?*\n\n### Signal words\n- **Simple past:** ago, before + (an event), after + (an event), at + (time), last (day/time word)\n- **Present perfect:** since, for + (time), always, many times, three times, lately, already, yet, just, never, ever, recently\n\nCompare:\n1. I went to Chicago **last August**. / I have gone to Chicago **many times**.\n2. Phil was overseas **two years ago**. / Phil has been overseas **for a long time**.\n3. We put away the groceries **this morning**. / We have **already** put away the groceries.\n4. I saw Janet in the gym **an hour ago**. / I have seen Janet in the gym **lately**.\n\n**Izoh:** Agar gapda aniq o'tgan vaqt ko'rsatilsa (*yesterday*, *in 1968*, *last week*) — simple past. Agar vaqt aniq bo'lmasa yoki harakat hozirgacha davom etsa (*since*, *for*, *already*, *ever*) — present perfect."
+    },
+    {
+      "type": "text",
+      "md": "## Reading Skill: Records Set in the Philippines and Texas\n\nRead the paragraphs silently and answer the questions that follow.\n\nAviation records were set for one of the oldest and newest aircraft in the U.S. Air Force in March of 1989.\n\nThe 21st Tactical Airlift Squadron at Clark Air Base in the Philippines passed the 175,000 accident-free flying hours mark on March 4, 1989. This is an accomplishment which has only been achieved once by another active-duty C-130 group.\n\nAnother record of strategic importance was set at Dyess AFB, Texas, in March of 1989, when a B-1B from the 96th Bombardment Wing passed the 1,000 flying hours mark. This aircraft already had a history of making records. It was the first B-1B to fly nonstop to the North Polar Cap, and the first to land in Hawaii and Guam during navigation tests over the Pacific Ocean.\n\nQuestions:\n1. What kind of safety record did the Airlift Squadron set?\n2. Where was Clark Air Base located?\n3. Besides flying over 1,000 hours, what other records did a B-1B aircraft at Dyess AFB set?\n\n**Izoh:** Matnda aniq sanalar bor, shuning uchun barcha fe'llar *simple past* zamonida. Javoblarni matndan aynan topib yozing."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The Suffix -ous (Noun to Adjective)\n\nSome adjectives are formed by adding **-ous** to the noun form. The meaning of **-ous** is \"like or full of.\"\n\n- hazard → **hazardous** — *This is a very hazardous area.*\n- error → **erroneous** — *That was his second erroneous report this week.*\n- advantage → **advantageous** — *John's ability to speak four languages was advantageous to him.*\n- gas → **gaseous** — *Is water vapor the gaseous form of water?*\n- injury → **injurious** — *Everyone should know smoking is injurious to health.*\n- thunder → **thunderous** — *It was such a thunderous explosion that the dog hid under the sofa.*\n- humor → **humorous**, joy → **joyous**, poison → **poisonous**, danger → **dangerous**, adventure → **adventurous**, mountain → **mountainous**, courtesy → **courteous**\n\nChange the noun into an adjective:\n1. Her stories are filled with humor. → Her stories are **humorous**.\n2. The plane went down in an area of mountains. → The plane went down in a **mountainous** area.\n3. Some kinds of wild plants are filled with poison. → Some wild plants are **poisonous**.\n4. He is the kind of person who loves adventure. → He is an **adventurous** person.\n\n**Izoh:** *-ous* — otdan sifat yasovchi qo'shimcha, ma'nosi \"...ga to'la, ...ga o'xshash\". Ba'zi so'zlarning o'zagi biroz o'zgaradi: *humor → humorous*, *courtesy → courteous*."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "editor",
+          "uz": "muharrir"
+        },
+        {
+          "en": "column",
+          "uz": "gazeta rukni"
+        },
+        {
+          "en": "cartoon",
+          "uz": "karikatura"
+        },
+        {
+          "en": "resign",
+          "uz": "iste'foga chiqmoq"
+        },
+        {
+          "en": "oppose",
+          "uz": "qarshi chiqmoq"
+        },
+        {
+          "en": "assume",
+          "uz": "taxmin qilmoq"
+        },
+        {
+          "en": "chapter",
+          "uz": "bob"
+        },
+        {
+          "en": "emphasis",
+          "uz": "urg'u, ta'kid"
+        },
+        {
+          "en": "governor",
+          "uz": "gubernator"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Function: Ask for and Give an Opinion\n\nWhen people want to find out what others think about something, they usually start their questions like this:\n\n- What do you think (about)...?\n- How do you feel about (that)...?\n- What's your opinion (about)...?\n\nTo give an opinion, use one of these beginnings:\n\n- I think / I believe / I consider / I suppose / I guess (that)...\n- It seems (to me) (that)...\n- It looks as if / as though...\n- As far as I'm concerned...\n\nFor **stronger** opinions:\n- In my opinion...\n- It seems clear (to me) (that)...\n\n**A:** How do you feel about getting an education?\n**B:** I believe that getting an education is important.\n\n**A:** What's your opinion about free medical care for everyone?\n**B:** As far as I'm concerned, it shouldn't be free for everyone. People should pay according to their income.\n\nTopics to discuss: learning a second language, traveling by bus, taking a vacation, public officials, publishing personal information about government officials, having two hours of homework, gun control, the library.\n\n**Izoh:** Fikr bildirganda faqat \"I think\" bilan cheklanmang — sabab yoki izoh qo'shing. *As far as I'm concerned* va *In my opinion* kuchliroq, qat'iyroq ohang beradi."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking Skill: Is She in 'Er Room?\n\nWhen Americans talk fast, they often drop the **h** and **th** sounds in unemphasized pronouns and possessive adjectives, and they reduce the **ou** in *you*.\n\n- Is she in (h)er room? → Is she in 'er room?\n- Take (h)im (h)is book. → Take 'im 'is book.\n- Tell (th)em to hurry. → Tell 'em to hurry.\n- Do y(ou) want a drink? → Do ya' want a drink?\n\nPractice these dialogs.\n\n**S1:** Are these her keys?\n**S2:** Yes. She lost them yesterday.\n\n**S1:** Can you have him call me back?\n**S2:** Sure. I'll tell him when I see him.\n\n**S1:** Will you give me his address?\n**S2:** I don't have it, but I can give you his phone number.\n\n**S1:** It's Tom's birthday tomorrow. What should we get him?\n**S2:** I got him a pair of slacks. I hope he likes them.\n\n**Izoh:** Bu qisqartmalar faqat og'zaki nutqda uchraydi. Ularni bilish tinglab tushunish uchun juda muhim, chunki amerikaliklar tez gapirganda aynan shunday talaffuz qiladi."
+    },
+    {
+      "type": "text",
+      "md": "## Reading Skill: She Launched a New Branch of Medicine\n\nRead as quickly as you can, note your time, then answer the comprehension questions.\n\nAlice Hamilton was a physician who was concerned about unsafe working conditions. She investigated occupational diseases and was the first U.S. doctor of industrial medicine. She was also the first woman doctor to teach at Harvard Medical School. She wrote three books: *Industrial Poisons in the United States*, *Exploring the Dangerous Trades*, and *Industrial Toxicology*.\n\nAlice was born in 1869 in New York City and educated at home. She chose the profession of medicine in spite of her family's objections because she wanted to be independent and useful. She was behind the other students in science when she attended Fort Wayne College of Medicine, but she soon caught up. She then attended the University of Michigan, where she earned her medical degree in 1893. She continued her studies at Johns Hopkins Medical School in Baltimore.\n\nDr. Hamilton's first job was teaching at the Women's Medical School of Northwestern University. She also established an evening clinic in a neighborhood of poor working people in Chicago. There, Dr. Hamilton met people whose lungs and brains had been destroyed by fumes and industrial poisons at the factories where they worked.\n\nRealizing that the health of workers was endangered by toxic emissions, Dr. Hamilton began asking questions. She found that employers lacked respect for their employees and didn't care if workers were poisoned while doing their jobs. She was not popular when she suggested that employers are responsible for the health of their employees.\n\nIn 1908, Dr. Hamilton was appointed to serve on the Occupational Disease Commission in Illinois. Despite angry factory owners trying to stop her, she visited industrial plants and took samples of air and dust to find the source of the poisons which were affecting workers. She and her assistants identified 77 manufacturing processes which were hazardous. 578 victims of industrial poisoning showed symptoms of disease, such as vision loss, loss of muscle control, or mental disorders. Breathing toxic fumes led to severe respiratory problems and even death for some workers.\n\nThe results of Dr. Hamilton's work influenced the legislature to pass occupational safety laws, as well as laws which require employers to keep medical records on employees and pay the medical costs of work-related illness.\n\n**Izoh:** Bu bo'lim o'qish tezligini o'lchash uchun. Matnda 400 ta so'z bor: o'qishga ketgan vaqtingizni yozib, daqiqasiga necha so'z o'qiganingizni hisoblang."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Prepositions of Time — A Review\n\n- **about / around** — approximately: *They'll arrive around six.*\n- **after** — later than: *He works after school.*\n- **at** — used with a point of time: *Be in my office at 8 o'clock sharp.*\n- **before** — earlier than: *Check in with the captain before 3 o'clock.*\n- **between** — separation of two times: *Between 6 and 9 a.m., there were ten accidents downtown.*\n- **by** — no later than: *By the end of the hour, the students were able to do the work on their own.*\n- **during** — while a period of time or an event is happening: *It rained during the night.*\n- **for** — length of time: *He works out for 30 minutes every morning.*\n- **from** — a starting time: *We'll be here from 8 until 11.*\n- **in** — in a period, future appointment: *They fixed my flat tire in just a few minutes.*\n- **on** — day, date: *The dentist can see you on Tuesday morning.*\n- **over** — stretching between two times: *Are you going out of town over the weekend?*\n- **past** — after: *The children stayed up past their bedtime.*\n- **since** — the beginning time: *I haven't seen him since last July.*\n- **through** — duration: *He didn't stay through the whole performance.*\n- **till / until** — up to the time: *We can't get this order until Monday.*\n- **toward** — not long before: *Toward midnight everyone was ready to leave.*\n- **under** — less than: *It took just under one hour to complete the report.*\n- **with** — at the same time, rate: *Some things improve with age.*\n\n**Izoh:** Vaqt predloglarini eslab qolishning eng oson yo'li — misol gap bilan yodlash. Diqqat qiling: *at* aniq soat bilan, *on* kun/sana bilan, *in* uzunroq davr bilan ishlatiladi."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I have worked here since 1986.",
+        "He called me twice this morning.",
+        "What is your opinion about gun control?",
+        "The editor opposes the proposed law.",
+        "She has already taken the test.",
+        "It seems clear to me that he is right."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Write a topic you feel strongly about on a piece of paper and exchange papers with a classmate. Practice asking for and giving opinions. Remember that the phrases you learned are only beginnings: you must add your opinion and usually an explanation. Suggested topics: free medical care, safe disposal of chemicals or garbage, methods of pollution control, laws concerning personal safety (seat belts, helmets, speed limits), mothers who work, learning a second language, publishing personal information about government officials. Fikr bildirganda albatta sabab yoki misol qo'shing.",
+      "reference": "S1: What's your opinion about free medical care for everyone?\nS2: As far as I'm concerned, it shouldn't be free for everyone. It should only be free for the poor. People should pay according to their income.\nS1: How do you feel about learning a second language?\nS2: I believe that learning a second language is very important. It seems clear to me that people who speak two languages have more opportunities in their careers.\nS1: What do you think about the new speed limit?\nS2: In my opinion, it's a good law. Nevertheless, it will be difficult to enforce it on country roads."
+    },
+    {
+      "type": "writing",
+      "prompt": "Complete a topic outline of a written text. Choose one of the reading passages in this lesson (for example, the article about Alice Hamilton) and organize its content into a topic outline. Use capital letters (A, B, C) for the main topics and numbers (1, 2, 3) for the supporting details. Then write a short letter to the editor giving your opinion on a subject you feel strongly about, using the opinion phrases from the Function section. Reja tuzganda har bir katta harf ostiga faqat shu mavzuga tegishli tafsilotlarni yozing; xat oxirida albatta imzoingizni qo'ying."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English — Double Negatives\n\nThe words **no, not, never, barely, hardly, scarcely, seldom, rarely** are negative adverbs and are **not** used with negative verbs. They must be used with **affirmative** verbs.\n\n- They **never clean** up the kitchen. (= They don't ever clean up the kitchen.)\n- Alice **rarely finishes** her homework. (= Alice doesn't finish her homework very often.)\n- Carl **hardly ever spoke** about his family. (= Carl didn't speak about his family very much.)\n- We **scarcely used** the boat, so we sold it. (= We didn't use the boat very much.)\n- John **seldom eats** breakfast. (= John doesn't eat breakfast very often.)\n\n### Idiom: straight from the horse's mouth\nThis means \"directly from the person who originally made the statement.\"\n- **Ed:** How do you know that Capt Grant is being transferred?\n- **Al:** I got it **straight from the horse's mouth**. He told me himself this morning.\n\n**Izoh:** Ingliz tilida ikkita inkor bir gapda kelmaydi. *He never doesn't come* — noto'g'ri; to'g'risi *He never comes*."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "publish",
+      "translation": "nashr etmoq, chop etmoq",
+      "transcription": "/ˈpʌblɪʃ/",
+      "example": "Each newspaper publishes two daily papers, morning and afternoon."
+    },
+    {
+      "term": "subscribe",
+      "translation": "obuna bo'lmoq",
+      "transcription": "/səbˈskraɪb/",
+      "example": "I subscribe for the weekend editions, so they are delivered to my home."
+    },
+    {
+      "term": "editor",
+      "translation": "muharrir",
+      "transcription": "/ˈedɪtər/",
+      "example": "There was a thoughtful article by the editor of the paper."
+    },
+    {
+      "term": "editorial",
+      "translation": "tahririyat maqolasi",
+      "transcription": "/ˌedɪˈtɔːriəl/",
+      "example": "John wrote an editorial expressing his opinion on unfair labor laws."
+    },
+    {
+      "term": "column",
+      "translation": "gazeta rukni; ustun",
+      "transcription": "/ˈkɑːləm/",
+      "example": "The newspaper article is continued in column 3 on page 5."
+    },
+    {
+      "term": "cartoon",
+      "translation": "karikatura, rasmli hazil",
+      "transcription": "/kɑːrˈtuːn/",
+      "example": "This writer usually draws a funny cartoon to go along with his article."
+    },
+    {
+      "term": "comics",
+      "translation": "kulgili rasmli hikoyalar",
+      "transcription": "/ˈkɑːmɪks/",
+      "example": "I like to read the comics first."
+    },
+    {
+      "term": "author",
+      "translation": "muallif",
+      "transcription": "/ˈɔːθər/",
+      "example": "The author of this column sees the humorous side of everyday things."
+    },
+    {
+      "term": "viewpoint",
+      "translation": "nuqtai nazar",
+      "transcription": "/ˈvjuːpɔɪnt/",
+      "example": "From his viewpoint, there are more disadvantages than advantages."
+    },
+    {
+      "term": "objective",
+      "translation": "xolis, obyektiv",
+      "transcription": "/əbˈdʒektɪv/",
+      "example": "He was objective about the subject, stating both sides of the argument."
+    },
+    {
+      "term": "oppose",
+      "translation": "qarshi chiqmoq",
+      "transcription": "/əˈpoʊz/",
+      "example": "He opposes the proposed law that would tax certain educational groups."
+    },
+    {
+      "term": "emphasize",
+      "translation": "ta'kidlamoq, urg'u bermoq",
+      "transcription": "/ˈemfəsaɪz/",
+      "example": "The teacher pounded on the desk to emphasize his point."
+    },
+    {
+      "term": "emphasis",
+      "translation": "urg'u, ta'kid",
+      "transcription": "/ˈemfəsɪs/",
+      "example": "I have always placed great emphasis on education."
+    },
+    {
+      "term": "resign",
+      "translation": "iste'foga chiqmoq",
+      "transcription": "/rɪˈzaɪn/",
+      "example": "I don't want to quit my job, but I feel I must resign."
+    },
+    {
+      "term": "assume",
+      "translation": "taxmin qilmoq, deb bilmoq",
+      "transcription": "/əˈsuːm/",
+      "example": "I see Barbara's car in her garage, so I assume that she's at home."
+    },
+    {
+      "term": "chip in",
+      "translation": "birgalikda pul yig'moq",
+      "transcription": "/ˌtʃɪp ˈɪn/",
+      "example": "We are collecting money for some flowers. Would you like to chip in?"
+    },
+    {
+      "term": "governor",
+      "translation": "gubernator, shtat boshlig'i",
+      "transcription": "/ˈɡʌvərnər/",
+      "example": "He was elected governor of this state just a month ago."
+    },
+    {
+      "term": "legislature",
+      "translation": "qonunchilik palatasi",
+      "transcription": "/ˈledʒɪsleɪtʃər/",
+      "example": "My brother was elected to the state legislature. Now he establishes state laws."
+    },
+    {
+      "term": "hardship",
+      "translation": "qiyinchilik, mashaqqat",
+      "transcription": "/ˈhɑːrdʃɪp/",
+      "example": "By everyone contributing money, it won't create a hardship on any one person."
+    },
+    {
+      "term": "handicap",
+      "translation": "nuqson, to'siq",
+      "transcription": "/ˈhændikæp/",
+      "example": "She was born with only one arm, but this has never been a handicap to her."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which part of the newspaper gives the opinions of the paper itself?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "the want ads"
+          },
+          {
+            "id": "b",
+            "text": "the editorial page"
+          },
+          {
+            "id": "c",
+            "text": "the amusement section"
+          },
+          {
+            "id": "d",
+            "text": "the comics"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Editorial page* — tahririyat fikri bildiriladigan sahifa. *Want ads* e'lonlar, *amusement section* ko'ngilochar tadbirlar, *comics* esa kulgili hikoyalar.",
+      "topic_tag": "newspapers"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the simple past or the present perfect.",
+      "payload": {
+        "text_template": "I ___ here since 1986, and I don't plan to leave.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "have worked",
+              "have been working",
+              "'ve worked"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Since* so'zi harakat o'tmishda boshlanib hozirgacha davom etayotganini bildiradi — present perfect kerak.",
+      "topic_tag": "present_perfect"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Alice Hamilton was the first woman doctor to teach at Harvard Medical School.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Matnda: \"She was also the first woman doctor to teach at Harvard Medical School\".",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct adjective: 'It's very ___ to drive on that highway at night.'",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "danger"
+          },
+          {
+            "id": "b",
+            "text": "dangerous"
+          },
+          {
+            "id": "c",
+            "text": "dangerly"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "*Danger* — ot, *dangerous* — sifat. Gapda *to be* dan keyin sifat kerak, shuning uchun *-ous* qo'shimchali shakl to'g'ri.",
+      "topic_tag": "suffix_ous"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "resign",
+            "right": "iste'foga chiqmoq"
+          },
+          {
+            "left": "assume",
+            "right": "taxmin qilmoq"
+          },
+          {
+            "left": "chip in",
+            "right": "birgalikda pul yig'moq"
+          },
+          {
+            "left": "objective",
+            "right": "xolis, obyektiv"
+          },
+          {
+            "left": "hardship",
+            "right": "moddiy qiyinchilik"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar gubernator bilan suhbat matnida uchradi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question asking for an opinion.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "What"
+          },
+          {
+            "id": "w2",
+            "text": "is"
+          },
+          {
+            "id": "w3",
+            "text": "your"
+          },
+          {
+            "id": "w4",
+            "text": "opinion"
+          },
+          {
+            "id": "w5",
+            "text": "about"
+          },
+          {
+            "id": "w6",
+            "text": "gun"
+          },
+          {
+            "id": "w7",
+            "text": "control"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7"
+        ]
+      },
+      "points": 1,
+      "explanation": "Fikr so'rashning standart shakli: *What's your opinion about...?*",
+      "topic_tag": "opinions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct preposition of time.",
+      "payload": {
+        "text_template": "It rained ___ the night, but the sun is shining now.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "during",
+              "through",
+              "throughout"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "*During* — biror davr davomida sodir bo'lgan harakatni bildiradi.",
+      "topic_tag": "prepositions_of_time"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The sentence 'Alice never doesn't finish her homework' is correct English.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Noto'g'ri: ingliz tilida qo'sh inkor ishlatilmaydi. To'g'ri shakli — *Alice never finishes her homework* yoki *Alice doesn't finish her homework*.",
+      "topic_tag": "double_negatives"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "book": 6,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — 6-kitob 1–4 darslar takrori\n\nBu nazorat darsida oldingi to'rt darsning barcha mavzularini takrorlaymiz: ob-havo, sayohat va transport, restoran, pochta va bank, ta'til hamda grammatika qoidalari.\n\n**Takrorlanadigan mavzular:**\n1. Ob-havo va *How + BE* savollari\n2. *think (that) + gap* — fikr bildirish\n3. Transport, *get on/off/in/out*, *How + verb*\n4. Restoran, *would like (to)*, *something / anything / nothing*\n5. Obyekt olmoshlari va vositali to'ldiruvchi\n6. Pochta, bank, *also*\n7. Ta'til, *and / but*, *Why ... — Because ...*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar konspekt — Grammatika xulosasi\n\n**1. How + BE / How + verb**\n- How's the weather? — It's sunny and warm.\n- How was your trip? — It was great.\n- How did you get to Dallas? — We went there by bus.\n\n**2. think (that) + noun clause**\n- I think (that) it'll be a sunny day.\n- Mary didn't think the weather was nice.\n- Do you think that Mr. Brown's a good teacher?\n\n**3. would like (to)**\n- I'd like a chicken sandwich. (ot oldidan)\n- I'd like to see a movie. (fe'l oldidan *to* bilan)\n- What would you like to do tonight?\n\n**4. something / anything / nothing**\n- Tasdiq: I want **something** to eat.\n- Inkor: I don't want **anything**, thank you.\n- Tasdiq fe'l + *nothing*: There was **nothing** on the board.\n\n**5. Indirect object — vositali to'ldiruvchi**\n- Please show your ID card **to me**. = Please show **me** your ID card.\n- Ms. Jacobs mailed a package to her brother. = She mailed **her brother** a package.\n\n**6. Object pronouns:** me, you, him, her, it, us, them.\n- Where is Ms. Jones? I need to give this book to **her**.\n\n**7. also / and / but / because**\n- She'll **also** go to the bank.\n- My vacation is next month, **and** I want to travel.\n- I like the Navy now, **but** I didn't at first.\n- Why are you wearing your winter coat? — **Because** I'm cold."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary konspekt — Lug'at xulosasi\n\n**Weather:** clear, cloudy, rainy, snowy, stormy, sunny, windy, wet, dry, shower, storm, umbrella, raincoat, sunshine.\n\n**Travel:** boat, ship, jet, helicopter, train, vehicle, travel, get in / get out, get on / get off, get to.\n\n**Restaurant:** menu, order, server, waiter, waitress, check, tip, delicious, awful, blade.\n\n**Post office & bank:** mail, letter, postcard, package, envelope, stamp, address, return address, letter carrier, deliver, teller, check, money order, traveler's check, identification, driver's license, crowded, in line.\n\n**Vacation:** vacation, mountain, ocean, lake, tree, state, hotel, check in / check out, sightseeing, relax, rest, stay, overnight, camera, film, load, smile.\n\n**Fe'l ma'nolari (mashqdan):**\n- check out — pay and leave a hotel\n- check in — arrive at a hotel and sign in\n- get on — enter a plane\n- get off — leave a plane\n- pick out — select\n- get (to) — arrive"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "shower", "uz": "qisqa yomg'ir"},
+        {"en": "storm", "uz": "bo'ron"},
+        {"en": "package", "uz": "posilka"},
+        {"en": "stamp", "uz": "marka"},
+        {"en": "tip", "uz": "choychaqa"},
+        {"en": "crowded", "uz": "gavjum"},
+        {"en": "vacation", "uz": "ta'til"},
+        {"en": "camera", "uz": "fotoapparat"},
+        {"en": "teller", "uz": "bank kassiri"},
+        {"en": "license", "uz": "guvohnoma"}
+      ]
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "weather", "uz": "ob-havo"},
+        {"en": "ship", "uz": "kema"},
+        {"en": "menu", "uz": "menyu"},
+        {"en": "envelope", "uz": "konvert"},
+        {"en": "mountain", "uz": "tog'"},
+        {"en": "relax", "uz": "dam olmoq"},
+        {"en": "deliver", "uz": "yetkazib bermoq"},
+        {"en": "delicious", "uz": "mazali"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review practice: Odd one out — Ortiqcha so'zni toping\n\nHar qatorda bitta so'z boshqalardan farq qiladi. Javoblar qavsda.\n\n1. snow, rain, sunshine, windy, **check** (ob-havo emas)\n2. post office, **waiter**, bank, hotel, hospital (joy emas)\n3. postcard, letter, **film**, package, e-mail (pochta jo'natmasi emas)\n4. **vehicle**, knife, fork, spoon, plate (stol anjomi emas)\n5. boat, truck, ship, **lake**, helicopter (transport emas)\n6. teacher, mechanic, **commissary**, pilot, barber (kasb emas)\n7. state, mountain, country, city, town — **mountain** (ma'muriy hudud emas)\n8. **plane**, wet, windy, storm, shower (ob-havo emas)\n\nO'zbekcha izoh: avval umumiy guruhni aniqlang (ob-havo? transport? kasb?), keyin unga kirmaydigan so'zni toping."
+    },
+    {
+      "type": "text",
+      "md": "## Review practice: Past tense — O'tgan zamon\n\nGaplarni o'tgan zamonda qayta yozing va vaqt ifodasini qo'shing.\n\n- Joe mails his letters at the downtown post office. (yesterday) → **Joe mailed his letters at the downtown post office yesterday.**\n- The plane gets in at 9:30 in the morning. (last Tuesday) → **The plane got in at 9:30 last Tuesday.**\n- Tom picks out all of his clothes. (last night) → **Tom picked out all of his clothes last night.**\n- It rains a lot in May and June. (last year) → **It rained a lot in May and June last year.**\n- I think that Tom is wrong. (yesterday) → **I thought that Tom was wrong yesterday.**\n\nO'zbekcha izoh: *think → thought*, *get → got*, *send → sent*, *give → gave*, *leave → left*, *shine → shone*, *cut → cut* — noto'g'ri fe'llarni yodlang."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "STORM", "uz": "bo'ron"},
+        {"en": "TICKET", "uz": "chipta"},
+        {"en": "HOTEL", "uz": "mehmonxona"},
+        {"en": "STAMP", "uz": "marka"},
+        {"en": "OCEAN", "uz": "okean"},
+        {"en": "CHECK", "uz": "chek"},
+        {"en": "SMILE", "uz": "jilmaymoq"},
+        {"en": "MENU", "uz": "menyu"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Interview three classmates about their travels: Where do you travel? What vehicles do you use (car, bus, taxi, train, plane)? Then report to the class. Sinfdoshlaringizning sayohatlari haqida so'rab, natijasini gapirib bering.",
+      "reference": "Where do you usually travel? — I travel to Tashkent. — How do you get there? — I go by train, but sometimes I take a bus. — Why do you go there? — Because my sister lives there. Report: Capt Lee is driving to Dallas. He also takes a plane on long trips."
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite the paragraph with capital letters and correct punctuation: \"john and judy went to a basketball game friday their son james was playing he plays on the team with other boys from his school james hurt his leg at the game he thinks he wont play basketball anymore john thinks he will but judy hopes he wont\" — Bosh harflar, nuqta va apostroflarni to'g'rilab qayta yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "weather", "translation": "ob-havo", "transcription": "/ˈwɛðər/", "example": "The weather is bad. It is rainy and windy."},
+    {"term": "shower", "translation": "qisqa yomg'ir", "transcription": "/ˈʃaʊər/", "example": "There was a shower this morning. It rained only five minutes."},
+    {"term": "storm", "translation": "bo'ron", "transcription": "/stɔːrm/", "example": "The plane did not take off because there was a big storm."},
+    {"term": "score", "translation": "ball, natija", "transcription": "/skɔːr/", "example": "Frank got a bad score on the book quiz."},
+    {"term": "ship", "translation": "kema", "transcription": "/ʃɪp/", "example": "A boat is a small ship."},
+    {"term": "get in", "translation": "yetib kelmoq (samolyot, poyezd)", "transcription": "/ɡɛt ɪn/", "example": "My father's plane got in at 9:15."},
+    {"term": "pick out", "translation": "tanlamoq", "transcription": "/pɪk aʊt/", "example": "Tom picked out all of his clothes."},
+    {"term": "check in", "translation": "mehmonxonaga joylashmoq", "transcription": "/tʃɛk ɪn/", "example": "Check in at the hotel and sign your name."},
+    {"term": "check out", "translation": "to'lab chiqib ketmoq", "transcription": "/tʃɛk aʊt/", "example": "We checked out at 10:00 a.m."},
+    {"term": "tip", "translation": "choychaqa", "transcription": "/tɪp/", "example": "We left the waitress a big tip."},
+    {"term": "package", "translation": "posilka", "transcription": "/ˈpækɪdʒ/", "example": "The letter carrier brought a big package from my mother."},
+    {"term": "stamp", "translation": "marka", "transcription": "/stæmp/", "example": "You need to put a stamp on this letter."},
+    {"term": "envelope", "translation": "konvert", "transcription": "/ˈɛnvəloʊp/", "example": "I can't mail a letter because I don't have an envelope."},
+    {"term": "crowded", "translation": "gavjum", "transcription": "/ˈkraʊdɪd/", "example": "There were 200 people inside the bank. It was very crowded."},
+    {"term": "clerk", "translation": "sotuvchi, xizmatchi", "transcription": "/klɜːrk/", "example": "Ask the clerk at the BX to show you the CDs."},
+    {"term": "license", "translation": "guvohnoma", "transcription": "/ˈlaɪsəns/", "example": "She got her driver's license."},
+    {"term": "near", "translation": "yaqin", "transcription": "/nɪr/", "example": "The post office is not far from here. It is very near."},
+    {"term": "finish", "translation": "tugatmoq", "transcription": "/ˈfɪnɪʃ/", "example": "I need to finish my homework and go to bed."},
+    {"term": "relax", "translation": "dam olmoq", "transcription": "/rɪˈlæks/", "example": "I want to relax next Saturday."},
+    {"term": "overnight", "translation": "bir kechaga", "transcription": "/ˌoʊvərˈnaɪt/", "example": "We stayed at the hotel overnight."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "There was a ___ this morning. It rained only five minutes.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "snow"},
+          {"id": "b", "text": "sun"},
+          {"id": "c", "text": "weather"},
+          {"id": "d", "text": "shower"}
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "Shower — qisqa yomg'ir; besh daqiqa yog'gan yomg'ir aynan shower.",
+      "topic_tag": "weather"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"Ms. Jacobs mailed a package to her brother.\" Which sentence means the same?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He mailed his sister a package."},
+          {"id": "b", "text": "She mailed her brother a package."},
+          {"id": "c", "text": "He mailed his brother a package."},
+          {"id": "d", "text": "She mailed her sister a package."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Vositali to'ldiruvchi fe'ldan keyin kelsa to tushadi: mailed her brother a package.",
+      "topic_tag": "indirect_object"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with something, anything or nothing.",
+      "payload": {
+        "text_template": "Waiter: Would you like something to drink? — George: No, I don't want ___, thank you.",
+        "blanks": [{"id": 1, "accepted": ["anything"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Inkor gapda (don't want) anything ishlatiladi.",
+      "topic_tag": "something_anything"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each verb with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "check in", "right": "arrive at a hotel and sign in"},
+          {"left": "check out", "right": "pay and leave a hotel"},
+          {"left": "get on", "right": "enter a plane"},
+          {"left": "get off", "right": "leave a plane"},
+          {"left": "pick out", "right": "select"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu frazali fe'llar 2- va 4-darslarda o'rganilgan.",
+      "topic_tag": "phrasal_verbs"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"The food at the restaurant is delicious\" means the food is very good.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Delicious — juda mazali; awful esa aksincha, juda yomon.",
+      "topic_tag": "restaurant"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the sentence in the correct order (past tense).",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Joe"},
+          {"id": "w2", "text": "mailed"},
+          {"id": "w3", "text": "his letters"},
+          {"id": "w4", "text": "at the post office"},
+          {"id": "w5", "text": "yesterday."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Tartib: ega + fe'l + to'ldiruvchi + joy + vaqt.",
+      "topic_tag": "past_tense"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "How did your mother and father get from Paris to Rome?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "They flew by train."},
+          {"id": "b", "text": "They will go on the train."},
+          {"id": "c", "text": "They went by train."},
+          {"id": "d", "text": "They wanted to walk."}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Savol o'tgan zamonda (did ... get), shuning uchun javob ham o'tgan zamonda: went by train.",
+      "topic_tag": "how_verb_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Answer the question with Because.",
+      "payload": {
+        "text_template": "Why are you wearing your winter coat? — ___ I'm cold.",
+        "blanks": [{"id": 1, "accepted": ["Because"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Why savoliga sabab bildiruvchi Because bilan javob beriladi.",
+      "topic_tag": "because"
+    }
+  ]
+}

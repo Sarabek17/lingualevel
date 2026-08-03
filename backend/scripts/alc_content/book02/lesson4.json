@@ -1,0 +1,240 @@
+{
+  "book": 2,
+  "lesson": 4,
+  "title": "It's Time for Lunch",
+  "title_uz": "Tushlik vaqti bo'ldi",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# It's Time for Lunch — Tushlik vaqti bo'ldi\n\nBu darsda pulni dollar va sentlarda aytishni, *Who / What / Where* bilan hozirgi davomiy zamon savollarini berishni, *It's time for...* iborasini va 500 000 dan yuqori raqamlarni o'rganasiz.\n\n**Darsda nimalar bor:**\n- Dialogs — oshxonada tushlik\n- Vocabulary — dollar va sentlarda pul; *It's time for...*\n- Grammar — *Let's* bilan taklif; *Who...?*, *What...?*, *Where...?* savollari\n- Pronunciation — urg'u qoliplari va ko'plik qo'shimchalari\n- Numbers — 501,000 dan 1,000,000 gacha"
+    },
+    {
+      "type": "text",
+      "md": "## New Vocabulary — Yangi so'zlar\n\n**Nouns (otlar):** homework, money, million\n\n**Verbs (fe'llar):** check, count, do\n\n**Other words (boshqa so'zlar):** correct, right, wrong, different, same, nothing, who\n\n**Numbers:** 501,000 – 1,000,000 (*five hundred and one thousand — one million*)\n\n**Useful phrases:** *It's time for... / Me, too. / Nothing much. / You're welcome.*"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 4, new vocabulary (1).mp3",
+      "transcript": "Lesson 4, new vocabulary. Nouns: homework, money, million. Verbs: check, count, do. Other words: correct, different, nothing, right, same, who, wrong. Numbers: five hundred and one thousand to one million. Useful phrases: It's time for. Me, too. Nothing much. You're welcome."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Lunch at the Mess Hall — Oshxonada tushlik\n\nDialoglarda *What are you doing?* va *Who's going with you?* savollariga e'tibor bering.\n\n*At the barracks...*\n\n**Tom:** What are you doing?\n**Bill:** I'm counting my money. I'm going to the dining hall.\n**Tom:** Who's going with you?\n**Bill:** Jim's going with me. Are you going to the mess hall, too? Come with us.\n**Tom:** Okay, I'm hungry right now.\n\n*At the table...*\n\n**Bill:** Is that chicken and rice?\n**Jim:** No, it's rice and chicken.\n**Tom:** They're the same.\n**Jim:** No, they're not. They're different.\n**Bill:** They look the same.\n\n*At the mess hall...*\n\n**Tom:** I'm very hungry.\n**Bill:** Me, too. I want chicken and rice, and a salad.\n**Tom:** The chicken and rice is $5.99.\n**Bill:** I just have $2.25.\n**Tom:** Well, that salad is $3.99.\n**Bill:** I'm eating fruit and drinking water."
+    },
+    {
+      "type": "audio",
+      "file": "page 73 , dialogs.mp3",
+      "transcript": "At the barracks. Tom: What are you doing? Bill: I'm counting my money. I'm going to the dining hall. Tom: Who's going with you? Bill: Jim's going with me. Are you going to the mess hall, too? Come with us. Tom: Okay, I'm hungry right now. At the mess hall. Tom: I'm very hungry. Bill: Me, too. I want chicken and rice, and a salad. Tom: The chicken and rice is five ninety-nine. Bill: I just have two twenty-five. Tom: Well, that salad is three ninety-nine. Bill: I'm eating fruit and drinking water."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Money in Dollars and Cents — Dollar va sentlarda pul\n\n**Sue:** Here's a five, and here are three ones. That's eight dollars.\n**John:** Thank you.\n**Sue:** You're welcome.\n\n$2.25 ni to'rt xil aytish mumkin:\n- This is **two dollars and twenty-five cents**.\n- This is two dollars twenty-five cents.\n- This is two dollars and a quarter.\n- This is **two twenty-five**. (eng qisqa va keng tarqalgan)\n\n**Mashq uchun summalar:** $2.46, $5.87, $7.57, $9.48, $16.86, $17.09, $18.18, $19.24, $29.95, $115.76"
+    },
+    {
+      "type": "audio",
+      "file": "page 74, vocabulary.mp3",
+      "transcript": "Money in dollars and cents. Sue: Here's a five, and here are three ones. That's eight dollars. John: Thank you. Sue: You're welcome. Read these dollar amounts: This is two dollars and twenty-five cents. This is two twenty-five. Five dollars and seventy cents. Six dollars and nineteen cents. Eight dollars and nineteen cents. Eight dollars and ninety-one cents. Five dollars and seventeen cents. Six dollars and ninety cents."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "money", "uz": "pul"},
+        {"en": "homework", "uz": "uyga vazifa"},
+        {"en": "correct", "uz": "to'g'ri"},
+        {"en": "wrong", "uz": "noto'g'ri"},
+        {"en": "same", "uz": "bir xil"},
+        {"en": "different", "uz": "har xil, boshqacha"},
+        {"en": "count", "uz": "sanamoq"},
+        {"en": "check", "uz": "tekshirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Suggestions with *Let's* — *Let's* bilan taklif\n\n**A:** This book is $15.95. **B:** Let's buy it for Dad. **A:** Yes, let's do that. Here's $20.00. **B:** Thank you. **A:** You're welcome.\n\nHolatga mos javob toping:\n- I'm hungry. — Me, too. **Let's go to lunch.**\n- I'm bored. — Me, too. **Let's watch TV.**\n- I'm cold. — I'm cold, too. **Let's go inside.**\n- I'm tired. — I'm tired, too. **Let's go to bed.**\n- I'm hot. — I'm hot, too. **Let's open the windows.**\n- I'm sick. — Me, too. **Let's go to the dispensary.**\n- I'm sad. — I'm sad, too. **Let's listen to happy music.**\n- It's 7:25. — Seven twenty-five? **Let's go to class now.**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with *Who* — *Kim?* savollari\n\n**Who + is/are + ...?** Shaxs haqida so'raladi. *Who + is = Who's*.\n\n- Who is tired? — Victor is tired.\n- Who's hungry? — Victor's hungry, too.\n- Who is he? — He is my brother.\n- Who's she? — She's my brother's friend.\n- Who are they? — They're my brother and his friend.\n- Who is Larry? — Larry is a student.\n- Who's Mr. Lane? — Mr. Lane is his teacher.\n\nHar bir gapdan ikkita savol tuzish mumkin:\n- *Mr. Francis is his teacher.* → Who is Mr. Francis? / Who is his teacher?\n- *Tom is Lisa's brother.* → Who is Tom? / Who is Lisa's brother?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: *Who* + Present Progressive — Kim nima qilyapti?\n\nHozir kim nima qilayotganini so'rash uchun: **Who is + fe'l-ing?**\n\nTwo students are standing at the board. He is reading the words *breakfast, lunch,* and *dinner*. She's listening.\n\n- Who is standing at the board? — Abraham and Isabel are standing there.\n- Who is listening and who's reading? — Isabel's listening and Abraham's reading.\n- Who's studying English? / Who's eating breakfast? / Who's watching TV? / Who's sleeping?\n\n**Gapdan savolga:**\n- My father is eating breakfast. → Who is eating breakfast?\n- Timmy is drinking milk. → Who is drinking milk?\n- Ted is going to the barracks. → Who is going to the barracks?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: It's Time For... — ...vaqti bo'ldi\n\nJadvaldagi vaqtga qarab *It's time for...* deyiladi.\n\n**STUDENT SCHEDULE:**\n- 0445–0545 — Physical Training (PT)\n- 0615–0715 — Mess Hall\n- 0735–0825 — Classroom 240\n- 0835–0930 — Lab 5\n- 0940–1040 — Classroom 240\n- 1050–1140 — Library\n- 1145–1245 — Mess Hall\n- 1245–1340 — Classroom 240\n- 1350–1445 — Lab 3\n\nMisollar: *It's 3:55. It's time for lab. — At 7:30, it's time for class.*"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "million", "uz": "million"},
+        {"en": "thousand", "uz": "ming"},
+        {"en": "dollar", "uz": "dollar"},
+        {"en": "cent", "uz": "sent"},
+        {"en": "quarter", "uz": "chorak (25 sent)"},
+        {"en": "nothing", "uz": "hech narsa"},
+        {"en": "right", "uz": "to'g'ri"},
+        {"en": "do", "uz": "qilmoq, bajarmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: *What* + Present Progressive — Nima qilyapti?\n\nHozir nima bo'layotganini so'rash uchun: **What + am/is/are + ega + fe'l-ing?**\n\nThis is Joe Jeffreys. He's a teacher. Joe's not teaching. It's 12 o'clock. It's time for his lunch.\n\n- What's he doing? — Joe's eating his lunch in the dining hall.\n- What's he eating? — He's eating fish and salad.\n- What's he drinking? — He's drinking water with his lunch.\n\n**Sinfdagi talabalar haqida:**\n- Where are the students? — They are in the classroom.\n- What are the students watching? — They are watching TV.\n- What are the people on TV doing? — They are talking.\n- What are the students learning? — They are learning English."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: *Where* + Present Progressive — Qayerga/qayerda?\n\n**Joe:** Goodbye. See you later.\n**Larry:** Hey! Where's Joe going?\n**Charles:** He's going to his classroom. It's time for his class.\n**Larry:** No, it's not. It's 11:35. It's time for lunch. He's going to the dining hall.\n\n**Savol-javoblar:**\n- Where are you going? — I'm going to the dispensary.\n- Where's Andy going? — He's going to the hospital.\n- Where's Linda reading her book? — She's reading in the library.\n- Where's Tom doing homework? — He's doing his homework in the library.\n- Where are they eating dinner? — They're eating dinner in the dining hall.\n- Where are Joe and Tom going? — They're going to the snack bar."
+    },
+    {
+      "type": "audio",
+      "file": "page 86, grammar.mp3",
+      "transcript": "Write the question word you hear. Where is the pilot? Who is the cook? Who is your teacher? Where is your son learning English? What is that? Who are your brothers? Where are the mechanics? What are the students eating? Where are the doctors? What are they doing?"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress in Phrases — Iboradagi urg'u\n\nIbora — bir necha so'zdan iborat guruh. Har iborada bitta asosiy urg'u bor va u ko'pincha oxirgi so'zga tushadi.\n\n- one HUN-dred / one THOU-sand / one hundred THOU-sand\n- eight HUN-dred / eight hundred SEV-en-ty / eight hundred seventy THOU-sand\n- two DOL-lars / two dollars and forty-six CENTS / two FOR-ty-six\n- thirty-nine DOL-lars / thirty-nine dollars and eighty-seven CENTS\n\n**Ko'plik qo'shimchasi:** *-s* yoki *-es*: base → bas**es**, office → offic**es**, page → pag**es**, dish → dish**es**, bus → bus**es**, orange → orang**es**, lunch → lunch**es**, box → box**es**."
+    },
+    {
+      "type": "audio",
+      "file": "page 88 , pronunciation.mp3",
+      "transcript": "Identifying stress patterns. Listen and repeat. Mark the stressed syllable in each phrase: one hundred; one thousand; one hundred thousand; eight hundred; eight hundred seventy; eight hundred seventy thousand; two dollars; two dollars and forty-six cents; two forty-six; thirty-nine dollars; thirty-nine dollars and eighty-seven cents; thirty-nine eighty-seven."
+    },
+    {
+      "type": "text",
+      "md": "## Numbers Above 500,000 — 500 000 dan yuqori raqamlar\n\n**Bill:** What are you doing?\n**Mary:** I'm looking at number 32. I'm checking the answer.\n**Bill:** Let's look. My answer's different. Is your answer correct? 540,000, right?\n**Mary:** No, that's wrong. 514,000 is the correct answer.\n\n**Raqamlar:**\n- 501,000 — five hundred and one thousand\n- 514,000 — five hundred and fourteen thousand\n- 690,000 — six hundred and ninety thousand\n- 743,000 — seven hundred and forty-three thousand\n- 803,000 — eight hundred and three thousand\n- 991,000 — nine hundred and ninety-one thousand\n- 1,000,000 — one million"
+    },
+    {
+      "type": "audio",
+      "file": "page 90, numbers.mp3",
+      "transcript": "Numbers above five hundred thousand. Repeat the numbers: five hundred and one thousand; five hundred and fourteen thousand; six hundred and ninety thousand; seven hundred and forty-three thousand; eight hundred and three thousand; nine hundred and ninety-one thousand. Repeat the sentences: The answer is eight hundred twenty thousand. No, it is not five hundred twenty thousand. This is nine hundred seventy thousand. Yes, that's one million. Yes, seven hundred forty thousand dollars is correct."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: A Few Expressions — Foydali iboralar\n\n*Nothing much* — «Hech narsa, unchalik emas», *no time to spare* — «vaqt yo'q».\n\n**Joe:** What's in the ashtray?\n**John:** Oh, nothing. It's empty.\n\n**Mike:** What's in your hand?\n**Mitch:** Oh, nothing much. Just a quarter.\n\n**Alan:** It's 8:15. It's time for class. Come on. Let's go.\n**Alex:** What? No time for breakfast? Oh, I'm so hungry.\n**Alan:** Sorry. There's no time to spare.\n\n**Sally:** There's free popcorn at the snack bar.\n**Sam:** Great! I'm hungry now.\n**Sally:** Me, too. Let's go."
+    },
+    {
+      "type": "audio",
+      "file": "page 92, dialogs.mp3",
+      "transcript": "A few expressions. Joe: What's in the ashtray? John: Oh, nothing. It's empty. Mike: What's in your hand? Mitch: Oh, nothing much. Just a quarter. Alan: It's 8:15. It's time for class. Come on. Let's go. Alex: What? No time for breakfast? Oh, I'm so hungry. Alan: Sorry. There's no time to spare. Sally: There's free popcorn at the snack bar. Sam: Great! I'm hungry now. Sally: Me, too. Let's go."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Look at a schedule and say what time it is and what is next. Jadvalga qarab vaqtni va keyingi mashg'ulotni ayting: \"It's ... It's time for ...\"",
+      "reference": "It's 11:45. It's time for lunch. Let's go to the mess hall. — It's 8:35. It's time for lab."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5 sentences about your own schedule using \"It's time for...\". O'z jadvalingiz haqida 5 ta gap yozing. Masalan: At 7:30, it's time for class."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I am counting my money.",
+        "Who is going with you?",
+        "It is time for lunch.",
+        "He is going to the dining hall.",
+        "What are the students learning?"
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "EE 21, Ex a.mp3",
+      "transcript": "End-of-lesson listening exercise. Listen to the questions with Who, What, and Where: Who is your teacher? Who's reading a book? Where is that student going? What are you doing? It's time for class."
+    }
+  ],
+  "vocab": [
+    {"term": "money", "translation": "pul", "transcription": "/ˈmʌni/", "example": "I'm counting my money."},
+    {"term": "dollar", "translation": "dollar", "transcription": "/ˈdɑːlər/", "example": "That's eight dollars."},
+    {"term": "cent", "translation": "sent", "transcription": "/sent/", "example": "This is two dollars and twenty-five cents."},
+    {"term": "quarter", "translation": "chorak, 25 sentlik tanga", "transcription": "/ˈkwɔːrtər/", "example": "Oh, nothing much. Just a quarter."},
+    {"term": "million", "translation": "million", "transcription": "/ˈmɪljən/", "example": "Yes, that's one million."},
+    {"term": "homework", "translation": "uyga vazifa", "transcription": "/ˈhoʊmwɜːrk/", "example": "Tom is doing his homework in the library."},
+    {"term": "count", "translation": "sanamoq", "transcription": "/kaʊnt/", "example": "Count the money."},
+    {"term": "check", "translation": "tekshirmoq", "transcription": "/tʃek/", "example": "I'm checking the answer."},
+    {"term": "do", "translation": "qilmoq, bajarmoq", "transcription": "/duː/", "example": "What are you doing?"},
+    {"term": "correct", "translation": "to'g'ri", "transcription": "/kəˈrekt/", "example": "514,000 is the correct answer."},
+    {"term": "right", "translation": "to'g'ri, haq", "transcription": "/raɪt/", "example": "It's the right answer."},
+    {"term": "wrong", "translation": "noto'g'ri", "transcription": "/rɔːŋ/", "example": "No, that's wrong."},
+    {"term": "same", "translation": "bir xil", "transcription": "/seɪm/", "example": "They look the same."},
+    {"term": "different", "translation": "har xil, boshqacha", "transcription": "/ˈdɪfrənt/", "example": "No, they're not. They're different."},
+    {"term": "nothing", "translation": "hech narsa", "transcription": "/ˈnʌθɪŋ/", "example": "Oh, nothing. It's empty."},
+    {"term": "who", "translation": "kim", "transcription": "/huː/", "example": "Who's going with you?"},
+    {"term": "empty", "translation": "bo'sh", "transcription": "/ˈempti/", "example": "My refrigerator's empty."},
+    {"term": "sleep", "translation": "uxlamoq", "transcription": "/sliːp/", "example": "Who's sleeping?"},
+    {"term": "stand", "translation": "turmoq", "transcription": "/stænd/", "example": "Two students are standing at the board."},
+    {"term": "learn", "translation": "o'rganmoq", "transcription": "/lɜːrn/", "example": "They are learning English."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "$2.25 — how do you say this amount?",
+      "payload": {"options": [{"id": "a", "text": "two dollars and twenty-five cents"}, {"id": "b", "text": "two cents and twenty-five dollars"}, {"id": "c", "text": "twenty-two dollars and five cents"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "$2.25 = two dollars and twenty-five cents (qisqacha: two twenty-five).",
+      "topic_tag": "money"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question about a person.",
+      "payload": {"text_template": "___ is going with you? — Jim's going with me.", "blanks": [{"id": 1, "accepted": ["Who", "who"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Shaxs haqida so'raganda \"Who\" ishlatiladi.",
+      "topic_tag": "who-questions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Me, too\" means you agree and feel the same way.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: \"Me, too\" — «Men ham», ya'ni siz ham xuddi shunday holatdasiz.",
+      "topic_tag": "useful-phrases"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "It's 11:45. What do you say?",
+      "payload": {"options": [{"id": "a", "text": "It's time for lunch."}, {"id": "b", "text": "It's time for PT."}, {"id": "c", "text": "It's time for bed."}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Jadvalga ko'ra 1145–1245 — mess hall, ya'ni tushlik vaqti.",
+      "topic_tag": "schedule"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the numbers with the words.",
+      "payload": {"pairs": [{"left": "519,000", "right": "five hundred and nineteen thousand"}, {"left": "690,000", "right": "six hundred and ninety thousand"}, {"left": "850,000", "right": "eight hundred and fifty thousand"}, {"left": "1,000,000", "right": "one million"}]},
+      "points": 1,
+      "explanation": "Katta raqamlar \"thousand\" va \"million\" so'zlari bilan aytiladi.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {"items": [{"id": "w1", "text": "Where"}, {"id": "w2", "text": "is"}, {"id": "w3", "text": "Joe"}, {"id": "w4", "text": "going"}, {"id": "w5", "text": "now?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5"]},
+      "points": 1,
+      "explanation": "Where + is + ega + fe'l-ing: Where is Joe going now?",
+      "topic_tag": "where-questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the reply with Let's.",
+      "payload": {"text_template": "I'm hungry. — Me, too. ___ go to lunch.", "blanks": [{"id": 1, "accepted": ["Let's", "Lets", "let's"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Taklif qilish uchun \"Let's + fe'l\": Let's go to lunch.",
+      "topic_tag": "suggestions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Joe is eating fish and salad. What question fits?",
+      "payload": {"options": [{"id": "a", "text": "What's he eating?"}, {"id": "b", "text": "Who's he eating?"}, {"id": "c", "text": "Where's he eating?"}, {"id": "d", "text": "When is he?"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Narsa haqida so'raganda \"What\" ishlatiladi: What's he eating?",
+      "topic_tag": "what-questions"
+    }
+  ]
+}

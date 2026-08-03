@@ -1,0 +1,243 @@
+{
+  "book": 22,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 22\n\n*Bu nazorat darsi. Unda 1-4 darslardagi barcha lug'at va grammatika takrorlanadi.*\n\n### What you have studied\n\n- **Lesson 1 — Heroes:** emergencies and first aid; *as if / as though*; review of yes/no questions; simple present and present progressive.\n- **Lesson 2 — Law Enforcement:** incidents, suspects and police reports; verbs of choosing (*elect, name, declare*); reduced adjective clauses; the order of adjectives.\n- **Lesson 3 — A Weekend Project:** tools and materials; *(that)* noun clauses; emphatic *do / does / did*; the suffixes **-ful** and **-less**.\n- **Lesson 4 — Firearms in America:** firearms and ammunition; the GET passive; reported speech (present perfect → past perfect); the prefixes **il-, im-, in-, ir-, non-**; modal review.\n\n*Maslahat: har bir bo'limni o'qib chiqing, so'ng o'yinlar va yakuniy testda bilimingizni sinang.*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: adjectives with -ful and -less\n\n*Odamlarni tasvirlash uchun **-ful** (\"...ga to'la\") va **-less** (\"...siz\") qo'shimchali sifatlarni ishlating.*\n\n- **careful** ↔ **careless**\n- **powerful** ↔ **powerless**\n- **helpful** ↔ **helpless**\n- **truthful**, **successful**, **thoughtful**, **restful**, **thankful**\n- **heartless**, **pointless**, **priceless**, **senseless**, **restless**\n\n**Examples:**\n\n- Ms. Kohl always checks her work twice. She is very **careful**.\n- Mr. Lee never lies. He is a **truthful** man.\n- Col Anton has had a great career in the Air Force. He is **successful**.\n- Amn Bray fixed the printer for everyone in the office. He is **helpful**.\n\n## Review 2: noun, verb, or both?\n\n*Ba'zi so'zlar ham ot, ham fe'l bo'la oladi.*\n\n- **noun only:** insect, lens\n- **verb only:** choke, faint\n- **both noun and verb:** crash, sand, glue, drill, saw\n\n**Examples:**\n\n- Nora saw the **crash** *(noun)*. — A car **crashed** *(verb)* into me.\n- Remove the rust with **sandpaper** *(noun)*. — **Sand** *(verb)* the rough areas of the wood.\n- Apply wood **glue** *(noun)*. — **Glue** *(verb)* the roof piece to the top of the birdhouse."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        { "en": "ambulance", "uz": "tez yordam mashinasi" },
+        { "en": "suspect", "uz": "gumondor" },
+        { "en": "workshop", "uz": "ustaxona" },
+        { "en": "firearm", "uz": "o'q otar qurol" },
+        { "en": "tendency", "uz": "moyillik" },
+        { "en": "patience", "uz": "sabr" },
+        { "en": "thorough", "uz": "puxta, sinchkov" },
+        { "en": "conscious", "uz": "hushida" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: useful phrases\n\n*Quyidagi so'z birikmalarini yodda saqlang va gaplarni to'ldiring.*\n\n- a **deadly poison**\n- a **former president**\n- a **clockwise motion**\n- the **main entrance**\n- a **major decision**\n- a **car crash**\n\n1. This liquid is a **deadly poison** that can kill you if you drink it.\n2. Can you name a **former president** of the United States?\n3. A quick **clockwise motion** of the knob will allow you to open the door.\n4. Students need to use the **main entrance** of the school.\n5. I must discuss this with my family before I make such a **major decision** as moving to another country.\n6. There was a serious **car crash** on our street last night. I hope no one was badly hurt.\n\n## Review 4: verbs of choosing (+ noun phrase, with or without *as*)\n\n1. The teacher chose two students **as readers**.\n2. I would like to be elected **class president**.\n3. Once, I was appointed **team captain**.\n4. Next year, my country will name **a new leader**.\n5. Tomorrow has been declared **a holiday**.\n6. The teacher is selecting the best student **to be the class representative**.\n7. I consider Monday **the hardest day of the week**.\n\n## Review 5: complete each sentence\n\n*So'zlar: tendency, device, differ, identify, nominated, stuff, barrel, beauty*\n\n1. City officials have **nominated** three police officers for an award.\n2. What is all this **stuff** in the back seat of your car?\n3. How do these two science books **differ**?\n4. How did the police **identify** the guy who stole the necklace?\n5. Flowers have a natural **beauty**.\n6. A drill is a useful **device** for boring holes.\n7. Be careful! The **barrel** of that gun is very hot!\n8. Mrs. Platzberger has a **tendency** to talk too much."
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: opposites\n\n1. a **familiar** place ↔ an **unknown** location\n2. a **reckless** man ↔ a **careful** guy\n3. a **major** problem ↔ a **minor** situation\n4. a **particular** topic ↔ a **general** subject\n5. the **blunt** tip ↔ the **sharp** edge\n6. a **complex** topic ↔ a **simple** subject\n7. the **difference** between them ↔ their **similarity**\n8. the store **entrance** ↔ the **exit** from the shop\n\n## Review 7: the same meaning\n\n1. a guy who's **shouting** = a man who's yelling\n2. a very large **case** = a **huge** container\n3. to **steal** a vehicle = to take a car without permission\n4. to **give a hand** = to do a **favor**\n5. to **spot** a classmate = to see someone you know\n6. to **grip** a tool = to hold a hammer securely\n7. to **fire** a gun = to shoot a **firearm**"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        { "en": "RECKLESS", "uz": "ehtiyotsiz" },
+        { "en": "CARPENTER", "uz": "duradgor" },
+        { "en": "AMMUNITION", "uz": "o'q-dori" },
+        { "en": "POISONOUS", "uz": "zaharli" },
+        { "en": "ENTRANCE", "uz": "kirish joyi" },
+        { "en": "SHOVEL", "uz": "belkurak" },
+        { "en": "TRIGGER", "uz": "tepki" },
+        { "en": "CITIZEN", "uz": "fuqaro" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 8: two-word verbs\n\n*So'zlar: call on, pass out, run across, catch up, adhere to, check off*\n\n1. This paper will **adhere to** the wall without glue.\n2. I've looked at the list, and I'll **check off** the names of my employees.\n3. If you ever need help, you can **call on** me.\n4. You'll never guess who I **ran across** last night.\n5. If you exercise too much, you could **pass out**.\n6. I was behind the other runners, but I finally **caught up**.\n\n## Review 9: simple present or present progressive?\n\n*Simple present — odatiy harakat va umumiy faktlar. Present progressive — aynan hozir davom etayotgan harakat.*\n\n1. The roof **leaks** every time it rains.\n2. The waitress has our bill. She **is adding** it up right now.\n3. The girls aren't here today. They **are shopping** at the mall.\n4. John is in great shape. He **runs** every day.\n5. This is such a sad movie. I always **cry** when I see it.\n6. Marc **wakes** up at 5 o'clock in the morning.\n7. The teacher **is reading** a short poem to her class right now.\n8. I **brush** my teeth three times a day."
+    },
+    {
+      "type": "text",
+      "md": "## Review 10: the GET passive\n\n*Norasmiy nutqda kutilmagan voqealar haqida **get + III shakl** ishlatiladi.*\n\n**Q:** Why is Jack so happy?\n**A:** He's very glad because he **got married** this past weekend.\n\n**Q:** Why are you so upset?\n**A:** I **got fired** from my job.\n\n**Q:** What happened to your leg?\n**A:** I **got kicked** by a horse.\n\nNow practise with these questions, using *got + past participle*:\n\n1. How many people were injured in the car accident?\n2. Do you know who was chosen to go to the conference?\n3. How many batteries were replaced in the flashlight?\n\n## Review 11: clauses beginning with *that*\n\n*think, know, say, hear, remember, discover, believe kabi fe'llardan keyin **that** bilan ergash gap keladi.*\n\n1. The teacher didn't remember **that it was time to go home**.\n2. Did you hear **that our flight has been postponed**?\n3. My father says **that hard work is the key to success**.\n4. Does your friend think **that English grammar is complicated**?\n5. The children discovered **that the door had been left open**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        { "en": "choke", "uz": "bo'g'ilmoq" },
+        { "en": "faint", "uz": "hushidan ketmoq" },
+        { "en": "arrest", "uz": "hibsga olmoq" },
+        { "en": "familiar", "uz": "tanish" },
+        { "en": "drill", "uz": "parma" },
+        { "en": "glue", "uz": "yelim" },
+        { "en": "grip", "uz": "mahkam ushlamoq" },
+        { "en": "risk", "uz": "xavf ostiga qo'ymoq" },
+        { "en": "citizen", "uz": "fuqaro" },
+        { "en": "favor", "uz": "yaxshilik, xizmat" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 12: choose the best answer\n\n1. Mike's teacher wanted to talk to him **on account of** his bad grades.\n2. Mr. Green is a **former** policeman.\n3. Someone is hurt. Could you please call **an ambulance**?\n4. A college education **enables** you to get a good job.\n5. When you paint a wall, move the brush **back and forth**.\n6. Women can't play in this soccer game. It's only for **guys**.\n7. A **sight** is a part of a rifle or handgun.\n8. I dropped the pliers because I couldn't **grip** them.\n\n### Rewrite each sentence with the word in parentheses\n\n1. Mike passed out. *(conscious)* → He **is not conscious**.\n2. Sara wrote her paper for the second time. *(re-)* → Sara **rewrote** her paper.\n3. CPL Blaine was born in the US. *(citizen)* → CPL Blaine **is a US citizen**.\n4. It was not at all difficult for the teacher to saw the boards. *(ease)* → The teacher **sawed the boards with ease**.\n5. Bob cleaned the house completely. *(thorough)* → Bob **was thorough when he cleaned the house**."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Find someone who ... Walk around the class and ask your classmates questions. If a person answers yes, write that person's name in the box. Write only one name in each box.\n\nFind a person who: has been in a car crash; has passed out; has saved someone who was choking; has voted recently; thinks English grammar is complicated; is very patient; has a workshop at home; says he or she is successful; has used a drill; enjoys working with tools; has taken a big risk; tends to be lazy.\n\nThen report your results to the class using reported speech.\n\nO'zbekcha: Sinfdoshlaringizdan so'rang va \"ha\" deganlarning ismini yozing. So'ng natijalarni o'zlashtirma gap bilan aytib bering.",
+      "reference": "A: Have you ever been in a car crash?\nB: Yes, I have. I got hit by another car two years ago, but I only had minor injuries.\nA: Have you ever passed out?\nC: No, I haven't, but I do faint anytime I see blood.\nA: Do you have a workshop at home?\nD: Yes, I do. I enjoy working with tools, and I've used a drill many times.\n\nReport to the class: I asked Maria if she had ever been in a car crash, and she told me that she had gotten hit by another car two years ago. I also asked Bekzod whether he had a workshop at home, and he said that he did and that he had used a drill many times."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Group discussion. It's the weekend, and you've got a list of things to get done around the house. First, you have to fix a broken chair. Second, you need to repair a fence. Last, you need to put up some shelves in the living room. You don't have any tools or materials at home, so you need to borrow them from your neighbor. Talk to the members of your group and choose FIVE things to borrow from this list: pliers, drill, sandpaper, glue, saw, goggles, scissors, hammer, shovel, nails. Explain what each one is for.\n\nO'zbekcha: Guruhda muhokama qiling va qo'shnidan olib turish uchun beshta asbob tanlang; har birining nima uchun kerakligini tushuntiring.",
+      "reference": "A: I'm building a bookcase and repairing a fence this weekend. Will you have to use nails?\nB: Yes, so we'd better borrow a hammer and some nails. We also need a saw to cut the boards to size.\nC: Do you need a drill for this activity?\nB: Yes, we do. We have to bore small holes before we drive the nails, or the wood will break.\nA: Then let's choose five things: a hammer, nails, a saw, a drill, and wood glue. The glue will hold the pieces together until they adhere.\nC: Don't forget goggles. It's essential to protect your eyes in a workshop."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short paragraph (6-8 sentences) about a person you consider a hero, using the language from Book 22. Include at least: one sentence with as if or as though; one GET passive sentence; one sentence with a (that) noun clause; one adjective with -ful or -less; and three new vocabulary words from Lessons 1-4. Then edit your paragraph for punctuation, subject/verb agreement, verb tenses, spelling and capital letters, and singular/plural nouns.\n\nO'zbekcha: O'zingiz qahramon deb bilgan inson haqida 6-8 gapli xatboshi yozing. Unda \"as if/as though\", GET-passive, \"that\" ergash gapi, \"-ful\" yoki \"-less\" qo'shimchali sifat va kamida uchta yangi so'z ishlatilsin. So'ngra beshta band bo'yicha xatolarni tekshiring."
+    },
+    {
+      "type": "text",
+      "md": "## Discussion: agree or disagree?\n\n*Quyidagi fikrlarga qo'shilasizmi? Sherigingiz bilan muhokama qiling va sababini ayting.*\n\n1. Parents should never shout at their children in public.\n2. You should never interrupt someone who is speaking.\n3. A woman should be elected President of the US.\n4. Military pay is adequate in my country.\n5. Countries should not arm other countries.\n\n### Questions to ask a partner\n\n1. Have you ever risked your life?\n2. Have you ever had something stolen from you?\n3. Do you prefer a simple life or a complicated one?\n4. When is the last time you gave someone a hand?\n5. Have you ever had to make a major decision?\n\n### Asking for help — one more time\n\n**A:** Excuse me, could you help me move this box?\n**B:** Of course. What can I do for you?\n**A:** Could you give me a hand with the other end? It's really heavy.\n**B:** No problem. Let me grip it here.\n**A:** Thanks so much for your help."
+    }
+  ],
+  "vocab": [
+    { "term": "choke", "translation": "bo'g'ilmoq (tomoqqa narsa tiqilishi)", "transcription": "/tʃoʊk/", "example": "Have you ever saved someone who was choking?" },
+    { "term": "faint", "translation": "hushidan ketmoq", "transcription": "/feɪnt/", "example": "If you exercise too much, you could faint." },
+    { "term": "ambulance", "translation": "tez yordam mashinasi", "transcription": "/ˈæmbjələns/", "example": "Someone is hurt. Could you please call an ambulance?" },
+    { "term": "poison", "translation": "zahar", "transcription": "/ˈpɔɪzn/", "example": "This liquid is a deadly poison that can kill you if you drink it." },
+    { "term": "favor", "translation": "yaxshilik, xizmat", "transcription": "/ˈfeɪvər/", "example": "To give a hand means to do someone a favor." },
+    { "term": "suspect", "translation": "gumondor", "transcription": "/ˈsʌspekt/", "example": "The police had to identify the suspect before they arrested him." },
+    { "term": "arrest", "translation": "hibsga olmoq", "transcription": "/əˈrest/", "example": "Local police can arrest anyone within the city limits." },
+    { "term": "familiar", "translation": "tanish", "transcription": "/fəˈmɪliər/", "example": "A familiar place is the opposite of an unknown location." },
+    { "term": "reckless", "translation": "ehtiyotsiz, beparvo", "transcription": "/ˈrekləs/", "example": "A reckless man is the opposite of a careful guy." },
+    { "term": "patience", "translation": "sabr", "transcription": "/ˈpeɪʃns/", "example": "Mrs. Clark says a happy marriage needs patience." },
+    { "term": "drill", "translation": "parma; parmalamoq", "transcription": "/drɪl/", "example": "A drill is a useful device for boring holes." },
+    { "term": "glue", "translation": "yelim", "transcription": "/ɡluː/", "example": "This paper will adhere to the wall without glue." },
+    { "term": "workshop", "translation": "ustaxona", "transcription": "/ˈwɜːrkʃɑːp/", "example": "Find a person who has a workshop at home." },
+    { "term": "grip", "translation": "mahkam ushlamoq", "transcription": "/ɡrɪp/", "example": "I dropped the pliers because I couldn't grip them." },
+    { "term": "adhere to", "translation": "yopishmoq; rioya qilmoq", "transcription": "/ədˈhɪr tuː/", "example": "Adhere to all safety rules in your workshop." },
+    { "term": "firearm", "translation": "o'q otar qurol", "transcription": "/ˈfaɪərɑːrm/", "example": "To fire a gun means to shoot a firearm." },
+    { "term": "citizen", "translation": "fuqaro", "transcription": "/ˈsɪtɪzn/", "example": "CPL Blaine was born in the US, so he is a US citizen." },
+    { "term": "tendency", "translation": "moyillik", "transcription": "/ˈtendənsi/", "example": "Mrs. Platzberger has a tendency to talk too much." },
+    { "term": "thorough", "translation": "puxta, sinchkov", "transcription": "/ˈθɜːroʊ/", "example": "Bob was thorough when he cleaned the house." },
+    { "term": "risk", "translation": "xavf ostiga qo'ymoq", "transcription": "/rɪsk/", "example": "Have you ever risked your life?" }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Someone is hurt. Could you please call ___?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "an ambulance" },
+          { "id": "b", "text": "a chamber" },
+          { "id": "c", "text": "a carpenter" },
+          { "id": "d", "text": "a lens" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Kimdir jarohatlansa, tez yordam (ambulance) chaqiriladi.",
+      "topic_tag": "review-emergencies"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The words former and latter have the same meaning.",
+      "payload": { "answer": false },
+      "points": 1,
+      "explanation": "Noto'g'ri. \"former\" - ikkitadan birinchisi (yoki sobiq), \"latter\" - ikkitadan ikkinchisi. Ular qarama-qarshi ma'noda ishlatiladi.",
+      "topic_tag": "review-vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Choose the correct verb form: simple present or present progressive.",
+      "payload": {
+        "text_template": "The waitress has our bill. She ___ it up right now.",
+        "blanks": [
+          { "id": 1, "accepted": ["is adding", "'s adding"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "\"right now\" hozir davom etayotgan harakatni bildiradi, shuning uchun present progressive (is adding) kerak.",
+      "topic_tag": "review-present-tenses"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each phrase with its opposite.",
+      "payload": {
+        "pairs": [
+          { "left": "a familiar place", "right": "an unknown location" },
+          { "left": "a reckless man", "right": "a careful guy" },
+          { "left": "a major problem", "right": "a minor situation" },
+          { "left": "the blunt tip", "right": "the sharp edge" },
+          { "left": "the store entrance", "right": "the exit from the shop" }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar 1-4 darslardagi asosiy so'zlarning zid ma'nolari.",
+      "topic_tag": "review-opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "The" },
+          { "id": "w2", "text": "teacher" },
+          { "id": "w3", "text": "chose" },
+          { "id": "w4", "text": "two" },
+          { "id": "w5", "text": "students" },
+          { "id": "w6", "text": "as" },
+          { "id": "w7", "text": "readers" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "\"Tanlash\" fe'llaridan keyin ikkita ot birikmasi keladi; ular orasiga \"as\" qo'yish mumkin.",
+      "topic_tag": "review-verbs-of-choosing"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "I dropped the pliers because I couldn't ___ them.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "grip" },
+          { "id": "b", "text": "arm" },
+          { "id": "c", "text": "spot" },
+          { "id": "d", "text": "declare" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"grip\" - mahkam ushlamoq. Mahkam ushlay olmagani uchun omburni tushirib yubordi.",
+      "topic_tag": "review-tools"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the two-word verb.",
+      "payload": {
+        "text_template": "You'll never guess who I ran ___ last night at the store.",
+        "blanks": [
+          { "id": 1, "accepted": ["across", "into"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "\"run across someone\" - kimnidir tasodifan uchratib qolmoq.",
+      "topic_tag": "review-phrasal-verbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "A college education ___ you to get a good job.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "enables" },
+          { "id": "b", "text": "arrests" },
+          { "id": "c", "text": "detects" },
+          { "id": "d", "text": "ignites" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"enable somebody to do something\" - kimgadir biror ishni qilish imkonini bermoq.",
+      "topic_tag": "review-vocabulary"
+    }
+  ]
+}

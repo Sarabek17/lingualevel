@@ -1,0 +1,508 @@
+{
+  "book": 20,
+  "lesson": 1,
+  "title": "Cooking across America",
+  "title_uz": "Amerika bo'ylab pazandalik",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Cooking across America\n\nBu darsda Amerika oshxonasi bilan tanishamiz: mahsulotlar, retseptlar va pishirish\nusullari. Grammatikada miqdor bildiruvchi so'zlarni (*much / many / some / any*) va\nularning **of** bilan ishlatilishini takrorlaymiz.\n\nIn this lesson you will learn to:\n\n- talk about **food, ingredients and recipes** from different parts of the USA\n- ask about and express **quantity**: *How many boxes do you have?*\n- use quantifiers with nouns: *several boxes*, *plenty of apples*, *a great deal of money*\n- use **quantifier + of**: *I drank **most of** the coffee.*\n- name the containers food comes in: *a bag of chips*, *a can of soda*, *a jar of pickles*"
+    },
+    {
+      "type": "text",
+      "md": "## Food from all over the USA\n\nAmerikaning har bir shtati o'z taomi bilan mashhur. Quyidagi savollarni sherigingiz\nbilan muhokama qiling.\n\n1. Which American foods have you tried?\n2. What's the most popular food in your country?\n3. Name some methods of cooking used in your country.\n4. Which meats, fruits, vegetables, or spices come from different parts of your country?\n\n### Tony Russi's show: *The Amazing Microwave*\n\n**Tony:** Welcome to *The Amazing Microwave*, the show where I teach you how to prepare\ndelicious recipes using your microwave oven. I'm your host, Tony Russi. This week I've\ncreated some typical American recipes for you to make. To get the ingredients for these\nrecipes, I did a great deal of traveling all over the US. But you don't have to travel so\nfar. The recipes call for ingredients that you probably have on hand. If you don't have\nthem available, you can purchase them with the rest of your groceries.\n\nI'll be showing you how to make Baked Apples with Maple Syrup, Caesar Salad, and\nPresident's Barbecued Chicken. To make the baked apples, I needed maple syrup, so I\ntraveled to the state of Vermont, where I met Jacob Allen on his farm.\n\n**Vermont**\n\n**Tony:** I'm here with Jacob Allen and his maple trees. Jacob, why is that set of tubes\nrunning from your trees to those tanks?\n**Jacob:** I'm collecting sap from the trees to make maple syrup. Vermont makes more maple\nsyrup than any other state in the US.\n**Tony:** How long does it take to turn sap into syrup, and how much syrup do you get from\none tree?\n**Jacob:** Well, it takes eight hours to boil the sap long enough to become syrup. The\nquantity I get depends on the diameter of the trees, but most give me about a quart of\nsyrup. Here's a bottle for you to try.\n**Tony:** The label says 100% maple syrup. I'll bet it tastes great. Thank you."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "recipe",
+          "uz": "retsept"
+        },
+        {
+          "en": "ingredient",
+          "uz": "masalliq"
+        },
+        {
+          "en": "groceries",
+          "uz": "oziq-ovqat mahsulotlari"
+        },
+        {
+          "en": "label",
+          "uz": "yorliq, etiketka"
+        },
+        {
+          "en": "quantity",
+          "uz": "miqdor"
+        },
+        {
+          "en": "jar",
+          "uz": "banka"
+        },
+        {
+          "en": "mixture",
+          "uz": "aralashma"
+        },
+        {
+          "en": "vitamin",
+          "uz": "vitamin"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review: *much / many / some / any* + NOUN\n\nMiqdor bildiruvchi sifatlar (**quantifiers**) narsaning umumiy miqdorini bildiradi.\nBa'zilari faqat sanaladigan, ba'zilari faqat sanalmaydigan otlar bilan keladi.\n\n**With count nouns** (sanaladigan)\n\n- many, several, a few, few, a number of\n\n**With noncount nouns** (sanalmaydigan)\n\n- much, a little, little, a good deal of, a great deal of\n\n**With both** (ikkalasi bilan)\n\n- some, any, no, plenty of, a lot of, lots of, most, all, enough, each\n\n*Julia's party*\n\nJulia is giving a big party in a few days. She has **several** things to do before the\nparty, but she hasn't taken **any** time off from work to finish preparing for it. She's\nexpecting **a lot of** people, so she needs **plenty of** food. She's already bought\n**most of** the groceries she needs. In fact, she's spent **a good deal of** money on\nfood. Now she has begun to cook for the party, so **a great deal of** her spare time has\nbeen spent on cooking. Julia needs **more** chairs. She's going to borrow **some** garden\nchairs from her neighbor. Because her husband Bob has added on to the patio, she'll have\n**enough** room for **all** the guests. She has gotten **lots of** help from her sister\nAnn but not **much** help from her husband.\n\n*How much* va *how many* miqdor haqida savol berish uchun ishlatiladi:\n\n- **How many** people is Julia expecting? — A lot of people.\n- **How much** money has she spent on food? — A good deal of money."
+    },
+    {
+      "type": "text",
+      "md": "## West Coast ingredients\n\n**Tony:** Welcome back to *The Amazing Microwave*. Next, I needed apples and other fruit\nand vegetables for my recipes, so I visited two states on the West Coast of the US.\n\n**Washington**\n\n**Tony:** Here I am in Ann Harris's apple orchard. Ann, apart from the colors red, yellow,\nand green, I don't know much about apples.\n**Ann:** Well, Tony, Washington grows nine varieties and each variety has different\nqualities. Thus, some are mostly good to eat raw, and some are better to cook with. The\napples in this orchard are called Golden Delicious. They make great snacks. If you feel\nlike picking some, take as many as you like.\n**Tony:** Thanks, Ann. I know I really should wait to eat these at home, but I have to try\none right now. I can't help it.\n\n**California**\n\n**Tony:** Today I'm at Ortiz's Fruit and Vegetable Market with the owner, Alex Ortiz. Alex,\nI know California grows a good deal of the fruits and vegetables that we eat in the US.\n**Alex:** That's right, Tony. Altogether, California grows 350 different fruits and\nvegetables, all full of healthy vitamins. I sell most of them depending on what's in\nseason.\n**Tony:** Great. I have oranges, lemons, and lettuce on my list. Do you have any of those\nat this time of the year?\n**Alex:** I have them all. Help yourself.\n**Tony:** Great! I see some large oranges over there. What's the cost per pound?\n**Alex:** They're $1.25 per pound. Let's try some.\n\n### Useful words\n\n- **cost** = price — *What's the **cost** of that diamond ring?*\n- **mostly** = chiefly — *Mike **mostly** reads adventure stories.*\n- **a good deal of** = a lot of — *Your dog eats **a good deal of** food.*\n- **raw** = uncooked — *I like to eat **raw** vegetables.*\n- **apart from** = with the exception of — ***Apart from** peas, I dislike vegetables.*\n- **altogether** = in all — *My mother has two brothers, and my father has three;\n  **altogether**, I have five uncles.*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "bake",
+          "uz": "duxovkada pishirmoq"
+        },
+        {
+          "en": "fry",
+          "uz": "qovurmoq"
+        },
+        {
+          "en": "grill",
+          "uz": "panjarada pishirmoq"
+        },
+        {
+          "en": "stir",
+          "uz": "aralashtirmoq"
+        },
+        {
+          "en": "combine",
+          "uz": "qo'shmoq, birlashtirmoq"
+        },
+        {
+          "en": "separate",
+          "uz": "ajratmoq"
+        },
+        {
+          "en": "raw",
+          "uz": "xom, pishmagan"
+        },
+        {
+          "en": "purchase",
+          "uz": "xarid qilmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Don't forget Texas!\n\n**Tony:** Welcome back to *The Amazing Microwave*. From time to time, I like to visit Texas\nto eat some barbecue. I got some cooking ideas and a famous sauce recipe from Amy Lee,\nwinner of the Cowboy Barbecue Contest in Dallas, Texas.\n\n**Tony:** I'm here with Amy Lee, who won the contest for Dallas's Best Barbecued Chicken.\nAmy, I just finished tasting your chicken, and it's delicious. Can you tell me how you\nmade it?\n**Amy:** I'm glad you like it, Tony. The cooking method and the sauce are my two secrets.\nI bake the chicken for a short time before I grill it. I never fry it, and I never cut it\napart until it's fully cooked.\n**Tony:** I'll make a bet that you created the sauce recipe, and that it's a secret.\n**Amy:** No, it's no secret. The sauce is a favorite one of a former US President from\nTexas, Lyndon Johnson. I can give you the recipe.\n**Tony:** That's great! I look forward to making it.\n\n**Tony:** I hope you've enjoyed seeing my trips around the US as much as I enjoyed taking\nthem. Before we start cooking, let me remind you about the contest on our website. We're\ngiving away a wonderful vacation to New York. Winners will get two tickets to my show, a\nstay in a great hotel, and the chance to taste some really terrific food and wine.\nThere's no purchase necessary, so don't put off entering. Do it today!\n\nBu matndagi foydali iboralar: *from time to time* (vaqti-vaqti bilan),\n*to make a bet* (garov o'ynamoq), *to give away* (bepul bermoq),\n*to put off* (keyinga qoldirmoq), *to become of* (nima bo'ldi)."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I drank most of the coffee.\n\n**Ann:** Hey! Who drank all of my coffee?\n**Bob:** I had a little of it, but Bob had some coffee, too. Bob brought his own coffee\nfrom home. I drank **most of** your coffee. I'll make some more.\n\nMiqdor so'zi umuman miqdorni bildiradi: *some coffee*. Undan keyin **of** qo'shsak,\ngap **aniq bir katta miqdorning bir qismi** haqida boradi: *some **of** your coffee*.\n\n**Quantifier + of** (guruh yoki miqdorning bir qismi)\n\n- with count nouns: many of, a few of, few of, one of, both of, neither of, either of\n- with noncount nouns: much of, a little of, little of, half of\n- with both: more of, most of, some of, any of, none of, all of\n\n**Quantifier + of** dan keyin odatda *the, your, these, six* kabi so'zlar yoki\n*it, them, yours* kabi olmoshlar keladi.\n\nMisollar:\n\n- There's no more coffee because Paul drank **all of it**.\n- Six of the eight students studied at the library. **Two of them** studied elsewhere.\n- Ms. Kern enjoys her class because all of the students behave well. **None of them**\n  behave badly.\n- I tried on all of the women's coats in the store, but I didn't buy **any of them**."
+    },
+    {
+      "type": "text",
+      "md": "## Microwave recipes\n\n### Cooking words you need to know\n\n- **peel** — to remove the skin of a fruit or vegetable\n- **chop** — to cut into pieces\n- **pour** — to carefully put liquid into another dish\n- **sprinkle** — to drop small amounts of a food across the top of something\n- **melt** — to heat a food until it becomes soft\n- **grate** — to cut food into very small pieces by pushing it against a grater\n\n### Baked apples with maple syrup\n\nIngredients: 4 apples, 1 tablespoon raisins, 3 tablespoons chopped nuts, grated peel from\none orange, 2 tablespoons fresh orange juice, 3 tablespoons fresh lemon juice, maple syrup.\n\n1. Arrange the apples in a large dish with sides. They shouldn't touch each other or the\n   side of the dish. Fill each apple with a mixture of the raisins, nuts, and orange peel.\n   Combine the juices and syrup, and pour it around the apples.\n2. Cover the dish with plastic wrap. Place the dish in the microwave, and cook on high for\n   9 minutes. Set the dish aside for 5 minutes. Uncover and serve with maple syrup.\n\n### Caesar salad\n\n1. To make the salad dressing, mix the garlic and salt together in a bowl. Mix in the lemon\n   juice and Worcestershire sauce. Stir in the egg until the mixture is thick. While\n   stirring, slowly pour in the olive oil. Finally, add 2 tablespoons of Parmesan cheese.\n2. Separate the lettuce leaves. Wash the lettuce and tear it up. Place half of the salad\n   dressing and the croutons in the bottom of a large bowl. Mix. Add the lettuce and the\n   remaining mixture. Serve sprinkled with Parmesan cheese and pepper.\n\n### President's barbecued chicken\n\n1. Melt the butter in a dish. Add the remaining ingredients (except the chicken), and stir\n   until mixed. Cook for 1 minute.\n2. Arrange the chicken in a dish so that the meatier parts are toward the outside. Spoon\n   the sauce over the chicken, turning it to cover all sides. Cover the dish tightly with\n   plastic wrap, and cook in the microwave on high for 12 minutes."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "recipe",
+          "uz": "retsept"
+        },
+        {
+          "en": "mixture",
+          "uz": "aralashma"
+        },
+        {
+          "en": "vitamin",
+          "uz": "vitamin"
+        },
+        {
+          "en": "label",
+          "uz": "yorliq"
+        },
+        {
+          "en": "purchase",
+          "uz": "xarid"
+        },
+        {
+          "en": "quantity",
+          "uz": "miqdor"
+        },
+        {
+          "en": "combine",
+          "uz": "birlashtirmoq"
+        },
+        {
+          "en": "groceries",
+          "uz": "oziq-ovqat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review: How many bags of chips do you want?\n\nMahsulotlar qanday idish yoki o'ramda sotilishini bilib oling.\n\n- a **bottle** of wine\n- a **pot** of coffee\n- a **cup** of tea\n- a **bowl** of soup\n- a **jar** of mayonnaise\n- a **can** of soda\n- a **bag** of chips\n- a **slice** of bread\n- a **bunch** of bananas\n- a **set** of screwdrivers\n- a **loaf** of bread\n- a **pack** of cigarettes\n- a **pair** of gloves\n- a **bar** of chocolate\n\n### Dialogs: How many cans of soda should I buy?\n\n**A:** How many ounces are in that jar?\n**B:** The label says there are twelve ounces. That's plenty for my recipe.\n\n**A:** How much sugar should we buy?\n**B:** We only have a few dollars. Let's get a two-pound bag.\n\n**A:** How many cans of soda should I get?\n**B:** We have one bottle. Another six-pack ought to do it.\n\n**A:** How many teaspoons of salt does the recipe call for?\n**B:** It calls for one quarter of a teaspoon. That doesn't seem like much salt.\n\n**A:** How much potato salad should I make?\n**B:** Between two and three quarts. We want to be sure we have enough."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Chili — a typical American dish\n\nChili is one of America's most popular dishes. It's easy to make, and it doesn't cost a\nlot. Chili can be made with ingredients that most Americans already **have** on hand in\ntheir kitchens. And if you're lacking something, you can easily change **the** recipe and\ncreate a new kind **of** chili. Here is a basic recipe that you can start with.\n\nFirst, cut some onions and cook them in a pan with half a pound of ground beef. When the\nground beef **is** completely cooked, mix in salt, pepper, and chili powder. **You** can\npurchase chili powder at the grocery store. **Then** add half a cup of water, two tomatoes,\n**and** a can of beans. You can also add any other ingredient **that** you think might taste\ngood. Cook this mixture for about 20 minutes, stirring frequently. When the chili starts to\nthicken, it's ready to eat. Serve the chili with rice or corn bread, and enjoy!"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I drank most of the coffee.",
+        "She needs plenty of food for the party.",
+        "The recipe calls for one cup of sugar.",
+        "Can you help me open this jar?",
+        "I like to eat raw vegetables.",
+        "We bought most of the groceries today."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write your own recipe card. Include the name of the dish, the ingredients (with\nquantities), and the directions step by step. Use words like *first, then, next, finally*\nand cooking verbs (*mix, stir, combine, bake, fry, grill, pour, chop*).\n\nO'zingiz yaxshi ko'radigan taomning retseptini inglizcha yozing: taom nomi, masalliqlar\n(miqdori bilan) va tayyorlash bosqichlari. Kamida 6-8 gap yozing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. You are shopping for a party. Ask and answer questions with\n*how much / how many* and the quantity words from this lesson (a bag of, a can of, a jar\nof, a bunch of...). Sherigingiz bilan bozorda xarid qilish suhbatini o'ynang.",
+      "reference": "**A:** How many cans of soda should I buy?\n**B:** We have one bottle already. Another six-pack ought to do it.\n**A:** And what about chips?\n**B:** Most of the class is coming to the party, so we're going to need a great deal of\nfood. Get two big bags.\n**A:** How much sugar should we buy?\n**B:** We only have a few dollars. Let's get a two-pound bag."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "recipe",
+      "translation": "retsept",
+      "transcription": "/ˈresəpi/",
+      "example": "The recipes call for ingredients that you probably have on hand."
+    },
+    {
+      "term": "ingredient",
+      "translation": "masalliq",
+      "transcription": "/ɪnˈɡriːdiənt/",
+      "example": "You'll need potatoes, carrots, and other ingredients to make soup."
+    },
+    {
+      "term": "groceries",
+      "translation": "oziq-ovqat mahsulotlari",
+      "transcription": "/ˈɡroʊsəriz/",
+      "example": "My wife usually cleans the house, and I buy the groceries."
+    },
+    {
+      "term": "mixture",
+      "translation": "aralashma",
+      "transcription": "/ˈmɪkstʃər/",
+      "example": "Fill each apple with a mixture of raisins, nuts, and orange peel."
+    },
+    {
+      "term": "quantity",
+      "translation": "miqdor",
+      "transcription": "/ˈkwɑːntəti/",
+      "example": "Does your country produce a large quantity of oil?"
+    },
+    {
+      "term": "label",
+      "translation": "yorliq, etiketka",
+      "transcription": "/ˈleɪbl/",
+      "example": "The label says 100% maple syrup."
+    },
+    {
+      "term": "jar",
+      "translation": "banka",
+      "transcription": "/dʒɑːr/",
+      "example": "Could you help me open this jar of mayonnaise?"
+    },
+    {
+      "term": "cost",
+      "translation": "narx, qiymat",
+      "transcription": "/kɔːst/",
+      "example": "What's the cost per pound?"
+    },
+    {
+      "term": "purchase",
+      "translation": "xarid; xarid qilmoq",
+      "transcription": "/ˈpɜːrtʃəs/",
+      "example": "You can purchase them with the rest of your groceries."
+    },
+    {
+      "term": "vitamin",
+      "translation": "vitamin",
+      "transcription": "/ˈvaɪtəmɪn/",
+      "example": "My doctor recommended that I take vitamins every morning."
+    },
+    {
+      "term": "bake",
+      "translation": "duxovkada pishirmoq",
+      "transcription": "/beɪk/",
+      "example": "I bake the chicken for a short time before I grill it."
+    },
+    {
+      "term": "fry",
+      "translation": "qovurmoq",
+      "transcription": "/fraɪ/",
+      "example": "We need more oil if we are going to fry this chicken."
+    },
+    {
+      "term": "grill",
+      "translation": "panjarada pishirmoq",
+      "transcription": "/ɡrɪl/",
+      "example": "You need an open fire to grill meat and vegetables."
+    },
+    {
+      "term": "stir",
+      "translation": "aralashtirmoq (qoshiq bilan)",
+      "transcription": "/stɜːr/",
+      "example": "Cook this mixture for about 20 minutes, stirring frequently."
+    },
+    {
+      "term": "combine",
+      "translation": "qo'shmoq, birlashtirmoq",
+      "transcription": "/kəmˈbaɪn/",
+      "example": "Combine the juices and syrup, and pour it around the apples."
+    },
+    {
+      "term": "separate",
+      "translation": "ajratmoq",
+      "transcription": "/ˈsepəreɪt/",
+      "example": "Separate the lettuce leaves and wash them."
+    },
+    {
+      "term": "raw",
+      "translation": "xom, pishmagan",
+      "transcription": "/rɔː/",
+      "example": "Some apples are mostly good to eat raw."
+    },
+    {
+      "term": "on hand",
+      "translation": "qo'l ostida, mavjud",
+      "transcription": "/ɒn ˈhænd/",
+      "example": "I don't think I have any bread on hand."
+    },
+    {
+      "term": "feel like",
+      "translation": "xohlamoq, ko'ngli tortmoq",
+      "transcription": "/fiːl laɪk/",
+      "example": "If you feel like picking some apples, take as many as you like."
+    },
+    {
+      "term": "put off",
+      "translation": "keyinga qoldirmoq",
+      "transcription": "/pʊt ˈɔːf/",
+      "example": "There's no purchase necessary, so don't put off entering."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "You need an open fire to ___ meat and vegetables.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "grill"
+          },
+          {
+            "id": "b",
+            "text": "list"
+          },
+          {
+            "id": "c",
+            "text": "mix"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "To grill — ochiq olovda, panjarada pishirish. Bake esa duxovkada, fry — yog'da qovurish.",
+      "topic_tag": "cooking-verbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Could you help me open this ___ of mayonnaise?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "mix"
+          },
+          {
+            "id": "b",
+            "text": "jar"
+          },
+          {
+            "id": "c",
+            "text": "recipe"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Mayonez shisha bankada sotiladi: a jar of mayonnaise.",
+      "topic_tag": "quantity-containers"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the show, Vermont makes more maple syrup than any other state in the US.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "Jacob Allen aynan shunday deydi: Vermont AQShdagi eng ko'p klyon sharbatini ishlab chiqaradi.",
+      "topic_tag": "reading-comprehension"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with the correct verb form.",
+      "payload": {
+        "text_template": "My recipe for lemon cake ___ for one cup of sugar.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "calls",
+              "calls for"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "To call for = talab qilmoq, kerak bo'lmoq. Retsept haqida gapirganda doim shu ibora ishlatiladi.",
+      "topic_tag": "recipes"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with a word or phrase that has a similar meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "cost",
+            "right": "price"
+          },
+          {
+            "left": "mostly",
+            "right": "chiefly"
+          },
+          {
+            "left": "raw",
+            "right": "uncooked"
+          },
+          {
+            "left": "apart from",
+            "right": "with the exception of"
+          },
+          {
+            "left": "altogether",
+            "right": "in all"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsdagi mashqda bir xil ma'noli juftliklar sifatida berilgan.",
+      "topic_tag": "synonyms"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "I"
+          },
+          {
+            "id": "w2",
+            "text": "drank"
+          },
+          {
+            "id": "w3",
+            "text": "most"
+          },
+          {
+            "id": "w4",
+            "text": "of"
+          },
+          {
+            "id": "w5",
+            "text": "the"
+          },
+          {
+            "id": "w6",
+            "text": "coffee"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6"
+        ]
+      },
+      "points": 1,
+      "explanation": "Miqdor so'zidan keyin 'of' kelsa, aniq bir miqdorning qismi tushuniladi: most of the coffee.",
+      "topic_tag": "quantifiers-of"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with a quantifier + of.",
+      "payload": {
+        "text_template": "There's no more coffee because Paul drank ___ of it.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "all"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Qahva umuman qolmagan — demak Paul hammasini ichgan: all of it.",
+      "topic_tag": "quantifiers-of"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "I know I shouldn't eat more dessert, but I just ___ it.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "can't help"
+          },
+          {
+            "id": "b",
+            "text": "bet"
+          },
+          {
+            "id": "c",
+            "text": "created"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Can't help it = o'zimni tuta olmayman, iloji yo'q.",
+      "topic_tag": "expressions"
+    }
+  ]
+}

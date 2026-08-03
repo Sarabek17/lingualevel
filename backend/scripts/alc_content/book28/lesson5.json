@@ -1,0 +1,508 @@
+{
+ "book": 28,
+ "lesson": 5,
+ "title": "Review",
+ "title_uz": "Takrorlash",
+ "skill": "mixed",
+ "is_checkpoint": true,
+ "xp_reward": 25,
+ "pass_threshold": 70,
+ "sections": [
+  {
+   "type": "text",
+   "md": "# Review — Book 28 takrori\n\nBu nazorat darsi 28-kitobning barcha mavzularini birlashtiradi: joy band qilish, ko'rsatma berish, faraz qilish va ma'lumot so'rash; modal fe'llar, shart gaplar, kelasi tugallangan zamon, so'z yasovchi qo'shimchalar va sifat ergash gaplar.\n\n**Takrorlanadigan mavzular:**\n- **1-dars** — making reservations; modals, *to*-substitution, a(n) + time word, suffix *-ist*, homophones\n- **2-dars** — giving sequenced instructions; adverbial connectives, suffix *-ize*, future perfect va future perfect progressive\n- **3-dars** — hypothesizing; *if*-clauses, noun suffixes, restrictive/nonrestrictive adjective clauses\n- **4-dars** — asking for and giving information; negative statements, suffix *-like*, participial phrases\n\nTestdan o'tish uchun kamida **70%** to'g'ri javob kerak."
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary Review — Lug'at takrori\n\n### 1-darsdan (reservations, art contest)\nreserve, verify, claim, stay over, conference, luxury, comparable, limited, occupied, double, first-class, pleasure, contest, compete, criticism, starving, extent, junk, denomination, dent, aisle, satellite, come down with, hang around, go by, mention, have in mind, just in time\n\n### 2-darsdan (fixing up a room)\nfix up, appropriate, desire, coat, leave out, teamwork, portable, pile, stack, roll, slide, dismount, mount, hinge, light bulb, groove, bubble, trace, dip, alternate, line up, pull apart, get one's hands on, in the first place\n\n### 3-darsdan (war games)\nunite, offense, resistance, take on, trench, issue, prisoner, prison, fight off, give in, petroleum, ascend, descend, ascent, descent, remote, theory, input, output, minimize, vague, systematic, code, tower, storage, store, diesel, calibrate, die down, in the course of, in the face of, relating to\n\n### 4-darsdan (radio, radar, sonar)\nfrequency, radiate, radiation, image, cable, scatter, echo, deflect, scope, cycle, visual, terminate, technician, focus, amplify, amplifier, bearing, grid, minute, horizon, beacon, obsolete, blurry, distort, moderate, enclose, encircle, variable, actuate, find one's way\n\n**Namunaviy gaplar:**\n- Joan's car got a **dent** in the parking lot.\n- The room hasn't been **claimed** yet.\n- Yes, it's **portable** — you can carry it easily.\n- Because this is a very **remote** area, there is no phone service.\n- The pictures are **blurry**; the camera needs to be focused.\n- They should be put in a **stack**, not a pile.\n- The man committed a second **offense**, so he will probably go to **prison**.\n- It will be a **visual** demonstration.\n- The machine has a **cycle** that repeats every two minutes.\n- If we're going to finish on time, it'll take a lot of **teamwork**."
+  },
+  {
+   "type": "game",
+   "game_type": "word_match",
+   "pairs": [
+    {
+     "en": "reserve",
+     "uz": "band qilmoq"
+    },
+    {
+     "en": "teamwork",
+     "uz": "jamoaviy ish"
+    },
+    {
+     "en": "resistance",
+     "uz": "qarshilik"
+    },
+    {
+     "en": "horizon",
+     "uz": "ufq"
+    },
+    {
+     "en": "obsolete",
+     "uz": "eskirgan"
+    },
+    {
+     "en": "vague",
+     "uz": "noaniq"
+    },
+    {
+     "en": "portable",
+     "uz": "ko'chma"
+    },
+    {
+     "en": "starving",
+     "uz": "juda och"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Grammar Review 1: Modals, *to*-Substitution, Frequency\n\n### Modal fe'llar\n- **can/can't** — qobiliyat; **may/can** — ruxsat; **could you/would you/will you** — muloyim iltimos\n- **may/might** — ehtimollik; **should/ought to/had better** — maslahat va kutilma\n- **must/have to** — zaruriyat. *Must not* = taqiq, *don't have to* = zarurat yo'q.\n- **must** — xulosa: *They must be moving.*\n\nMashq: There is a rule against smoking here. You **must not** smoke in this building. — I really recommend that restaurant. You **ought to** try it. — There is a 100% chance for rain. It **will** rain tomorrow. — **Would** you please turn off the light when you leave? — Bill was wearing a uniform yesterday. He **must** have joined the Army already. — You **don't have to** go shopping with us, but you can if you want to.\n\n### *To*-substitution\nInfinitiv iborani takrorlamaslik uchun faqat **to** qoldiriladi; inkori — **not to**.\n- We wanted to visit the museum, but we didn't **have time to**.\n- Do you want to sing in the show? — No, I'd be **embarrassed to**.\n- Could Mary have gone to school there? — Yes, but she **chose not to**.\n- I thought Alice would like her new job, but she doesn't **seem to**.\n- The clerk doesn't have time to help you, but I'd **be happy to**.\n\n### a(n) + time word (chastota)\n- once a day, twice a week, three times a month, four times a year, several times an hour\n- In this job the workers get paid **twice a week**.\n- When do they bring the mail? — They only deliver it **three times a week**.\n- How often does her son visit her? — He comes to see her about **five times a month**."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar Review 2: Connectives va Kelasi Tugallangan Zamonlar\n\n### Adverbial connectives\n- **Boshlanish:** first, first of all, at first, to start with, in the beginning\n- **O'rta:** second, next, then, after that, later, meanwhile, in the meantime\n- **Yakun:** finally, last of all, at last, eventually, afterwards\n\nMashq: First, turn it on. **Then** push this button. And last of all, pull this handle. — We didn't like Los Angeles at first, but **eventually** we came to like it. — I'll cook supper, and **in the meantime** you can take a bath. — They didn't think they would ever get there, but **at last** they arrived in New York. — **At first** she thought he wasn't serious, but later on she realized he meant what he said.\n\n### Future perfect: WILL HAVE + past participle\nKelajakdagi boshqa voqeadan oldin tugaydigan ish.\n- By this same time next year he **will have graduated** already.\n- Will you still be studying here next year? — No, I will have already **finished** before then.\n- Will you go with me to see that new movie? — No, I **will have already seen** it by then.\n\n### Future perfect progressive: WILL HAVE BEEN + verb-ing\nKelajakdagi voqeagacha davom etadigan ishning **davomiyligi**.\n- Next February they **will have been working** here for two years.\n- Do you know Dr. Jones very well? — Yes, next June we will **have been going** to him for 10 years.\n- Have they been going together for long? — In August they will **have been dating** for three months.\n\n### Word-formation suffixes\n- **-ize** (fe'l): standardize, characterize, computerize, modernize\n- **-ist** (shaxs): violinist, typist, reservist, environmental activist\n- **-like** (sifat): lifelike, armlike, businesslike\n- **-ness/-ty/-ity**: politeness, safety, popularity\n- **-ion/-ation/-tion/-sion**: civilization, invention, decision\n- **-al/-ance/-ence/-ment/-y**: survival, remembrance, arrangement, recovery\n\nMashq: We need to **standardize** these applications. — Edison was the **inventor** of the electric light bulb. — When you're lost in the desert, the only thing you think about is your **survival**. — The travel agency can make all of the **arrangements** for you. — The branches of the tree had an **armlike** appearance in the moonlight."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar Review 3: Shart gaplar, Sifat ergash gaplar, Inkor va Participial iboralar\n\n### If-clauses\n- **Real:** If I study hard, I will pass the test.\n- **Present unreal:** If I studied hard, I could pass the test. / If I **were** you, I'd study harder.\n- **Past unreal:** If I **had studied** harder, I **could have passed** the test.\n\nMashq: If you had wanted to arrive on time, you **could have taken** the train. — If they **had stopped** at the stop sign, the policeman wouldn't have given them a ticket. — I might remember his name if I **thought** about it for a while. — She **could have applied** for the job if she had heard about it earlier. — He would never tolerate that kind of behavior if he **were** here. — If your company designed a new program just for us, we **would order** it.\n\n### Restrictive va nonrestrictive adjective clauses\nNonrestrictive ergash gap vergul bilan ajratiladi va *that* bilan boshlanmaydi.\n- My sister Judy, **who lives in Illinois**, is writing a book. *(nonrestrictive)*\n- The man **who was in that movie** was not very well known. *(restrictive)*\n- We used to have terrible winters in the town **where I was born**. *(restrictive)*\n- In 1971, **when I graduated from high school**, I left home and went to college. *(nonrestrictive)*\n- The secretary is the only person here **who takes messages**. *(restrictive)*\n- In St. Louis, **where the Missouri and Mississippi rivers meet**, there are a lot of important historical sites. *(nonrestrictive)*\n\n### Negative statements\nYordamchi fe'l + **not**; qisqartmalar: don't, didn't, haven't, wasn't, couldn't.\n- It **could not have been** Tim because he wasn't even there.\n\n### Participial phrases\n- **Showing the general the base**, the captain tried to drive very carefully. *(to'g'ri)*\n- **Having heard the tragic news**, the man sat down and cried. *(to'g'ri — \"Because having heard\" xato)*\n- **Needing repair badly**, the car barely made it to the service station.\n- Bob, **while walking on the beach**, found a very strange fish.\n- The Indians, **being very strong and fast**, were excellent warriors.\n- **Walking upside down on the ceiling**, a huge black insect caught my eye. *(yashirin ega bosh gap egasi bilan mos bo'lishi kerak)*"
+  },
+  {
+   "type": "game",
+   "game_type": "hangman",
+   "pairs": [
+    {
+     "en": "conference",
+     "uz": "konferensiya"
+    },
+    {
+     "en": "hinge",
+     "uz": "petlya"
+    },
+    {
+     "en": "trench",
+     "uz": "xandaq"
+    },
+    {
+     "en": "beacon",
+     "uz": "mayoq"
+    },
+    {
+     "en": "theory",
+     "uz": "nazariya"
+    },
+    {
+     "en": "luxury",
+     "uz": "hashamat"
+    },
+    {
+     "en": "grid",
+     "uz": "katakli to'r"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Function Review — Nutq vazifalari takrori\n\n### 1. Making reservations\n- I'd like to **make a reservation**, please. / I need to **reserve** a room with two double beds.\n- How many people will be in your party? — Four. Two adults and two children.\n- I'm sorry, we don't have a double room available on that date. — I see. **Would you have two singles?**\n- Do I need to mail you a deposit or give you a credit card number?\n\n### 2. Asking for and giving sequenced instructions\n- **So'rash:** What should I do first? — Then what? — What's next? — Would you explain how...?\n- **Berish:** To begin with... — First... — Next... — After that... — Be sure to... — Finally...\n- **Tekshirish:** Have you got all that? — Are you following me? — Okay?\n- **Tushunmaslik:** You just lost me. — I missed that last part. — Would you repeat that?\n- Have you ever operated a machine like this before? — No. **What's the best way to begin?**\n\n### 3. Hypothesizing\n- If I were you, I'd forget going to the party. — **Yeah, I guess you're right.**\n- What would have happened if you hadn't joined the military?\n- If I hadn't completed the training, I wouldn't have been promoted.\n\n### 4. Asking for and giving information\n- Do you know...? — I was wondering.... — Could you tell me...? — This may be a dumb question, but...?\n- The mess hall starts serving at 5:30, doesn't it? — **No, I think it opens at 6.**\n- Kechiktirish: Let me see.... / Let me think for a minute....\n- Javob bermaslik: I really don't know. — I'm sorry, I can't give out that information."
+  },
+  {
+   "type": "text",
+   "md": "## Homophones Review — Talaffuzi bir xil so'zlar\n\nQavs ichidagi so'zlar bir xil aytiladi; to'g'risini tanlang.\n\n- After adding those numbers, divide the **sum** by 5. *(some/sum)*\n- We'll have to **hire** someone to take Kevin's place after he retires. *(higher/hire)*\n- While we were in Spain we stayed at a wonderful little **inn**. *(in/inn)*\n- After they remove the nuclear waste, they have to **bury** it for 500 years. *(bury/berry)*\n- After you finish with that rope, would you please **roll** it back up? *(role/roll)*\n- I don't think he ever would have **guessed** that we were having a surprise party for **him**. *(guessed/guest; him/hymn)*\n\nEslatma: 1-darsda ko'rgan juftliklar ham takrorlansin — who's/whose, sale/sail, sealing/ceiling, sent/scent/cent, principal/principle, peace/piece, tail/tale, blew/blue, patients/patience, flu/flew, whole/hole, knows/nose, wait/weight, rain/rein/reign."
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Caption va Bog'lovchilar\n\n### Rasm izohi (caption)\n> This map of the recreational facilities available on Lackland Air Force Base, San Antonio, is a must for new arrivals. Some dining facilities are also included.\n\n- This map shows the location of — **places on Lackland AFB where people can go to relax**.\n- This map is used mainly by — **people who have just come to the base**.\n- If you want to know where to eat on Lackland AFB, you can — **find a few places on this map**.\n\n### It's a Mystery to Me — bog'lovchilar bilan to'ldirilgan matn\nIt was a dark and stormy night. **For this reason**, Gary decided not to drive to his girlfriend's house, but **later on** he felt a need to change his mind. **As** he drove, Gary told himself that spending an evening with Cheryl was worth driving 20 miles over dark, narrow roads. **Suddenly**, a strange form appeared in the road ahead. Expecting the worst, Gary slammed on the brakes and closed his eyes. **When** he opened his eyes, Gary saw that the form was only a foot in front of the car.\n\n**While** Gary stared through the pouring rain, it turned slowly to face him. **Even though** it was bathed in light, the form was indistinguishable. **Even as** it was immobile, Gary knew he would have to get out. **As soon as** he pulled the door handle, a small, inner voice said, \"Don't do this!\" **However**, an even stronger impulse seemed to push him out into the night. **In fact**, it was the same feeling that had forced him to go to Cheryl's **despite** the awful weather. **Even with** the cold rain soaking him, Gary felt hot and sweaty as he approached the bent, dark form in front of the car.\n\nGary's body was **finally** discovered two days later, the only unusual mark the police could find on it was a small hole above his left ear."
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: \"Water, Water, Everywhere, Nor Any Drop to Drink\"\n\nSarlavha, birinchi va oxirgi xatboshi hamda mavzu gaplarini o'qing, so'ng savollarga javob bering.\n\nAt the present time, the distribution of world oil supplies is a source of conflict among many nations. However, more future battles may be fought over drinking water than over oil. Scientists estimate that there are some 326 million cubic miles of water on this planet, 97.2% of which is found as saltwater in oceans, inland seas, and underground reservoirs. Of the remaining water, 2.2% is frozen in icecaps and glaciers. This leaves only 478 cubic miles of liquid fresh water available for human use. 97.74% of this water is underground, while the rest is on the surface in lakes, rivers, streams, and soil. This valuable, limited resource is facing an increasing demand from ever-growing populations, severe pollution problems, and possible global climatic changes.\n\n**One thing that can be done to protect drinking water supplies is to stop using water to farm infertile land.** Under the high plains states of Nebraska, Kansas, Colorado, Texas, and Oklahoma there is a huge underground pool of water known as the Ogallala Aquifer. There are large areas of marginal cropland which are being farmed only by pumping water out of the Ogallala. So far, more than 25% of the water has been pumped out.\n\n**Perhaps an even more important way to protect the world's water supply would be to stop wasting water.** This can include repairing irrigation canals and pipes and using low flow toilets, faucets, and shower heads. A single hotel in Michigan saved $750,000 over eight years just by using water-saving devices. In addition, the large amount of poisonous chemicals poured into water supplies by manufacturers could be greatly reduced by recycling the chemicals.\n\n**Another promising new advancement in water conservation is the use of plants and animals to help purify waste water.** In Arcata, California, the final step in waste water processing is to pass the water through two attractive man-made lakes which are also used for duck habitats. In Providence, Rhode Island, a system called solar aquatics is being developed in which waste water passes through large tanks filled with snails, crayfish, algae, bacteria, and plants, all of which remove impurities.\n\nAt times the problems of pollution can seem too large for any one person to handle. Yet more and more solutions are becoming available. The greatest need now is for individuals to become aware of the difficulties facing them. Once they become conscious of the dimensions of the problem, citizens of all countries can begin to demand and to take action to prevent a water crisis in the next century. If we all work together, we can have water, water, everywhere, and plenty for everyone to drink.\n\n*Sarlavha 19-asr ingliz shoiri Samuel Taylor Coleridge'ning \"The Rime of the Ancient Mariner\" asaridan olingan.*\n\n**Savollar va javoblar:**\n- In the future the world's supply of drinking water — **may be limited**.\n- Most of the world's fresh water is — **underground**.\n- Fresh water supplies should — **only be used for good land**.\n- Wasting water is — **one of the problems that needs to be controlled**.\n- One new method of purifying water is the use of — **living things**.\n- The most important thing people can do is — **become aware of the problem**."
+  },
+  {
+   "type": "game",
+   "game_type": "word_scramble",
+   "pairs": [
+    {
+     "en": "denomination",
+     "uz": "pul nominali"
+    },
+    {
+     "en": "appropriate",
+     "uz": "mos, munosib"
+    },
+    {
+     "en": "systematic",
+     "uz": "tizimli"
+    },
+    {
+     "en": "technician",
+     "uz": "texnik mutaxassis"
+    },
+    {
+     "en": "frequency",
+     "uz": "chastota"
+    },
+    {
+     "en": "criticism",
+     "uz": "tanqid"
+    },
+    {
+     "en": "petroleum",
+     "uz": "neft"
+    },
+    {
+     "en": "prisoner",
+     "uz": "asir"
+    }
+   ]
+  },
+  {
+   "type": "speaking",
+   "prompt": "Nazorat suhbati: sherigingiz bilan to'rt vaziyatni o'ynang. 1) Mehmonxonaga qo'ng'iroq qilib, dam olish kunlari uchun xona band qiling (narx, odamlar soni, kelish vaqti). 2) Sherigingizga biror ishni bosqichma-bosqich tushuntiring (birinchi, keyin, shundan so'ng, nihoyat). 3) \"If I were you, I'd...\" bilan uchta maslahat bering. 4) Yangi kelgan kishiga bazadagi imkoniyatlar haqida ma'lumot bering; javobni kechiktirish va bermaslik iboralaridan ham foydalaning.",
+   "reference": "1) I'd like to make a reservation for two people for Friday and Saturday nights. How much will that cost? We plan to be there by six. 2) To start with, turn off the engine. Next, choose the gas you want. After that, take the cap off your tank. Finally, pay the cashier. Have you got all that? 3) If I were you, I'd call the manager. If I were you, I'd study the notes again. If I were you, I'd see a doctor tomorrow. 4) Could you tell me where the base hospital is? — Let me think a minute.... It's next to the library. — Do you know if they have any vacancies? — No, I really don't know."
+  },
+  {
+   "type": "writing",
+   "prompt": "Write a paragraph of about 100 words describing one of these: a place you would like to reserve for a special event, a job you would do if you were a civilian, or a piece of equipment you know well (a radio, a camera, a computer). Kamida ikkita shart gap (if-clause), bitta kelasi tugallangan zamon va uchta ketma-ketlik bog'lovchisidan foydalaning."
+  }
+ ],
+ "vocab": [
+  {
+   "term": "reserve",
+   "translation": "band qilmoq",
+   "transcription": "/rɪˈzɜːrv/",
+   "example": "If he had known about the holiday, he would have reserved a room earlier."
+  },
+  {
+   "term": "verify",
+   "translation": "tasdiqlamoq",
+   "transcription": "/ˈverɪfaɪ/",
+   "example": "Okay, I'll verify it for them."
+  },
+  {
+   "term": "dent",
+   "translation": "botiq iz",
+   "transcription": "/dent/",
+   "example": "Joan's car got a dent in the parking lot."
+  },
+  {
+   "term": "denomination",
+   "translation": "pul birligining nominali",
+   "transcription": "/dɪˌnɑːmɪˈneɪʃn/",
+   "example": "That country has only three denominations of coins."
+  },
+  {
+   "term": "teamwork",
+   "translation": "jamoaviy ish",
+   "transcription": "/ˈtiːmwɜːrk/",
+   "example": "If we're going to finish on time, it'll take a lot of teamwork."
+  },
+  {
+   "term": "appropriate",
+   "translation": "mos, munosib",
+   "transcription": "/əˈproʊpriət/",
+   "example": "Choosing an appropriate color is an important step."
+  },
+  {
+   "term": "stack",
+   "translation": "tartibli taxlam; taxlamoq",
+   "transcription": "/stæk/",
+   "example": "They should be put in a stack, not a pile."
+  },
+  {
+   "term": "portable",
+   "translation": "ko'chma",
+   "transcription": "/ˈpɔːrtəbl/",
+   "example": "Yes, it's portable — you can carry it easily."
+  },
+  {
+   "term": "obsolete",
+   "translation": "eskirgan",
+   "transcription": "/ˌɑːbsəˈliːt/",
+   "example": "You mean this computer program is obsolete already?"
+  },
+  {
+   "term": "resistance",
+   "translation": "qarshilik",
+   "transcription": "/rɪˈzɪstəns/",
+   "example": "None of the teachers accepted the change. I wasn't expecting so much resistance."
+  },
+  {
+   "term": "offense",
+   "translation": "qonunbuzarlik; hujum",
+   "transcription": "/əˈfens/",
+   "example": "Will he be sent to prison? — Yes, this is his second offense."
+  },
+  {
+   "term": "theory",
+   "translation": "nazariya",
+   "transcription": "/ˈθɪəri/",
+   "example": "Those men just developed an important new economic theory."
+  },
+  {
+   "term": "petroleum",
+   "translation": "neft",
+   "transcription": "/pəˈtroʊliəm/",
+   "example": "The enemy had stored supplies of petroleum in that area."
+  },
+  {
+   "term": "unite",
+   "translation": "birlashmoq",
+   "transcription": "/juˈnaɪt/",
+   "example": "The two companies should unite as soon as possible."
+  },
+  {
+   "term": "extent",
+   "translation": "daraja, hajm",
+   "transcription": "/ɪkˈstent/",
+   "example": "We still don't know the full extent of the damage."
+  },
+  {
+   "term": "horizon",
+   "translation": "ufq",
+   "transcription": "/həˈraɪzn/",
+   "example": "You can't see the tower from here; it's still beyond the horizon."
+  },
+  {
+   "term": "beacon",
+   "translation": "mayoq, signal manbai",
+   "transcription": "/ˈbiːkən/",
+   "example": "It may be the beacon in our lost aircraft."
+  },
+  {
+   "term": "grid",
+   "translation": "katakli to'r/chizma",
+   "transcription": "/ɡrɪd/",
+   "example": "To find out where you are on the map, look at the numbers on the grid."
+  },
+  {
+   "term": "amplify",
+   "translation": "kuchaytirmoq",
+   "transcription": "/ˈæmplɪfaɪ/",
+   "example": "The speaker's voice can't be heard in the back. — I can amplify it a little."
+  },
+  {
+   "term": "distort",
+   "translation": "buzib ko'rsatmoq",
+   "transcription": "/dɪˈstɔːrt/",
+   "example": "Whenever there are bad storms, our television picture is distorted."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq_single",
+   "prompt": "There is a rule against smoking in this building. You ___ smoke in this building.",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "must not"
+     },
+     {
+      "id": "b",
+      "text": "don't have to"
+     },
+     {
+      "id": "c",
+      "text": "can"
+     },
+     {
+      "id": "d",
+      "text": "might"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Qoida bilan taqiqlangan ish uchun *must not* ishlatiladi; *don't have to* esa zarurat yo'qligini bildiradi.",
+   "topic_tag": "modals"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Next February they ___ here for two years.",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "will have been working"
+     },
+     {
+      "id": "b",
+      "text": "work"
+     },
+     {
+      "id": "c",
+      "text": "will work"
+     },
+     {
+      "id": "d",
+      "text": "will be working"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Davomiylikni ta'kidlaydigan kelasi tugallangan davomli zamon: will have been + -ing.",
+   "topic_tag": "future-perfect-progressive"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Past unreal shart gapini to'ldiring (know).",
+   "payload": {
+    "text_template": "If he ___ known about the holiday, he would have reserved a room earlier.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "had"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "O'tgan zamon noreal shartda if-gap past perfect bo'ladi: If he had known...",
+   "topic_tag": "if-clauses"
+  },
+  {
+   "type": "true_false",
+   "prompt": "This sentence is punctuated correctly: \"His father, who is 65, won the race.\"",
+   "payload": {
+    "answer": true
+   },
+   "points": 1,
+   "explanation": "\"Who is 65\" — nonrestrictive ergash gap, u qo'shimcha ma'lumot beradi va ikki tomondan vergul bilan ajratiladi.",
+   "topic_tag": "adjective-clauses"
+  },
+  {
+   "type": "matching",
+   "prompt": "So'zlarni ma'nosi bilan moslang (4 darsning lug'atidan).",
+   "payload": {
+    "pairs": [
+     {
+      "left": "denomination",
+      "right": "pul birligining nominali"
+     },
+     {
+      "left": "grid",
+      "right": "katakli to'r/chizma"
+     },
+     {
+      "left": "resistance",
+      "right": "qarshilik"
+     },
+     {
+      "left": "obsolete",
+      "right": "eskirgan"
+     },
+     {
+      "left": "extent",
+      "right": "daraja, hajm"
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "Bu so'zlar 28-kitobning to'rt darsidan takrorlash uchun tanlangan.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "What did Al do while he was waiting for the train?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Waiting for the train, he read a book."
+     },
+     {
+      "id": "b",
+      "text": "While wait for the train, he read a book."
+     },
+     {
+      "id": "c",
+      "text": "He read a book wait for the train."
+     },
+     {
+      "id": "d",
+      "text": "He read a book waiting while the train."
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Payt ergash gapi participial iboraga qisqaradi: While he was waiting → Waiting for the train, ...",
+   "topic_tag": "participial-phrases"
+  },
+  {
+   "type": "ordering",
+   "prompt": "Chastota ifodasi bilan gapni to'g'ri tartibda tuzing.",
+   "payload": {
+    "items": [
+     {
+      "id": "w1",
+      "text": "The"
+     },
+     {
+      "id": "w2",
+      "text": "workers"
+     },
+     {
+      "id": "w3",
+      "text": "get"
+     },
+     {
+      "id": "w4",
+      "text": "paid"
+     },
+     {
+      "id": "w5",
+      "text": "twice"
+     },
+     {
+      "id": "w6",
+      "text": "a"
+     },
+     {
+      "id": "w7",
+      "text": "week"
+     }
+    ],
+    "correct_order": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "points": 1,
+   "explanation": "Chastota ifodasi (twice a week) gap oxirida keladi.",
+   "topic_tag": "frequency"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Homophone: to'g'ri so'zni yozing (sonlar yig'indisi).",
+   "payload": {
+    "text_template": "After adding those numbers, divide the ___ by 5.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "sum"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*Sum* — yig'indi; *some* esa \"bir oz\" degani. Ular bir xil aytiladi (homophones).",
+   "topic_tag": "homophones"
+  }
+ ]
+}

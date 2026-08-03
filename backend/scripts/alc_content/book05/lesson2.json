@@ -1,0 +1,292 @@
+{
+  "book": 5,
+  "lesson": 2,
+  "title": "Where can I get shampoo?",
+  "title_uz": "Shampunni qayerdan olsam bo'ladi?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Where can I get shampoo? — Shampunni qayerdan olsam bo'ladi?\n\nBu darsda hammom va do'kon buyumlari nomlarini, *there is / there are* qurilmasini, *some* va *any*, *a few / a little / a lot of / lots of* miqdor so'zlarini, 13–100 tartib sonlarini va imkoniyat ma'nosidagi *can* ni o'rganamiz.\n\n**Useful phrases:**\n- **No, I'm sorry.** — Yo'q, kechirasiz.\n- **make a cake** — tort pishirmoq"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 26 preview.mp3",
+      "transcript": "What's new in Lesson 2? New vocabulary. Nouns: barbershop, bathroom, birthday, brush, butter, comb, drugstore, face, grocery store, hair, haircut, mirror, pepper, pocket, razor, salt, shampoo, sink, soap, soup, subject, sugar, thing, toilet, toilet paper, tooth, teeth, toothbrush, toothpaste, topic, towel, washcloth. Verbs: brush, can, change, comb, dry, get, need to, rinse, shampoo, wash. Other words: a few, a little, a lot of, any, clean, dirty, lots of, only, some. Thirteenth to one hundredth."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Where can I get shampoo?\n\nBill safarga tayyorlanmoqda va kerakli buyumlarni sotib olmoqchi. Dialogni o'qing.\n\n**Jill:** Hi Bill, where are you going?\n**Bill:** Well, I need some things for my trip. Where can I buy shampoo?\n**Jill:** You can get it at the drugstore. I'm going there now. Do you want to come?\n**Bill:** Sure. Let's go.\n\n---\n\n**Jill:** You need shampoo for your trip, right?\n**Bill:** Yes. I also want some toothpaste, soap, a razor, and a toothbrush, too. What do you need?\n**Jill:** I need things for my hair. I need a small mirror, a brush, and a small comb to put in my pocket.\n**Bill:** Let's look over there.\n\n---\n\n**Jill:** I got my things. Did you get the things you needed?\n**Bill:** Yes, I got the shampoo, razor, toothbrush, toothpaste, and soap. Oh, I need some new towels for my bathroom, too.\n**Jill:** You need to go to the BX for towels."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 27 vocabulary.mp3",
+      "transcript": "Jill: Hi Bill, where are you going? Bill: Well, I need some things for my trip. Where can I buy shampoo? Jill: You can get it at the drugstore. I'm going there now. Do you want to come? Bill: Sure. Let's go. Jill: You need shampoo for your trip, right? Bill: Yes. I also want some toothpaste, soap, a razor, and a toothbrush, too. What do you need? Jill: I need things for my hair. I need a small mirror, a brush, and a small comb to put in my pocket."
+    },
+    {
+      "type": "text",
+      "md": "## Things for the bathroom\n\nHammom va yuvinish buyumlari:\n\n- **brush** — cho'tka\n- **comb** — taroq\n- **mirror** — oyna\n- **razor** — ustara\n- **shampoo** — shampun\n- **soap** — sovun\n- **toothbrush** — tish cho'tkasi\n- **toothpaste** — tish pastasi\n- **towel** — sochiq\n- **washcloth** — yuvinish latta/salfetkasi\n- **toilet paper** — hojatxona qog'ozi\n- **sink** — rakovina"
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "soap", "uz": "sovun"},
+        {"en": "towel", "uz": "sochiq"},
+        {"en": "mirror", "uz": "oyna"},
+        {"en": "comb", "uz": "taroq"},
+        {"en": "razor", "uz": "ustara"},
+        {"en": "toothbrush", "uz": "tish cho'tkasi"},
+        {"en": "shampoo", "uz": "shampun"},
+        {"en": "sink", "uz": "rakovina"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress patterns\n\nSo'zlardagi urg'uli bo'g'inni eshiting va takrorlang.\n\n- Birinchi bo'g'in urg'uli: **bar**bershop, **bath**room, **birth**day, **but**ter, **gro**cery, **hair**cut, **mir**ror, **pep**per, **su**gar, **tooth**brush, **wash**cloth\n- Ikkinchi bo'g'in urg'uli: sham**poo**\n\nGaplarda urg'u:\n1. Where are you **go**ing?\n2. Where can I **buy** sham**poo**?\n3. You can **get** it at the **drug**store.\n4. There is **soap** in the **bath**room."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 30 pronunciation.mp3",
+      "transcript": "Stress patterns. Listen: barbershop, bathroom, birthday, butter, grocery, haircut, mirror, pepper, shampoo, sugar, toothbrush, washcloth. Listen and repeat: Where are you going? Where can I buy shampoo? You can get it at the drugstore. I want to buy some toothpaste. There is soap in the bathroom. Those are clean towels."
+    },
+    {
+      "type": "audio",
+      "file": "ALC B5 L2.mp3",
+      "transcript": "Book 5 Lesson 2 pronunciation review. Where can I buy shampoo? You can get it at the drugstore. There is a washcloth on the sink. Are there towels in the bathroom? No, I'm sorry, we don't have any large ones. I have a little sugar and a few spoons."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using there + be\n\n*There is / There are* — biror joyda nimadir borligini bildiradi.\n\nThis is a bathroom. There are some things in the bathroom.\n- **There is** a toilet in the bathroom.\n- **There is** a sink in the bathroom.\n- **There is** a mirror on the wall.\n- **There is** a washcloth on the sink.\n\n**Savol:** BE fe'lini *there* dan oldinga chiqaring.\n- **Is there** a toilet in the bathroom? — Yes, there is. / No, there isn't.\n- **Are there** desks in the classroom? — Yes, there are.\n- **Is there** a calendar in the classroom? — No, there isn't.\n\n**Inkor:** There **isn't** a toilet in the bathroom."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Ordinal numbers 13th – 100th\n\nToday is November twenty-third. It's Marilyn's **nineteenth** birthday. Her friend Beth had her **eighteenth** birthday last month — October **thirtieth**. Sue's birthday is July **fourteenth**.\n\n- 13th **thirteenth**, 14th fourteenth, 15th fifteenth, 16th sixteenth, 17th seventeenth, 18th eighteenth, 19th nineteenth\n- 20th **twentieth**, 21st twenty-first, 22nd twenty-second, 23rd twenty-third, 24th twenty-fourth, 25th twenty-fifth\n- 30th **thirtieth**, 31st thirty-first, 40th fortieth, 50th fiftieth, 60th sixtieth, 70th seventieth, 80th eightieth, 90th ninetieth, 100th **one-hundredth**\n\n*Tartib sonlar sifat kabi ishlatiladi.* Bayramlar sanasi: New Year's Day — January 1st; Independence Day — July 4th; Halloween — October 31st; Christmas — December 25th; New Year's Eve — December 31st."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 33 vocabulary.mp3",
+      "transcript": "Listen and repeat the ordinal numbers. Thirteenth, fourteenth, fifteenth, sixteenth, seventeenth, eighteenth, nineteenth, twentieth, twenty-first, twenty-second, twenty-third, twenty-fourth, twenty-fifth, twenty-sixth, twenty-seventh, twenty-eighth, twenty-ninth, thirtieth, thirty-first, fortieth, fiftieth, sixtieth, seventieth, eightieth, ninetieth, one-hundredth."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using some and any\n\n**Some** — tasdiq gaplarda, **any** — inkor va savollarda ishlatiladi.\n\n- I have **some** towels. — I don't have **any** towels.\n- Do you have **some / any** towels? — Yes, I have **some**. / No, I don't have **any**.\n\nDo'kondagi suhbat:\n\n**Clerk:** May I help you?\n**Customer:** Do you have some large towels?\n**Clerk:** No, I'm sorry. We don't have any large ones.\n**Customer:** Well, are there any small towels?\n**Clerk:** Yes, we do have some small towels.\n**Customer:** Okay. I'll take five small towels, please."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 35 grammar.mp3",
+      "transcript": "Using some and any. Clerk: May I help you? Customer: Do you have some large towels? Clerk: No, I'm sorry. We don't have any large ones. Customer: Well, are there any small towels? Clerk: Yes, we do have some small towels. Customer: Okay. I'll take five small towels, please. I have some towels. I don't have any towels. Do you have some towels? Do you have any towels? Yes, I have some. No, I don't have any."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using a few, a little, a lot of, and lots of\n\n**Bill:** Excuse me. I want to buy **a few** toothbrushes.\n**Clerk:** We have **lots of** toothbrushes next to the toothpaste.\n**Bill:** I don't need any toothpaste, but is there any shampoo over there?\n**Clerk:** We have **a little** shampoo next to the soap.\n**Bill:** Good, I need **a lot of** soap, too. Thanks.\n\n**COUNT NOUNS** (sanaladigan otlar — books, dollars, days, oranges, languages, women, children):\n- **a few**, a lot of, lots of\n\n**NONCOUNT NOUNS** (sanalmaydigan otlar — beef, bread, coffee, rice, tea, food, work, music, time):\n- **a little**, a lot of, lots of"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "drugstore", "uz": "dorixona"},
+        {"en": "grocery store", "uz": "oziq-ovqat do'koni"},
+        {"en": "barbershop", "uz": "sartaroshxona"},
+        {"en": "haircut", "uz": "soch olish"},
+        {"en": "sugar", "uz": "shakar"},
+        {"en": "butter", "uz": "sariyog'"},
+        {"en": "salt", "uz": "tuz"},
+        {"en": "pepper", "uz": "qalampir"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Conversation in a grocery store\n\n**Jill:** Hi, Ann. How are you?\n**Ann:** Fine. I'm buying a few things to make a birthday cake for Evan.\n**Jill:** When's his birthday?\n**Ann:** On the fifteenth, next Monday. Can I help you?\n**Jill:** Today, I only need some salt, pepper, and soup. Do you have sugar at home?\n**Ann:** I have lots of sugar, but I don't have any milk.\n**Jill:** There's some milk over here. Do you need a little butter?\n**Ann:** Yes, I need some butter. I need a few eggs, too. Are there eggs over there?\n**Jill:** Yes, next to the butter.\n**Ann:** Okay. I got the things for the cake. Let's go.\n\n---\n\n**Ann:** Oh, no! This egg is bad. I need to change it.\n**Jill:** I'll go with you. What things are in a cake?\n**Ann:** Well, it's a chocolate cake. It has chocolate, sugar, a little salt, butter, milk, eggs, and a few other things.\n**Jill:** Good. Can I have some chocolate cake, too?"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 39 vocabulary.mp3",
+      "transcript": "Conversation in a grocery store. Jill: Hi, Ann. How are you? Ann: Fine. I'm buying a few things to make a birthday cake for Evan. Jill: When's his birthday? Ann: On the fifteenth, next Monday. Jill: Today, I only need some salt, pepper, and soup. Do you have sugar at home? Ann: I have lots of sugar, but I don't have any milk. Jill: There's some milk over here. Do you need a little butter? Ann: Yes, I need some butter. I need a few eggs, too."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: In the morning\n\nDaniel got up late this morning. He needs to leave in 10 minutes.\n\n1. He doesn't have time to shower. Daniel must **wash** at the sink.\n2. His face is dirty. **First**, he washes his face and hands with soap.\n3. **Next**, Daniel **rinses** his face and hands with clean water.\n4. **Then**, he **dries** his face and hands with a towel.\n5. **After that**, he puts some toothpaste on his toothbrush.\n6. Daniel **brushes** his teeth well. Every tooth must be clean.\n7. He **combs** his hair. He needs to get a haircut at the barbershop.\n8. Now Daniel needs to get dressed and leave. He doesn't want to be late to class.\n\n*Ertalabki tartib fe'llari: wash → rinse → dry → brush → comb → get dressed.*"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 41 vocabulary.mp3",
+      "transcript": "In the morning. Daniel got up late this morning. He needs to leave in 10 minutes. He doesn't have time to shower. Daniel must wash at the sink. His face is dirty. First, he washes his face and hands with soap. Next, Daniel rinses his face and hands with clean water. Then, he dries his face and hands with a towel. After that, he puts some toothpaste on his toothbrush. Daniel brushes his teeth well. Every tooth must be clean. He combs his hair. He needs to get a haircut at the barbershop. Now Daniel needs to get dressed and leave."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using can to express possibility\n\n*Can* imkoniyatni bildiradi — «mumkin, imkoni bor».\n\n**Josh:** Can I drive to Dallas from San Antonio?\n**Mike:** Yes, you can. You can drive to Dallas in five hours, or you can fly there in one hour.\n**Josh:** Can I drive to Los Angeles, too?\n**Mike:** Well, you can drive there, but you need three days. You can fly to L.A. in four hours.\n**Josh:** Can I drive to Honolulu?\n**Mike:** No, you can't drive there from San Antonio. You can only fly there."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask and answer questions with *can*. Do'kon, bank, sartaroshxona haqida savol-javob qiling: qayerdan nima olish mumkin?",
+      "reference": "A: Where can I get shampoo? B: You can get it at the BX. A: Can I go in a bank on Saturday? B: No, you can't. The bank is closed on Saturday. A: Where can I get a haircut? B: You can get a haircut at the barbershop."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topics of paragraphs\n\nA paragraph has sentences about the same thing, **subject**, or **topic**. A paragraph can be long or short — a few sentences, or many sentences — but it must be about one topic. That subject is in a **topic sentence**.\n\nMisol paragraf:\n\n*There are four seasons in a year. The months of the winter season are December, January, and February. March, April, and May are the months of spring. The months of the summer season are June, July, and August. September, October, and November are autumn months.*\n\nBu paragrafning mavzusi — **four seasons**.\n\n*Har paragrafni o'qib, uning asosiy mavzusini toping.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "toothpaste", "uz": "tish pastasi"},
+        {"en": "bathroom", "uz": "hammom"},
+        {"en": "mirror", "uz": "oyna"},
+        {"en": "birthday", "uz": "tug'ilgan kun"},
+        {"en": "dirty", "uz": "iflos"},
+        {"en": "clean", "uz": "toza"},
+        {"en": "brush", "uz": "cho'tka"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Word skills — same or opposite\n\nSo'zlar bir xil (S — same) yoki qarama-qarshi (O — opposite) ma'noli bo'lishi mumkin.\n\n- dirty / clean — **opposite**\n- mess hall / dining hall — **same**\n- headphones / headset — **same**\n- sick / well — **opposite**\n- bad / good — **opposite**\n- old / young — **opposite**\n- long / short — **opposite**\n- quiz / test — **same**\n\nBir xil ma'noli so'zlar: start = **begin**, big = **large**, every = **all**, talk = **speak**, select = **choose**, pants = **trousers**, base = **post**, a lot = **lots of**, father = **dad**, quiz = **test**."
+    },
+    {
+      "type": "writing",
+      "prompt": "Alphabetize these groups of words and write them in order. So'zlarni alifbo tartibida yozing: (1) toothbrush, face, rinse, brush, sugar; (2) mirror, bathroom, dry, comb, towel; (3) shampoo, change, haircut, pepper, dirty."
+    }
+  ],
+  "vocab": [
+    {"term": "shampoo", "translation": "shampun", "transcription": "/ʃæmˈpuː/", "example": "Where can I buy shampoo?"},
+    {"term": "soap", "translation": "sovun", "transcription": "/soʊp/", "example": "He washes his face with soap."},
+    {"term": "towel", "translation": "sochiq", "transcription": "/ˈtaʊəl/", "example": "Are there towels in the bathroom?"},
+    {"term": "toothbrush", "translation": "tish cho'tkasi", "transcription": "/ˈtuːθbrʌʃ/", "example": "I want to buy a few toothbrushes."},
+    {"term": "toothpaste", "translation": "tish pastasi", "transcription": "/ˈtuːθpeɪst/", "example": "He puts toothpaste on his toothbrush."},
+    {"term": "mirror", "translation": "oyna", "transcription": "/ˈmɪrər/", "example": "There is a mirror on the wall."},
+    {"term": "comb", "translation": "taroq", "transcription": "/koʊm/", "example": "He combs his hair with a comb."},
+    {"term": "razor", "translation": "ustara", "transcription": "/ˈreɪzər/", "example": "I got the shampoo, razor, and soap."},
+    {"term": "sink", "translation": "rakovina", "transcription": "/sɪŋk/", "example": "Daniel must wash at the sink."},
+    {"term": "bathroom", "translation": "hammom", "transcription": "/ˈbæθruːm/", "example": "There is a toilet in the bathroom."},
+    {"term": "drugstore", "translation": "dorixona", "transcription": "/ˈdrʌɡstɔːr/", "example": "You can get it at the drugstore."},
+    {"term": "grocery store", "translation": "oziq-ovqat do'koni", "transcription": "/ˈɡroʊsəri stɔːr/", "example": "Ann is buying a few things at the grocery store."},
+    {"term": "barbershop", "translation": "sartaroshxona", "transcription": "/ˈbɑːrbərʃɑːp/", "example": "He needs to get a haircut at the barbershop."},
+    {"term": "haircut", "translation": "soch olish", "transcription": "/ˈherkʌt/", "example": "He needs to get a haircut."},
+    {"term": "sugar", "translation": "shakar", "transcription": "/ˈʃʊɡər/", "example": "I have lots of sugar."},
+    {"term": "butter", "translation": "sariyog'", "transcription": "/ˈbʌtər/", "example": "Do you need a little butter?"},
+    {"term": "clean", "translation": "toza", "transcription": "/kliːn/", "example": "Every tooth must be clean."},
+    {"term": "dirty", "translation": "iflos", "transcription": "/ˈdɜːrti/", "example": "His face is dirty."},
+    {"term": "rinse", "translation": "chayqamoq", "transcription": "/rɪns/", "example": "Daniel rinses his face with clean water."},
+    {"term": "brush", "translation": "cho'tkalamoq; cho'tka", "transcription": "/brʌʃ/", "example": "Daniel brushes his teeth well."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Where can Bill buy shampoo?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "At the drugstore"},
+          {"id": "b", "text": "At the barbershop"},
+          {"id": "c", "text": "At the bank"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Jill aytadi: «You can get it at the drugstore» — dorixonadan.",
+      "topic_tag": "shopping"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with there is or there are.",
+      "payload": {
+        "text_template": "___ a washcloth on the sink, and ___ some towels next to it.",
+        "blanks": [
+          {"id": 1, "accepted": ["There is", "there is", "There's", "there's"], "case_sensitive": false},
+          {"id": 2, "accepted": ["there are", "There are"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Birlik ot bilan *there is*, ko'plik ot bilan *there are* ishlatiladi.",
+      "topic_tag": "there-be"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct word: We don't have ___ large towels.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "some"},
+          {"id": "b", "text": "any"},
+          {"id": "c", "text": "a little"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Inkor gaplarda *any* ishlatiladi.",
+      "topic_tag": "some-any"
+    },
+    {
+      "type": "true_false",
+      "prompt": "We use *a little* with noncount nouns like sugar and coffee.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: *a little* sanalmaydigan otlar bilan, *a few* sanaladigan otlar bilan keladi.",
+      "topic_tag": "quantifiers"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the holidays with their dates.",
+      "payload": {
+        "pairs": [
+          {"left": "New Year's Day", "right": "January 1st"},
+          {"left": "Independence Day", "right": "July 4th"},
+          {"left": "Halloween", "right": "October 31st"},
+          {"left": "Christmas", "right": "December 25th"},
+          {"left": "New Year's Eve", "right": "December 31st"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bayram sanalari tartib son bilan aytiladi: January first, July fourth va h.k.",
+      "topic_tag": "ordinal-numbers"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put Daniel's morning actions in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "washes his face"},
+          {"id": "w2", "text": "rinses his hands"},
+          {"id": "w3", "text": "dries his face"},
+          {"id": "w4", "text": "brushes his teeth"},
+          {"id": "w5", "text": "combs his hair"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Matndagi tartib: wash → rinse → dry → brush teeth → comb hair.",
+      "topic_tag": "daily-routine"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What is the topic of this paragraph? \"There are four seasons in a year. The months of the winter season are December, January, and February. March, April, and May are the months of spring...\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the months"},
+          {"id": "b", "text": "summer"},
+          {"id": "c", "text": "four seasons"},
+          {"id": "d", "text": "one year"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Paragraf yilning to'rt fasli haqida — topic: four seasons.",
+      "topic_tag": "reading-topic"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the ordinal number in words: 30th.",
+      "payload": {
+        "text_template": "Her birthday was October ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["thirtieth", "30th"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "30th — thirtieth.",
+      "topic_tag": "ordinal-numbers"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "book": 23,
+  "lesson": 1,
+  "title": "Topics in Science",
+  "title_uz": "Fanga oid mavzular",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Topics in Science\n\nIn this lesson you will learn what matter is and how it changes state, what the atmosphere is made of, how to use present and past participles as adjectives, and how to ask for and report information.\n\n**Bu darsda:** modda (*matter*) va uning uch holati, atom va molekula tushunchalari, atmosfera qatlamlari, sifat vazifasidagi sifatdoshlar (*broken window*, *flashing lights*) hamda savol ohangi o'rganiladi.\n\n### Language function\nSeek and report information - ma'lumot so'rash va uni yetkazish.\n\n- **A:** Did you enjoy your trip?\n- **B:** Yes, it was wonderful.\n- **A:** How long did you stay?\n- **B:** We stayed for two weeks.\n- **A:** Had you been there before?\n- **B:** No, it was my first visit.\n\n### Grammar structures\n- Please report any **broken** office equipment.\n- There's been an **increasing** amount of time-off requests.\n- The guards discovered a weapon **hidden** in a man's suitcase.\n- Where was she born? What did she study?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: States of matter\n\nRocks, wood, water, and even air are different **forms** of what scientists call **matter**. In fact, everything consists of matter. There are many forms of matter, but only three primary **states**: solids, liquids, and gases. These are easy to recognize. We can see and touch **solids** and liquids. Some examples of solids are glass, plastic, and iron. Examples of liquids are milk, gasoline, and coffee. **Gases** can't be easily seen, but we can often feel them. For example, we can feel air, which is a mixture of gases, moving on windy days.\n\nWe know that solids, liquids, and gases have weight. Therefore, we can say that matter has weight. Also, matter fills up **space**, or any empty area available. The amount of space **occupied** by matter is called **volume**. Volume can be measured in different ways. The volume of a solid can usually be determined by measuring the solid's shape. The volume of a liquid can be determined by the size of the container it's in. Determining the volume of a gas is more complicated since gas volume is strongly affected by temperature and pressure.\n\n**Izoh:** *Matter* - modda. Uning uchta asosiy holati bor: *solid* (qattiq), *liquid* (suyuq) va *gas* (gaz). *Volume* - hajm, ya'ni modda egallagan bo'shliq miqdori.\n\n### True or false?\n1. There is only one form of matter. - **False**\n2. The three states of matter are difficult to recognize. - **False**\n3. Space is another name for an empty area. - **True**\n4. Everything is made up of matter. - **True**\n5. The amount of space that matter fills is called weight. - **False** (it is called volume)\n6. Solids and gases are states of matter. - **True**\n7. Volume can be measured in the same way for all states of matter. - **False**\n\n### Word practice\n- The three states of matter are **solids**, liquids, and **gases**.\n- Water and wood are different **forms** of matter.\n- There is no **space** in the classroom for another desk.\n- My lunch **consists of** a sandwich and an apple.\n- All substances consist of **matter**.\n- Several businesses **occupy** that office building.\n- Ice is the solid **state** of water.\n- The **volume** of a box can be measured by multiplying its length by width by height."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "matter", "uz": "modda"},
+        {"en": "state", "uz": "holat"},
+        {"en": "solid", "uz": "qattiq jism"},
+        {"en": "gas", "uz": "gaz"},
+        {"en": "volume", "uz": "hajm"},
+        {"en": "space", "uz": "bo'shliq, fazo"},
+        {"en": "occupy", "uz": "egallamoq"},
+        {"en": "form", "uz": "shakl, ko'rinish"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Components of matter\n\nWe know that matter exists in many different forms, but what is matter composed of?\n\n### Elements\n**Elements** are basic substances made up of only one type of atom. So far, scientists have discovered 118 elements. *Examples:* oxygen and hydrogen (gases), gold and copper (solids), mercury (liquid).\n\n### Atoms\n**Atoms** are the smallest parts of elements that can exist alone. An atom is made of several types of smaller particles called protons, neutrons, and electrons.\n\n### Molecules\n**Molecules** are combinations of two or more atoms from one or more elements. *Examples:* a hydrogen molecule = two hydrogen atoms; a water molecule = two hydrogen atoms + one oxygen atom.\n\n### Particles\n**Particles** are tiny components of matter, including molecules and atoms.\n\n### Changing state\nMatter can be **converted** from one state to another through the action of heat or cold. When a solid becomes very hot, its molecules move faster and faster until it turns into a liquid. If the temperature of a liquid is raised high enough, the liquid becomes a gas.\n\nWater is a substance which we can easily change from one state to another. If we freeze water, it converts to a solid called ice. Unlike most other liquids, water **expands** when it freezes, so ice **occupies** more space than liquid water. When we add heat to ice, it **melts** into water. If we increase the heat, water boils and turns into a gas called **steam**.\n\n**Izoh:** Element - bir xil atomlardan tashkil topgan sodda modda; molekula - ikki yoki undan ortiq atom birikmasi. Issiqlik yoki sovuq ta'sirida modda bir holatdan boshqasiga o'tadi.\n\n### Question and answer practice\n- **What happens to water when it boils?** - It becomes steam.\n- **How can we convert matter from one state to another?** - Add heat or cold.\n- **What does ice cream do if we leave it in the sun?** - It melts.\n- **What's a hydrogen molecule composed of?** - It's made of two hydrogen atoms.\n- **What happens to water when it freezes?** - It expands beyond its usual size."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Present and past participles as adjectives\n\n**Memo - To: All Employees. From: Mrs. Smith**\n\n1. Please remember to report **broken** office equipment to supervisors immediately. We will collect and recycle **damaged** and **worn out** equipment next week.\n2. A **growing** number of people have been complaining about the smell of **spoiling** food in the lunch room. Please be sure to throw away old food.\n3. There has been an **increasing** amount of time-off requests lately. Remember to check with your supervisor at least two weeks before your **planned** vacation to avoid schedule problems.\n\n### The rule\n- Past participles (*-ed* or the irregular verb form) and present participles (*-ing* form) can be used as adjectives **before** nouns.\n- **Past participle:** the window that was broken -> the **broken** window. It comes from passive or perfect verbs and shows that something has been completed.\n- **Present participle:** the lights which are flashing -> the **flashing** lights. It comes from progressive verbs and shows something happening at the current time.\n- Shorten the clause and move the participle before the noun. The noun receives the main stress: *planned **leave***.\n\n**Izoh:** O'tgan zamon sifatdoshi ish-harakat **bajarilib bo'lganini** (broken window - singan deraza), hozirgi zamon sifatdoshi esa harakat **davom etayotganini** (flashing lights - chaqnayotgan chiroqlar) bildiradi.\n\n### Shorten the phrase\n- the keys that were lost -> the **lost** keys\n- our guests who have been invited -> our **invited** guests\n- an apartment that has been furnished -> a **furnished** apartment\n- a recruit who has qualified -> a **qualified** recruit\n- some newspapers which were torn up -> some **torn up** newspapers\n- the child who was sleeping -> the **sleeping** child\n- the water that is boiling -> the **boiling** water\n- a business strategy that is developing -> a **developing** business strategy\n- the sun that is rising -> the **rising** sun\n\n### Choose the right participle\n1. The children tried to catch the **falling** leaves before they hit the ground.\n2. Put the **frozen** food away as soon as you get home from the grocery store.\n3. Twenty years after the crime, police caught the **escaped** criminal.\n4. The weather forecaster said to watch out for rapidly **changing** weather.\n5. Add potatoes to the **boiling** water and continue to cook for 20 minutes.\n6. Firefighters are putting water on the **burning** house to put the fire out.\n7. The **elected** official was chosen because of his years of public service.\n8. The **attacking** army rushed forward while the enemy soldiers prepared their defense."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "element", "uz": "element, sodda modda"},
+        {"en": "atom", "uz": "atom"},
+        {"en": "molecule", "uz": "molekula"},
+        {"en": "particle", "uz": "zarra"},
+        {"en": "convert", "uz": "aylantirmoq"},
+        {"en": "melt", "uz": "erimoq"},
+        {"en": "expand", "uz": "kengaymoq"},
+        {"en": "steam", "uz": "bug'"},
+        {"en": "tiny", "uz": "juda kichkina"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The Nobel Prizes\n\nRead the text and find the main idea of each of the first three paragraphs.\n\nThe Nobel Prizes are among the most respected awards in the world. The goal of the awards is to honor the people who have given the greatest benefits to the world in the preceding year in the fields of physics, chemistry, medicine, literature, and peace. But the committee which selects the people to award does not have an uncomplicated responsibility. It is so difficult, in fact, that there are two major controversies about the selection results. These controversies are over who is selected and for what the person is selected.\n\nThe primary controversy concerns who won an award. There are two reasons people argue over this. Some are dissatisfied when they think a particular winner did not truly earn a prize because that person did not contribute enough to the accomplishment. In addition, they argue that someone who merited a prize was not selected. For example, Albert Einstein never received a Nobel Prize for what some scientists say are the greatest scientific discoveries in history: the General and Special Theories of Relativity.\n\nIn addition, there is the second controversy about which benefits given to the world are the most useful. Some people say too many prizes have been awarded for discoveries and not enough for inventions, even though many devices have been created that benefit the world greatly. For example, Thomas Edison, the inventor of the light bulb, the record player, and the motion picture camera - certainly beneficial inventions - never won a prize.\n\nIn the end, despite the controversies, the Nobel Prizes still rightfully bring extraordinary attention and honor to extraordinary people.\n\n### Four scientists have won two Nobel Prizes\n1. **Marie Curie** - Chemistry 1903 and Physics 1911\n2. **Linus Pauling** - Chemistry 1954 and Peace 1962\n3. **John Bardeen** - Physics 1956 and 1972\n4. **Frederick Sanger** - Chemistry 1958 and 1980\n\n**Izoh:** *Controversy* - kuchli tortishuv, kelishmovchilik. *Extraordinary* - g'ayrioddiy, alohida. Matnda mukofot kimga va nima uchun berilishi haqidagi ikki bahs tasvirlangan."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The atmosphere\n\nThe **atmosphere** is like a blanket of air which **surrounds** the earth and separates the earth from **space**. The atmosphere consists mostly of **nitrogen** and **oxygen**, but there are other gases present, such as **hydrogen** and **carbon dioxide**. It also contains a large amount of water **vapor**, a gas which has **evaporated** from oceans, lakes, and rivers on the earth. Water vapor is visible as clouds or fog.\n\nThe lowest **layer** of the atmosphere reaches an **altitude** of about 10 kilometers (6 miles) above the earth. This layer is the richest in oxygen, which is essential for life. People and animals **inhale** oxygen when they breathe. They **exhale** carbon dioxide, which plants use to grow.\n\nThe lowest layer of the atmosphere is also the heaviest. Although we can't feel it, air in the atmosphere **presses** down on every living thing. The weight of the air is called **atmospheric** pressure. More pressure is **exerted** at the lowest part of the atmosphere, which is at **sea level**.\n\n**Izoh:** Atmosfera - yerni o'rab turgan havo qatlami. Eng past qatlam eng og'ir bo'lgani uchun bosim dengiz sathida eng yuqori bo'ladi.\n\n### Answer the questions\n1. **Where does the atmosphere exert the most pressure?** - At sea level, in the lowest part of the atmosphere.\n2. **What form does water take when it evaporates?** - It becomes water vapor, a gas.\n3. **When people and animals breathe, what do they exhale?** - They exhale carbon dioxide.\n4. **Which gases does the atmosphere mostly consist of?** - Nitrogen and oxygen.\n5. **What separates the earth from space?** - The atmosphere.\n6. **What do we call the measurement of height above sea level?** - Altitude.\n7. **Which two words are what we do when we breathe?** - Inhale and exhale.\n\n### Choose the best word\n1. We just built a fence which **surrounds** the backyard.\n2. **Press** the button to make the elevator come to our floor.\n3. Not very many people have traveled into **space**.\n4. Mr. Jones **exerted** his influence to get the officials to accept the agreement."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "atmosphere", "uz": "atmosfera"},
+        {"en": "oxygen", "uz": "kislorod"},
+        {"en": "layer", "uz": "qatlam"},
+        {"en": "altitude", "uz": "balandlik"},
+        {"en": "vapor", "uz": "bug'"},
+        {"en": "vacuum", "uz": "vakuum, havosiz bo'shliq"},
+        {"en": "surround", "uz": "o'rab turmoq"},
+        {"en": "barometer", "uz": "barometr"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: What did they find packed in the man's suitcase?\n\n**Breaking news: Security guards discover a weapon hidden in a man's suitcase**\n\nNEW YORK - Airport security kept passengers **waiting** several hours for their flight after security found a pistol **hidden** in one man's carry-on baggage. The man had left the bag **unattended** in the middle of the airport when a security guard noticed the bag and inspected it. When the man was taken in to be questioned, security personnel caught him **carrying** several false passports. Security personnel believe that this man may be involved in an international crime organization.\n\n### The rule\nAfter the verbs **discover, keep, find, catch,** and **leave** + an object, use a present participle (*-ing* form) or a past participle (*-ed* or irregular form) to give important additional information about the object.\n\n- The **present participle** is used when the object performs an action (active): *They caught him **carrying** false passports.*\n- The **past participle** is used when the object receives an action (passive): *They found a pistol **hidden** in his bag.*\n\n**Izoh:** Bu qurilishda sifatdosh predmet haqida qo'shimcha ma'lumot beradi. Agar predmet harakatni o'zi bajarsa - *-ing*, agar harakat unga nisbatan bajarilgan bo'lsa - *-ed* shakli ishlatiladi.\n\n### Make sentences\n1. Did you leave the car **running** in the garage?\n2. We shouldn't keep our driver **waiting**.\n3. Don't let me catch you **sleeping** on guard duty.\n4. My wife found our cat **locked** in a truck.\n5. Police discovered the stolen equipment **hidden** in our basement.\n\n### US Navy SEAL training\nSEAL training leaves SEAL trainees **wondering** if they will ever finish successfully. Endless rubber boat drills, PT, and other physical activities keep trainees **moving** for 22 to 24 hours each day. The training leaves the trainees so **exhausted** that sleep is all they want. However, if their instructors catch them **falling** asleep, the instructors may keep them **lying** in cold ocean water as a punishment. SEAL trainees have to push themselves under extreme conditions and keep any weaknesses **hidden**. Trainees soon discover themselves **becoming** extremely tough, yet they also find themselves **asking**, \"How badly do I want to be a US Navy SEAL?\""
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Experiment - Making a barometer\n\nAtmospheric pressure can be measured with a device called a **barometer**. Barometers are used in weather forecasting because different types of weather can be predicted by low or high atmospheric pressure: low pressure indicates rainy or windy weather; high pressure indicates dry or cold weather. Because atmospheric pressure decreases the higher in the atmosphere we go above sea level, barometers can also be used to show **altitude**.\n\nAn important component of a barometer is a **vacuum**. A vacuum **exists** when as much air as possible is removed from a container. A vacuum causes the air pressure inside a container to be lower than the air pressure outside. This condition allows changes in air pressure to be easily observed and measured.\n\nIn this experiment you will be making a type of aneroid, or dry, barometer. The vacuum in an aneroid barometer is in an air-tight metal box fitted with a flexible top. A pointer attached to the top of the box moves up and down on a gauge to show changes in air pressure.\n\n### Materials\n- scissors, tape, rubber band\n- balloon, glass jar\n- plastic drinking straw\n- sheet of white paper, pen or marker\n\n### Steps\n1. Blow up the balloon to stretch it. Then let the air out. Next, cut the balloon in half. Keep the top half, and throw away the piece with the neck.\n2. Stretch the balloon over the mouth of the jar. Put the rubber band around it to make the jar as airtight as possible. This will approximate a vacuum. Then tape the straw to the balloon lid.\n3. Tape a piece of paper on the wall behind the jar. Each day, mark where the edge of the straw sits, and take notes on the weather.\n\n**Izoh:** Tajribada shisha bankaning ichida vakuumga yaqin holat hosil qilinadi. Havo bosimi o'zgarganda shar cho'ziladi yoki bosiladi va somon nayning uchi pastga yoki yuqoriga siljiydi.\n\n### Vocabulary check\n1. The screws for this birdhouse are so **tiny** I'm afraid I'll lose them.\n2. A **barometer** measures air pressure.\n3. **Atmospheric** pressure decreases as altitude increases.\n4. **Molecules** are composed of two or more atoms.\n5. Breathe in and hold your breath. Count to five. Then **exhale**.\n6. You can't use that dressing room because it's **occupied**.\n7. The cake has three **layers** with chocolate between each one.\n8. Dinosaurs **existed** a long time ago."
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: Review of question intonation\n\n### Yes/no questions\nYes/no questions use a **rising** intonation at the end. Responses use a **falling** intonation.\n\n- **A:** Have you ever been stationed in Korea?\n- **B:** Yes, I have.\n- **A:** Does anyone have any questions?\n- **B:** Yes, I have two questions.\n- **A:** Was Mr. Bowling a strict instructor?\n- **B:** Yes, he had us work very hard.\n- **A:** Excuse me. Could you help me with this exercise?\n- **B:** I'd be happy to.\n- **A:** Did you enjoy your trip to Canada?\n- **B:** Yes, I did.\n\n### Information questions\nInformation questions use a **falling** intonation at the end. Responses also fall.\n\n- **A:** Who will give the briefing today?\n- **B:** Captain Kelly.\n- **A:** When is the Commandant's Call?\n- **B:** Next Friday at 1400.\n- **A:** What happened to Lieutenant Jefferson yesterday?\n- **B:** She twisted her ankle.\n- **A:** How often should I replace the oil in my car?\n- **B:** Every 3 months or 3,000 miles.\n- **A:** Which type of transportation do you prefer?\n- **B:** I like to travel by train.\n\n**Izoh:** *Yes/no* savollarida ovoz oxirida **ko'tariladi**, so'roq so'zli savollarda esa **pasayadi**. Javoblarda ovoz doim pasayadi.\n\n### From answers to questions\nHere are the answers about a famous scientist: 1. Marie Curie 2. 1867-1934 3. Poland 4. scientist. What are the questions?\n\n- **Where** was she born?\n- **Which branches of science did** she study?\n- **How has** her work **influenced** science today?\n- **Who was** Pierre Curie?\n- **What happened** to the Curies in 1903?\n- **Who influenced** her to get her education?\n\n### Unscramble to make questions\n1. How long have you been studying English?\n2. Which language is the hardest one to learn?\n3. How many brothers and sisters do you have?\n4. What kind of sports are you able to play?\n5. Who got you interested in your career?\n6. What do you like to do in your free time?\n7. Which countries have you traveled to?\n8. Where else would you like to visit?"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Dialogs: Seeking and reporting information. Pick a topic for the class to question you about, then answer their questions in full sentences. Topics: my favorite sports, my family/career, my favorite foods, my hobbies, a person I admire, a place I would like to visit, my last vacation, a famous person in history, the history of my country, the qualities of a good friend or leader. Sinfdoshlaringiz sizga savol beradi - *Did you enjoy your trip? When did you go? How long did you stay? Why did you choose that place?* Siz to'liq gap bilan javob bering, so'ng eshitganingizni boshqa juftlikka qayta hikoya qilib bering.",
+      "reference": "Ask me about my last trip to Mexico. - Did you enjoy your trip? - Yes, I did. It was wonderful. - When did you go? - I went last summer, in July. - How long did you stay? - I stayed for two weeks. - Had you been there before? - No, it was my first visit. - Which places in Mexico did you visit? - I visited Mexico City and the beaches near Cancun. - Why did you choose Mexico? - Because I wanted to see the old pyramids and practice my Spanish."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Working with a diagram and reading faster\n\n### Working with a diagram\nDiagramma bilan ishlaganda avval sarlavhani, keyin belgilar (strelkalar) yo'nalishini o'qing. Quyidagi savollar uglerod aylanishi diagrammasiga tegishli.\n\n1. Does the diagram show that the atmosphere and the oceans exchange carbon dioxide? - **Yes**\n2. Does the diagram show cities releasing carbon into the oceans? - **No**\n3. Is it clear from this diagram that clouds, rain, and snow take in carbon dioxide? - **No**\n4. Deforestation by fire releases CO2 into the atmosphere. - **Yes**\n5. Burning trees do not release carbon or carbon dioxide. - **False**\n6. Dead plants and animals mostly absorb carbon from the atmosphere. - **False**\n7. Name three things that release carbon in some form. - burning trees, cities and factories, dead plants and animals.\n\n### Reading faster for better comprehension\nTez o'qishda har bir so'zga to'xtamang; asosiy fikrni ilg'ashga harakat qiling. Quyidagi savollar avtohalokat haqidagi matnga tegishli.\n\n1. Major Morgan was very glad that he **used a seat belt**.\n2. The highway **wasn't usually very busy**.\n3. **Looking away from the road** caused his accident.\n4. His truck was in pieces because it had **turned over two-and-a-half times**.\n5. The major **ended up hanging from his seat belt**.\n6. His accident caused **a traffic jam**.\n7. He was surprised **he was alive**.\n8. He could not open the doors of the truck. - **True**\n9. The truck would be easy to repair after the accident. - **False**\n10. Major Morgan says the seat belt saved his life. - **True**"
+    }
+  ],
+  "vocab": [
+    {"term": "matter", "translation": "modda", "transcription": "/ˈmætər/", "example": "In fact, everything consists of matter."},
+    {"term": "state", "translation": "holat", "transcription": "/steɪt/", "example": "There are only three primary states of matter."},
+    {"term": "solid", "translation": "qattiq jism", "transcription": "/ˈsɑːlɪd/", "example": "Some examples of solids are glass, plastic, and iron."},
+    {"term": "gas", "translation": "gaz", "transcription": "/ɡæs/", "example": "Air is a mixture of gases."},
+    {"term": "volume", "translation": "hajm", "transcription": "/ˈvɑːljuːm/", "example": "The amount of space occupied by matter is called volume."},
+    {"term": "space", "translation": "bo'shliq, fazo", "transcription": "/speɪs/", "example": "There is no space in the classroom for another desk."},
+    {"term": "occupy", "translation": "egallamoq", "transcription": "/ˈɑːkjupaɪ/", "example": "Several businesses occupy that office building."},
+    {"term": "element", "translation": "element, sodda modda", "transcription": "/ˈelɪmənt/", "example": "So far, scientists have discovered 118 elements."},
+    {"term": "atom", "translation": "atom", "transcription": "/ˈætəm/", "example": "Atoms are the smallest parts of elements that can exist alone."},
+    {"term": "molecule", "translation": "molekula", "transcription": "/ˈmɑːlɪkjuːl/", "example": "A water molecule is two hydrogen atoms plus one oxygen atom."},
+    {"term": "particle", "translation": "zarra", "transcription": "/ˈpɑːrtɪkl/", "example": "Particles are tiny components of matter."},
+    {"term": "convert", "translation": "aylantirmoq, o'zgartirmoq", "transcription": "/kənˈvɜːrt/", "example": "Matter can be converted from one state to another."},
+    {"term": "melt", "translation": "erimoq", "transcription": "/melt/", "example": "When we add heat to ice, it melts into water."},
+    {"term": "expand", "translation": "kengaymoq, hajmi ortmoq", "transcription": "/ɪkˈspænd/", "example": "Water expands when it freezes."},
+    {"term": "atmosphere", "translation": "atmosfera", "transcription": "/ˈætməsfɪr/", "example": "The atmosphere separates the earth from space."},
+    {"term": "surround", "translation": "o'rab turmoq", "transcription": "/səˈraʊnd/", "example": "The atmosphere is like a blanket of air which surrounds the earth."},
+    {"term": "layer", "translation": "qatlam", "transcription": "/ˈleɪər/", "example": "The lowest layer of the atmosphere is also the heaviest."},
+    {"term": "altitude", "translation": "balandlik (dengiz sathidan)", "transcription": "/ˈæltɪtuːd/", "example": "The lowest layer reaches an altitude of about 10 kilometers."},
+    {"term": "evaporate", "translation": "bug'lanmoq", "transcription": "/ɪˈvæpəreɪt/", "example": "Water vapor has evaporated from oceans, lakes, and rivers."},
+    {"term": "barometer", "translation": "barometr", "transcription": "/bəˈrɑːmɪtər/", "example": "Atmospheric pressure can be measured with a barometer."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "The amount of space occupied by matter is called ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "weight"},
+          {"id": "b", "text": "volume"},
+          {"id": "c", "text": "state"},
+          {"id": "d", "text": "layer"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Matnda aytilishicha, modda egallagan bo'shliq miqdori *volume* (hajm) deb ataladi. *Weight* - og'irlik.",
+      "topic_tag": "matter"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Unlike most other liquids, water expands when it freezes, so ice occupies more space than liquid water.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Suv muzlaganda kengayadi, shuning uchun muz suyuq suvdan ko'proq joy egallaydi.",
+      "topic_tag": "matter"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence about the atmosphere.",
+      "payload": {
+        "text_template": "The atmosphere consists mostly of nitrogen and ___.",
+        "blanks": [{"id": 1, "accepted": ["oxygen"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Atmosfera asosan azot (*nitrogen*) va kisloroddan (*oxygen*) iborat.",
+      "topic_tag": "atmosphere"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English science words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "molecule", "right": "molekula"},
+          {"left": "layer", "right": "qatlam"},
+          {"left": "altitude", "right": "balandlik"},
+          {"left": "melt", "right": "erimoq"},
+          {"left": "surround", "right": "o'rab turmoq"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning modda va atmosfera mavzularidagi asosiy lug'atidan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence with a past participle.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The guards"},
+          {"id": "w2", "text": "discovered"},
+          {"id": "w3", "text": "a weapon"},
+          {"id": "w4", "text": "hidden"},
+          {"id": "w5", "text": "in a man's suitcase"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "*Discover* + object + past participle qurilishi: qurol yashirilgan (harakat unga nisbatan bajarilgan), shuning uchun *hidden*.",
+      "topic_tag": "participles"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Twenty years after the crime, police caught the ___ criminal.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "escaping"},
+          {"id": "b", "text": "escaped"},
+          {"id": "c", "text": "escape"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Jinoyatchi allaqachon qochib ketgan - harakat tugagan, shuning uchun o'tgan zamon sifatdoshi *escaped* ishlatiladi.",
+      "topic_tag": "participles"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct participle form of the verb in brackets (freeze).",
+      "payload": {
+        "text_template": "Put the ___ food away as soon as you get home from the grocery store.",
+        "blanks": [{"id": 1, "accepted": ["frozen"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ovqat muzlatilgan holatda - tugallangan harakat, shuning uchun *frozen* (freeze fe'lining noto'g'ri o'tgan zamon sifatdoshi).",
+      "topic_tag": "participles"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which device measures atmospheric pressure and can also show altitude?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a vacuum"},
+          {"id": "b", "text": "a barometer"},
+          {"id": "c", "text": "a molecule"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Barometr havo bosimini o'lchaydi; bosim balandlik oshgani sari kamayganligi uchun u balandlikni ham ko'rsatishi mumkin.",
+      "topic_tag": "atmosphere"
+    }
+  ]
+}

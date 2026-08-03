@@ -1,0 +1,516 @@
+{
+  "book": 17,
+  "lesson": 4,
+  "title": "Electricity",
+  "title_uz": "Elektr toki",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Electricity\n\nBu darsda elektr toki mavzusidagi so'zlarni o'rganamiz: tok, zanjir, sim, izolyatsiya, generator va elektr xavfsizligi. Grammatikada esa **so / too**, **neither / either**, modal fe'l bilan majhul nisbat va sifatdan fe'l yasash (**-en**) bilan tanishamiz.\n\nIn this lesson you will learn to:\n\n- talk about **electricity**: *current, circuit, wire, cord, switch, battery, generator, conductor, insulator*\n- talk about **electrical safety** and how to save **energy**\n- combine two positive statements with **so** and **too**: *Wendy's here, and so is Dirk. / and Dirk is too.*\n- combine two negative statements with **neither** and **either**: *Greg won't go, and neither will I. / and I won't either.*\n- use **modal + be + past participle**: *The car's oil should be changed every 3,000 miles.*\n- change adjectives into verbs with **-en**: *short → shorten*\n- **confirm** or **verify** information: *Is it true you can die from an electric shock?*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How to save money on your electric bill\n\nElektr kompaniyasidan xabar. O'qing va elektr energiyasini tejash bo'yicha maslahatlarni ko'rib chiqing.\n\n**A message from your local power company**\n\n- Do you leave appliances turned on when you're **through** using them?\n- Do you **run** the heater or air conditioner all day and night?\n- Do you stay in the shower until there's no more hot water?\n- Do you like to throw money away?\n\nOf course, no one likes to throw money away. But if you answered *yes* to any of the other questions, you're wasting electricity and the money to pay for it. If you follow the suggestions below, you can reduce your **use** of electrical **power** and lower the amount of money you spend on **energy**.\n\n**Water heater.** Run the water heater at 120°F instead of the usual 140°F. **Insulate** the tank by wrapping it in a water heater blanket. Install special faucets that reduce the **flow** of hot water to your sinks and showers.\n\n**Refrigerator and freezer.** Keep your refrigerator at 38°F and the freezer at 0°F. To avoid losing too much cold air, open and close the door as quickly as possible. Keep plastic bottles full of frozen water in the freezer. If the power **goes out**, put them in the fridge to help keep food cool until the power returns.\n\n**Electric stove and oven.** Cover pots and pans on the stove to heat food or boil water more quickly. **Switch off** the heat in the oven for the last five minutes of cooking because the oven will stay hot for a while. Do not open the oven door while it's operating because it will lose heat.\n\n**Air conditioning and heating.** Proper **insulation** can reduce your energy bill by 20%. Warm and cool air flow easily **through** the walls and roof of a poorly **insulated** home, and that makes the heater or air conditioner work harder. Keep the temperature at 68°F in winter and 78°F in summer.\n\n**So'z birikmalari:**\n\n- These things **run**: a dryer, a computer, an engine.\n- These things can **flow**: water, a river, conversation.\n- We often **insulate**: a roof, a house, a water heater.\n- These things can furnish **energy**: food, the sun, the wind.\n- These things can **go out**: electricity, the heater."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Is your home safe?\n\nElektr xavfsizligi. Har bir savolni o'qing va tushuntirishga e'tibor bering — bu yerda **cord, wire, insulation, shock, circuit, current, conductor, electrician** so'zlari uchraydi.\n\n**A. Do you ever use electric appliances near water?**\nDon't touch an appliance if it falls into water or gets wet. Water is a very good **conductor** of electricity, and you may get an electric **shock**.\n\n**B. Can you see the wires inside any of your power cords?**\nDon't use cords in which you can see the metal **wires** showing through the plastic. The **insulation** is there to protect you. If you touch an **uninsulated** wire, you could get hurt by an electric shock when the electricity **flows** through your body.\n\n**C. Does the electricity in your kitchen often go out?**\nDon't plug too many appliances into outlets on the same **circuit** because it can cause the electricity to shut off. Also, a **short circuit** in your home's electrical **wiring** or in an appliance's wiring can cause the power to go out. A short often happens when the electrical **current** doesn't flow where it's supposed to.\n\n**D. Do you ever unplug appliances by pulling the cord?**\nDon't unplug or carry an appliance by its **cord** because it can **damage** the cord.\n\n**E. Do you fix electrical problems in your home yourself?**\nDon't work on the wiring in your home if you are not an **electrician**. Always rely on a professional to do the job.\n\n**F. Have you put any power cords under carpets, through doorways, or next to hot appliances?**\nDon't leave cords in high traffic areas. The cords can easily get damaged through people stepping on them.\n\n**Ta'riflar:**\n\n- to **protect** — keep safe from injury or danger\n- **wire** — a long, thin, rope-like piece of metal\n- **conductor** — material that allows electricity to flow easily\n- **current** — the flow of electricity or water\n- **shock** — the feeling when electricity flows into the body\n- **short circuit** — an accidental change in electrical current"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "cord",
+          "uz": "shnur, elektr shnuri"
+        },
+        {
+          "en": "wire",
+          "uz": "sim"
+        },
+        {
+          "en": "wiring",
+          "uz": "elektr o'tkazgichlari tizimi"
+        },
+        {
+          "en": "shock",
+          "uz": "tok urishi"
+        },
+        {
+          "en": "power",
+          "uz": "quvvat, elektr energiyasi"
+        },
+        {
+          "en": "flow",
+          "uz": "oqim; oqmoq"
+        },
+        {
+          "en": "electrician",
+          "uz": "elektrchi"
+        },
+        {
+          "en": "aluminum",
+          "uz": "alyuminiy"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The flow of electricity\n\nElektr toki qanday hosil bo'ladi va uyimizga qanday yetib keladi? Matnni o'qing.\n\nThe **production** of electricity is the changing of other forms of **energy** into electric **current**. Electricity is **produced** by extremely **powerful** machines called **generators**. The electric current that these machines **generate** flows to homes, buildings, and factories through thick wires, which are called power lines.\n\nIn your home, the electric current flows from the power lines into your house. Then it travels to all parts of your house through the **wiring**. The wiring is divided into sections that **power** different areas with a separate **circuit**. One circuit might power the outlet for the refrigerator. Another circuit may power the oven and the outlets for small kitchen appliances.\n\nPower **cords** connect appliances to the electrical outlets. When you plug something into an outlet and **switch it on**, electricity flows from the outlet through the cord and into your appliance. Here, too, electricity flows in a kind of circuit. The two **wires** make a circle of energy. Electricity travels through one wire in the cord and into the appliance. Then the energy travels out of the appliance and back to the outlet through the other wire.\n\nWires in power cords are made of metal. The most common metals are usually **copper** and **aluminum** because they are good **conductors** of electricity. The wires must be completely covered with an **insulator**, like rubber or plastic. This **insulation** keeps the electricity in the wires from touching anything else and possibly causing a **short circuit**.\n\n**Gidroelektrostansiya haqida — bo'sh joylarni to'ldiring:**\n\nHydroelectric dams are important in the **production** of electricity. Dams hold large amounts of water for future **use**. When river water is allowed to flow through dams, it can be used to **power** large machines called **generators**, which generate, or **produce**, an electrical **current**. Electric current then flows through local power lines, which are made of **copper** or **aluminum**, and brings electrical power to buildings.\n\n**Diqqat — power lines xavfli:** Power lines are very dangerous because they are not covered with an **insulator** like electrical cords in homes. The **current** which flows through power lines is not usually **switched on** and off. It usually takes a **powerful** storm or car accident to damage the lines and cause the **circuit** to break. When this happens, many homes and businesses lose **power** until electricians can repair the lines."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Make your own circuit\n\nQog'oz qismlardan oddiy elektr zanjiri yasash bo'yicha ko'rsatma. Yangi so'zlar: **screw, screwdriver, attach, twist, battery, charge, switch, product**.\n\n**Parts list:** wood piece · **battery** · wires (A, B, and C) · **screwdriver** · metal piece · 2 **screws** · light bulb and base · electrical tape\n\n**Make a switch in the \"off\" position:**\n\n1. Use the screwdriver and the first **screw** (S1) to **attach** the piece of metal across the wood. The metal piece should be loosely connected to the wood on the left side.\n2. Attach the second screw (S2) to the wood. Put it near the end of the metal piece on the right side. The metal piece and S2 should be able to touch — but don't make them touch yet. These parts are the **switch**.\n\n**Connect the wires of the circuit:**\n\n3. Use the tape to attach one end of Wire A to the negative (−) end of the **battery**. **Twist** the other end of Wire A around S1.\n4. Attach one end of Wire C to the positive (+) side of the battery, and the other end to one side of the light bulb base. For **protection** against an electric shock, there should be good **insulation** on both wires.\n5. Attach Wire B to the other side of the light bulb base. Twist the other end of Wire B around S2.\n\n**Turn the light bulb on:**\n\n6. Use a pencil to move the loose end of the metal switch so that it touches S2. When the metal is touching both screws, the **circuit** is closed, or complete, and the light bulb will go on.\n\n**How does a circuit switch on a light?**\n\nThe battery produces an electrical **charge**. The wires **conduct** the charge around the completed, or closed, circuit. The switch is used to open and close the circuit. That means the electrical **current** flows from the negative (−) end of the battery through Wire A to the switch. The current then continues to flow through the switch to Wire B, which conducts the current to the light bulb through its base. The electricity then charges the thin wires inside the bulb. This charge produces heat in the wires. The **product** of that heat is light. The current continues to flow to Wire C. Wire C conducts the energy back to the positive (+) side of the battery. This completes the circuit.\n\n**So'z birikmalari:**\n\n- We can **attach**: wire, a button, a screw, tape.\n- We can **twist**: wire, rope, cloth.\n- These **produce an electrical charge**: a battery, a generator.\n- These are **products of energy**: heat, light, electricity.\n- These are **good conductors of electricity**: water, copper (but not cloth or rubber).\n- We can wear these for **protection**: boots, gloves, glasses, hard hats."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "battery",
+          "uz": "batareya"
+        },
+        {
+          "en": "circuit",
+          "uz": "elektr zanjiri"
+        },
+        {
+          "en": "copper",
+          "uz": "mis"
+        },
+        {
+          "en": "current",
+          "uz": "tok, oqim"
+        },
+        {
+          "en": "energy",
+          "uz": "energiya"
+        },
+        {
+          "en": "generator",
+          "uz": "generator"
+        },
+        {
+          "en": "insulator",
+          "uz": "izolyator"
+        },
+        {
+          "en": "switch",
+          "uz": "vyklyuchatel"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I swim well, and Jane does too. / ... and so does Jane.\n\nIkkita **tasdiq** gapni birlashtirib, ular bir xil ekanini bildirish uchun **too** yoki **so** ishlatiladi. *too* gap oxirida keladi, *so* dan keyin esa fe'l va ega o'rin almashadi.\n\n**BE fe'llari:** We're ready now, and **they are too**. / and **so are they**.\n**Boshqa fe'llar:** I swim well, and **she does too**. / and **so does she**.\n**Modallar:** You can play piano, and **I can too**. / and **so can I**.\n**Yordamchi fe'llar:** Cathy's been to Spain, and **I have too**. / and **so have I**.\n\n**Matndan misollar:**\n\nMy sister and I are similar in many ways. She is tall and thin, and **so am I**. She has dark hair and eyes, and **I do too**. Unfortunately, she has had a heart problem since childhood, and **so have I**. She went to the doctor recently, and **I did too**. I enjoy outdoor activities, and **so does she**. She can hike and ski very well, and **I can too**. Several years ago I visited France, and **she did too**. Over the years she has worked in several foreign countries, and **I have too**. In the future, I might go abroad again, and **she might too**.\n\n**Yetishmayotgan fe'lni qo'ying:**\n\n1. Katie likes cats, and so **does** Gloria.\n2. They went to the concert, and we **did** too.\n3. The children were going to participate, and so **were** their parents.\n4. The players are excited, and so **is** the coach.\n5. My son will attend a very good school, and my daughter **will** too.\n6. Gas prices have been increasing, and so **have** food prices.\n\n**Xatolarni tuzating:**\n\n- They speak four languages, and so we do. → and **so do we**.\n- We went to Spain, and they do too. → and they **did** too.\n- You were in the military, and so has he. → and so **was** he."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I didn't win, and he didn't either. / ... and neither did he.\n\nIkkita **inkor** gapni birlashtirish uchun **either** va **neither** ishlatiladi. *either* bilan fe'l **inkor** shaklda qoladi, *neither* bilan esa fe'l **tasdiq** shaklda bo'ladi.\n\n**BE fe'llari:** We aren't doing well, and **they're not either**. / and **neither are they**.\n**Boshqa fe'llar:** I didn't score high, and **you didn't either**. / and **neither did you**.\n**Modal va yordamchi fe'llar:** She hasn't seen it, and **he hasn't either**. / and **neither has he**.\n\n**Matndan misollar:**\n\nChris and Mike are twins who were separated at birth. Chris doesn't like sitting still, and **neither does Mike**. Mike isn't interested in politics, and **Chris isn't either**. Chris didn't attend college, and **Mike didn't either**. Chris isn't married, and **neither is Mike**. Mike won't get married, and **Chris won't either**. Mike doesn't have a pet, and **Chris doesn't either**. Chris has never traveled outside the US, and **neither has Mike**. Lastly, Chris can't see very well, and **neither can Mike**.\n\n**Yetishmayotgan fe'lni qo'ying:**\n\n1. Larry doesn't like cooking, and neither **does** Simon.\n2. They didn't go to the concert, and we **didn't** either.\n3. The children weren't participating, and neither **were** their parents.\n4. We haven't made any mistakes, and they **haven't** either.\n5. My son won't attend summer camp, and my daughter **won't** either.\n6. Gas prices haven't been decreasing, and neither **have** food prices.\n\n**Xatolarni tuzating:**\n\n- They don't speak French, and we don't neither. → and we don't **either**.\n- We didn't go to France, and neither went they. → and **neither did they**.\n- She shouldn't eat sweets, and neither can we. → and **neither should we**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {
+          "en": "conductor",
+          "uz": "o'tkazgich"
+        },
+        {
+          "en": "insulation",
+          "uz": "izolyatsiya"
+        },
+        {
+          "en": "produce",
+          "uz": "ishlab chiqarmoq"
+        },
+        {
+          "en": "attach",
+          "uz": "biriktirmoq"
+        },
+        {
+          "en": "charge",
+          "uz": "zaryad; zaryadlamoq"
+        },
+        {
+          "en": "twist",
+          "uz": "burab o'ramoq"
+        },
+        {
+          "en": "damage",
+          "uz": "shikastlamoq"
+        },
+        {
+          "en": "screwdriver",
+          "uz": "otvertka"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: While chewing, your mouth must be closed\n\nModal fe'l bilan majhul nisbat: **modal + be + past participle**. Bu qurilish qoida va ko'rsatmalarni bildirishda ko'p ishlatiladi.\n\n- Small mistakes **can be made** at the table.\n- Expensive gifts **don't have to be given** to the host.\n- Some behavior **might not be considered** polite.\n\n**Kitob taqrizidan — Amerikadagi dasturxon odobi:**\n\n- Elbows **should be kept** off of the table at all times.\n- The napkin **ought to be kept** in your lap, not on the table.\n- Most foods **should not be picked up** with the hands: a knife, fork, or spoon **should be used**.\n- All four legs of your chair **have to be kept** on the floor.\n- While chewing, your mouth **must always be closed**.\n- Noises **must not be made** while eating or drinking.\n- If you are a dinner guest in someone's home, a small gift **may be given**, for example flowers or a bottle of wine.\n\n**Faol yoki majhul? To'g'risini tanlang:**\n\n1. The windows **should be closed** at night.\n2. This newspaper **can be thrown away** after it's read.\n3. I **will ask** the teacher about the test.\n4. The exercise **might not be completed** by all the students.\n5. My flight **will include** a stop in Boston.\n6. This meat **doesn't have to be frozen** if it's used today.\n7. My neighbor's house **will be painted** next week.\n\n**To'g'ri shaklni yozing:**\n\n1. Seat belts **must be worn** at all times.\n2. The engine **should be tuned up** once a year.\n3. A headache **may be treated** without any medicine.\n4. In the military, you **could be assigned** to any post.\n5. The meeting **might not be held** today.\n6. The books **have to be returned** to the library."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Changing adjectives to verbs with -en\n\nBa'zi sifatlarga **-en** qo'shimchasi qo'shilib fe'l yasaladi. Ma'nosi: \"biror holatga aylanmoq\" yoki \"biror holatga keltirmoq\".\n\n*short* + **-en** → **shorten** (qisqartirmoq)\n\n**Imlo qoidalari:**\n\n- Ko'p sifatlarda imlo o'zgarmaydi: dark → **darken**, weak → **weaken**, black → **blacken**, thick → **thicken**, hard → **harden**, sick → **sicken**, white → **whiten**, sweet → **sweeten**, sharp → **sharpen**, deep → **deepen**, tight → **tighten**, straight → **straighten**.\n- Jim *-e* bilan tugagan qisqa sifatlarga faqat **-n** qo'shiladi: loose → **loosen**, wide → **widen**.\n- Undosh-unli-undosh bilan tugaganda oxirgi harf ikkilanadi: fat → **fatten**, sad → **sadden**, flat → **flatten**.\n\n**Sifat yoki fe'l? To'g'risini tanlang:**\n\n1. We need more lamps because this room is awfully **dark**.\n2. My 6-year-old daughter made the tea, and it's too **sweet** to drink.\n3. You should **sharpen** this kitchen knife each time before you use it.\n4. Does Alice's face **redden** when she makes a mistake?\n5. Let's not pass that truck until the street **widens** farther ahead.\n6. There's a problem with the door; it's not **straight** anymore.\n7. The river isn't **deep** enough for large boats here, so the government will **deepen** it.\n\n**Bo'sh joyni to'ldiring:**\n\n1. We were **saddened** by the bad news.\n2. If you think the soup is too thin, **thicken** it with potatoes.\n3. I don't like this tea because it's too **weak** and has no taste.\n4. That big machine will **flatten** the rough ground to make a road.\n5. Paul's teeth are yellow, so he wants his dentist to **whiten** them.\n6. Last week, bad meat at the cafeteria **sickened** some students."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Confirming or verifying information\n\nMa'lumotni tasdiqlash uchun *Is it true that ...?*, *Is it correct that ...?*, *Can you confirm that ...?*, *..., right?*, *Is that so?* kabi iboralar va tag question'lardan foydalaniladi.\n\n**1.**\n**Student:** Is it true that bad insulation can cause a short?\n**Teacher:** Yes, it's important to make sure that wires have good insulation.\n\n**2.**\n**SSgt Mason:** Chief Master Sergeant of the Air Force is the highest enlisted rank. Any questions?\n**Amn Jones:** Is it correct that there is only one Chief Master Sergeant of the Air Force?\n**SSgt Mason:** That's correct.\n**Amn Jones:** And there aren't any warrant officers in the Air Force, are there?\n**SSgt Mason:** No, there aren't.\n\n**3.**\n**Mrs. Brown:** Roger, can you give this report to Mr. Barr?\n**Roger:** Sure, he's the bald man with the beard, right?\n**Mrs. Brown:** No, he has curly, blond hair.\n\n**4.**\n**Larry:** I think I'm going to rent the apartment. Can you confirm that the apartment is furnished?\n**Mr. Cline:** Yes, all furniture is included.\n**Larry:** Great, and all the utilities are included, aren't they?\n**Mr. Cline:** Gas and water are, but electricity isn't.\n\n**5.**\n**Pete:** I read that you can use aluminum instead of copper wire. Is that so?\n**Mr. Smith:** Yes, Pete. Both metals can conduct electricity.\n\nEslatma: ma'lumotni tekshirish uchun oddiy *yes/no* savollari va *wh-* savollari ham ishlatiladi."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a narrative paragraph titled \"Doctor Denson's Day.\" Follow these steps: (1) choose the topic; (2) write down your ideas about what Dr. Denson did yesterday; (3) write a main idea sentence — \"Yesterday Doctor Denson had a(n) ___ day\"; (4) organize your ideas in order (first, second, third ...); (5) write the paragraph, connecting your ideas with words like *after, before, when, while, first, next, finally, because, so, but, and, until*. Check for subject-verb agreement and correct tense. Hikoya paragrafi yozing: avval mavzu, keyin asosiy fikr gapi, so'ng voqealarni tartib bilan bog'lab yozing (7-8 gap)."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Student A has a travel itinerary (Sunny Skies Airlines, Saturday 13 December, depart Houston 1200 from Terminal 3, arrive Miami 1515 at Terminal 6, travel time 2h 15m, breakfast, no stopover, Benson 737). Student B checks the information and confirms or corrects it. Then do the same with the e-mail about basic training (you can take money with you, but not more than $50; you will receive your uniform in the first week; a three-minute phone call once a week). Use *Is it true that ...?*, *Is it correct that ...?*, *Can you confirm that ...?*, *..., right?* and tag questions. Sherigingiz bilan ma'lumotni tekshiring: savol bering va tasdiqlang yoki to'g'rilang.",
+      "reference": "B: The flight leaves Houston at noon, doesn't it? — A: Yes, that's correct. It departs at 1200 from Terminal 3. B: Is it true that the travel time is two hours and fifteen minutes? — A: Yes, it is. The plane arrives in Miami at 1515. B: And there's a stopover, right? — A: No, there isn't. It's a nonstop flight. B: Can you confirm that soldiers can take money to basic training? — A: Yes, but not more than fifty dollars. B: They get a phone call every day, don't they? — A: No, they don't. They get a three-minute phone call only once a week."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "current",
+      "translation": "tok, oqim",
+      "transcription": "/ˈkɜːrənt/",
+      "example": "Electrical current flows in a circle called a circuit."
+    },
+    {
+      "term": "circuit",
+      "translation": "elektr zanjiri",
+      "transcription": "/ˈsɜːrkɪt/",
+      "example": "When the metal touches both screws, the circuit is closed."
+    },
+    {
+      "term": "wire",
+      "translation": "sim",
+      "transcription": "/ˈwaɪər/",
+      "example": "An uninsulated electrical wire is dangerous to touch."
+    },
+    {
+      "term": "wiring",
+      "translation": "elektr o'tkazgichlari tizimi",
+      "transcription": "/ˈwaɪərɪŋ/",
+      "example": "All the wiring in the house is made of copper."
+    },
+    {
+      "term": "cord",
+      "translation": "shnur",
+      "transcription": "/kɔːrd/",
+      "example": "Is the lamp cord long enough to plug in over here?"
+    },
+    {
+      "term": "switch",
+      "translation": "vyklyuchatel; yoqmoq/o'chirmoq",
+      "transcription": "/swɪtʃ/",
+      "example": "It's dark in this room. Please switch on the lights."
+    },
+    {
+      "term": "battery",
+      "translation": "batareya, akkumulyator",
+      "transcription": "/ˈbætəri/",
+      "example": "The battery produces an electrical charge."
+    },
+    {
+      "term": "charge",
+      "translation": "zaryad; zaryadlamoq",
+      "transcription": "/tʃɑːrdʒ/",
+      "example": "Bob's car won't start. He thinks the battery has lost its charge."
+    },
+    {
+      "term": "generator",
+      "translation": "generator",
+      "transcription": "/ˈdʒenəreɪtər/",
+      "example": "If the electricity goes out, we use the generator to power the lights."
+    },
+    {
+      "term": "produce",
+      "translation": "ishlab chiqarmoq, hosil qilmoq",
+      "transcription": "/prəˈduːs/",
+      "example": "A battery produces power to run the clock."
+    },
+    {
+      "term": "power",
+      "translation": "quvvat, elektr energiyasi; quvvat bermoq",
+      "transcription": "/ˈpaʊər/",
+      "example": "One circuit might power the outlet for the refrigerator."
+    },
+    {
+      "term": "energy",
+      "translation": "energiya",
+      "transcription": "/ˈenərdʒi/",
+      "example": "It takes a lot of energy to run heaters and air conditioners."
+    },
+    {
+      "term": "flow",
+      "translation": "oqim; oqmoq",
+      "transcription": "/floʊ/",
+      "example": "Electricity flows from the outlet through the cord and into your appliance."
+    },
+    {
+      "term": "conductor",
+      "translation": "o'tkazgich",
+      "transcription": "/kənˈdʌktər/",
+      "example": "Water is a very good conductor of electricity."
+    },
+    {
+      "term": "insulator",
+      "translation": "izolyator",
+      "transcription": "/ˈɪnsəleɪtər/",
+      "example": "The wires must be covered with an insulator, like rubber or plastic."
+    },
+    {
+      "term": "insulation",
+      "translation": "izolyatsiya",
+      "transcription": "/ˌɪnsəˈleɪʃn/",
+      "example": "Proper insulation can reduce your energy bill by 20%."
+    },
+    {
+      "term": "shock",
+      "translation": "tok urishi",
+      "transcription": "/ʃɑːk/",
+      "example": "Joe got a shock when he touched the outlet with his wet finger."
+    },
+    {
+      "term": "electrician",
+      "translation": "elektrchi",
+      "transcription": "/ɪˌlekˈtrɪʃn/",
+      "example": "I called an electrician to fix the poor wiring in my house."
+    },
+    {
+      "term": "copper",
+      "translation": "mis",
+      "transcription": "/ˈkɑːpər/",
+      "example": "Wires are often made out of copper."
+    },
+    {
+      "term": "attach",
+      "translation": "biriktirmoq, ulamoq",
+      "transcription": "/əˈtætʃ/",
+      "example": "Attach the new part to the machine."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Why is it dangerous to touch an appliance that has fallen into water?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Water is a very good conductor of electricity, so you may get a shock."
+          },
+          {
+            "id": "b",
+            "text": "Water is a very good insulator, so the circuit will break."
+          },
+          {
+            "id": "c",
+            "text": "Water produces an electrical charge inside the appliance."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Suv elektrni juda yaxshi o'tkazadi (conductor), shuning uchun tok urishi (shock) xavfi bor.",
+      "topic_tag": "electrical-safety"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A short circuit often happens when the electrical current doesn't flow where it's supposed to.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "Matnda aynan shunday yozilgan: short circuit — tok kerakli yo'ldan oqmaganda yuz beradi.",
+      "topic_tag": "electricity"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with *so* + the correct verb.",
+      "payload": {
+        "text_template": "Gas prices have been increasing, and ___ ___ food prices.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "so"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "have"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikki tasdiq gapni birlashtirganda: and so + yordamchi fe'l + ega. Perfect zamon uchun have ishlatiladi.",
+      "topic_tag": "so-too"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The children weren't participating, and ___ their parents.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "neither were"
+          },
+          {
+            "id": "b",
+            "text": "neither weren't"
+          },
+          {
+            "id": "c",
+            "text": "either were"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "neither bilan fe'l tasdiq shaklda bo'ladi (weren't emas, were). either bilan esa fe'l inkor bo'ladi: and their parents weren't either.",
+      "topic_tag": "neither-either"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "conductor",
+            "right": "material that allows electricity to flow easily"
+          },
+          {
+            "left": "current",
+            "right": "the flow of electricity or water"
+          },
+          {
+            "left": "shock",
+            "right": "the feeling when electricity flows into the body"
+          },
+          {
+            "left": "short circuit",
+            "right": "an accidental change in electrical current"
+          },
+          {
+            "left": "wire",
+            "right": "a long, thin, rope-like piece of metal"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar elektr mavzusining asosi: conductor — o'tkazgich, current — tok, shock — tok urishi, short circuit — qisqa tutashuv, wire — sim.",
+      "topic_tag": "electricity"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Change the adjective in brackets into a verb with -en.",
+      "payload": {
+        "text_template": "Paul's teeth are yellow, so he wants his dentist to ___ them. (white)",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "whiten"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Sifatga -en qo'shib fe'l yasaymiz: white → whiten (oqartirmoq).",
+      "topic_tag": "en-suffix"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a modal passive sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Seat"
+          },
+          {
+            "id": "w2",
+            "text": "belts"
+          },
+          {
+            "id": "w3",
+            "text": "must"
+          },
+          {
+            "id": "w4",
+            "text": "be"
+          },
+          {
+            "id": "w5",
+            "text": "worn"
+          },
+          {
+            "id": "w6",
+            "text": "at"
+          },
+          {
+            "id": "w7",
+            "text": "all"
+          },
+          {
+            "id": "w8",
+            "text": "times"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "w8"
+        ]
+      },
+      "points": 1,
+      "explanation": "Modal bilan majhul nisbat: modal + be + past participle (must be worn).",
+      "topic_tag": "modal-passive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the best way to verify information about an apartment.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Can you confirm that the apartment is furnished?"
+          },
+          {
+            "id": "b",
+            "text": "Can you confirm the apartment furnished is?"
+          },
+          {
+            "id": "c",
+            "text": "Do you confirm is the apartment furnished?"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Ma'lumotni tasdiqlash uchun \"Can you confirm that + oddiy tartibdagi gap\" qurilishi ishlatiladi.",
+      "topic_tag": "confirming-information"
+    }
+  ]
+}

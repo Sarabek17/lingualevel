@@ -1,0 +1,305 @@
+{
+  "book": 5,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 5 takrorlash darsi\n\nBu darsda 1–4 darslarda o'rganilgan barcha mavzular takrorlanadi: tana a'zolari, hammom va do'kon buyumlari, sayohat va kelasi zamon (*will*), ovqat va o'lchov birliklari.\n\n**Grammatik mavzular:**\n- **which / one, ones** — Which hand was sore? My left one.\n- **or** — Do you want to take the bus or the train?\n- **there is / there are** — Are there carrots in the bowl? Yes, there are.\n- **some / any / a few / a little / a lot of / lots of / many / much**\n- **a, an, the** artikllari\n- **will / won't** — kelasi zamon\n- **have to / don't have to**\n- Tartib sonlar 1st – 100th"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 98 exercise A.mp3",
+      "transcript": "Listen and select the best answer. 1. Where can you get a haircut? At a barbershop. 2. How much milk did you buy? A quart. 3. What part of her body hurts? Her head. 4. What do you use to comb your hair? A comb. 5. What's wrong with your throat? It's sore. 6. How many eggs are in a dozen? Twelve. 7. What are you eating for dessert? Cookies. 8. Which answer was wrong? The nineteenth one. 9. Was the video a long one? No, it was short. 10. Why do you have to wash the plate? It's dirty. 11. What are the parts of your feet? Toes. 12. What do you use to sharpen a pencil? A sharpener. 13. How do you dry your hands? With a towel. 14. Where do you make a reservation? At a travel agency. 15. What will you do with your suitcase? Pack it. 16. Where is your watch? On my wrist. 17. What will you do with the ticket? Get it."
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: The body — Tana a'zolari\n\nDars 1 dan takrorlash. Tana qismlari:\n\n- **Head:** hair, eye, eyebrow, eyelash, eyelid, ear, nose, mouth, lip, tongue, tooth/teeth, throat, neck, face\n- **Arm:** shoulder, elbow, wrist, hand, finger, thumb, fingernail\n- **Leg:** knee, ankle, heel, foot/feet, toe, toenail\n- **Inside:** skin, muscle, bone\n\nKasallik haqida gapirish:\n- **What's wrong?** / **What's the matter?**\n- My throat is **sore**. / My head **hurts**. / I hurt my arm.\n- I need to **take medicine**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "throat", "uz": "tomoq"},
+        {"en": "thumb", "uz": "bosh barmoq"},
+        {"en": "mouth", "uz": "og'iz"},
+        {"en": "towel", "uz": "sochiq"},
+        {"en": "pocket", "uz": "cho'ntak"},
+        {"en": "bottle", "uz": "shisha"},
+        {"en": "ticket", "uz": "chipta"},
+        {"en": "sandwich", "uz": "buterbrod"},
+        {"en": "lock", "uz": "qulf"},
+        {"en": "zipper", "uz": "zamok"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Articles a, an, the\n\nQuyidagi matnni o'qing va artikllarga e'tibor bering:\n\n*Denise wanted to make **an** orange cake. She wanted **the** cake for her son's birthday party. Denise went to **a** grocery store. In **the** grocery store, she wanted **an** orange, **a** dozen eggs, some butter, **a** pound of sugar, and **a** gallon of milk. She got **the** orange, **the** butter, **the** pound of sugar, and **the** gallon of milk. She didn't see **the** eggs. She asked the clerk, \"Do you have any eggs?\" The clerk pointed and said, \"**The** eggs are over there.\" Denise got all of **the** food and left. She can make **the** cake for **the** birthday party.*\n\n*Eslatma: birinchi marta tilga olinsa — a/an; keyin o'sha narsa haqida gapirilsa — the.*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Vocabulary story — Jim went to the drugstore\n\nDars 1 va 2 lug'atini takrorlaydigan hikoya:\n\n*Jim woke up late. His **head** hurt, and his **throat** was **sore**. He was sick. He wanted to **get** some medicine. He went to the **drugstore**. The man at the drugstore asked, \"What's wrong? Where does it **hurt**?\" Jim **touched** his head and **pointed to** his throat.*\n\n*The man said, \"The **medicine** is over there. It's **among** the small bottles.\" Jim went over and looked at the bottles. There was one big bottle **only**, and Jim selected it. He wanted to buy the big **bottle**. It had one **ounce** of medicine and was twenty dollars.*\n\n*Jim **changed** the big bottle for a small bottle. The small bottle was **only** ten dollars. Jim had his money in his **pocket**, and he bought the small bottle of medicine. Then, he **went back** to his house. It was Saturday, and Jim didn't **have to** go to school. He didn't **meet** his friends, and he didn't talk on the **phone**. He **took** some medicine and went back to bed. Tomorrow he will be well.*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Ordinal numbers\n\nTartib sonlarni yozma shaklda takrorlang:\n\n- 11th — **eleventh**\n- 18th — **eighteenth**\n- 25th — **twenty-fifth**\n- 34th — **thirty-fourth**\n- 38th — **thirty-eighth**\n- 41st — **forty-first**\n- 56th — **fifty-sixth**\n- 62nd — **sixty-second**\n- 63rd — **sixty-third**\n- 77th — **seventy-seventh**\n- 89th — **eighty-ninth**\n- 98th — **ninety-eighth**\n\nSanani ayting: January **the twentieth** = Jan 20th."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Opposites — Qarama-qarshi ma'nolar\n\n- dirty ↔ **clean**\n- first ↔ **last**\n- arrive ↔ **depart**\n- long ↔ **short**\n- push ↔ **pull**\n- turn on ↔ **turn off**\n- a lot of ↔ **a few / a little**\n- can ↔ **can't**\n- round-trip ↔ **one-way**\n- small ↔ **large**\n- close ↔ **open**\n- good ↔ **bad / sore**\n- leave ↔ **come back / return**"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "medicine", "uz": "dori"},
+        {"en": "shampoo", "uz": "shampun"},
+        {"en": "suitcase", "uz": "chamadon"},
+        {"en": "vegetable", "uz": "sabzavot"},
+        {"en": "graduate", "uz": "bitirmoq"},
+        {"en": "dessert", "uz": "shirinlik"},
+        {"en": "reservation", "uz": "bron"},
+        {"en": "shoulder", "uz": "yelka"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Word groups — So'z guruhlari\n\nGuruhga mos kelmagan so'zni toping va guruh nomini aniqlang.\n\n**Guruh nomlari:**\n- cake, ice cream, pie → **dessert**\n- thirteenth, fortieth, sixtieth → **ordinal**\n- arm, leg, elbow → **parts** (of the body)\n- corn, squash, beans → **vegetables**\n- sink, mirror, toilet → **bathroom**\n- finger, thumb, nails → **hand**\n- handle, lock, knob → **door**\n- brow, lash, lid → **eye**\n- Feb 3, May 28, Aug 19 → **date**\n- arrive, graduate, push → **verb**"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page ee-4 exercise 4.mp3",
+      "transcript": "Listen and write the sentences. Where can I get shampoo? You can get it at the drugstore. My throat is sore, and my head hurts. I have to take medicine for two weeks. Will you make a reservation for the trip? Yes, I'll call the travel agent tomorrow. How much milk do we need? A gallon, and a dozen eggs."
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Future and past with time phrases\n\nGaplarni vaqt iborasi bilan o'tgan yoki kelasi zamonga o'zgartiring.\n\n- I get 100 on the tests. (yesterday) → I **got** 100 on the tests yesterday.\n- I shampoo and rinse my hair. (this morning) → I **shampooed and rinsed** my hair this morning.\n- I meet new people at school. (next month) → I **will meet** new people at school next month.\n- I take a trip every summer. (last summer) → I **took** a trip last summer.\n- I go back to my house early. (tomorrow) → I **will go back** to my house early tomorrow.\n- Joe turns off the lights. (an hour ago) → Joe **turned off** the lights an hour ago.\n- Linda makes her reservations on the phone. (in a few minutes) → Linda **will make** her reservations in a few minutes.\n- Tom studies his lesson. (tonight) → Tom **will study** his lesson tonight."
+    },
+    {
+      "type": "text",
+      "md": "## Review 8: Reading — Topics of paragraphs\n\nParagrafni o'qing va uning mavzusini aniqlang.\n\n*Some big families like to have lunch or dinner together on Sundays. All the men, women, and children help. Sometimes, the men cook the meat outside. The women cook the vegetables and dessert inside. The children help with the table. They put the cups and glasses on the table. Everybody works and eats together.*\n\nThe topic of this paragraph is **Sunday meals**.\n\n*Paragrafning asosiy mavzusi — barcha gaplarni bog'lab turuvchi bitta fikr.*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "sore", "uz": "og'riyotgan"},
+        {"en": "clean", "uz": "toza"},
+        {"en": "dozen", "uz": "o'n ikkita"},
+        {"en": "arrive", "uz": "yetib bormoq"},
+        {"en": "depart", "uz": "jo'namoq"},
+        {"en": "between", "uz": "orasida (ikkitasi)"},
+        {"en": "among", "uz": "orasida (ko'plari)"},
+        {"en": "sharpen", "uz": "charxlamoq"}
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page ee-7 exercise A.mp3",
+      "transcript": "Listen and choose the best answer. Don't touch that bowl of soup. It's very hot. Thomas ate a dozen cookies before lunch — that is twelve cookies. The sandwich has one slice of cheese between two slices of bread. I went to the doctor. I had a sore arm. Where can I sharpen these pencils? First, you wash your clothes. Then, you rinse the clothes in cold water."
+    },
+    {
+      "type": "text",
+      "md": "## Review 9: Quantifiers — some, any, many, much, a few, a little\n\nRasmlar haqida gap va savol tuzing:\n\n- I have **a few** towels in the bathroom.\n- There are **some** eggs in the box.\n- We don't have **any** milk.\n- She drinks **a lot of** coffee.\n- There isn't **much** sugar in the cup.\n- Are there **many** people at the party?\n- He has **lots of** friends at school.\n- I need **a little** salt for the soup.\n\n*Esda tuting: many + sanaladigan, much + sanalmaydigan; a few + sanaladigan, a little + sanalmaydigan.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Sally put three cans of soup on the table.",
+        "I want the chocolate cake for dessert.",
+        "Will you leave on Monday?",
+        "There is a mirror in the bathroom.",
+        "He will pack his suitcase tonight.",
+        "Do you want the bus or the train?"
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite the paragraph with correct capital letters and punctuation. Matnni bosh harflar va tinish belgilari bilan qayta yozing: my mother went to the grocery store yesterday she wanted to buy a lot of vegetables she needs to make a large salad for a lunch at work she needs to make the salad for 25 people first she bought lettuce and tomatoes then she got carrots and green peppers she didnt buy onions some of the people in her office dont like onions"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Change the statements to *which* questions. Har bir javob uchun «Which ...?» savolini tuzing va sherigingiz bilan mashq qiling.",
+      "reference": "My left hand was sore. → Which hand was sore? I want the chocolate cake for dessert. → Which cake do you want for dessert? Ray is arriving at the Dallas airport. → Which airport is Ray arriving at? Karen will shop at Sam's grocery store. → Which grocery store will Karen shop at? The seventeenth answer was wrong. → Which answer was wrong? The small bowl has ice cream in it. → Which bowl has ice cream in it?"
+    }
+  ],
+  "vocab": [
+    {"term": "sore", "translation": "og'riyotgan", "transcription": "/sɔːr/", "example": "I went to the doctor. I had a sore arm."},
+    {"term": "medicine", "translation": "dori", "transcription": "/ˈmedɪsɪn/", "example": "He took some medicine and went back to bed."},
+    {"term": "throat", "translation": "tomoq", "transcription": "/θroʊt/", "example": "His throat was sore."},
+    {"term": "wrist", "translation": "bilak bo'g'imi", "transcription": "/rɪst/", "example": "My watch is on my wrist."},
+    {"term": "drugstore", "translation": "dorixona", "transcription": "/ˈdrʌɡstɔːr/", "example": "He went to the drugstore for medicine."},
+    {"term": "pocket", "translation": "cho'ntak", "transcription": "/ˈpɑːkɪt/", "example": "Jim had his money in his pocket."},
+    {"term": "bottle", "translation": "shisha", "transcription": "/ˈbɑːtl/", "example": "He bought the small bottle of medicine."},
+    {"term": "haircut", "translation": "soch olish", "transcription": "/ˈherkʌt/", "example": "Your father can get a haircut at that barbershop."},
+    {"term": "rinse", "translation": "chayqamoq", "transcription": "/rɪns/", "example": "Then, you rinse the clothes in cold water."},
+    {"term": "sharpen", "translation": "charxlamoq, uchini o'tkirlash", "transcription": "/ˈʃɑːrpən/", "example": "Where can I sharpen these pencils?"},
+    {"term": "depart", "translation": "jo'namoq", "transcription": "/dɪˈpɑːrt/", "example": "I will depart for London next Tuesday."},
+    {"term": "return", "translation": "qaytmoq", "transcription": "/rɪˈtɜːrn/", "example": "Our bus leaves at 7:45. We will return around 2:30."},
+    {"term": "reservation", "translation": "bron", "transcription": "/ˌrezərˈveɪʃn/", "example": "Two days ago, I made a reservation with the travel agent."},
+    {"term": "round-trip", "translation": "borish-kelish", "transcription": "/ˌraʊnd ˈtrɪp/", "example": "No, it's round-trip."},
+    {"term": "dozen", "translation": "o'n ikkita", "transcription": "/ˈdʌzn/", "example": "Thomas ate a dozen cookies before lunch."},
+    {"term": "between", "translation": "ikkisi orasida", "transcription": "/bɪˈtwiːn/", "example": "One slice of cheese between two slices of bread."},
+    {"term": "among", "translation": "ko'plari orasida", "transcription": "/əˈmʌŋ/", "example": "The medicine is among the small bottles."},
+    {"term": "touch", "translation": "tegmoq", "transcription": "/tʌtʃ/", "example": "Don't touch that bowl of soup. It's very hot."},
+    {"term": "dessert", "translation": "shirinlik", "transcription": "/dɪˈzɜːrt/", "example": "I want the chocolate cake for dessert."},
+    {"term": "vegetable", "translation": "sabzavot", "transcription": "/ˈvedʒtəbl/", "example": "She wanted to buy a lot of vegetables."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Don't ___ that bowl of soup. It's very hot.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "point to"},
+          {"id": "b", "text": "touch"},
+          {"id": "c", "text": "turn off"},
+          {"id": "d", "text": "comb"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Issiq kosaga tegmaslik kerak — *touch* (tegmoq).",
+      "topic_tag": "verbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The sandwich has one slice of cheese ___ two slices of bread.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "between"},
+          {"id": "b", "text": "among"},
+          {"id": "c", "text": "before"},
+          {"id": "d", "text": "at"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ikki narsa orasida — *between*.",
+      "topic_tag": "prepositions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "I ___ for London next Tuesday.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "departing"},
+          {"id": "b", "text": "departed"},
+          {"id": "c", "text": "was depart"},
+          {"id": "d", "text": "will depart"}
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "*next Tuesday* kelasi zamon — will depart.",
+      "topic_tag": "future-will"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a, an, or the.",
+      "payload": {
+        "text_template": "Denise wanted to make ___ orange cake for her son's birthday. She went to ___ grocery store.",
+        "blanks": [
+          {"id": 1, "accepted": ["an"], "case_sensitive": false},
+          {"id": 2, "accepted": ["a", "the"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Unli tovush oldida *an*; birinchi marta tilga olingan do'kon uchun *a*.",
+      "topic_tag": "articles"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The correct answer to \"Is there milk on the table?\" is \"Yes, there is.\"",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: *milk* sanalmaydigan ot, shuning uchun «Yes, there is».",
+      "topic_tag": "there-be"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with the name of its group.",
+      "payload": {
+        "pairs": [
+          {"left": "cake, ice cream, pie", "right": "dessert"},
+          {"left": "corn, squash, beans", "right": "vegetables"},
+          {"left": "arm, leg, elbow", "right": "body parts"},
+          {"left": "sink, mirror, toilet", "right": "bathroom"},
+          {"left": "thirtieth, fortieth", "right": "ordinal numbers"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Har guruh o'z umumiy nomiga ega: dessert, vegetables, body parts, bathroom, ordinal numbers.",
+      "topic_tag": "word-groups"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question with or.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Do"},
+          {"id": "w2", "text": "you"},
+          {"id": "w3", "text": "want"},
+          {"id": "w4", "text": "the bus"},
+          {"id": "w5", "text": "or"},
+          {"id": "w6", "text": "the train?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Tanlov savoli: Do you want ... or ...?",
+      "topic_tag": "connector-or"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "How much coffee do you want?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I don't want no coffee."},
+          {"id": "b", "text": "I don't want some coffee."},
+          {"id": "c", "text": "I don't want much coffee."},
+          {"id": "d", "text": "I don't want the coffee."}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Inkor gapda sanalmaydigan ot bilan *much* ishlatiladi.",
+      "topic_tag": "many-much"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the ordinal number in words: 25th.",
+      "payload": {
+        "text_template": "Her birthday is on the ___ of May.",
+        "blanks": [
+          {"id": 1, "accepted": ["twenty-fifth", "twentyfifth", "twenty fifth"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "25th — twenty-fifth.",
+      "topic_tag": "ordinal-numbers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Will the tests be long tests?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "No, they aren't."},
+          {"id": "b", "text": "No, there weren't."},
+          {"id": "c", "text": "No, they will."},
+          {"id": "d", "text": "No, they won't."}
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "*Will* bilan tuzilgan savolga inkor javob: No, they won't.",
+      "topic_tag": "future-will"
+    }
+  ]
+}

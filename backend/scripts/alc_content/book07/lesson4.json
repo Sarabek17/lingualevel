@@ -1,0 +1,227 @@
+{
+  "book": 7,
+  "lesson": 4,
+  "title": "Inside the House",
+  "title_uz": "Uy ichida",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Inside the House\n\nBu darsda uy ichidagi xonalar, mebel va oshxona jihozlari nomlari, takrorlanish ravishlari (*always, usually, often, sometimes, seldom, never*) hamda narsalarning maqsadini aytish (*use ... for doing / to do*) o'rganiladi.\n\nIn this lesson you will learn to:\n\n- name **furniture** in the living room and **appliances** in the kitchen\n- use **adverbs of frequency**\n- ask and answer about the purpose of things: *What do we use a stove for?*\n- take notes in a box outline and write a paragraph"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The American living room\n\nMehmonxona (living room) va undagi mebel haqida o'qing.\n\nEvery American house has a **living room**. People put their good **furniture** in that room. It's also the room people use for sitting and talking with friends or family. Sometimes people also use their living room to watch TV. They may drink coffee or tea there, but they **seldom** eat their meals in that room. A dining room is used for eating meals, but sometimes people eat some of their meals in the **kitchen**, too.\n\nAn American living room will **usually** have:\n\n- a **couch** or **sofa** and **armchairs**\n- a **coffee table** and **end tables** next to the armchairs\n- table **lamps** and floor lamps\n- a **bookcase** or a **shelf** for books, and **cabinets**\n- a **rug** or **carpet** on the **floor**\n- **drapes** or **curtains** in front of the windows\n\nTo make the room look nice, people usually hang pictures or photographs on the walls. They often **lay** books on the coffee table. Sometimes they also put flowers or a plant with green leaves on the coffee table to make the room **pretty**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "couch", "uz": "divan"},
+        {"en": "armchair", "uz": "kreslo"},
+        {"en": "bookcase", "uz": "kitob javoni"},
+        {"en": "carpet", "uz": "gilam"},
+        {"en": "curtain", "uz": "parda"},
+        {"en": "lamp", "uz": "chiroq"},
+        {"en": "shelf", "uz": "javon, taxta"},
+        {"en": "drawer", "uz": "tortma"},
+        {"en": "ceiling", "uz": "shift"},
+        {"en": "floor", "uz": "pol"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: At a furniture store\n\nMebel do'konida sotuvchi bilan suhbat. Yangi divan tanlash dialogini o'qing.\n\n**Sales clerk:** May I help you?\n**Mary:** Yes, I'm looking for a new couch. I want one that's the right color and size for my living room.\n**Sales clerk:** Did you bring a photograph of your living room?\n**Mary:** Yes, I did. Here it is. You can see my old couch. I think it's old and **ugly**. We **kept** it for ten years, but now we need a new one.\n**Sales clerk:** Here's a sofa. It's the nicest one in our store. I'm sure you'll like it.\n**Mary:** It's very **pretty**. I like the color of this couch. It goes with the carpet on my floor. The size and the price are right, too. I think I'll take it. Can you deliver today?\n**Sales clerk:** Sure. We always have same-day delivery.\n**Mary:** I also need a bookcase with six **shelves**, some new **drapes** for my living room, and **curtains** for my kitchen.\n**Sales clerk:** Good drapes keep the sun out. They'll keep your furniture looking nice."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Adverbs of frequency\n\nTakrorlanish ravishlari qanchalik tez-tez sodir bo'lishini ko'rsatadi. Ular odatda asosiy fe'ldan oldin turadi.\n\n- **always** (100%) — every day: *He always plays volleyball on Fridays.*\n- **usually** — most days: *He usually plays basketball on Mondays.*\n- **often** — many times: *He often plays soccer on Tuesdays.*\n- **sometimes** (50%) — not all the time: *He sometimes plays golf on Sundays.*\n- **seldom** — almost never: *He seldom plays tennis on Saturdays.*\n- **never** (0%) — not at any time: *He never plays baseball.*\n\n**Asking:** How often do you go to the movies? — I **often** go to the movies. / I **seldom** eat at the snack bar."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: In the kitchen\n\nOshxona va undagi jihozlar haqida o'qing.\n\nThe **kitchen** is the room people use for making meals. Large kitchens sometimes have a kitchen table with chairs.\n\nAll kitchens have a **sink** with **faucets** for hot and cold water. They also have **drawers** and **cabinets**. People use drawers to keep forks, knives, spoons, and small things like **can openers**. They use cabinets for keeping dishes, **pots**, and **pans**.\n\nKitchens also have **appliances**. Kitchen appliances use electricity. You must **plug** appliances into wall **outlets**.\n\n- a **stove** for cooking food\n- a **refrigerator** for keeping food cold\n- sometimes a **dishwasher** for washing dishes\n- often a **fan** on the **ceiling** to cool the room\n- a **microwave oven** that can heat food in just a few minutes\n- a **toaster** for making toast"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "kitchen", "uz": "oshxona"},
+        {"en": "stove", "uz": "plita"},
+        {"en": "sink", "uz": "rakovina"},
+        {"en": "faucet", "uz": "jo'mrak"},
+        {"en": "cabinet", "uz": "shkaf"},
+        {"en": "toaster", "uz": "toster"},
+        {"en": "outlet", "uz": "rozetka"},
+        {"en": "appliance", "uz": "maishiy texnika"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: What do we use it for?\n\nNarsaning maqsadini aytishning ikki yo'li bor — ma'no bir xil:\n\n1. **use + narsa + for + fe'l-ing**: *We use a stove **for cooking** food.*\n2. **use + narsa + to + fe'l**: *We use a stove **to cook** food.*\n\n**Examples:**\n\n- I use this pot **for cooking** soup. → I use this pot **to cook** soup.\n- John uses his glasses **for reading**. → John uses his glasses **to read**.\n- In the summer, they use a ceiling fan **for cooling** the room.\n- The family uses the living room **for watching** TV.\n- We can use a can opener **to open** cans.\n- They use the refrigerator **to keep** food cool.\n\n**Questions:**\n\n- What do you use this for? — I use this for cleaning the floor. / I use this to clean the floor.\n- Do you use glasses for reading? — No, I use glasses for driving.\n- Did you use the money to buy lunch? — Yes, I used the money to buy lunch."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "We use a stove to cook food.",
+        "I use this pot for cooking soup.",
+        "She seldom eats meals in the living room.",
+        "The fan on the ceiling cools the room.",
+        "He laid the paper down on the table.",
+        "Good drapes keep the sun out."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Meals-Ready-to-Eat\n\nHarbiylar uchun tayyor ovqatlar (MRE) haqida matn.\n\nNapoleon said, \"An army travels on its stomach.\" From dried and salted meat to food in cans to refrigerator trucks and stoves in tents, food for soldiers changed.\n\nSometimes soldiers aren't near a dining hall. Then they get **MREs** or Meals-Ready-to-Eat. It's food they can open and eat right away. They don't need plates, bowls, or can openers to make these meals.\n\nCooks make MREs in large kitchens. They put them in strong packages for soldiers to take on trips. Soldiers don't need stoves to warm their food — they just add water for a hot meal. MREs don't need a refrigerator. The military can keep some of them on their shelves for ten years before they go bad.\n\nHow will soldiers eat in the future? The military is thinking about making a **food patch** — a small piece of cloth with all the food a soldier needs. Soldiers will wear it on their skin, and the food will go through the skin into the body.\n\n**Main idea:** The military knows that a good soldier needs to eat good food."
+    },
+    {
+      "type": "writing",
+      "prompt": "Make a box outline and then write a paragraph. Row 1: furniture. Row 2: living room / kitchen. Row 3: three pieces of furniture for each room. Then write a short paragraph using all the words from your outline. Avval qutili reja tuzing, so'ng shu so'zlarning barchasidan foydalanib qisqa paragraf yozing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "In pairs, role-play buying furniture or an appliance at a store. One student is the sales clerk, the other is the customer. Ask about the color, the size, the price, and delivery. Do'konda mebel yoki maishiy texnika sotib olish suhbatini o'ynang: rang, o'lcham, narx va yetkazib berish haqida so'rang.",
+      "reference": "Clerk: May I help you? Customer: Yes, I'm looking for a new refrigerator for my kitchen. Clerk: This one is $650. It's the biggest one in our store. Customer: I like it. The size and the price are right. Can you deliver today? Clerk: Sure. We always have same-day delivery."
+    }
+  ],
+  "vocab": [
+    {"term": "furniture", "translation": "mebel", "transcription": "/ˈfɜːrnɪtʃər/", "example": "People put their good furniture in the living room."},
+    {"term": "couch", "translation": "divan", "transcription": "/kaʊtʃ/", "example": "I'm looking for a new couch."},
+    {"term": "armchair", "translation": "kreslo", "transcription": "/ˈɑːrmtʃer/", "example": "They needed two lamps and a new armchair."},
+    {"term": "bookcase", "translation": "kitob javoni", "transcription": "/ˈbʊkkeɪs/", "example": "I need a bookcase with six shelves."},
+    {"term": "carpet", "translation": "gilam", "transcription": "/ˈkɑːrpɪt/", "example": "The color goes with the carpet on my floor."},
+    {"term": "curtain", "translation": "parda", "transcription": "/ˈkɜːrtn/", "example": "She bought curtains for her kitchen."},
+    {"term": "shelf", "translation": "javon taxtasi", "transcription": "/ʃelf/", "example": "The military keeps MREs on their shelves."},
+    {"term": "drawer", "translation": "tortma", "transcription": "/drɔːr/", "example": "People use drawers to keep forks and knives."},
+    {"term": "cabinet", "translation": "shkaf", "transcription": "/ˈkæbɪnət/", "example": "They use cabinets for keeping dishes and pots."},
+    {"term": "ceiling", "translation": "shift", "transcription": "/ˈsiːlɪŋ/", "example": "Often there is a fan on the ceiling."},
+    {"term": "appliance", "translation": "maishiy texnika", "transcription": "/əˈplaɪəns/", "example": "Kitchen appliances use electricity."},
+    {"term": "stove", "translation": "plita", "transcription": "/stoʊv/", "example": "We use a stove to cook food."},
+    {"term": "refrigerator", "translation": "muzlatgich", "transcription": "/rɪˈfrɪdʒəreɪtər/", "example": "A refrigerator keeps food cold."},
+    {"term": "sink", "translation": "rakovina", "transcription": "/sɪŋk/", "example": "All kitchens have a sink with faucets."},
+    {"term": "faucet", "translation": "jo'mrak", "transcription": "/ˈfɔːsɪt/", "example": "It gets wet every time he turns on the faucet."},
+    {"term": "outlet", "translation": "rozetka", "transcription": "/ˈaʊtlet/", "example": "You must plug appliances into wall outlets."},
+    {"term": "usually", "translation": "odatda", "transcription": "/ˈjuːʒuəli/", "example": "He usually plays basketball on Mondays."},
+    {"term": "often", "translation": "tez-tez", "transcription": "/ˈɔːfn/", "example": "He often plays soccer on Tuesdays."},
+    {"term": "seldom", "translation": "kamdan-kam", "transcription": "/ˈseldəm/", "example": "They seldom eat their meals in that room."},
+    {"term": "ugly", "translation": "xunuk", "transcription": "/ˈʌɡli/", "example": "I think my old couch is old and ugly."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What do we use a refrigerator for?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "For keeping food cold."},
+          {"id": "b", "text": "For cooking food."},
+          {"id": "c", "text": "For washing dishes."},
+          {"id": "d", "text": "For cooling the room."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Muzlatgich ovqatni sovuq saqlash uchun ishlatiladi.",
+      "topic_tag": "purpose"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with \"to + verb\".",
+      "payload": {
+        "text_template": "He is using a knife ___ cut meat.",
+        "blanks": [{"id": 1, "accepted": ["to"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "\"for cutting\" ni \"to cut\" ga aylantiramiz: use a knife to cut meat.",
+      "topic_tag": "purpose"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the room item with the room where you usually find it.",
+      "payload": {
+        "pairs": [
+          {"left": "couch", "right": "living room"},
+          {"left": "stove", "right": "kitchen"},
+          {"left": "coffee table", "right": "living room"},
+          {"left": "faucet", "right": "kitchen"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Divan va jurnal stoli — mehmonxonada; plita va jo'mrak — oshxonada.",
+      "topic_tag": "rooms"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "He plays baseball 0% of the time. Which adverb is correct? He ___ plays baseball.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "never"},
+          {"id": "b", "text": "always"},
+          {"id": "c", "text": "usually"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "0% — hech qachon, ya'ni \"never\".",
+      "topic_tag": "adverbs-of-frequency"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The military can keep some MREs on their shelves for ten years before they go bad.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Matnda MRE'larni javonda o'n yilgacha saqlash mumkinligi aytilgan.",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "We"},
+          {"id": "w2", "text": "use"},
+          {"id": "w3", "text": "a stove"},
+          {"id": "w4", "text": "for"},
+          {"id": "w5", "text": "cooking"},
+          {"id": "w6", "text": "food"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "\"use ... for + fe'l-ing\" tuzilmasi: We use a stove for cooking food.",
+      "topic_tag": "purpose"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the kitchen sentences.",
+      "payload": {
+        "text_template": "All kitchens have a ___ with faucets for hot and cold water. You must plug appliances into wall ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["sink"], "case_sensitive": false},
+          {"id": 2, "accepted": ["outlets", "outlet"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "sink — rakovina, outlet — rozetka.",
+      "topic_tag": "kitchen"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mary says her old couch is \"old and ugly\". What is the opposite of ugly?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "pretty"},
+          {"id": "b", "text": "cheap"},
+          {"id": "c", "text": "narrow"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "ugly (xunuk) so'zining aksi — pretty (chiroyli).",
+      "topic_tag": "opposites"
+    }
+  ]
+}

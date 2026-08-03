@@ -1,0 +1,262 @@
+{
+  "book": 9,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Book 9 Review\n\nBu nazorat darsi. 1-4 darslardagi barcha lug'at va grammatikani takrorlaymiz: bank, yo'l hodisasi, maslahat va sayohat mavzulari; past progressive, present progressive for future, because, should/could, tell/ask, that-clauses, apologize for + ing, -ly ravishlar va solishtirish.\n\n**Tekshiriladigan mavzular:**\n\n1. **Vocabulary** — bank, traffic, advice, travel\n2. **Linking verbs** — look, sound, smell, taste, feel\n3. **because** bilan sabab gaplar\n4. **Present progressive for future** va **past progressive**\n5. **-ly adverbs of manner** va **How** savollari\n6. **should / shouldn't**, **could**\n7. **tell / ask** bilan bilvosita buyruqlar, **told / asked** bilan hisobot\n8. **adjective + that** va **that noun clauses**, **apologize for + ing**\n9. **Comparing:** like, the same as, similar to, different from\n10. **Reading:** topic, main idea, title"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Vocabulary check\n\nHar bir gapga eng mos so'zni tanlang. Javoblar qalin harflar bilan berilgan.\n\n1. Mike spends a lot of **cash** when he goes downtown.\n2. Drive slowly because this road has a big **curve**.\n3. Jack, what's your **opinion** about the game?\n4. The Smiths have a lot of **baggage** to take to the airport.\n5. Did you **complete** your homework?\n6. The students need to **cross** the street to go to school.\n7. Ted, will the mechanic **fix** your car today?\n8. At the **end** of class we take a break for ten minutes.\n9. We're late for the flight. We need to leave **immediately**.\n10. The new bank is **behind** the post office.\n11. I didn't see Jim at lunch. **Maybe** he went home early.\n12. The motel bed has a blanket, a **sheet**, and a pillow.\n13. Sam wants to **deposit** some money into his bank account.\n14. Drivers need **insurance** to drive a car in Texas.\n15. Mike told us a funny **story** about his graduation."
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: More vocabulary\n\n16. The small, red car **ran** a red light at the intersection.\n17. Jack wants to **withdraw** five dollars for his lunch.\n18. What **happened**? Did you have an accident?\n19. Jim's father doesn't **care for** fish.\n20. The waitress **spilled** some juice on the floor.\n21. It's 11:50. It'll **soon** be time for lunch.\n22. The light doesn't work, and the room is very **dark**.\n23. I don't want to stay at home tonight. Do you want to **go out**?\n24. The time is 7:50. It's **almost** time for class at 8:00.\n25. I forgot my **wallet**, and I don't have any money.\n26. The base gym is a good **place** to exercise.\n27. Sam **parked** his car near the school.\n28. Waiter, my cup is **empty**. Can I have some more tea?\n\n**Linking verbs bilan gap tuzing** (look, sound, smell, taste, feel + happy / delicious / good / beautiful / expensive):\n\n- Your new suit **looks** very **expensive**.\n- The soup **tastes delicious**.\n- She **sounds happy** on the phone.\n- The flowers **smell beautiful**.\n- I don't **feel good** today."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "cash", "uz": "naqd pul"},
+        {"en": "deposit", "uz": "hisobga pul qo'ymoq"},
+        {"en": "insurance", "uz": "sug'urta"},
+        {"en": "advice", "uz": "maslahat"},
+        {"en": "opinion", "uz": "fikr"},
+        {"en": "baggage", "uz": "yuk"},
+        {"en": "empty", "uz": "bo'sh"},
+        {"en": "curve", "uz": "burilish"},
+        {"en": "wallet", "uz": "hamyon"},
+        {"en": "apologize", "uz": "uzr so'ramoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: *because*, present progressive va past progressive\n\n**Sabab gaplar (because):**\n\n- She's studying **because** she has a test tomorrow.\n- **Because** it's cold today, I'll wear my heavy coat.\n- We'll go to the store **because** we need some food.\n- **Because** I don't feel well, I'll study tonight.\n- They left class early **because** they had an appointment.\n- We're late **because** there's a lot of traffic.\n- I can't buy it **because** I don't have any money.\n\n**Present progressive for future — savol va javob:**\n\n- Where will they fly next week? (Chicago) → **They're flying to Chicago next week.**\n- What will you do all day tomorrow? (swim) → **I'm swimming all day tomorrow.**\n- Will we visit Jan on Saturday? (no, Monday) → **No, we're visiting Jan on Monday.**\n- When is John going to arrive? (at 6 a.m.) → **He's arriving at 6 a.m.**\n- Are Tim and Pam going to leave at night? (no, at noon) → **No, they're leaving at noon.**\n\n**Past progressive:**\n\n- Are you watching a game on TV? (yesterday) → **Were you watching a game on TV yesterday?**\n- I'll drive to the grocery store. (when I saw the accident) → **I was driving to the grocery store when I saw the accident.**\n- What are they eating for dinner? (last night) → **What were they eating for dinner last night?**\n- Are you reading the story? (when I arrived) → **Were you reading the story when I arrived?**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: -ly adverbs, *How* savollari va *should*\n\n**Sifatni ravishga aylantiring:**\n\n- Fred is a slow swimmer. → **Fred swims slowly.**\n- Tim and Pam are careful drivers in the city. → **Tim and Pam drive carefully in the city.**\n- Mary was a happy singer at graduation. → **Mary sang happily at graduation.**\n- The twins were very good cooks on the weekend. → **The twins cooked very well on the weekend.**\n- The new students gave correct answers in class. → **The new students answered correctly in class.**\n- After lunch, Bob is a careless worker. → **After lunch, Bob works carelessly.**\n\n**How bilan savol va javob:**\n\n- Fred hurt his foot and doesn't want to fall down. → **How is Fred walking home? — He's walking very slowly.**\n- It is raining, and there have been many accidents. → **How is Pam driving to work? — She's driving very carefully.**\n- Bob studied and knows all the answers. → **How is Bob answering the test questions? — He's answering easily / correctly.**\n- Jan has only 20 minutes to return to work. → **How is Jan eating her lunch? — She's eating fast.**\n\n**Advice with should / shouldn't:**\n\n- I want to visit New Orleans, but I don't like to drive. → **You should fly there on an airplane.**\n- My car isn't working well, but I don't have money for a new one. → **You should repair it. You shouldn't buy a new car now.**\n- We need to study in the evening, but our barracks is very crowded. → **You could study in the library.**\n- Pam wants to talk often with her friend, but she lives in a different city. → **She should call her or write e-mails.**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "slowly", "uz": "sekin"},
+        {"en": "carefully", "uz": "ehtiyotkorlik bilan"},
+        {"en": "correctly", "uz": "to'g'ri"},
+        {"en": "happily", "uz": "xursandchilik bilan"},
+        {"en": "badly", "uz": "yomon"},
+        {"en": "well", "uz": "yaxshi"},
+        {"en": "safely", "uz": "xavfsiz"},
+        {"en": "easily", "uz": "oson"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: *tell / ask*, *apologize for* va *that* gaplar\n\n**Bilvosita buyruq (Ask / Tell):**\n\n- I want Sgt Jones to arrive 10 minutes early. → **Tell Sgt Jones to arrive 10 minutes early.**\n- We would like Pam to call us tomorrow. → **Ask Pam to call us tomorrow.**\n- I want Lt Davis to bring the papers. → **Tell Lt Davis to bring the papers.**\n- I want the soldiers to close the doors. → **Tell the soldiers to close the doors.**\n\n**Hisobot (asked / told):**\n\n- General: \"Captain, report to my office.\" → **The general told the captain to report to his office.**\n- Teller: \"Sir, please fill out the bank form.\" → **The teller asked him to fill out the bank form.**\n- Pam: \"Tim, please don't lock the back door.\" → **Pam asked Tim not to lock the back door.**\n- Teacher: \"Class, come to school on time.\" → **The teacher told the class to come to school on time.**\n\n**apologize for + -ing:**\n\n- Tim stepped on Pam's foot at the dance. → **Tim apologized to Pam for stepping on her foot at the dance.**\n- Jan borrowed her friend's book and lost it. → **Jan apologized to her friend for losing her book.**\n- John forgot to call Mary after work. → **John apologized to Mary for not calling her after work.**\n- The waiter spilled water on our table. → **The waiter apologized to us for spilling water on our table.**\n\n**adjective + that / that noun clauses:**\n\n- The students will fly to Washington D.C. They are excited. → **The students are excited that they will fly to Washington D.C.**\n- Tim had to pay a traffic fine. He wasn't pleased. → **Tim wasn't pleased that he had to pay a traffic fine.**\n- Jan's plane is late. Are her parents worried? → **Are her parents worried that Jan's plane is late?**\n- Our parents will visit us. We hope. → **We hope that our parents will visit us.**\n- We have a test today. Do they know? → **Do they know that we have a test today?**\n- Bob's plane is arriving at 7 p.m. We didn't remember. → **We didn't remember that Bob's plane is arriving at 7 p.m.**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Comparing and *someone / anyone*\n\n**Solishtirish — to'g'ri variantni tanlang:**\n\n1. Circles are **different from** lines.\n2. A pen is **similar to** a pencil.\n3. A commissary is **like** a grocery store.\n4. A quarter is **the same as** twenty-five cents.\n5. Pam and Jan have white houses with 3 bedrooms. Their houses are **alike**.\n6. An orange is **different from** an apple.\n7. A pie is **different from** a cake.\n8. American football is **similar to** soccer.\n\n**someone / anyone:**\n\n1. We didn't see **anyone** at the mess hall.\n2. Are you waiting for **someone**?\n3. Did **anyone** answer the phone?\n4. They didn't stay with **anyone** in New Mexico.\n5. **Someone** was waiting at the gate.\n6. We don't visit **anyone** in Los Angeles.\n7. Will **someone** be at the post office? — Yes, **someone** will be there."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "account", "uz": "bank hisobi"},
+        {"en": "traffic", "uz": "transport oqimi"},
+        {"en": "secret", "uz": "sir"},
+        {"en": "motel", "uz": "motel"},
+        {"en": "forgive", "uz": "kechirmoq"},
+        {"en": "similar", "uz": "o'xshash"},
+        {"en": "signature", "uz": "imzo"},
+        {"en": "careless", "uz": "beparvo"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Reading — topic, main idea and title\n\nParagrafni o'qing va savollarga javob bering.\n\nWhere do you want to live? When you move to a new city, you can choose the place to live. Many people like to live outside the city. Places outside the city are not so crowded. There are fewer people, houses, streets, and stores, but you will need to drive longer to work. Other people like to live nearer to downtown. Places near downtown are more crowded with people and cars, but there are also more stores, movies, and restaurants.\n\n1. Topic: **choosing where to live**\n2. Main idea: **You can choose a place to live.**\n3. Best title: **Choose Your Home!**\n\n**Ikkinchi matn — accident report:**\n\nAn accident happened this morning on Main Street. A white truck was driving north on Main Street. At the intersection of Main and 32nd Street, it turned left and hit a small red car. This happened at 7:35 a.m. The police arrived, and both drivers went to the city hospital. The police did not say who was at fault.\n\n**Savollar:** Where did the accident happen? What was the white truck doing? What time did the accident happen? Who went to the hospital? Who was at fault?"
+    },
+    {
+      "type": "writing",
+      "prompt": "Number these sentences in the correct order and write them as one paragraph: (a) John ran over to help the drivers. (b) The fast car hit a taxi in the intersection. (c) John stopped at a gas station to ask for directions. (d) When he was talking with the man, he saw a fast car run the red light. (e) Finally, the police arrived and asked John about the accident. Gaplarni to'g'ri tartibda joylashtirib, bitta paragraf qilib ko'chiring va tinish belgilariga e'tibor bering."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Checkpoint speaking: choose ONE situation and speak for one minute. (1) At the bank: open an account and make a deposit. (2) At the accident: tell the police officer what you were doing when the accident happened. (3) Give advice to a friend who has a problem. (4) Apologize for being late and explain why. Bitta vaziyatni tanlab, bir daqiqa gapiring — o'rgangan grammatikani ishlating.",
+      "reference": "I was driving north on Main Street when a white truck turned left in front of me. I was going slowly because the traffic was heavy. The truck hit a small red car. I stopped my car safely and ran over to help the drivers. I called the police because both drivers were hurt. The police officer asked me to tell him what I saw. I told him that the truck driver ran the red light. I think that the truck driver was at fault."
+    }
+  ],
+  "vocab": [
+    {"term": "cash", "translation": "naqd pul", "transcription": "/kæʃ/", "example": "Mike spends a lot of cash when he goes downtown."},
+    {"term": "deposit", "translation": "hisobga pul qo'ymoq", "transcription": "/dɪˈpɑːzɪt/", "example": "Sam wants to deposit some money into his bank account."},
+    {"term": "withdraw", "translation": "pul yechib olmoq", "transcription": "/wɪðˈdrɔː/", "example": "Jack wants to withdraw five dollars for his lunch."},
+    {"term": "signature", "translation": "imzo", "transcription": "/ˈsɪɡnətʃər/", "example": "I need your signature on these forms."},
+    {"term": "curve", "translation": "burilish", "transcription": "/kɜːrv/", "example": "Drive slowly because this road has a big curve."},
+    {"term": "insurance", "translation": "sug'urta", "transcription": "/ɪnˈʃʊrəns/", "example": "Drivers need insurance to drive a car in Texas."},
+    {"term": "at fault", "translation": "aybdor", "transcription": "/æt fɔːlt/", "example": "The police did not say who was at fault."},
+    {"term": "happen", "translation": "sodir bo'lmoq", "transcription": "/ˈhæpən/", "example": "What happened? Did you have an accident?"},
+    {"term": "advice", "translation": "maslahat", "transcription": "/ədˈvaɪs/", "example": "Bob asked for his mechanic's advice about his car."},
+    {"term": "opinion", "translation": "fikr", "transcription": "/əˈpɪnjən/", "example": "Jack, what's your opinion about the game?"},
+    {"term": "story", "translation": "hikoya", "transcription": "/ˈstɔːri/", "example": "Mike told us a funny story about his graduation."},
+    {"term": "care for", "translation": "yoqtirmoq, g'amxo'rlik qilmoq", "transcription": "/ker fɔːr/", "example": "Jim's father doesn't care for fish."},
+    {"term": "go out", "translation": "sayr qilgani chiqmoq", "transcription": "/ɡoʊ aʊt/", "example": "I don't want to stay at home tonight. Do you want to go out?"},
+    {"term": "baggage", "translation": "yuk, jomadonlar", "transcription": "/ˈbæɡɪdʒ/", "example": "The Smiths have a lot of baggage to take to the airport."},
+    {"term": "motel", "translation": "motel", "transcription": "/moʊˈtel/", "example": "We checked into a motel in Alamogordo."},
+    {"term": "sheet", "translation": "choyshab", "transcription": "/ʃiːt/", "example": "The motel bed has a blanket, a sheet, and a pillow."},
+    {"term": "empty", "translation": "bo'sh", "transcription": "/ˈempti/", "example": "Waiter, my cup is empty."},
+    {"term": "spill", "translation": "to'kib yubormoq", "transcription": "/spɪl/", "example": "The waitress spilled some juice on the floor."},
+    {"term": "apologize", "translation": "uzr so'ramoq", "transcription": "/əˈpɑːlədʒaɪz/", "example": "Tim apologized to Pam for stepping on her foot."},
+    {"term": "forgive", "translation": "kechirmoq", "transcription": "/fərˈɡɪv/", "example": "Ellen will forgive her roommate."},
+    {"term": "immediately", "translation": "darhol", "transcription": "/ɪˈmiːdiətli/", "example": "We're late for the flight. We need to leave immediately."},
+    {"term": "almost", "translation": "deyarli", "transcription": "/ˈɔːlmoʊst/", "example": "The time is 7:50. It's almost time for class at 8:00."},
+    {"term": "similar to", "translation": "o'xshash", "transcription": "/ˈsɪmələr tuː/", "example": "A pen is similar to a pencil."},
+    {"term": "different from", "translation": "farqli", "transcription": "/ˈdɪfrənt frəm/", "example": "An orange is different from an apple."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Sam wants to ___ some money into his bank account.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "deposit"},
+          {"id": "b", "text": "fill out"},
+          {"id": "c", "text": "face"},
+          {"id": "d", "text": "fix"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Hisobga pul qo'yish — to deposit money into an account.",
+      "topic_tag": "banking"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Change the sentence to the past progressive.",
+      "payload": {
+        "text_template": "I ___ to the grocery store when I saw the accident.",
+        "blanks": [{"id": 1, "accepted": ["was driving", "was walking", "was going"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Uzoq davom etgan harakat past progressive'da: was driving ... when I saw (simple past).",
+      "topic_tag": "past-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"Captain, report to my office,\" said the general. How do you report this?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "The general told the captain to report to his office."},
+          {"id": "b", "text": "The general asked the captain report to his office."},
+          {"id": "c", "text": "The general told to the captain reporting to his office."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Buyruqni yetkazish: told + someone + to + verb.",
+      "topic_tag": "tell-ask"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A quarter is the same as twenty-five cents.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Quarter — 25 sent, shuning uchun \"the same as\" to'g'ri.",
+      "topic_tag": "comparing"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the beginning with the end of each sentence.",
+      "payload": {
+        "pairs": [
+          {"left": "On Friday John was driving", "right": "to the bank."},
+          {"left": "He stopped at the intersection", "right": "for a red light."},
+          {"left": "The driver behind him", "right": "didn't stop in time."},
+          {"left": "He hit John's car,", "right": "and caused an accident."},
+          {"left": "Now John and that driver", "right": "must wait for the police."}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu gaplar birgalikda avtohalokat haqidagi paragrafni tashkil etadi.",
+      "topic_tag": "accidents"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with an -ly adverb.",
+      "payload": {
+        "text_template": "The new students gave correct answers. They answered ___.",
+        "blanks": [{"id": 1, "accepted": ["correctly"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "correct (sifat) → correctly (ravish); ravish fe'lni tasvirlaydi.",
+      "topic_tag": "adverbs-of-manner"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The"},
+          {"id": "w2", "text": "students"},
+          {"id": "w3", "text": "are"},
+          {"id": "w4", "text": "excited"},
+          {"id": "w5", "text": "that"},
+          {"id": "w6", "text": "they"},
+          {"id": "w7", "text": "will fly"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Sifat + that qolipi: are excited that + ergash gap.",
+      "topic_tag": "adjective-that"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"Bob asked for his mechanic's advice about his car.\" What does this mean?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Bob's car isn't working well."},
+          {"id": "b", "text": "Bob will buy a new car from his mechanic."},
+          {"id": "c", "text": "The mechanic will park Bob's car."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ustadan maslahat so'rashning sababi — mashina yaxshi ishlamayapti.",
+      "topic_tag": "advice"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the apology.",
+      "payload": {
+        "text_template": "John apologized to Mary for not ___ her after work.",
+        "blanks": [{"id": 1, "accepted": ["calling"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "apologize for (not) + V-ing: for not calling her.",
+      "topic_tag": "apologize-for-ing"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Read: \"When you move to a new city, you can choose the place to live. Many people like to live outside the city... Other people like to live nearer to downtown.\" What is the main idea?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "You can choose a place to live."},
+          {"id": "b", "text": "New cities are very crowded."},
+          {"id": "c", "text": "Downtowns are the best places to live."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Paragrafning asosiy fikri — yashash joyini tanlash mumkinligi; qolganlari faqat tafsilot.",
+      "topic_tag": "main-idea"
+    }
+  ]
+}

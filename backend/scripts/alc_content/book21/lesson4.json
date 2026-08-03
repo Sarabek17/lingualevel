@@ -1,0 +1,270 @@
+{
+  "book": 21,
+  "lesson": 4,
+  "title": "Military Authority",
+  "title_uz": "Harbiy hokimiyat va bo'ysunish tartibi",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Military Authority\n\nBu darsda AQSh qurolli kuchlarining boshqaruv tizimi, xizmatni davom ettirish (re-enlistment) va karerani rejalashtirish mavzularida lug'at o'rganamiz. Grammatikada tavsiya va talab bildiruvchi fe'llardan keyingi **subjunctive** shakli, *to*-infinitiv va gerund bilan tuzilgan gaplar hamda ergash gapni *to*-infinitivga aylantirish bilan ishlaymiz.\n\n**In this lesson you will:**\n\n- guess the meaning of new words from context\n- learn how civilians control the US Armed Forces\n- use the subjunctive after *advise, ask, recommend, suggest, insist, urge, demand, order*\n- give recommendations and suggestions\n- use *to*-infinitives and gerunds after *My goal is ... / My problem is ...*\n- edit your own writing and recognize transitions in a text"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Guessing meaning from context\n\nNotanish so'zning ma'nosini atrofidagi so'zlardan taxmin qiling. Ko'pincha gapning ichida sinonim, izoh yoki misol beriladi.\n\n**Examples:**\n\n- Mike would like to **extend** his vacation and stay for two more weeks. → extend = to make it longer\n- The meeting with the colonel wasn't very long. In fact, it was quite **brief**. → brief = short\n- I asked my doctor to recommend a way for me to lose weight, and he **urged** me to try diet and exercise. → urged = advised strongly\n- There are two main **categories** — or kinds — of air conditioners. → categories = types\n- I tried to **contact** you last night, but your telephone was busy. → contact = reach"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Civilian control of the military\n\nWhen the US Armed Forces were created in the late 1700s, they were placed under civilian authority. Although changes have been made to the organization of the US military over time, each **branch** remains **subject to** civilian control to this day.\n\nThe Commander in Chief of the US Armed Forces is the President of the United States. The top defense official reporting to the President is the Secretary of Defense. This civilian, who is appointed by the President and confirmed by the Senate, **heads** the Department of Defense (DoD). The Secretary of Defense is responsible for national security and has a great deal of **influence** with the President. The Secretary **briefs** the President frequently and **suggests** general defense policy for the nation.\n\nIn the DoD's organization, the Secretaries of the Army, Navy, and Air Force are under the Secretary of Defense. These Secretaries are civilians who are also appointed by the President and confirmed by the US Senate. They head their specific branches and **inform** the Secretary of Defense on how their branches are performing.\n\nThe highest ranking US military officers with authority over their branches are the Chiefs of Staff of the Army and Air Force, the Chief of Naval Operations, and the Commandant of the Marine Corps. These leaders are either generals or admirals who are nominated by the President and confirmed by the Senate. Even though these officers are in charge of all military staff in their branches, each of them has an **obligation** to report directly to the civilian secretary of their branch.\n\nAlthough officers have control over daily military operations, this chain of command allows the strategic decision-making responsibilities to remain in the hands of civilians.\n\n**Civilian or military?**\n\n- Civilian: the President of the United States, the Secretary of Defense, the Secretary of the Navy\n- Military: the Commandant of the Marine Corps, the Chief of Staff of the Army\n\n**Sentence practice:**\n\n- Commander Smith **heads** the language school.\n- Some television news programs entertain as well as **inform**.\n- My father has always had a great deal of **influence** in my life.\n- I can go with you to the game tomorrow because I don't have any **obligations**.\n- Steve has served in all four **branches** of the military.\n- The local police force is **subject to** the police chief's control.\n- All employees need to be **briefed** on the new vacation policy.\n- You know this city much better than I do. What do you **suggest** we do tomorrow?\n\n**Discuss with a partner:**\n\n1. Who is a person that has had a lot of influence in your life?\n2. If you could head any company, which one would you choose and why?\n3. At what age should young people stop being subject to their parents' control?\n4. Have you ever had to inform someone of very bad news? How did you do it?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        { "en": "branch", "uz": "qo'shin turi, tarmoq" },
+        { "en": "influence", "uz": "ta'sir" },
+        { "en": "obligation", "uz": "majburiyat" },
+        { "en": "to head", "uz": "boshqarmoq, rahbarlik qilmoq" },
+        { "en": "to inform", "uz": "xabardor qilmoq" },
+        { "en": "to brief", "uz": "qisqacha ma'lumot bermoq" },
+        { "en": "subject to", "uz": "bo'ysunadigan, bog'liq" },
+        { "en": "category", "uz": "toifa, tur" }
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "**Using stress to emphasize contrasts.** Read each dialog with a partner. Put the strongest stress on the contrasting words. Farqni ko'rsatuvchi ikki so'zga urg'u tushadi, qolgan qismi tezroq va pastroq aytiladi.\n\n1. A: Can you take me to the movies? — B: **I** can't take you, but your **mother** can.\n2. A: Is my bowling ball in the garage? — B: It's not in the **garage**. It's in the **closet**.\n3. A: Is your birthday on October twenty-fifth? — B: It's not on the **twenty-fifth**. It's on the **fifth**.\n4. A: Are you a vegetarian? — B: Well, I eat **fish**, but I don't eat **meat**.\n5. A: Can we go to the zoo? — B: We can **go**. However, we can't **stay** long.\n6. A: Do you like opera? — B: I not only **like** it, I **love** it!\n7. Let's invite **Mr.** Venuto, but not **Mrs.** Venuto.",
+      "reference": "A: Is my bowling ball in the garage? B: It's not in the GARAGE. It's in the CLOSET. — The two place words carry the contrast, so both are stressed strongly."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Verbs followed by the subjunctive\n\nTavsiya, iltimos yoki talab bildiruvchi fe'llardan keyin ergash gapda fe'l **asosiy shaklda** (base form) turadi — hatto *he, she, it* bilan ham *-s* qo'shilmaydi. Bo'lishsizlik uchun fe'l oldiga **not** qo'yiladi (*don't* ishlatilmaydi).\n\n**Verbs that take a subjunctive clause:** advise · ask · request · recommend · suggest · insist · urge · demand · order · command\n\n**Pattern:** verb + (that) + subject + (not) + base verb\n\n- I recommend **that you see** a doctor.\n- The instructor asks **that we not be** late.\n- The AHDA advises **that a person not drink** more than 200 to 300 milligrams of caffeine per day.\n- Continue to insist **that your son not smoke**.\n- I strongly urge **that you be checked** at least once a year.\n- I suggest **that he also have** a complete set of blood tests done.\n\n**Choose the correct form:**\n\n- The teacher has recommended that Sheila **get** her eyes checked.\n- Ms. Dobson ordered that Tom **be** in her office at 8 a.m.\n- Arnold insisted that he **get** a promotion.\n- I suggest you **not go** downtown after dark.\n- Mrs. Bates ordered that the student **return** to the classroom.\n- The boss urged that Kelly **continue** her studies.\n- Dr. Bernstein is advising us that Susie **not walk** for three days due to her broken toe.\n- We asked our neighbors that they **stop** playing loud music at night.\n- The captain ordered that the men **not smoke** outside the office.\n- Greg requested he **be** allowed to take the test again.\n\n**Finish these sentences with your own words:** If you visit my country, I recommend (that) you ... · Most doctors advise (that) ... · I always insist (that) ... · If you want to join the military, I urge (that) ..."
+    },
+    {
+      "type": "speaking",
+      "prompt": "**Dialogs: Giving recommendations and suggestions.** Work in pairs. Student A describes a problem (money, health, study, work, family). Student B gives at least two pieces of advice, using different expressions from the lists below. Then change roles. Sherigingiz muammosini aytadi, siz kamida ikki xil ibora bilan maslahat berasiz.\n\n**Formal (+ subjunctive):** I advise (that) ... · I suggest (that) ... · I recommend (that) ... · I urge (that) ...\n\n**Neutral (+ base verb):** You should ... · You might ... · You could ... · You ought to ...\n\n**Informal (questions):** How about ...? · What if ...? · Why don't you ...? · Why not ...?",
+      "reference": "A: I never have enough time to study English. — B: I recommend that you study for twenty minutes every morning before work. You might also listen to English podcasts on the bus. Why don't you find a study partner in our class?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The last soldier\n\nHar bir bo'sh joyga qavs ichidagi uchta so'zdan mos kelganini tanlang.\n\nWhen the last veteran of any war dies, it means that an important historical period has come to an end. The last living veteran **(1: of / for / with)** the US Civil War (1861–1865) was Albert Woolson. Woolson was born **(2: on / in / at)** 1850 in New York.\n\nWhen the Civil War started, his father enlisted in the army and was later injured in the Battle of Shiloh. **(3: Too / So / After)** this happened, Woolson and his mother traveled to an army hospital in Minnesota to **(4: have / help / take)** care of his father. Woolson was only 14 years old when his father died in 1864. **(5: He / His / They)** then enlisted as a company drummer in the 1st Minnesota Heavy Artillery Regiment, but his company never saw any combat.\n\nHe received his discharge from the **(6: war / music / army)** in 1865 when the war ended. He remained a member of a Civil War veterans' group for the rest **(7: of / to / by)** his life. He died in 1956 when he was 106 years old. His death was a sad day for all of those who remember the two million **(8: days / times / men)** who fought in the US Civil War."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Re-enlistment options\n\n**Today's Army News — Planning for your future**\n\nIf your enlistment is coming to an end, you've got a big decision to make. You can return to civilian life or **re-enlist** and remain an active member of the Army team. There are many things that can **influence** your decision. It's **beneficial** to have as much knowledge as you can get about future career choices available to you. Your career **counselor** can provide all of the answers you need so you and your family can make an informed decision about what's best for your future.\n\n**Career facts:**\n\n- There are several **categories** of re-enlistment currently in the Army, but not everyone qualifies for each type. Your career counselor can explain the types you qualify for and the **advantages** and **disadvantages** of each type.\n- If you're going to re-enlist, you should apply as soon as possible — that is, 13 to 15 months before your enlistment ends. This is also true for **extensions**. Your career counselor can explain the difference between **extending** your current enlistment **beyond** the end date and re-enlisting.\n- Remember, leaving the service doesn't **prohibit** you from re-enlisting at a later time. Many service members decide to return to active duty after being honorably **discharged**.\n- If you decide to separate from the service, career counselors can still help you. There are many educational and career benefits available to **veterans**. Your counselor can help you **discover** opportunities that exist after the military, and can even put you **in contact with** employers who specifically **recruit** veterans.\n- Enlistment rules occasionally change. It's never too early to start thinking about your future, so don't **hesitate**: contact a career counselor today.\n\n**Words and definitions:**\n\n- veteran = an ex-member of the military\n- to extend = to continue or make longer\n- advantage = a benefit\n- discharged = released from the military\n- beyond = outside of\n- to discover = to find or learn something\n\n**Mini-dialogs:**\n\n**Bob:** Have you spoken to your cousin?\n**Sue:** No, I haven't been **in contact with** her for a long time.\n\n**Will:** Are you going to accept the new job?\n**Mike:** No, I've decided that there are too many **disadvantages**.\n\n**Kim:** Are we allowed to smoke here?\n**Seth:** No, the chief **prohibits** it.\n\n**Dan:** Our school project is due at noon. Have you finished?\n**Amy:** No, my teacher gave me an **extension** until tomorrow at 9 a.m.\n\n**Tim:** Do you think that it's a good idea to learn a second language?\n**Dave:** Sure, I think it can be very **beneficial** for your career.\n\n**Jim:** How are we going to organize all of these bills?\n**Paul:** We can separate them into **categories**, such as utilities, credit cards, and medical bills.\n\n**Stan:** What exactly does Luis do in the army?\n**Ken:** He goes to colleges and **recruits** students to sign up."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        { "en": "veteran", "uz": "faxriy harbiy, veteran" },
+        { "en": "advantage", "uz": "afzallik" },
+        { "en": "counselor", "uz": "maslahatchi" },
+        { "en": "extension", "uz": "muddatni uzaytirish" },
+        { "en": "discharge", "uz": "xizmatdan bo'shatish" },
+        { "en": "beneficial", "uz": "foydali" },
+        { "en": "hesitate", "uz": "ikkilanmoq" },
+        { "en": "prohibit", "uz": "taqiqlamoq" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: My goal is to get a college degree.\n\n*Ega + BE + to-infinitive* yoki *ega + BE + gerund* qurilmasi maqsad, vazifa, muammo yoki odatni bildiradi.\n\n- **to-infinitive** — reja, maqsad, vazifa, maslahat uchun: *Our promise is **to help** you make your dream a reality.*\n- **gerund** — tugagan ish yoki muntazam takrorlanadigan odat uchun: *The solution is **getting** a college degree.*\n\n**From the advertisement:**\n\n- If your problem is **not having** a career, then our job is **to assist** you.\n- If your goal is **to make** your life better, then we can help you.\n- The solution is **getting** a college degree.\n- Our promise is **to help** you make your dream a reality.\n\n**to-infinitive examples:**\n\n- Ann's goal is **to graduate** with a degree in economics.\n- The soldiers' duty is **to obey** orders.\n- My decision is **to continue** my studies.\n- Tim's advice is **to rent** a cheaper apartment.\n- The library's purpose is **to offer** informative and interesting books.\n- Amy's idea is **to check** the dictionary for the correct spelling.\n\n**gerund examples:**\n\n- Pete's favorite activity is **swimming** every day.\n- My mistake was **losing** my notebook.\n- Carla's problem is **locking** her keys in her car.\n- My habit is **studying** right before I go to bed each night.\n- The new commandant's biggest change was **reorganizing** the management.\n- One of my regrets is **not visiting** my uncle before he died.\n\n**Choose the right form:**\n\n- Jack's new assignment will be **to train** military working dogs.\n- Her goal is **to become** a doctor.\n- My favorite activity is **reading** books.\n- Kathy's solution was **to paint** the walls a different color.\n- The official policy is not **to accept** any gifts over $10 from subordinates.\n- Matt's error was not **driving** the speed limit."
+    },
+    {
+      "type": "writing",
+      "prompt": "**Editing your writing.** Read the letter below and find the ten mistakes. Check for: punctuation (periods, commas, apostrophes, question marks) · subject/verb agreement · verb tenses · spelling and capital letters · singular and plural nouns. Then rewrite the letter correctly, and finally write your own letter to a friend and edit it with the same checklist. Xatolarni toping, xatni to'g'rilab qayta yozing, so'ng do'stingizga o'z xatingizni yozib, shu ro'yxat bo'yicha tekshiring.\n\nDear Fred,\n\nHow are you. I hope that everything is going well for you and your family. I'm writing to thank you again for the wonderful time you showed my wife and me when we was visiting Philadelphia. We will never forget the historical sights and the great restaurants. Do you remember wehn we went to the art museum and I lose my wallet? Then we couldn't remember where we parked the car! It were a crazy time.\n\nWeve been working a lot here in Arizona. At least the weather has been nice. I've been very busy at my job, but it look like I'll get a promotion this year. Anyway, I hope that you guys can come here to visit us soon. We'd love to have you, and I think that you'll really like Arizona, there may not be as much history as in Philadelphia, but the weather is great. There are many thing that we can do Keep in touch. I hope to hear from you soon.\n\nYour friend,\nBarney"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Customer complaint — the worst flight ever\n\nNorozilik xati (complaint letter) rasmiy uslubda yoziladi: muammolar tartib bilan sanaladi va oxirida talab bildiriladi.\n\n**To whom it may concern:**\n\nOn Tuesday, July 17, I flew on your Atlantia Airlines flight 1749 from Baltimore to Key West, Florida. I have to say that it was the worst flight that I have ever taken in my entire life. First of all, the flight departed seven hours late. I know that flight schedules are **subject to** the weather; however, it was sunny and warm outside at the time.\n\nThen, when passengers were called to board the plane, there was no line or organization. Everyone was allowed to board at the same time. I'm sure that there must be a more **efficient** way to allow your passengers to board.\n\nAfter that, when I entered the airplane, the interior was extremely dirty and smelled terrible. I asked a flight attendant about the smell, but she wouldn't give me even a **brief** moment of her time. I suppose that talking to her friends and fixing her make-up was more important to her than assisting the customers. Her **conduct** was simply unacceptable!\n\nWhen we finally landed in Key West, I **discovered** that your airline had lost my baggage. I went to the desk and **requested** information about where my baggage could be, but it **was no use**. Your employee couldn't give me any information. It's been three weeks, and my baggage still hasn't been located.\n\nIn conclusion, I will be sure to avoid your airline in the future. In fact, I will also **urge** all of my family, friends, and everyone I know to follow my example. One more thing: I will be **in touch with** my lawyer if my baggage is not found soon.\n\nSincerely,\nReginald B. Wexford III\n\n**Question and answer practice:**\n\n- *Is Steve leaving the military?* — No, he decided to **re-enlist**.\n- *Are we going to move to a new office?* — It's **subject to** the boss's decision.\n- *What does your brother do?* — He **heads** the service department at an appliance store.\n- *Have you contacted Joan yet?* — No, I haven't been able to **get in touch with** her.\n- *Do you have any advice for me?* — Yes, I **urge** you to study hard.\n- *How did you miss that goal?* — I **hesitated**, and someone took the ball away from me.\n\n**Discussion questions:**\n\n1. Who influenced you to join the military?\n2. Can you suggest a good book to read?\n3. What are the disadvantages of not having a car?\n4. How often are you in contact with your family?\n5. Do you know an efficient way to prepare for a test?\n6. Which is the most important branch of the military?"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        { "en": "conduct", "uz": "xulq-atvor" },
+        { "en": "efficient", "uz": "samarali" },
+        { "en": "request", "uz": "so'ramoq, so'rov" },
+        { "en": "discover", "uz": "topmoq, kashf qilmoq" },
+        { "en": "contact", "uz": "bog'lanmoq" },
+        { "en": "urge", "uz": "qattiq maslahat bermoq" },
+        { "en": "branch", "uz": "qo'shin turi" },
+        { "en": "veteran", "uz": "veteran" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Compost\n\nCompost is an organic substance which can be added to garden soil or dirt to improve its overall quality. It is created by combining different natural materials, such as grass clippings from the yard, fruit and vegetable waste, and even different kinds of paper. These materials are mixed together and allowed to sit over a long period of time. As they sit, they break down, or decompose. The compost that is produced by this process is **beneficial** in a variety of ways.\n\nFirst, adding compost to garden soil makes plants healthier. This is because compost contains nutrients which are extremely important and act as food for the plants. In addition, soil with compost added to it retains water for a longer period of time. This means that water stays in the soil longer and that plants can survive during **extended** dry periods.\n\nAnother benefit of compost is that it reduces the amount of garbage that a household needs to get rid of. Twenty-four percent of household trash in the United States is made up of organic material which can be composted instead of thrown away. This includes such items as used coffee grounds, banana peels, and old newspapers. When these items are composted instead of put in the trash, it benefits the entire community.\n\nFinally, composting has several economic benefits. For example, people who use compost in their gardens can save a great deal of money on chemical plant foods and insect controls. In addition, because soil with compost requires less watering, monthly water bills are lower for people who take advantage of this beneficial method of gardening.\n\n**Comprehension questions:**\n\n1. How is compost used? (It's added to garden soil.)\n2. Which benefit of compost is discussed in the text? (Compost helps plants.)\n3. Why are nutrients important? (They are food for plants.)\n4. Which of these items could probably be added to compost? (potato peels)\n5. Which of these may not be necessary to buy if you use compost? (plant food)"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The teacher has a lot of grammar for us to learn.\n\nAniqlovchi ergash gapni ko'pincha qisqartirib, **(for + shaxs) + to + fe'l** shakliga aylantirish mumkin. Ma'no o'zgarmaydi, gap esa ancha ixcham bo'ladi.\n\n**Pattern:** I have a book **(that) you should read**. = I have a book **(for you) to read**.\n\n**More transformations:**\n\n- The recruits have lots of books **that they must read** → lots of books **to read**.\n- The recruits have a test **which they must take** → a test **to take** tomorrow.\n- The library is the best place **where they can study** → the best place **to study**.\n- Sunday is the only day **when they can relax** → the only day **to relax**.\n- Roger has many things **that he will consider** → many things **to consider**.\n- Sandra has a lot of questions **that she wants to ask** → a lot of questions **to ask**.\n- His drill sergeant is the one **whom he will talk to** → the one **to talk to**.\n\n**Practice:**\n\n- That was a dumb mistake Carl made. → That was a dumb mistake **(for Carl) to make**.\n- I have an important question I'd like to ask you. → I have an important question **to ask you**.\n- Matt has got a lot of people that he must see. → Matt has got a lot of people **to see**.\n- Harry has some stereo equipment he'd like to sell. → Harry has some stereo equipment **to sell**.\n- Paula needs a place she can stay for the weekend. → Paula needs a place **to stay** for the weekend.\n- Action Man is the movie that you should see. → Action Man is the movie **(for you) to see**.\n- Mike is looking for a mechanic he can rely on. → Mike is looking for a mechanic **to rely on**.\n- Where are the letters we need to mail? → Where are the letters **(for us) to mail**?\n- Is there anything in the refrigerator we can eat? → Is there anything in the refrigerator **to eat**?\n- Do you know a good place to eat? · Silverland Park is a good place **to walk your dog**."
+    },
+    {
+      "type": "text",
+      "md": "## Reading and review: The correct meaning of a word\n\nBir so'z turli gaplarda turli ma'no beradi. Kontekstga qarab to'g'ri ma'noni tanlang.\n\n- The location of the wedding is **subject to** the weather. *(bog'liq, shartli)*\n- Tourists are also **subject to** the local laws. *(bo'ysunadi)*\n- Edward is going to meet with his lawyer tomorrow to discuss his **case**. *(sud ishi)*\n- Hurricane Winston was one of the worst **cases** of destruction in the last 100 years. *(holat, misol)*\n- You need to find a good lawyer to **represent** you in court. *(vakillik qilmoq)*\n- Mrs. Greenblatt's career **represents** hard work and discipline. *(ifodalamoq, timsol bo'lmoq)*\n- The prisoners are demanding **justice**. *(adolat)*\n- It's very important that all service members be aware of the Uniform Code of Military **Justice**. *(adliya tizimi)*\n\n**Vocabulary review — choose the best answer:**\n\n- My mother doesn't like George. She thinks that he's a bad **influence** on me.\n- My teacher told me that there are three **categories** of verbs.\n- My wife and I are having problems, and we need to talk to a marriage **counselor**.\n- I'm going to take some computer classes at the local college. I think that it would be really **beneficial**.\n- I tried to contact David many times, but it **was no use**.\n- If you think you should ask her to marry you, don't hesitate: **do it as soon as possible**.\n- I was looking on the Internet last night, and I **discovered** a great web site.\n- If you don't have a driver's license, you are **prohibited from** operating a motor vehicle.\n\n**Agree or disagree? Discuss with a partner:**\n\n1. Members of the military should be prohibited from voting.\n2. It's important to stay in contact with old friends.\n3. There are many disadvantages to owning a car.\n4. Children shouldn't be subject to their parents' control after they turn 18 years old."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "My goal is to get a college degree.",
+        "I recommend that you see a doctor.",
+        "The instructor asks that we not be late.",
+        "Do you know a good place to eat?",
+        "Steve has served in all four branches.",
+        "Don't hesitate to contact a career counselor."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Using transitions\n\nO'tish so'zlari matnni bog'laydi: yangi fikrni boshlaydi, misol keltiradi yoki xulosa qiladi. Qalin so'zlarga e'tibor bering.\n\n**The Plain People**\n\nThe United States is made up of many different kinds of people with a variety of beliefs. One interesting group of people is the Amish, a religious group that settled in America in the 1700s. The Amish are different from many Americans because they live a slower, quieter life.\n\n**To begin with**, Amish families avoid modern conveniences. **For example**, they do not own televisions or radios. **In fact**, most Amish houses do not have electricity. **Also**, they do not own cars. **Instead**, they travel by horse and buggy.\n\n**Another way** that the Amish are different is the occupations that they choose. **Because** they live in rural areas, most Amish are farmers. **Besides** farming, many Amish work as carpenters or house builders.\n\n**Finally**, the Amish have a different set of beliefs than many other Americans. They believe that a simple life is the best kind of life. For the Amish, hard work and a happy family are more important than making lots of money or having the latest conveniences. **For this reason**, the Amish are often called the \"plain people.\""
+    }
+  ],
+  "vocab": [
+    { "term": "branch", "translation": "qo'shin turi; tarmoq, bo'lim", "transcription": "/bræntʃ/", "example": "Steve has served in all four branches of the military." },
+    { "term": "influence", "translation": "ta'sir; ta'sir qilmoq", "transcription": "/ˈɪnfluəns/", "example": "My father has always had a great deal of influence in my life." },
+    { "term": "obligation", "translation": "majburiyat", "transcription": "/ˌɑːblɪˈɡeɪʃn/", "example": "I can go with you to the game because I don't have any obligations." },
+    { "term": "to head", "translation": "boshqarmoq, rahbarlik qilmoq", "transcription": "/hed/", "example": "Commander Smith heads the language school." },
+    { "term": "to brief", "translation": "qisqacha ma'lumot bermoq", "transcription": "/briːf/", "example": "All employees need to be briefed on the new vacation policy." },
+    { "term": "brief", "translation": "qisqa, ixcham", "transcription": "/briːf/", "example": "The meeting wasn't very long. In fact, it was quite brief." },
+    { "term": "to inform", "translation": "xabardor qilmoq", "transcription": "/ɪnˈfɔːrm/", "example": "Some television news programs entertain as well as inform." },
+    { "term": "subject to", "translation": "bo'ysunadigan; bog'liq bo'lgan", "transcription": "/ˈsʌbdʒɪkt tuː/", "example": "The local police force is subject to the police chief's control." },
+    { "term": "category", "translation": "toifa, tur", "transcription": "/ˈkætəɡɔːri/", "example": "There are two main categories of air conditioners." },
+    { "term": "advantage", "translation": "afzallik, foyda", "transcription": "/ədˈvæntɪdʒ/", "example": "Your counselor can explain the advantages of each type of re-enlistment." },
+    { "term": "disadvantage", "translation": "kamchilik, salbiy tomon", "transcription": "/ˌdɪsədˈvæntɪdʒ/", "example": "I've decided that there are too many disadvantages." },
+    { "term": "counselor", "translation": "maslahatchi", "transcription": "/ˈkaʊnsələr/", "example": "We need to talk to a marriage counselor." },
+    { "term": "veteran", "translation": "faxriy harbiy, veteran", "transcription": "/ˈvetərən/", "example": "There are many educational and career benefits available to veterans." },
+    { "term": "discharge", "translation": "xizmatdan bo'shatish; bo'shatmoq", "transcription": "/ˈdɪstʃɑːrdʒ/", "example": "He received his discharge from the army in 1865 when the war ended." },
+    { "term": "extension", "translation": "muddatni uzaytirish", "transcription": "/ɪkˈstenʃn/", "example": "My teacher gave me an extension until tomorrow at 9 a.m." },
+    { "term": "to extend", "translation": "uzaytirmoq, davom ettirmoq", "transcription": "/ɪkˈstend/", "example": "Mike would like to extend his vacation and stay for two more weeks." },
+    { "term": "conduct", "translation": "xulq-atvor, o'zini tutish", "transcription": "/ˈkɑːndʌkt/", "example": "Her conduct was simply unacceptable!" },
+    { "term": "to hesitate", "translation": "ikkilanmoq, taraddudlanmoq", "transcription": "/ˈhezɪteɪt/", "example": "I hesitated, and someone took the ball away from me." },
+    { "term": "to prohibit", "translation": "taqiqlamoq", "transcription": "/prəˈhɪbɪt/", "example": "If you don't have a driver's license, you are prohibited from operating a motor vehicle." },
+    { "term": "beneficial", "translation": "foydali", "transcription": "/ˌbenɪˈfɪʃl/", "example": "I think that learning a second language can be very beneficial for your career." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Use the context to choose the meaning: \"Mike would like to extend his vacation and stay for two more weeks.\"",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "stop it" },
+          { "id": "b", "text": "pay for it" },
+          { "id": "c", "text": "do it again" },
+          { "id": "d", "text": "make it longer" }
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "*Stay for two more weeks* iborasi ma'noni ochib beradi: *extend* = uzaytirmoq, davom ettirmoq.",
+      "topic_tag": "vocabulary-in-context"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Secretary of Defense is a civilian who heads the Department of Defense.",
+      "payload": { "answer": true },
+      "points": 1,
+      "explanation": "To'g'ri. Mudofaa vaziri — Prezident tayinlaydigan va Senat tasdiqlaydigan fuqaro, u Mudofaa vazirligini boshqaradi.",
+      "topic_tag": "chain-of-command"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct verb form: \"The teacher has recommended that Sheila ___ her eyes checked.\"",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "gets" },
+          { "id": "b", "text": "get" },
+          { "id": "c", "text": "got" },
+          { "id": "d", "text": "getting" }
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "*Recommend, suggest, insist, urge* kabi fe'llardan keyin subjunctive ishlatiladi: fe'l asosiy shaklda, *he/she/it* bilan ham *-s* qo'shilmaydi.",
+      "topic_tag": "subjunctive"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the negative subjunctive.",
+      "payload": {
+        "text_template": "The instructor asks that we ___ ___ late.",
+        "blanks": [
+          { "id": 1, "accepted": ["not"], "case_sensitive": false },
+          { "id": 2, "accepted": ["be"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "Subjunctive bo'lishsizligi: *not* + asosiy fe'l. *Don't* yoki *doesn't* ishlatilmaydi.",
+      "topic_tag": "subjunctive"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          { "left": "veteran", "right": "faxriy harbiy, veteran" },
+          { "left": "advantage", "right": "afzallik" },
+          { "left": "counselor", "right": "maslahatchi" },
+          { "left": "obligation", "right": "majburiyat" },
+          { "left": "to hesitate", "right": "ikkilanmoq" }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar harbiy xizmatni davom ettirish (re-enlistment) haqidagi maqolada uchraydi.",
+      "topic_tag": "military-career"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a correct sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "My" },
+          { "id": "w2", "text": "goal" },
+          { "id": "w3", "text": "is" },
+          { "id": "w4", "text": "to" },
+          { "id": "w5", "text": "get" },
+          { "id": "w6", "text": "a college degree" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Reja va maqsad haqida gapirganda *ega + BE + to-infinitiv* qurilmasi ishlatiladi.",
+      "topic_tag": "infinitives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Shorten the clause with a to-infinitive: \"The recruits have lots of books that they must read.\"",
+      "payload": {
+        "text_template": "The recruits have lots of books ___ ___.",
+        "blanks": [
+          { "id": 1, "accepted": ["to"], "case_sensitive": false },
+          { "id": 2, "accepted": ["read"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "*that they must read* ergash gapi *to read* infinitiviga qisqaradi — ma'no o'zgarmaydi.",
+      "topic_tag": "infinitives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the best answer: \"If you don't have a driver's license, you are ___ operating a motor vehicle.\"",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "requested to" },
+          { "id": "b", "text": "subject to" },
+          { "id": "c", "text": "prohibited from" },
+          { "id": "d", "text": "beneficial for" }
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "*To be prohibited from + -ing* — biror ishni qilish taqiqlangan degani.",
+      "topic_tag": "vocabulary"
+    }
+  ]
+}

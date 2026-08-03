@@ -1,0 +1,228 @@
+{
+  "book": 3,
+  "lesson": 4,
+  "title": "I'm in the Army Now",
+  "title_uz": "Men endi armiyadaman",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# I'm in the Army Now — Men endi armiyadaman\n\nBu darsda harbiy kasblar, sifatlar, *want to + fe'l* qurilmasi va o'tgan zamon savollarini (*who/what/where/when + was/were*) o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — officers, enlisted men and women, civilians\n- Vocabulary — *Here it is! There they are!*\n- Grammar — sifatlar bilan odam, joy va narsalarni tasvirlash\n- Pronunciation — /ʌ/ va /ɑ/ tovushlarini farqlash\n- Grammar — *want to + verb* va u bilan savollar\n- Dialogs — tanishish\n- Grammar — o'tgan zamon savollari: Who / What / Where / When + BE"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 4, new vocabulary (2).mp3",
+      "transcript": "Lesson 4, new vocabulary. Nouns: airman, Army, colonel, civilian, driver, military, marine, Marine Corps, Navy, officer, sailor, soldier, work. Verbs: drive, fly, walk, want to, work. Other words: all right, bad, enlisted, good, here, in the Army, new, right now, short, tall, there. Useful phrases: Here it is. There it is. Here they are. There they are."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Officers, enlisted men and women, civilians\n\nHarbiy bazada ishlaydigan odamlar haqida o'qing.\n\nThis is Colonel Jones. He's in the Air Force. He's an **officer**, and he's a pilot. He flies airplanes for the Air Force.\n\nThis is Private Garcia. He's a **soldier** in the Army. He's an **enlisted** man.\n\nThis is Mr. James. He isn't in the **military**, but he works in an office at an Air Force base. He's a **civilian**.\n\n**Xizmat turi va uning vakili:**\n- in the **Army** → a **soldier** (askar)\n- in the **Navy** → a **sailor** (dengizchi)\n- in the **Air Force** → an **airman** (harbiy havo kuchlari xizmatchisi)\n- in the **Marine Corps / Marines** → a **marine** (dengiz piyodasi)\n- not in the military → a **civilian** (fuqaro)\n\nDialog:\n**Jim:** Hi. Do you work here?\n**Ben:** Yes, I do. My name's Ben Smith.\n**Jim:** I'm Jim Jones. I'm new here.\n**Ben:** You're enlisted in the Air Force, right?\n**Jim:** No, I'm a sailor in the Navy.\n**Ben:** Well, it's very nice to meet you, Jim."
+    },
+    {
+      "type": "audio",
+      "file": "page 75, vocabulary.mp3",
+      "transcript": "Officers, enlisted men and women, civilians. This is Colonel Jones. He's in the Air Force. He's an officer, and he's a pilot. He flies airplanes for the Air Force. This is Private Garcia. He's a soldier in the Army. He's an enlisted man. This is Mr. James. He isn't in the military, but he works in an office at an Air Force base. He's a civilian. These men are in the Army. They're soldiers. This woman is in the Air Force. She's an airman. This man is in the Navy. He's a sailor. This man is in the Marines. He's a marine."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "soldier", "uz": "askar"},
+        {"en": "sailor", "uz": "dengizchi"},
+        {"en": "airman", "uz": "harbiy uchuvchi xizmatchisi"},
+        {"en": "officer", "uz": "ofitser"},
+        {"en": "civilian", "uz": "fuqaro"},
+        {"en": "military", "uz": "harbiy (xizmat)"},
+        {"en": "driver", "uz": "haydovchi"},
+        {"en": "colonel", "uz": "polkovnik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Here it is! There they are!\n\nNarsa topilganda shunday deymiz. **Here** — bu yerda (yaqin), **there** — anavi yerda (uzoq).\n\n- Where's my book? — **Here it is!**\n- Where's the map? — **There it is!**\n- Now where's my pencil? — Oh, **here it is!**\n- Where's the calendar? — Oh, **there it is!**\n- Where are my pencils? — **Here they are!**\n- Where are your books? — **There they are!**\n\nBirlik uchun *it*, ko'plik uchun *they* ishlatiladi."
+    },
+    {
+      "type": "audio",
+      "file": "page 79, exercises.mp3",
+      "transcript": "Listen and repeat. Here it is! Here they are! There it is! There they are! Where's my book? Here it is! Where's the map? There it is! Now where's my pencil? Oh, here it is! Where's the calendar? Oh, there it is! Where's my desk? Here it is! Where's your chair? There it is! Where are my pencils? Here they are! Where are your books? There they are!"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjectives — Sifatlar\n\nSifat otdan **oldin** keladi va o'zgarmaydi (ko'plikda ham -s olmaydi).\n\n- The man is tall. → He's a **tall** man.\n- The woman is short. → She's a **short** woman.\n- The coffee is hot. → It's **hot** coffee.\n- This picture is good. → It's a **good** picture.\n- This car is new. → It's a **new** car.\n\n**Qarama-qarshi ma'noli sifatlar:**\n- wrong ↔ right\n- short ↔ tall\n- old ↔ new / young\n- bad ↔ good\n- hot ↔ cold\n- small ↔ big\n\nIkki gapni birlashtirish:\n- My brother has a car. It's new. → My brother has a **new car**.\n- Mr. Fleet is a teacher. He's good. → Mr. Fleet is a **good teacher**."
+    },
+    {
+      "type": "audio",
+      "file": "page 81, ex b.mp3",
+      "transcript": "Read these sentences. This picture is good. It's a good picture. This picture is bad. It's a bad picture. This car is old. It's an old car. This car is new. It's a new car. The boy is sad. He's a sad boy. The man is tired. He's a tired man. The woman is old. She's an old woman."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: /ʌ/ va /ɑ/ tovushlari\n\nBu ikki tovushni farqlashni mashq qiling. Juftliklarni ayting:\n\n| /ʌ/ | /ɑ/ |\n- h**u**t — h**o**t\n- n**u**t — n**o**t\n- g**u**t — g**o**t\n- d**u**ll — d**o**ll\n- sh**u**t — sh**o**t\n- r**u**t — r**o**t\n- c**u**t — c**o**t\n\n/ʌ/ tovushi og'iz o'rtasida qisqa aytiladi, /ɑ/ esa ochiqroq va uzunroq."
+    },
+    {
+      "type": "audio",
+      "file": "page 85, pronunciation.mp3",
+      "transcript": "Discriminating between similar sounds. Say these words with /ʌ/ and /ɑ/: hut — hot, nut — not, gut — got, dull — doll, shut — shot, rut — rot. Listen and circle the number of the word with the sound /ʌ/: cut, cot, cot; cot, cut, cot. Listen for the sound /ʌ/. Do you hear it? Hut — yes. Hot — no."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: want to + verb — Biror ishni xohlamoq\n\n*Want to* dan keyin fe'l asosiy shaklda keladi. *He/she/it* bilan **wants to**.\n\n**Darak:**\n- I **want to** study that lesson. I **don't want to** study this lesson.\n- We **want to** speak English. We **don't want to** read.\n- He **wants to** read that book. He **doesn't want to** read this book.\n- She **doesn't want to** write a new book. She **wants to** read.\n\n**Savol:**\n- **Do** you **want to** eat in the dining hall? — Yes, I do. / No, I don't.\n- **Does** he **want to** swim this afternoon? — Yes, he does. / No, he doesn't.\n- Do you want to study at the library? — No, I don't want to go to the BX."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Jeff Pratt\n\nJeff Pratt is a young man. He works in a library. The work in the library is all right, but Jeff doesn't want to work there all the time. He wants to be a doctor, and he wants to work in a big hospital. He wants to have more money, and he wants to do good work. Jeff doesn't have a car. He walks to work. But Jeff doesn't want to walk. He wants to buy a nice, big car. He wants to drive his own car to work every day.\n\nSavollar: Where does Jeff work? Does he want to work in a library all the time? Where does he want to work? What does he want to buy?"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "tall", "uz": "baland bo'yli"},
+        {"en": "short", "uz": "past bo'yli, kalta"},
+        {"en": "new", "uz": "yangi"},
+        {"en": "good", "uz": "yaxshi"},
+        {"en": "bad", "uz": "yomon"},
+        {"en": "drive", "uz": "haydamoq"},
+        {"en": "fly", "uz": "uchmoq"},
+        {"en": "walk", "uz": "yurmoq (piyoda)"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Getting to know each other — Tanishuv\n\nDialoglarni o'qing va sherigingiz bilan takrorlang.\n\n**Jim:** Do you work here?\n**Ben:** Yes, I do.\n**Jim:** I do, too. My name is Jim.\n**Ben:** Hi, Jim. I'm Ben.\n\n**Jeff:** Where do you work?\n**Kay:** At the BX.\n**Jeff:** My brother works at the BX, too. Do you know him?\n**Kay:** Yes, I do. He's very nice.\n\n**Sally:** Are you a student?\n**Bob:** Yes, I am.\n**Sally:** I'm a student, too. I want to be a teacher.\n**Bob:** Oh, me too.\n\n**Frank:** Where are you from?\n**Mary:** England.\n**Frank:** I was in England last year.\n**Mary:** Where were you?\n**Frank:** In London.\n**Mary:** Oh, I'm from London."
+    },
+    {
+      "type": "audio",
+      "file": "page 91, dialogs.mp3",
+      "transcript": "Getting to know each other. Jim: Do you work here? Ben: Yes, I do. Jim: I do, too. My name is Jim. Ben: Hi, Jim. I'm Ben. Jeff: Where do you work? Kay: At the BX. Jeff: My brother works at the BX, too. Do you know him? Kay: Yes, I do. He's very nice. Sally: Are you a student? Bob: Yes, I am. Sally: I'm a student, too. I want to be a teacher. Bob: Oh, me too. Frank: Where are you from? Mary: England. Frank: I was in England last year. Mary: Where were you? Frank: In London. Mary: Oh, I'm from London."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play: two people meet for the first time at the snack bar. Ask where the other works, where he/she is from, and what he/she wants to do. Ikki notanish odam uchrashuvini o'ynang — ish joyi, mamlakati va rejalari haqida so'rang.",
+      "reference": "A: Hi. Do you work here? B: Yes, I do. I work at the library. Where are you from? A: I'm from Spain. I'm a student here. I want to be a teacher. B: Nice to meet you."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past tense questions with BE — O'tgan zamon savollari\n\n**Who + was/were** (kim?):\n- Frank was in England last year. → **Who was** in England last year?\n- Ben and Jim were in the military last year. → **Who was** in the military last year?\n\n**What + was/were** (nima?):\n- A new book was under the desk yesterday. → **What was** under the desk yesterday? — A new book.\n- The new words were on the board. → **What was** on the board? — The new words.\n\n**Where + was/were** (qayerda?):\n- Her brother was in Saudi Arabia last year. → **Where was** her brother last year? — In Saudi Arabia.\n- My two friends were at the dispensary yesterday. → **Where were** your two friends yesterday?\n\n**When + was/were** (qachon?):\n- Her father was in Venezuela last year. → **When was** her father in Venezuela? — Last year.\n- My books were at the library yesterday. → **When were** your books at the library? — Yesterday.\n\nEslatma: *I, he, she, it* bilan **was**; *we, you, they* bilan **were**."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Categories — Guruh nomini toping\n\nHar qatorda guruh nomini aniqlang:\n\n- juice, tea, **drink**, coffee → *drink*\n- BX, hospital, mess hall, **building** → *building*\n- breakfast, lunch, dinner, **meal** → *meal*\n- Friday, Tuesday, Saturday, **day** → *day*\n- apple, orange, banana, **fruit** → *fruit*\n- July, April, January, **month** → *month*\n- lamb, beef, chicken, **meat** → *meat*\n- England, Spain, Canada, **country** → *country*"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 5 sentences about what you want to and don't want to do this week (example: I want to study English every evening. I don't want to work on Saturday.). Bu hafta nima qilishni xohlaysiz va xohlamaysiz — want to / don't want to bilan 5 ta gap yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He is a soldier in the Army.",
+        "I want to read my new book.",
+        "Where were you last night?",
+        "My brother has a new car.",
+        "She doesn't want to get up early.",
+        "Who was in England last year?"
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Performance Check — Yakuniy tekshiruv\n\nJavobga qarab savol yozing (who, what, when, where + was/were):\n\n1. Mr. Tucker's wife was in France three months ago. → **Where was** Mr. Tucker's wife three months ago?\n2. Mr. Tucker and Ms. Tucker were my teachers last year. → **Who were** your teachers last year?\n3. My homework was on Mr. Tucker's desk this morning. → **What was** on Mr. Tucker's desk this morning?\n4. Mr. Tucker was in the library yesterday afternoon. → **When was** Mr. Tucker in the library?"
+    },
+    {
+      "type": "audio",
+      "file": "ee-19, ex A.mp3",
+      "transcript": "Enabling Exercise 19, Exercise A. Listen and repeat: We were in Canada two months ago. Who was in Canada two months ago? Where were you two months ago? When were you in Canada? I want to go to the new library. I don't want to go to the BX."
+    }
+  ],
+  "vocab": [
+    {"term": "officer", "translation": "ofitser", "transcription": "/ˈɔːfɪsər/", "example": "Colonel Jones is an officer in the Air Force."},
+    {"term": "soldier", "translation": "askar", "transcription": "/ˈsoʊldʒər/", "example": "These men are in the Army. They're soldiers."},
+    {"term": "sailor", "translation": "dengizchi", "transcription": "/ˈseɪlər/", "example": "I'm a sailor in the Navy."},
+    {"term": "airman", "translation": "harbiy havo kuchlari xizmatchisi", "transcription": "/ˈɛrmən/", "example": "This woman is in the Air Force. She's an airman."},
+    {"term": "marine", "translation": "dengiz piyodasi", "transcription": "/məˈriːn/", "example": "This man is in the Marines. He's a marine."},
+    {"term": "civilian", "translation": "fuqaro (harbiy emas)", "transcription": "/səˈvɪljən/", "example": "He isn't in the military. He's a civilian."},
+    {"term": "military", "translation": "harbiy xizmat", "transcription": "/ˈmɪləˌtɛri/", "example": "They're not in the military."},
+    {"term": "Army", "translation": "quruqlikdagi qo'shin", "transcription": "/ˈɑːrmi/", "example": "I'm in the Army now."},
+    {"term": "Navy", "translation": "harbiy dengiz floti", "transcription": "/ˈneɪvi/", "example": "He's in the Navy."},
+    {"term": "colonel", "translation": "polkovnik", "transcription": "/ˈkɜːrnəl/", "example": "This is Colonel Jones."},
+    {"term": "driver", "translation": "haydovchi", "transcription": "/ˈdraɪvər/", "example": "The bus driver is a civilian."},
+    {"term": "drive", "translation": "haydamoq", "transcription": "/draɪv/", "example": "He wants to drive his own car to work."},
+    {"term": "fly", "translation": "uchmoq, uchirmoq", "transcription": "/flaɪ/", "example": "He flies airplanes for the Air Force."},
+    {"term": "walk", "translation": "piyoda yurmoq", "transcription": "/wɔːk/", "example": "Jeff doesn't have a car. He walks to work."},
+    {"term": "work", "translation": "ishlamoq; ish", "transcription": "/wɜːrk/", "example": "Do you work here?"},
+    {"term": "want to", "translation": "xohlamoq", "transcription": "/ˈwɑːnt tuː/", "example": "I want to read my new book."},
+    {"term": "tall", "translation": "baland bo'yli", "transcription": "/tɔːl/", "example": "He's a tall man."},
+    {"term": "short", "translation": "past bo'yli, kalta", "transcription": "/ʃɔːrt/", "example": "She's a short woman."},
+    {"term": "new", "translation": "yangi", "transcription": "/nuː/", "example": "I'm new here."},
+    {"term": "all right", "translation": "yaxshi, durust", "transcription": "/ɔːl ˈraɪt/", "example": "The work in the library is all right."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "This man is in the Navy. He's a ___.",
+      "payload": {"options": [{"id": "a", "text": "soldier"}, {"id": "b", "text": "sailor"}, {"id": "c", "text": "marine"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Navy — harbiy dengiz floti, undagi xizmatchi sailor deyiladi.",
+      "topic_tag": "military_jobs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {"text_template": "He ___ to work in a big hospital.", "blanks": [{"id": 1, "accepted": ["wants"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "He/she/it bilan wants to: He wants to work in a big hospital.",
+      "topic_tag": "want_to"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A civilian is a person in the military.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri: civilian — harbiy xizmatda BO'LMAGAN fuqaro.",
+      "topic_tag": "military_jobs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Where are my pencils? — ___ they are!",
+      "payload": {"options": [{"id": "a", "text": "Here"}, {"id": "b", "text": "It"}, {"id": "c", "text": "There it"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Ko'plik uchun \"Here they are!\" yoki \"There they are!\" ishlatiladi.",
+      "topic_tag": "here_there"
+    },
+    {
+      "type": "matching",
+      "prompt": "Sifatlarni qarama-qarshi ma'nodagisi bilan bog'lang.",
+      "payload": {"pairs": [{"left": "tall", "right": "short"}, {"left": "good", "right": "bad"}, {"left": "new", "right": "old"}, {"left": "wrong", "right": "right"}]},
+      "points": 1,
+      "explanation": "Qarama-qarshi sifatlar: tall-short, good-bad, new-old, wrong-right.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan gap tuzing.",
+      "payload": {"items": [{"id": "w1", "text": "My"}, {"id": "w2", "text": "brother"}, {"id": "w3", "text": "has"}, {"id": "w4", "text": "a"}, {"id": "w5", "text": "new"}, {"id": "w6", "text": "car."}], "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]},
+      "points": 1,
+      "explanation": "Sifat otdan oldin keladi: a new car.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "O'tgan zamon savolini to'ldiring.",
+      "payload": {"text_template": "___ were your two friends yesterday? — At the dispensary.", "blanks": [{"id": 1, "accepted": ["Where"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Javob joyni bildirsa, savol Where bilan boshlanadi.",
+      "topic_tag": "past_questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "___ you want to study at the library?",
+      "payload": {"options": [{"id": "a", "text": "Does"}, {"id": "b", "text": "Do"}, {"id": "c", "text": "Are"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "You bilan savol Do bilan yasaladi: Do you want to ...?",
+      "topic_tag": "want_to"
+    }
+  ]
+}

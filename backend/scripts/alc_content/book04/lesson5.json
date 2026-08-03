@@ -1,0 +1,239 @@
+{
+  "book": 4,
+  "lesson": 5,
+  "title": "Review: Lessons 1-4",
+  "title_uz": "Takrorlash: 1-4 darslar",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — 1-4 darslarni takrorlash\n\nBu nazorat darsi. Unda 4-kitobning birinchi to'rt darsidagi barcha mavzular takrorlanadi va tekshiriladi.\n\n**Takrorlanadigan mavzular:**\n- Sport va o'yinlar; qoidali fe'llarning o'tgan zamoni va *-ed* talaffuzi\n- Harbiy unvonlar, harbiy vaqt, noqoidali fe'llar\n- Kiyimlar, ikki so'zli fe'llar, tinish belgilari, *can / must / may*\n- Ranglar, fasllar, narx so'rash, *this / that / these / those*\n\nAvval tinglash mashqi bilan boshlaymiz: eshitgan gapingizga eng mos javobni tanlang."
+    },
+    {
+      "type": "audio",
+      "file": "page 108, Ex A.mp3",
+      "transcript": "Listen and select the best answer. What rank is higher than a captain? A colonel. What do you wear on your feet in cold weather? Boots. Which word begins with the letter s and names a sport? Soccer. It is 10 p.m. What is the military time? 2200 hours. Do not smoke here. You mustn't do it. What color is the desk? It's brown. How much does it cost? It's $9.95. What do you listen to music with? Headphones. It is 8 in the evening. It's 8 p.m."
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Simple past — Qoidali fe'llar\n\nQoidali fe'lga *-ed* qo'shiladi va u barcha shaxslar uchun bir xil bo'ladi.\n\n- I / You / He / She / We / They **visited** New York last year.\n- Inkor: **didn't** + fe'l asosiy shakli — *Joe didn't live in Germany.*\n- Savol: **Did** + ega + fe'l asosiy shakli — *Did you watch a baseball game? — Yes, I did. / No, I didn't.*\n\n**-ed talaffuzi:**\n- **/d/** — cleaned, played, learned, answered\n- **/t/** — cooked, watched, danced, looked\n- **/ɪd/** — visited, started, ended, wanted, reported, saluted\n\n**Vaqt iboralari:** yesterday morning, last night, last week, two hours ago, a year ago."
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Irregular verbs — Noqoidali fe'llar\n\nEng ko'p uchraydigan noqoidali fe'llar:\n\n- begin → **began**, bring → **brought**, buy → **bought**, choose → **chose**, come → **came**\n- cost → **cost**, do → **did**, drink → **drank**, drive → **drove**, eat → **ate**\n- fall asleep → **fell asleep**, fly → **flew**, go → **went**, have → **had**, hear → **heard**\n- know → **knew**, leave → **left**, put → **put**, read → **read**, say → **said**\n- see → **saw**, sell → **sold**, sit → **sat**, sleep → **slept**, speak → **spoke**\n- stand → **stood**, take → **took**, wake up → **woke up**, wear → **wore**, write → **wrote**\n\nGaplarni o'tgan zamonga aylantiring:\n- I do my homework. (yesterday) → *I did my homework yesterday.*\n- She wakes up at 6:30 and eats breakfast. (this morning) → *She woke up at 6:30 and ate breakfast this morning.*\n- This car costs $45,000. (two years ago) → *This car cost $45,000 two years ago.*\n- Pat wears two sweaters to class. (last winter) → *Pat wore two sweaters to class last winter.*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "went", "uz": "bordi"},
+        {"en": "bought", "uz": "sotib oldi"},
+        {"en": "sold", "uz": "sotdi"},
+        {"en": "wrote", "uz": "yozdi"},
+        {"en": "took", "uz": "oldi"},
+        {"en": "slept", "uz": "uxladi"},
+        {"en": "began", "uz": "boshladi"},
+        {"en": "knew", "uz": "bilardi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Military ranks and military time — Unvonlar va harbiy vaqt\n\n**Unvonlar past darajadan yuqoriga:** second lieutenant (2nd Lt) → first lieutenant (1st Lt) → captain (Capt) → major (Maj) → lieutenant colonel (Lt Col) → colonel (Col) → general (Gen). Serjant (**sergeant, Sgt**) — enlisted (safdagi) xizmatchi unvoni.\n\n**Harbiy vaqt:**\n- five p.m. = **1700 hours**\n- eight a.m. = **0800 hours**\n- one fifty-five p.m. = **1355 hours**\n- eleven a.m. = **1100 hours**\n- six-thirty p.m. = **1830 hours**\n- eight thirty-five p.m. = **2035 hours**\n- four a.m. = **0400 hours**\n- twelve-thirty a.m. = **0030 hours**\n- seven forty-five p.m. = **1945 hours**\n- eleven-thirty p.m. = **2330 hours**\n- five forty-five p.m. = **1745 hours**\n- nine forty-five p.m. = **2145 hours**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: can / must / may — Modal fe'llar\n\n- **can** — qobiliyat yoki norasmiy ruxsat: *Frank can speak English well. Can I have coffee, please?*\n- **can't (cannot)** — qobiliyat yo'qligi: *I can't fly a plane.*\n- **must** — zarurat: *They are soldiers. They must salute officers.*\n- **must not (mustn't)** — taqiq: *Do not smoke here. = You mustn't smoke here.*\n- **may** — rasmiy ruxsat so'rash: *May I please leave the classroom? — Yes, you may. / No, you may not.*\n\nDiqqat: barcha modal fe'llardan keyin fe'lning **asosiy shakli** keladi (to'siz)."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Vocabulary — Lug'at turkumlari\n\n- **Sports:** soccer, baseball, basketball, football, tennis, game, team, ball\n- **Military ranks:** general, colonel, major, captain, lieutenant, sergeant\n- **Clothes:** hat, jacket, sweater, socks, shoes, boots, slacks, necktie, blouse, skirt, gloves, scarf\n- **Colors:** red, yellow, green, blue, purple, brown, black, white, gray, pink, orange, silver\n- **Seasons:** spring, summer, fall (autumn), winter\n\nSo'z va ma'nosini moslang:\n- general — a military rank\n- summer — a season of the year\n- tie — wear this on the neck\n- restaurant — eat here\n- city — a big town\n- gloves — wear these on the hands\n- brown — a color\n- basketball — play this sport"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "AUTUMN", "uz": "kuz"},
+        {"en": "YELLOW", "uz": "sariq"},
+        {"en": "SWEATER", "uz": "sviter"},
+        {"en": "HEADPHONES", "uz": "quloqchin"},
+        {"en": "CIGARETTE", "uz": "sigaret"},
+        {"en": "SUMMER", "uz": "yoz"},
+        {"en": "LIEUTENANT", "uz": "leytenant"},
+        {"en": "RESTAURANT", "uz": "restoran"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Punctuation — Tinish belgilari\n\nDarak gap bosh harf bilan boshlanib nuqta bilan tugaydi; so'roq gap so'roq belgisi bilan tugaydi; qisqartma va egalikda apostrof ishlatiladi; xatboshining birinchi qatori ichkariga suriladi.\n\nTo'g'ri yozilgan xatboshi namunasi:\n\nNancy went to a store. She wanted to buy a necktie for Tom. The first tie she saw was blue. It cost $59.95. Nancy said she wanted one for seven dollars. The clerk brought an orange tie with green baseballs on it for $6.99. Nancy bought it for Tom."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 6 sentences using these words: those, cool, must not, downtown, sell, asleep. Use correct capital letters and punctuation. Berilgan so'zlar bilan 6 ta gap yozing va tinish belgilariga e'tibor bering.",
+      "reference": "Those shoes cost ninety dollars. It's cool in the fall. You must not smoke in class. We went downtown last night. They sell shoes in this store. He fell asleep after fifteen minutes."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Tell your partner about last weekend: what you did, what you wore, where you went, and how much things cost. Use the past tense. O'tgan hafta oxiri haqida sherigingizga gapirib bering: nima qilganingiz, nima kiyganingiz, qayerga borganingiz va narsalar qancha turgani.",
+      "reference": "Last Saturday I got up at 0700. I put on a blue shirt and black slacks. I went downtown with my friend. We watched a soccer game and ate at a restaurant. The dinner cost $18.50. I didn't do my homework, so I studied on Sunday."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Our class began at seven thirty.",
+        "He took off his jacket.",
+        "They must salute officers.",
+        "How much did that car cost?",
+        "Beth visited her friend two hours ago.",
+        "Ted wants those black shoes."
+      ]
+    }
+  ],
+  "vocab": [
+    {"term": "sport", "translation": "sport turi", "transcription": "/spɔːrt/", "example": "Do you play sports?"},
+    {"term": "team", "translation": "jamoa", "transcription": "/tiːm/", "example": "What teams played last night?"},
+    {"term": "visit", "translation": "tashrif buyurmoq", "transcription": "/ˈvɪzɪt/", "example": "Beth visited her friend two hours ago."},
+    {"term": "rank", "translation": "unvon", "transcription": "/ræŋk/", "example": "Joe's rank is lieutenant."},
+    {"term": "uniform", "translation": "harbiy kiyim", "transcription": "/ˈjuːnɪfɔːrm/", "example": "A soldier wears a uniform to work."},
+    {"term": "salute", "translation": "chest bermoq", "transcription": "/səˈluːt/", "example": "They are soldiers. They must salute officers."},
+    {"term": "stripe", "translation": "chiziq, pogon chizig'i", "transcription": "/straɪp/", "example": "Frank is a private. He has one stripe."},
+    {"term": "identification", "translation": "shaxsni tasdiqlovchi hujjat", "transcription": "/aɪˌdentɪfɪˈkeɪʃn/", "example": "We must carry our identification cards all the time."},
+    {"term": "sweater", "translation": "sviter", "transcription": "/ˈswetər/", "example": "It's warm in this room. I must take off my sweater."},
+    {"term": "slacks", "translation": "shim", "transcription": "/slæks/", "example": "He bought black slacks at the store."},
+    {"term": "necktie", "translation": "galstuk", "transcription": "/ˈnektaɪ/", "example": "She wanted to buy a necktie for Tom."},
+    {"term": "asleep", "translation": "uyquda", "transcription": "/əˈsliːp/", "example": "Were you awake or asleep at 10 o'clock?"},
+    {"term": "awake", "translation": "uyg'oq", "transcription": "/əˈweɪk/", "example": "He was awake until 1:00 a.m."},
+    {"term": "autumn", "translation": "kuz", "transcription": "/ˈɔːtəm/", "example": "My mother calls fall autumn."},
+    {"term": "warm", "translation": "iliq", "transcription": "/wɔːrm/", "example": "It's warm in this room."},
+    {"term": "cool", "translation": "salqin", "transcription": "/kuːl/", "example": "It's cool in the fall."},
+    {"term": "music", "translation": "musiqa", "transcription": "/ˈmjuːzɪk/", "example": "My brother likes to listen to music."},
+    {"term": "dance", "translation": "raqs; raqsga tushmoq", "transcription": "/dæns/", "example": "They had good music at the dance."},
+    {"term": "clerk", "translation": "sotuvchi, xodim", "transcription": "/klɜːrk/", "example": "Tom is a clerk in a clothing store."},
+    {"term": "help", "translation": "yordam bermoq", "transcription": "/help/", "example": "I don't know the answer. Can you please help me?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Gapni to'ldiring: Our class ___ at 7:30. It ended at 2:35.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "begin"},
+          {"id": "b", "text": "began"},
+          {"id": "c", "text": "begins"},
+          {"id": "d", "text": "is beginning"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Gap o'tgan zamonda (It ended...), begin → began.",
+      "topic_tag": "irregular_past"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"Do not smoke cigarettes in room 2137\" gapiga ma'nosi eng yaqin variantni tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "You may smoke in room 2137."},
+          {"id": "b", "text": "You can smoke in room 2137."},
+          {"id": "c", "text": "You must smoke in room 2137."},
+          {"id": "d", "text": "You mustn't smoke in room 2137."}
+        ],
+        "correct_option_ids": ["d"]
+      },
+      "points": 1,
+      "explanation": "Taqiq must not (mustn't) bilan ifodalanadi.",
+      "topic_tag": "modals_must"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Qaysi so'zda o'tgan zamon qo'shimchasi /ɪd/ deb o'qiladi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "cleaned"},
+          {"id": "b", "text": "looked"},
+          {"id": "c", "text": "saluted"},
+          {"id": "d", "text": "played"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "t yoki d tovushidan keyin -ed /ɪd/ bo'ladi: salute → saluted.",
+      "topic_tag": "ed_pronunciation"
+    },
+    {
+      "type": "matching",
+      "prompt": "Fuqarolik vaqtini harbiy vaqt bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "five p.m.", "right": "1700 hours"},
+          {"left": "eight a.m.", "right": "0800 hours"},
+          {"left": "six-thirty p.m.", "right": "1830 hours"},
+          {"left": "eleven-thirty p.m.", "right": "2330 hours"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Tushdan keyingi soatga 12 qo'shiladi: 5 p.m. = 1700, 6:30 p.m. = 1830, 11:30 p.m. = 2330; ertalabki soatlar to'g'ridan-to'g'ri: 8 a.m. = 0800.",
+      "topic_tag": "military_time"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "It was very hot inside the airplane. I ___ ___ my jacket.",
+        "blanks": [
+          {"id": 1, "accepted": ["took"], "case_sensitive": false},
+          {"id": 2, "accepted": ["off"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Issiqda kiyim yechiladi: take off → took off.",
+      "topic_tag": "two_word_verbs"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: Purple, silver, and yellow are colors.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Purple (binafsha), silver (kumush rang) va yellow (sariq) — ranglar.",
+      "topic_tag": "colors"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlarni to'g'ri tartibda joylashtirib savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "How"},
+          {"id": "w2", "text": "much"},
+          {"id": "w3", "text": "did"},
+          {"id": "w4", "text": "that"},
+          {"id": "w5", "text": "new"},
+          {"id": "w6", "text": "car"},
+          {"id": "w7", "text": "cost?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Narx savoli: How much + did + ega + cost?",
+      "topic_tag": "prices"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Bugun dushanba. \"The day before yesterday\" qaysi kun edi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Sunday"},
+          {"id": "b", "text": "Wednesday"},
+          {"id": "c", "text": "Saturday"},
+          {"id": "d", "text": "Tuesday"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Dushanbadan ikki kun oldin — shanba (the day before yesterday).",
+      "topic_tag": "time_expressions"
+    }
+  ]
+}

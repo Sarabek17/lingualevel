@@ -1,0 +1,190 @@
+{
+  "book": 3,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — 1–4-darslar takrori\n\nBu nazorat darsida Book 3 ning birinchi to'rt darsidagi hamma narsani takrorlaymiz: kundalik ishlar, sodda hozirgi zamon, savol turlari, mamlakatlar va oylar, *was/were*, harbiy kasblar va *want to*.\n\n**Takrorlanadigan mavzular:**\n1. Daily activities va parts of the day\n2. Simple present: darak, inkor, savollar, *always / sometimes / never*\n3. Ma'lumot savollari: *who, what, where, when, how often, how many*\n4. Countries, languages, months, time units\n5. Past tense of BE: *was / were*\n6. Military jobs, adjectives, *want to + verb*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review — Harakat iboralari\n\nRasmlarga mos iboralarni eslang va ovoz chiqarib ayting:\n\n**A guruh:** get up, look up a word, have a meal, listen in class, speak to a friend, sleep, shave, swim, take a train\n\n**B guruh:** buy a snack, drive a truck, walk to the barracks, mark the calendar, take a shower, go to bed, fly a plane, take a test, review a lesson\n\nHar birini o'zingiz haqingizda gapda ishlating: *I take a shower every morning. I don't drive a truck.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "get up", "uz": "o'rnidan turmoq"},
+        {"en": "take a shower", "uz": "dush qabul qilmoq"},
+        {"en": "review a lesson", "uz": "darsni takrorlamoq"},
+        {"en": "take a test", "uz": "test topshirmoq"},
+        {"en": "fly a plane", "uz": "samolyot uchirmoq"},
+        {"en": "drive a truck", "uz": "yuk mashinasi haydamoq"},
+        {"en": "buy a snack", "uz": "yengil tamaddi sotib olmoq"},
+        {"en": "go to bed", "uz": "uxlashga yotmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review — Predloglar va so'z tanlash\n\nTo'g'ri so'zni tanlashni mashq qiling:\n\n- Tim is in the Army. He's **a soldier**.\n- Sally's in the Navy. She's not an officer. She's **an enlisted person**.\n- Listen to the question. **Select** the correct answer.\n- I want to drink some water. I'm **thirsty**.\n- We go to lab **in** the afternoon.\n- School children eat lunch **at** noon.\n- Al wants to leave his country **in** March.\n- Mike was in Canada **last** year.\n- Today is Tuesday. **Yesterday** was Monday.\n- My father eats dinner at 6:00 every **evening**.\n- This month is March. Next month is **April**.\n- Joe is always in our classroom before class. He comes to class **early**.\n- **How often** do your friends swim?\n- That man isn't short. He's a **tall** man.\n- Circle a, b, c, or d on your answer **sheet**.\n- The letter *c* is **before** the letter *d* in the alphabet.\n- Let's go to the BX. — **All right**, let's go now.\n- Last month was November. This month is **December**.\n- Do you eat breakfast every day? — Yes, I **always** eat breakfast.\n\nEslatma: **in** the morning/afternoon/evening, **at** noon/night/midnight, **in** (a month), **on** (day of week)."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog review — Qayerdansiz?\n\nDialogni to'ldirib, sherigingiz bilan ohangga rioya qilib o'qing.\n\n**Sally:** Excuse me, sir. **Where** are you from?\n**James:** **I'm** from Russia.\n**Sally:** What **language** do you speak?\n**James:** **Russian** and English.\n\n**Urg'u guruhlari (stress patterns):**\n- **●**●● : hamburger, Arabic, always, English, memorize, military, yesterday, dictionary\n- ●**●**● : Korean, Chinese, enlisted\n- ●●**●** : Japanese, Venezuela, the United States\n- Ikki so'zli iboralar: look **up**, at 6 o'**clock**, at **night**, go to **bed**, take a **show**er, in the **mil**itary, in the Ma**rine** Corps"
+    },
+    {
+      "type": "audio",
+      "file": "page 105, ex d.mp3",
+      "transcript": "Exercise D. Complete the dialog. Practice intonation with a partner. Sally: Excuse me, sir. Where are you from? James: I'm from Russia. Sally: What language do you speak? James: Russian and English. Exercise E. Write each word in the column with the same stress pattern: hamburger, Korean, Arabic, look up, always, Japanese, Chinese, English, memorize, enlisted, the United States, dictionary, Venezuela, military, yesterday."
+    },
+    {
+      "type": "text",
+      "md": "## Reading review — Ortiqcha so'z va guruh nomi\n\n**Guruhga kirmaydigan so'zni toping:**\n- plane, car, truck, taxi → **plane** (qolganlari yer transporti)\n- soldier, sailor, airman, **civilian** → *civilian* harbiy emas\n- lunch, breakfast, **salad**, dinner → *salad* ovqat mahali emas\n- pen, drive, fly, walk → **pen** (fe'l emas)\n- month, minute, day, **lesson** → *lesson* vaqt birligi emas\n- England, United States, **Army**, Canada → *Army* mamlakat emas\n- July, September, **Thursday**, May → *Thursday* oy emas\n\n**Guruh nomini toping:**\n- today, yesterday, **days**, tomorrow → *days*\n- cent, dollar, quarter, **money** → *money*\n- dispensary, dining hall, **buildings**, BX → *buildings*\n- October, January, **months**, April → *months*\n- morning, evening, afternoon, **time** → *time*"
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "SOLDIER", "uz": "askar"},
+        {"en": "THIRSTY", "uz": "chanqagan"},
+        {"en": "MIDNIGHT", "uz": "yarim tun"},
+        {"en": "LANGUAGE", "uz": "til"},
+        {"en": "DECEMBER", "uz": "dekabr"},
+        {"en": "MINUTE", "uz": "daqiqa"},
+        {"en": "REVIEW", "uz": "takrorlamoq"},
+        {"en": "EARLY", "uz": "erta"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialog practice — Kundalik suhbatlar\n\nDialoglarni to'ldirib o'qing.\n\n**Capt. Lee:** Do you get up **early** every morning?\n**Lt. Kim:** Yes, I do. I don't want to be late for class. I'm very **hungry** in the morning, and I **always** eat breakfast.\n**Capt. Lee:** I just eat toast for breakfast. I want to have time to review the **lesson** before class. I eat a **snack** later.\n**Lt. Kim:** I usually **review** the lesson at **night**.\n\n**Lt. Kim:** Do you like our teacher?\n**Capt. Lee:** Yes, he **teaches** well. Now I don't **memorize** words. I listen, read, and speak English. I learn words that way. I don't **look up** every word in the dictionary. I **mark** new words in my book.\n**Lt. Kim:** He's a **good** teacher. I'm learning a lot **here**.\n\n**Capt. Lee:** Say, do you want to **walk** to the mess hall **right now**?\n**Lt. Kim:** **All right**. That's not a **bad** idea. They **have** good food there."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask your partner questions with How often about daily activities (buy a snack, eat eggs for breakfast, go to the gym, study at night). Sherigingizdan kundalik ishlari haqida How often bilan savollar so'rang va always/sometimes/never bilan javob bering.",
+      "reference": "A: How often do you buy a snack in the afternoon? B: Every day. How often do you eat eggs for breakfast? A: I sometimes eat eggs, but I always drink coffee."
+    },
+    {
+      "type": "text",
+      "md": "## Question review — Savol tuzish\n\nAralash so'zlardan savol tuzing:\n\n1. Do you eat eggs for breakfast?\n2. What do you have for a snack?\n3. When do you eat lunch?\n4. Does he have rice for dinner?\n5. What language do you speak?\n6. Where do you eat lunch?\n7. What country are you from?\n8. How many days are in a week?\n9. Who are your new friends?\n10. When does the plane leave for Houston?\n\nDialoglarni to'ldiring:\n- A: Hi, I'm Phillip. B: I'm Joe. A: **Where are you from?** B: France.\n- A: Where are you going? B: To Chicago. I'm flying. A: **When does your plane leave?** B: At 6:00.\n- A: You're here now! **Where were you an hour ago?** B: An hour ago? I was at the gym."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I always eat breakfast in the morning.",
+        "Where were you an hour ago?",
+        "How many days are in a week?",
+        "He wants to walk to the mess hall.",
+        "She never speaks her own language in class.",
+        "Next month is December."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Months and time — Oylar va vaqt\n\nAralashgan harflardan oy nomini toping, tartib raqami va qisqartmasini yozing:\n\n- rayujan → **January** (1, Jan.)\n- ybrfreau → **February** (2, Feb.)\n- ahmcr → **March** (3, Mar.)\n- laipr → **April** (4, Apr.)\n- yam → **May** (5, qisqartmasi yo'q)\n- nuej → **June** (6, Jun.)\n- lujy → **July** (7, Jul.)\n- tuuasg → **August** (8, Aug.)\n- bemepestr → **September** (9, Sept.)\n- rcoboet → **October** (10, Oct.)\n- erbneomv → **November** (11, Nov.)\n- demeberc → **December** (12, Dec.)\n\nVaqt birliklari: 60 seconds = 1 minute; 60 minutes = 1 hour; 24 hours = 1 day; 7 days = 1 week; 12 months = 1 year."
+    },
+    {
+      "type": "writing",
+      "prompt": "Make a chart of your day: write activities under MORNING, NOON, AFTERNOON, EVENING and NIGHT (get up, take a shower, go to class, have lunch, do homework, go to bed ...). Then write 6 sentences using every, before, after, always, sometimes, never. Kun tartibingizni jadvalga joylang va keyin 6 ta gap yozing."
+    },
+    {
+      "type": "text",
+      "md": "## Alphabetical order and dictation — Alifbo tartibi va diktant\n\nAlifbo tartibida turgan ro'yxatni tanlang:\n- ask, cold, hot, lab — **to'g'ri tartibda**\n- dime, milk, rice, wall — **to'g'ri tartibda**\n- good, lesson, taxi, year — **to'g'ri tartibda**\n- fruit, every, drive, month — **tartib buzilgan**\n\nDiktant uchun so'zlarni tinglang va yozing. So'zlarni yozganda /ʌ/ tovushining turli imlolarini eslang: Sunday, lunch, country, month, brother, come."
+    }
+  ],
+  "vocab": [
+    {"term": "review", "translation": "takrorlamoq", "transcription": "/rɪˈvjuː/", "example": "I usually review the lesson at night."},
+    {"term": "memorize", "translation": "yodlamoq", "transcription": "/ˈmɛməraɪz/", "example": "Now I don't memorize words."},
+    {"term": "look up", "translation": "lug'atdan qidirmoq", "transcription": "/lʊk ˈʌp/", "example": "I don't look up every word in the dictionary."},
+    {"term": "select", "translation": "tanlamoq", "transcription": "/sɪˈlɛkt/", "example": "Listen to the question. Select the correct answer."},
+    {"term": "answer sheet", "translation": "javoblar varag'i", "transcription": "/ˈænsər ʃiːt/", "example": "Circle a, b, c, or d on your answer sheet."},
+    {"term": "early", "translation": "erta", "transcription": "/ˈɜːrli/", "example": "He comes to class early."},
+    {"term": "late", "translation": "kech", "transcription": "/leɪt/", "example": "I don't want to be late for class."},
+    {"term": "hungry", "translation": "och", "transcription": "/ˈhʌŋɡri/", "example": "I want a big dinner. I'm hungry."},
+    {"term": "thirsty", "translation": "chanqagan", "transcription": "/ˈθɜːrsti/", "example": "I want to drink some water. I'm thirsty."},
+    {"term": "snack", "translation": "yengil tamaddi", "transcription": "/snæk/", "example": "I eat a snack later."},
+    {"term": "soldier", "translation": "askar", "transcription": "/ˈsoʊldʒər/", "example": "Tim is in the Army. He's a soldier."},
+    {"term": "enlisted", "translation": "safdagi (ofitser bo'lmagan)", "transcription": "/ɪnˈlɪstɪd/", "example": "She's not an officer. She's an enlisted person."},
+    {"term": "civilian", "translation": "fuqaro", "transcription": "/səˈvɪljən/", "example": "He's not in the military. He's a civilian."},
+    {"term": "language", "translation": "til", "transcription": "/ˈlæŋɡwɪdʒ/", "example": "What language do you speak?"},
+    {"term": "country", "translation": "mamlakat", "transcription": "/ˈkʌntri/", "example": "What country are you from?"},
+    {"term": "always", "translation": "doim", "transcription": "/ˈɔːlweɪz/", "example": "Yes, I always eat breakfast."},
+    {"term": "sometimes", "translation": "ba'zan", "transcription": "/ˈsʌmtaɪmz/", "example": "I sometimes study in the library."},
+    {"term": "never", "translation": "hech qachon", "transcription": "/ˈnɛvər/", "example": "She never speaks her own language in class."},
+    {"term": "how often", "translation": "qanchalik tez-tez", "transcription": "/haʊ ˈɔːfən/", "example": "How often do your friends swim?"},
+    {"term": "all right", "translation": "yaxshi, mayli", "transcription": "/ɔːl ˈraɪt/", "example": "All right, let's go now."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Sally's in the Navy. She's not an officer. She's ___.",
+      "payload": {"options": [{"id": "a", "text": "an airman"}, {"id": "b", "text": "an enlisted person"}, {"id": "c", "text": "a civilian"}, {"id": "d", "text": "a soldier"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Ofitser bo'lmagan harbiy xizmatchi — enlisted person.",
+      "topic_tag": "military_jobs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "School children eat lunch ___ noon.",
+      "payload": {"options": [{"id": "a", "text": "on"}, {"id": "b", "text": "in"}, {"id": "c", "text": "at"}, {"id": "d", "text": "or"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "At noon, at night, at midnight; lekin in the morning/afternoon/evening.",
+      "topic_tag": "prepositions_time"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {"text_template": "Today is Tuesday. ___ was Monday.", "blanks": [{"id": 1, "accepted": ["Yesterday"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Bugun seshanba bo'lsa, dushanba kecha (yesterday) edi.",
+      "topic_tag": "time_expressions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "___ do your friends swim? — Every afternoon.",
+      "payload": {"options": [{"id": "a", "text": "Sometimes"}, {"id": "b", "text": "How many"}, {"id": "c", "text": "How often"}, {"id": "d", "text": "Always"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "Takrorlanish darajasini so'raganda How often ishlatiladi.",
+      "topic_tag": "how_often"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Last month was November. This month is December.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: noyabrdan keyin dekabr keladi.",
+      "topic_tag": "months"
+    },
+    {
+      "type": "matching",
+      "prompt": "So'zni guruhi bilan bog'lang.",
+      "payload": {"pairs": [{"left": "quarter", "right": "money"}, {"left": "January", "right": "months"}, {"left": "Arabic", "right": "languages"}, {"left": "hospital", "right": "buildings"}]},
+      "points": 1,
+      "explanation": "Har so'z o'z turkumiga tegishli: pul, oylar, tillar, binolar.",
+      "topic_tag": "categories"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan savol tuzing.",
+      "payload": {"items": [{"id": "w1", "text": "What"}, {"id": "w2", "text": "country"}, {"id": "w3", "text": "are"}, {"id": "w4", "text": "you"}, {"id": "w5", "text": "from?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5"]},
+      "points": 1,
+      "explanation": "Mamlakatni so'rash: What country are you from?",
+      "topic_tag": "questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "O'tgan zamon savolini to'ldiring.",
+      "payload": {"text_template": "You're here now! Where ___ you an hour ago? — I was at the gym.", "blanks": [{"id": 1, "accepted": ["were"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "You bilan o'tgan zamonda were ishlatiladi: Where were you?",
+      "topic_tag": "past_be"
+    }
+  ]
+}

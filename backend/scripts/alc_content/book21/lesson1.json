@@ -1,0 +1,268 @@
+{
+  "book": 21,
+  "lesson": 1,
+  "title": "An Olympic City",
+  "title_uz": "Olimpiya shahri",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# An Olympic City\n\nBu darsda Olimpiya o'yinlari va uni o'tkazadigan shaharni tanlash jarayoni orqali yangi lug'at o'rganamiz. Grafik va e'lonlardan kerakli ma'lumotni tez topishni (scanning), *How*-savollarini berishni, qiyosiy va orttirma darajalarni takrorlashni hamda birovning gapini o'tgan zamonda yetkazishni mashq qilamiz.\n\n**In this lesson you will:**\n\n- scan a graph, an advertisement, and an article for specific information\n- learn vocabulary about population, industry, climate, and measurement\n- ask and answer *How* + adjective/adverb questions\n- review comparatives and superlatives\n- take notes and write a short summary\n- report what people said, using the past perfect progressive\n- use stress to emphasize contrasts"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Olympic results — scanning a graph\n\n*Scanning* — matnni boshdan-oxir o'qimasdan, faqat kerakli raqam yoki nomni tez topish usuli. Grafikda avval sarlavhani va kalitni (KEY) o'qing, keyin savoldagi yilni yoki qiymatni izlang.\n\nThe line graph shows **Olympic record times in the 100-meter sprint**. The key marks two sets of points: *women's records* and *men's records*. The horizontal axis shows the years in which an Olympic record was set, and the vertical axis shows the time in seconds.\n\n**Use the information in the graph to answer these questions:**\n\n1. What was the women's record time in 1960?\n2. What was the time of the first Olympic record in the men's 100-meter sprint?\n3. In what year was the women's time around 11.5 seconds?\n4. How many years did the 1968 men's record last?\n5. What is the fastest Olympic time for women?\n6. By approximately how much did the men's record decrease between 1896 and 1900?"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Becoming an Olympic city\n\nQuyidagi maqolani o'qing. Qalin berilgan so'zlar shu darsning asosiy lug'ati.\n\n**IOC — Olympic City Selection**\n\nThe Olympic Games give international **athletes** the chance to compete against each other in over 380 sporting events. **Recent** Olympics have allowed for participation by more nations and athletes in more sports than ever before. The summer and winter Olympic Games **occur** every four years. However, getting ready for the Games is a full-time job for both the athletes and the planners.\n\nThe International Olympic Committee (IOC), which organizes every aspect of the Olympic Games, is made up of officials from several nations. One of the committee's most important duties is to select the cities where the Olympics will be held. A large city with plenty of room for **growth** and development is the **model** for a perfect Olympic host city.\n\nThe process of being chosen as a host city is lengthy and difficult. One of the first steps is for city officials to complete a detailed application. The purpose of the application is to show the IOC that the city is prepared to support a large, international event. For example, one **portion** of the application asks about the city's **population**. The IOC needs to know how the number of people already living in a city will affect its ability to provide accommodations, such as hotels and restaurants, for international visitors. The application also requires a plan for how the city will **keep up with** all the preparation requirements. Another portion of the application concerns **industries** in the city and the **region** around it. This information can indicate how strong the local economy is and if there are any problems with air and water quality. This kind of information could persuade the committee to choose one city over another.\n\nIf a city's application is approved by the IOC, the next step is for the committee members to inspect the candidate city in person. They attend a briefing by city officials, who present their plan for hosting the Games. Important points include the amount of time and money the city can **contribute** to the event. After the IOC visits all the candidate cities, the members choose the future host city of the Olympic Games.\n\n**Past Olympic Summer Games — year, host city, events, nations:**\n\n- 1896 — Athens: 43 events, 14 nations\n- 1908 — London: 110 events, 22 nations\n- 1932 — Los Angeles: 117 events, 37 nations\n- 1968 — Mexico City: 172 events, 112 nations\n- 1988 — Seoul: 237 events, 159 nations\n- 2004 — Athens: 301 events, 201 nations\n\n**Words with similar meanings:**\n\n- to contribute = to give\n- recent = not long ago\n- model = example\n- region = area\n- growth = increase\n- to keep up with = to maintain a pace, not to fall behind"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        { "en": "athlete", "uz": "sportchi" },
+        { "en": "population", "uz": "aholi soni" },
+        { "en": "region", "uz": "hudud, mintaqa" },
+        { "en": "industry", "uz": "sanoat" },
+        { "en": "growth", "uz": "o'sish" },
+        { "en": "portion", "uz": "qism, ulush" },
+        { "en": "to occur", "uz": "sodir bo'lmoq" },
+        { "en": "to contribute", "uz": "hissa qo'shmoq" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: River City — home to the Olympic Games?\n\nRiver City is applying to the International Olympic Committee to be considered as a host city for future Olympic Games. An Olympic Readiness Team was formed to assemble the information required by the IOC and to keep the mayor of River City informed.\n\n**Daily briefs for the mayor**\n\n- **Climate:** We need to report River City's **average** summer temperature to the IOC. Our weather team averaged the temperatures from July to September for the past 20 years. The average is 80° F. **Normal** temperatures are between 75–85° F.\n- **Transportation:** The IOC requires additional buses in the city as well as more international flights into the country. We are designing a **rapid** transit system to move people faster from the airport to the city and the future Olympic locations.\n- **Hotel rooms:** River City will need a **minimum** of 150,000 hotel rooms. Therefore, at least 25,000 rooms will have to be built at a **rate** of 250 rooms **per** month. We'll need to raise hotel tax rates to 8.0% to pay for the additional accommodations.\n- **Security and medical support:** **Approximately** 3,000 more police and medical professionals must be hired and trained to meet the IOC's security and medical support requirements. The needs of visitors with disabilities must also be met.\n- **Technology and power:** The **maximum** amount of money that we can spend on technology support is $1.5 billion, and we're certain that amount will be enough. There will also be an increased demand for electricity, so city officials will be notified about the need to save energy in all public buildings and areas.\n\nO'lchov so'zlari: *average* — o'rtacha, *normal* — odatdagi, *minimum* — eng kami, *maximum* — eng ko'pi, *rate* — sur'at yoki stavka, *per* — har biriga, *approximately* — taxminan.\n\n**Interview with the mayor of River City**\n\n**Reporter:** What is the normal time it takes to make a city ready?\n**Mayor:** According to past Olympic data, the average is about three years.\n**Reporter:** How much time do we have to prepare for the Olympics?\n**Mayor:** Not much. We need to make some rapid additions to the city.\n**Reporter:** How will we pay for the additions?\n**Mayor:** We will have to raise city tax rates to pay for all the costs.\n**Reporter:** Will the new taxes hurt the economy of our city?\n**Mayor:** No. We expect growth in jobs and earnings during the event.\n**Reporter:** How can our citizens contribute their time to help?\n**Mayor:** They could volunteer as tour guides for visitors to our region."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        { "en": "average", "uz": "o'rtacha" },
+        { "en": "minimum", "uz": "eng kam miqdor" },
+        { "en": "maximum", "uz": "eng ko'p miqdor" },
+        { "en": "approximately", "uz": "taxminan" },
+        { "en": "rate", "uz": "sur'at, stavka" },
+        { "en": "rapid", "uz": "tez, shiddatli" },
+        { "en": "normal", "uz": "odatdagi" },
+        { "en": "recent", "uz": "yaqinda bo'lgan" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Asking and answering *How*-questions\n\n*How* + sifat yoki ravish savoliga daraja ravishi bilan javob beriladi. Javobda savoldagi o'sha sifat/ravish odatda takrorlanadi: *How rainy was it? — Fairly rainy.*\n\n**Question pattern:** How + adjective/adverb + was / is / did ... ?\n\n- *How easy was it to assemble the doll house?*\n\n**Adverbs of degree — kuchsizdan kuchliga:**\n\n- **not really / not very / not at all** — *It was not really easy. It took me a long time.*\n- **fairly / pretty / rather / reasonably** — *It was fairly easy. It only took an hour.*\n- **quite / extremely / really / very** — *It was extremely easy. It took just a few minutes.*\n\n**Questions and answers:**\n\n- *How rainy was it last night?* — **Fairly rainy.** We got half an inch of rain.\n- *How easy was the test?* — **Extremely easy.** Everyone passed.\n- *How funny was the movie?* — **Not at all funny.** I thought it was awful.\n- *How soon can I see my score?* — **Pretty soon.** Come back in an hour.\n- *How well did Jane do her job?* — **Not terribly well.** She worked too slowly.\n- *How often do you play cards?* — I play cards **quite frequently**.\n\n**Ask your partner:**\n\n1. How cold does the weather get in your country?\n2. How difficult is it to live in a new culture?\n3. How hard is it for you to get up in the morning?\n4. How carefully do you think you drive?\n5. How far did you travel to get to this school?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Summarizing notes\n\nXulosa (summary) — konspektdagi **barcha** asosiy bandlarni qamrab oladigan bitta gap. Faqat bitta bandni takrorlaydigan yoki konspektda yo'q ma'lumot qo'shadigan variant noto'g'ri hisoblanadi.\n\n**Notes 1 — Retired people working in national parks: main benefits**\n\n1. seeing the US\n2. part-time work — gift shops, restaurants\n3. staying active\n4. earning extra money\n5. living in a beautiful location\n\n**Best summary:** *The many benefits for retired people who work in national parks include seeing the US, working shorter hours, staying active, and earning money.*\n\n**Notes 2 — For better physical training, 3 kinds of exercise are necessary**\n\n- **Strength training:** weight lifting, pull-ups, sit-ups\n- **Heart training:** walking, running, bicycling\n- **Flexibility training:** warm-up stretches, cool-down stretches\n\n**Best summary:** *For better physical training, a workout should have three kinds of exercises: strength training, heart training, and flexibility training.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: River City gets turned down\n\nIOC prezidenti Roberta Johnson meridan yozgan rasmiy xat. Rad javobi qanday muloyim tilda yoziladi — e'tibor bering.\n\n**June 13**\n\nDear Mayor Westbrook:\n\nThe IOC regrets to inform you that your city was not selected as the Olympic city for the future Summer Olympic Games. After reviewing your application and visiting your city, we **concluded** that your city is not ready to host the Olympics at this time. However, we thank you for your interest.\n\nRiver City should be proud of its wonderful **scenery**, such as the **desert** with white **sand** and the highest mountain **peak** in the country. In addition, the clean coast and two rivers are perfect for water events. Nevertheless, the central location where the games would be held lacks the internal technical support to host this event. In addition, the population **density** is very high in the downtown area of River City. There would not be enough room to build more hotels since so many people already **populate** that area. We expect two million people at the peak of the games; therefore, we would prefer a city that could easily adjust to an extremely large number of visitors.\n\nEven though River City was not selected as the next official Olympic city, it may be a perfect training location for athletes before the games begin. Let the IOC know if you're interested in being considered. **In that case**, we will contact you and tell you what you need to do. After we conclude the planning for the games, we'll select the Olympic training cities.\n\n**Once again**, thank you, and we hope that you will take part in the application process for future Olympic events.\n\nSincerely,\nRoberta Johnson, President, IOC\n\n**Word study:**\n\n- If you reach the **peak** of a mountain, you are at the top.\n- Cities are heavily **populated** areas; small cities with many people have a **high** population **density**.\n- A party **concludes** when the last guest leaves.\n- I'd rather not go to the beach because I don't like **sand**.\n- I really enjoyed the mountain **scenery**."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        { "en": "athlete", "uz": "sportchi" },
+        { "en": "density", "uz": "zichlik" },
+        { "en": "desert", "uz": "cho'l" },
+        { "en": "scenery", "uz": "tabiat manzarasi" },
+        { "en": "peak", "uz": "cho'qqi" },
+        { "en": "portion", "uz": "qism, ulush" },
+        { "en": "conclude", "uz": "xulosa qilmoq" },
+        { "en": "industry", "uz": "sanoat" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Review of comparatives and superlatives\n\nMr. and Mrs. Smith have five children. Each year, they write down their children's heights to measure how much they have grown.\n\n**Height scale this year:** Sofie 3'5\" · Chloe 4' · Greg 4'8\" · Emma 5' · Jim 5'5\"\n\n- **Superlatives** show the ends of a scale: *the tallest / the shortest*.\n- **Comparatives** show the difference between any two points on the scale: *taller / shorter*.\n\nThis year, Jim is **the tallest**, and Sofie is still **the shortest**. Of the twins, Emma is growing **faster than** Greg (teenage boys often develop **more slowly than** girls). Chloe is **shorter than** Greg, but she's glad to be **taller than** Sofie.\n\n**Rules — comparatives:**\n\n- one syllable → add **-er than**: *hot → hotter than*, *late → later than*\n- more than one syllable → **more / less ... than**: *loyal → more loyal than*, *frequently → less frequently than*\n- adjective ending in **-y** → drop *-y*, add **-ier than**: *curly → curlier than*, *rainy → rainier than*\n- *good, bad, far* → irregular: *better than*, *worse than*, *farther/further than*\n- most adverbs ending in *-ly* take **more / less ... than**\n\n**Rules — superlatives:**\n\n- one syllable → **the ... -est**: *nice → the nicest*, *hard → the hardest*\n- more than one syllable → **the most / the least ...**: *popular → the most popular*, *regularly → the least regularly*\n- adjective ending in **-y** → **the ... -iest**: *noisy → the noisiest*, *ugly → the ugliest*\n- *good, bad, far* → irregular: *the best*, *the worst*, *the farthest/furthest*\n\n**Correct forms — choose carefully:**\n\n- It's **looser** than it should be. (not *more loose*)\n- The students got a **worse** score than on this week's test. (not *badder*)\n- Tony feels **more relaxed** after taking a hot bath.\n- Mike runs **more quickly** than I do.\n- Do you feel **better** today than you did yesterday?\n- Mount Everest is **the highest** mountain in the world.\n- Seth is **the luckiest** person I know.\n- It's **the most interesting** class I have.\n- Of all the children, Joan plays **the most quietly**."
+    },
+    {
+      "type": "speaking",
+      "prompt": "**Dialogs: Making comparisons.** LINE UP! Stand in a line with your classmates and put yourselves in order by: (1) time in the military, (2) number of brothers and sisters, (3) how many countries you have visited. Then compare yourself with two classmates, using at least one comparative and one superlative. Sinf bo'ylab tizilib chiqing va o'zingizni ikki sherigingiz bilan solishtiring: kamida bitta qiyosiy (taller than) va bitta orttirma (the tallest) shakl ishlating.",
+      "reference": "I have been in the military longer than Karim, but Aziz has served the longest of all of us. I have two brothers and one sister, so I have more brothers and sisters than Nodira. Of the three of us, I have visited the most countries — I have been to five, which is more than Karim and Aziz together."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The entertainment capital of the world\n\nBog'lovchi so'zlar va predloglarni mashq qilamiz. Har bir bo'sh joy uchun qavs ichidagi uchta variantdan to'g'risini tanlang.\n\nLas Vegas is sometimes called the entertainment capital of the world. It offers a wide variety **(1: in / of / for)** activities for the millions of tourists who travel there each year.\n\n**(2: None / Most / Half)** visitors come to Las Vegas for the hotels and casinos, where they stay and gamble. **(3: To / With / In)** addition, they can also enjoy attending comedy shows, concerts, and musicals. **(4: But / Or / So)** those aren't the only things to do in Vegas. The city offers other attractions, such **(5: as / like / to)** shopping, sports, and museums — more than enough to keep the average person entertained.\n\nBesides the attractions inside of the city, places in the surrounding region add **(6: for / on / to)** the area's tourism. At Lake Mead, visitors can swim, boat, or fish. Besides that, tourists can ski at Mt. Charleston, whose peak rises to 11,900 feet. Many people also drive to Red Rock Canyon to **(7: have / see / walk)** the beautiful desert scenery or to go horseback riding. They can even take a tour to visit the Grand Canyon, **(8: what / when / which)** is about four hours away by car or bus. No matter what kinds of activities tourists prefer, they can always find something interesting to do in Las Vegas."
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Taking notes — Pelé\n\nKonspekt yozganda to'liq gap kerak emas: sana, ism, raqam va kalit so'zlarni qisqa yozing.\n\n**Pelé**\n\nEdson Arantes do Nascimento, who is also known as \"Pelé,\" is considered by many to be the greatest soccer player of all time. He was born in Brazil in 1940 to a very poor family. As a child, he couldn't afford to buy a soccer ball, so he made one with an old bag stuffed with socks.\n\nPelé started to play professional soccer when he was only 15 years old. One year later, he became the top scorer in the Brazilian league. In 1958, he was chosen to play for the Brazilian national team in the World Cup. He was the youngest player to ever play in a World Cup at that time and scored six goals in four matches.\n\nAfter winning the 1962 World Cup with Brazil, many European teams wanted to contract Pelé. However, he stayed in Brazil, and in 1969, he scored his 1000th goal. In 1972, he retired from professional soccer in Brazil, but three years later, he decided to return to the game. This time, he went to New York to play in a new soccer league and to try to help introduce the sport he loved in the United States.\n\nPelé retired again in 1977, but his talent and skill on the soccer field still inspire people throughout the world today.\n\n**NOTES — Pelé: greatest soccer player of all time**\n\n1. born Brazil, 1940 — poor family\n2. as a child — ball made of old bag and socks\n3. started professional soccer at 15\n4. one year later — became top scorer\n5. 1958 World Cup — youngest player, 6 goals in 4 matches\n6. 1962 — European teams wanted to buy him, but he stayed in Brazil\n7. 1969 — scored his 1000th goal\n8. 1972 — retired\n9. 1975 — went to New York, new soccer league\n10. retired again in 1977\n11. still inspires people today"
+    },
+    {
+      "type": "writing",
+      "prompt": "**Take notes on the text below.** Write only key words, numbers, and short phrases — no full sentences. Organize your notes under two headings: *Road bikes* and *Mountain bikes*. Matnni o'qing va ikki sarlavha ostida qisqa konspekt tuzing; to'liq gap yozmang, faqat kalit so'z va raqamlar.\n\n**Types of Bicycles**\n\nThere are basically two types of bicycles which are popular nowadays. These are road bikes and mountain bikes.\n\nThe modern road bike was originally designed in Europe. It has a thin, lightweight frame, which is built to go fast. Its thin wheels are designed to have less friction when they touch the ground. Road bikes are designed so that the rider sits on the bike with his back parallel to the ground. These kinds of bikes are great for road racing, long-distance touring, or commuting to and from work.\n\nMountain bikes were first designed in the 1980s in California, and since then, they have become more popular than road bikes. Mountain bikes have strong frames and thick tires. Most mountain bike tires are at least two inches thick so that they can be used on rough surfaces. These kinds of bikes have upright handle bars, so the rider sits in an upright position. They are designed for off-road riding in places that road bikes can't go."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Helpful advertisements\n\nE'lonlar (advertisements) qisqa va ta'sirchan tilda yoziladi. Quyidagi e'lonlardagi yangi so'zlarga e'tibor bering.\n\n- **Your info connection.** **Keep up with** the local news and weather. Find out what's happening in your area.\n- **Hungry all the time?** Learn to control your **appetite**. We treat **abnormal** eating **habits**.\n- **Can't afford a vacation?** Now you can take one **anyway**!\n- **Discount hotel rates!** Find online coupons and discounts for all the best food **brands**.\n- **Want to pick up a language and have fun?** Learn a new language with Languafriends.\n- **Don't call off another BBQ or garden party because of rain.** Rent a tent!\n- **Moe's Pool Prep.** We'll **drain** and clean your pool for winter — half price! **Spread** the word to your neighbors for an additional 10% off.\n\n**Antonyms:**\n\n- growth ↔ reduction\n- abnormal ↔ normal\n- rapid ↔ slow\n- approximately ↔ exactly\n- to conclude ↔ to start\n- to drain ↔ to fill up\n- portion ↔ the whole thing\n\n**Collocations — qaysi so'z qaysi ibora bilan keladi:**\n\n- **spread** — the news, a tablecloth, butter on toast\n- **drain** — a swimming pool, a bank account, boiled potatoes\n- **contribute** — time, money, opinions\n- **call off** — a soccer match, a wedding, a party\n- **pick up** — a bad habit, a new language, a sport\n- **keep up with** — your homework, the news, your PT leader\n\n**Sentence practice:**\n\n- If you eat too much now, you won't have any **appetite** later.\n- Lisa only likes to wear one **brand** of jeans.\n- Biting your fingernails is a terrible **habit**.\n- I already have a computer, but I bought a new one **anyway**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: \"She said she had been working in Beijing ...\"\n\nO'tmishdagi davomli ish-harakatni birovning gapi sifatida yetkazganda **past progressive** → **past perfect progressive** ga o'zgaradi: *was watching → had been watching*.\n\n**Notes from all over — April issue**\n\nIn the 1972 Summer Olympics in Germany, American swimmer Mark Spitz won seven gold medals. In the 2008 Summer Olympics in China, another American swimmer, Michael Phelps, broke Spitz's record by winning eight gold medals.\n\nMany people can clearly recall what they were doing when an important event took place in their lives. I went out on the streets of Seattle to find out what people were doing on August 17, 2008, the day of Phelps' final race.\n\nGreg Walters, an electrician, said he **had been watching** the final race on a giant-screen TV at a local sports bar. He told me that everyone in the bar **had been yelling** and cheering for Phelps and his teammates during the race.\n\nCliff Clark, a salesman, told me that he **had been visiting** friends in San Diego on the day of the race. \"We watched the race on satellite TV. It was fantastic.\"\n\nAngie Chung, a reporter, said that she **had been working** in Beijing on a magazine assignment when she was given the opportunity to go and see the race. She told me that she felt that she **had been witnessing** history in the making.\n\n**Reporting patterns:**\n\n- **Statement:** *I was watching the race on TV.* → She told me (that) she **had been watching** the race on TV.\n- **Yes/No question:** *Were you following Phelps' final race?* → I asked her **if / whether** she **had been following** Phelps' final race.\n- **Information question:** *What were you doing during the race?* → I asked her **what** she **had been doing** during the race.\n\n**More examples:**\n\n- *Was the manager working in his office?* → The detective asked me **if the manager had been working in his office**.\n- *Which teller was helping you?* → The detective asked me **which teller had been helping me**.\n- *Where were you standing?* → The detective asked me **where I had been standing**.\n- *Why were you talking on the phone?* → The detective asked me **why I had been talking on the phone**."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The Olympic Games occur every four years.",
+        "Chloe is shorter than Greg.",
+        "Jim is the tallest of the children.",
+        "She said she had been working in Beijing.",
+        "How rainy was it last night?",
+        "The maximum fine is five hundred dollars."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "**Using stress to emphasize contrasts.** Read each dialog aloud with a partner. Stress the words that give contrasting information. Qarama-qarshi ma'lumot beruvchi so'zlarni kuchliroq va balandroq talaffuz qiling — ma'no shu so'zga tushadi.\n\n1. A: Did you drive to California? — B: No, I didn't **drive**. I **flew**.\n2. A: Do you work with Rob? — B: No, Rob works **nights** and I work **days**.\n3. A: Are you working tomorrow? — B: **I'm** working, but my **wife** isn't.\n4. A: Do you like soup? — B: I like **chicken** soup, but I don't like **tomato** soup.\n5. A: Is this your jacket? — B: It's not **my** jacket. It must be **Arnold's** jacket.\n6. A: Do you like pets? — B: Well, I really like **cats**, but I can't stand **dogs**.\n7. A: I need you to help me on Wednesday and Thursday. — B: I can't help you on **Wednesday**. However, I can help you on **Thursday**.\n8. A: What do you think about Marsha? — B: She's very **interesting**, but she's not very **friendly**.",
+      "reference": "A: Did you drive to California? B: No, I didn't DRIVE. I FLEW. — The speaker stresses the two contrasting verbs, drive and flew, so the listener hears the correction immediately."
+    }
+  ],
+  "vocab": [
+    { "term": "athlete", "translation": "sportchi, atlet", "transcription": "/ˈæθliːt/", "example": "The Olympic Games give international athletes the chance to compete against each other." },
+    { "term": "average", "translation": "o'rtacha (qiymat)", "transcription": "/ˈævərɪdʒ/", "example": "The average summer temperature in River City is 80° F." },
+    { "term": "population", "translation": "aholi soni", "transcription": "/ˌpɑːpjuˈleɪʃn/", "example": "The population of the US is over 300 million people." },
+    { "term": "density", "translation": "zichlik", "transcription": "/ˈdensəti/", "example": "The population density is very high in the downtown area." },
+    { "term": "region", "translation": "hudud, mintaqa", "transcription": "/ˈriːdʒən/", "example": "What are some differences between the regions of your country?" },
+    { "term": "industry", "translation": "sanoat, soha", "transcription": "/ˈɪndəstri/", "example": "Automobile production is the main industry in our city." },
+    { "term": "growth", "translation": "o'sish, ko'payish", "transcription": "/ɡroʊθ/", "example": "We expect growth in jobs and earnings during the event." },
+    { "term": "portion", "translation": "qism, ulush", "transcription": "/ˈpɔːrʃn/", "example": "The listening section comes in the first portion of the test." },
+    { "term": "rate", "translation": "sur'at, stavka", "transcription": "/reɪt/", "example": "Rooms will be built at a rate of 250 rooms per month." },
+    { "term": "peak", "translation": "cho'qqi, eng yuqori nuqta", "transcription": "/piːk/", "example": "We expect two million people at the peak of the games." },
+    { "term": "scenery", "translation": "tabiat manzarasi", "transcription": "/ˈsiːnəri/", "example": "River City should be proud of its wonderful scenery." },
+    { "term": "desert", "translation": "cho'l, sahro", "transcription": "/ˈdezərt/", "example": "The Sahara Desert is located in north Africa." },
+    { "term": "appetite", "translation": "ishtaha", "transcription": "/ˈæpɪtaɪt/", "example": "If you eat too much now, you won't have any appetite later." },
+    { "term": "habit", "translation": "odat", "transcription": "/ˈhæbɪt/", "example": "Biting your fingernails is a terrible habit." },
+    { "term": "approximately", "translation": "taxminan", "transcription": "/əˈprɑːksɪmətli/", "example": "Approximately 3,000 more police must be hired and trained." },
+    { "term": "maximum", "translation": "eng ko'p miqdor, maksimal", "transcription": "/ˈmæksɪməm/", "example": "The maximum fine is $500." },
+    { "term": "minimum", "translation": "eng kam miqdor, minimal", "transcription": "/ˈmɪnɪməm/", "example": "River City will need a minimum of 150,000 hotel rooms." },
+    { "term": "to occur", "translation": "sodir bo'lmoq, ro'y bermoq", "transcription": "/əˈkɜːr/", "example": "US presidential elections occur only once every four years." },
+    { "term": "to conclude", "translation": "xulosa qilmoq; yakunlamoq", "transcription": "/kənˈkluːd/", "example": "After checking my bank account, I concluded that I can't afford a new car." },
+    { "term": "to contribute", "translation": "hissa qo'shmoq, bermoq", "transcription": "/kənˈtrɪbjuːt/", "example": "Each family member contributed $20 for their grandmother's birthday gift." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What does the phrase \"to keep up with\" mean?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "to maintain a pace, not to fall behind" },
+          { "id": "b", "text": "to give money to something" },
+          { "id": "c", "text": "to happen every four years" },
+          { "id": "d", "text": "to cancel an event" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"Keep up with\" — orqada qolmay, bir xil sur'atda davom etmoq: keep up with your homework, keep up with the news.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "One of the IOC's most important duties is to select the cities where the Olympics will be held.",
+      "payload": { "answer": true },
+      "points": 1,
+      "explanation": "To'g'ri. Maqolada aynan shunday deyilgan: IOC Olimpiada o'tkaziladigan shaharlarni tanlaydi.",
+      "topic_tag": "olympics"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence from the mayor's daily brief.",
+      "payload": {
+        "text_template": "At least 25,000 rooms will have to be built at a ___ of 250 rooms ___ month.",
+        "blanks": [
+          { "id": 1, "accepted": ["rate"], "case_sensitive": false },
+          { "id": 2, "accepted": ["per"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "*Rate* — sur'at (qancha vaqtda qancha), *per* — har biriga: 250 rooms per month = oyiga 250 xona.",
+      "topic_tag": "measurement"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English words with their Uzbek meanings.",
+      "payload": {
+        "pairs": [
+          { "left": "athlete", "right": "sportchi" },
+          { "left": "density", "right": "zichlik" },
+          { "left": "desert", "right": "cho'l" },
+          { "left": "peak", "right": "cho'qqi" },
+          { "left": "scenery", "right": "tabiat manzarasi" }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar IOC xatida ishlatilgan: desert with white sand, the highest mountain peak, population density.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a comparative sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "Chloe" },
+          { "id": "w2", "text": "is" },
+          { "id": "w3", "text": "shorter" },
+          { "id": "w4", "text": "than" },
+          { "id": "w5", "text": "Greg" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Qiyosiy daraja tartibi: ega + to be + sifat(-er) + than + taqqoslanayotgan shaxs.",
+      "topic_tag": "comparatives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Angie said: \"I was working in Beijing.\" How do you report her words?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "She said that she had been working in Beijing." },
+          { "id": "b", "text": "She said that she has been working in Beijing." },
+          { "id": "c", "text": "She said that she was work in Beijing." },
+          { "id": "d", "text": "She said that she is working in Beijing." }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ko'chirma gapda past progressive (was working) past perfect progressive (had been working) ga o'zgaradi.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the answer with the correct adverb of degree.",
+      "payload": {
+        "text_template": "How rainy was it last night? — ___ rainy. We got half an inch of rain.",
+        "blanks": [
+          { "id": 1, "accepted": ["fairly", "pretty", "rather", "reasonably"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "Yarim dyuym yomg'ir — o'rtacha miqdor, shuning uchun o'rta darajali ravish: fairly / pretty / rather rainy.",
+      "topic_tag": "how-questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct superlative form: \"Mount Everest is ___ mountain in the world.\"",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "the most high" },
+          { "id": "b", "text": "the highest" },
+          { "id": "c", "text": "higher" },
+          { "id": "d", "text": "the more high" }
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "*High* bir bo'g'inli sifat, shuning uchun orttirma daraja *the highest* bo'ladi, *the most high* emas.",
+      "topic_tag": "superlatives"
+    }
+  ]
+}

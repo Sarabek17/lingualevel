@@ -1,0 +1,268 @@
+{
+  "book": 1,
+  "lesson": 4,
+  "title": "Today is Thursday.",
+  "title_uz": "Bugun — payshanba",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Today is Thursday. — Bugun — payshanba\n\nBu darsda vaqtni aytish (*What time is it?*), taqvim va hafta kunlari, yes/no savollarga to'liq javoblar hamda o'rin predloglari (*on / in / under*) o'rganiladi.\n\n**Darsda nimalar bor:**\n- Vocabulary — soat va vaqtni aytish\n- Alphabet — A–Z harflarini mustahkamlash\n- Grammar — to'liq javoblar, *on/in/under* predloglari, *put* bilan buyruqlar\n- Vocabulary — taqvim, hafta kunlari, *today/tomorrow/weekend*\n- Pronunciation — bo'g'in va so'z urg'usi\n- Listening — /m/ va /n/ tovushlarini farqlash"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 4, New vocabulary.mp3",
+      "transcript": "Lesson 4, new vocabulary. Nouns: box, calendar, day, dialog, sound, time, today, tomorrow, wall, week, weekend. Verb: put. Days of the week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday. Other words: at, in, on, under, o'clock."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Saying the time — Vaqtni aytish\n\n**Mary:** Hi, Jane. How are you?\n**Jane:** Fine, thanks. And you?\n**Mary:** I'm okay. It's time for class.\n**Jane:** What time is it?\n**Mary:** It's seven forty-five.\n**Jane:** Okay! Let's go.\n\nVaqtni bir necha usulda aytish mumkin:\n- 9:00 — It's 9 o'clock. / It's nine.\n- 9:05 — It's 9:05. / It's 5 minutes past 9. / It's 5 minutes after 9.\n- 9:40 — It's 9:40. / It's 20 minutes to 10. / It's 20 minutes till 10.\n- 10:15 — It's a quarter past 10. / It's a quarter after 10.\n- 10:30 — It's 10:30. / It's half past 10.\n- 10:45 — It's a quarter to 11. / It's a quarter till 11."
+    },
+    {
+      "type": "audio",
+      "file": "page 79, vocabulary.mp3",
+      "transcript": "Mary: Hi, Jane. How are you? Jane: Fine, thanks. And you? Mary: I'm okay. It's time for class. Jane: What time is it? Mary: It's seven forty-five. Jane: Okay! Let's go. Listen to three ways to say time. The time is 9 o'clock. It's 9 o'clock. It's nine. It's 9:05. It's 5 minutes past 9. It's 5 minutes after 9. It's 9:40. It's 20 minutes to 10. It's 20 minutes till 10. It's 10:15. It's a quarter past 10. It's a quarter after 10. The time is 10:30. It's half past 10. It's 10:45. It's a quarter to 11. It's a quarter till 11."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Tell your classmates where to go and at what time, using \"Go to the ... at ...\". Sherigingizga qayerga va soat nechada borish kerakligini ayting.",
+      "reference": "Go to the lab at 8:10. Go to the classroom at 7:30."
+    },
+    {
+      "type": "text",
+      "md": "## Alphabet Review: A–Z\n\nHarflarni yana bir bor mustahkamlaymiz.\n\n**Kichik:** a b c d e f g h i j k l m n o p q r s t u v w x y z\n**Bosh:** A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\nMashq — to'rtlikda tushib qolgan harfni toping:\n- W ___ Y Z → **X**\n- D E F ___ → **G**\n- j k l ___ → **m**\n- q ___ s t → **r**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Long answers — To'liq javoblar\n\nYes/no savolga qisqa javobdan tashqari TO'LIQ javob ham berish mumkin.\n\n- Are you a student? — Yes, I am **a student**. / No, I'm not **a student**.\n- Is she a teacher? — Yes, she's a teacher. / No, she isn't a teacher.\n- Is this a pen? — Yes, this is a pen. / No, this isn't a pen.\n- Are they doctors? — Yes, they're doctors. / No, they aren't doctors."
+    },
+    {
+      "type": "audio",
+      "file": "page 87, Ex B.mp3",
+      "transcript": "Read and repeat these questions and answers. Are these books? Yes, these are books. Is this a pen? No, this is not a pen. Is he a mechanic? Yes, he's a mechanic. Is this a clock? Yes, this is a clock. Is he a cook? No, he's not a cook. Are you a doctor? Yes, I'm a doctor."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The calendar and the days — Taqvim va hafta kunlari\n\nThis is a calendar. A week is seven days. — Bu taqvim. Bir hafta — yetti kun.\n\n- The days are **Sunday, Monday, Tuesday, Wednesday, Thursday, Friday,** and **Saturday**.\n- Workdays are Monday, Tuesday, Wednesday, Thursday, and Friday.\n- Saturday and Sunday are the **weekend**.\n- **Today** is Thursday, and **tomorrow** is Friday.\n\n**Ken:** Good morning, Jim.\n**Jim:** Good morning, Ken. How are you?\n**Ken:** Fine, thanks. And you?\n**Jim:** Okay. Ken, what day is it?\n**Ken:** It's Thursday.\n**Jim:** Good! Tomorrow is Friday."
+    },
+    {
+      "type": "audio",
+      "file": "page 88, vocabulary.mp3",
+      "transcript": "The calendar and the days of the week. This is a calendar. A week is seven days. The days are Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday. Workdays are Monday, Tuesday, Wednesday, Thursday, and Friday. Saturday and Sunday are the weekend. Today is Thursday, and tomorrow is Friday."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "Sunday", "uz": "yakshanba"},
+        {"en": "Monday", "uz": "dushanba"},
+        {"en": "Tuesday", "uz": "seshanba"},
+        {"en": "Wednesday", "uz": "chorshanba"},
+        {"en": "Thursday", "uz": "payshanba"},
+        {"en": "Friday", "uz": "juma"},
+        {"en": "Saturday", "uz": "shanba"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Word stress — So'z urg'usi\n\nHar so'zda bitta URG'ULI bo'g'in bor: **Sat**-ur-day, me-**cha**-nic.\n\nBo'g'inlarni sanang va urg'uni toping:\n- *box* — 1, *wall* — 1\n- *weekend* — 2 (**week**-end), *today* — 2 (to-**day**), *Sunday* — 2 (**Sun**-day)\n- *dialog* — 3 (**di**-a-log), *calendar* — 3 (**cal**-en-dar), *tomorrow* — 3 (to-**mor**-row), *Saturday* — 3 (**Sat**-ur-day)"
+    },
+    {
+      "type": "audio",
+      "file": "page 92, pronunciation.mp3",
+      "transcript": "Identifying syllables and word stress. Listen: box — one syllable. Weekend — two syllables. Wall — one syllable. Dialog — three syllables. Today. Calendar. Tomorrow. Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
+    },
+    {
+      "type": "text",
+      "md": "## Listening: /m/ va /n/ tovushlari\n\nSo'zlarni farqlab tinglang: *meat/neat, moon/noon, same/sane, whim/win, sum/sun*.\n\nEshitganingiz /m/ mi yoki /n/ mi — aniqlang: *pen* — /n/, *time* — /m/."
+    },
+    {
+      "type": "audio",
+      "file": "page 93, listening.mp3",
+      "transcript": "Discriminating similar sounds. Say these words with m and n: meat, neat; moon, noon; same, sane; whim, win; sum, sun. Listen to two words. Circle S for same and D for different."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: on / in / under — Ustida / ichida / ostida\n\nO'rin predloglari narsaning QAYERDA turganini bildiradi.\n\n- The box is **on** the table. (stol ustida)\n- The books are **in** the box. (quti ichida)\n- The box is **under** the table. (stol ostida)\n- The picture is on the wall.\n- The clock is on the wall.\n\n*Put* (qo'ymoq) bilan buyruqlar:\n- Put my book on the desk.\n- Put the pen in the book.\n- Put the notebook under the table.\n- Please put the calendar on the wall."
+    },
+    {
+      "type": "audio",
+      "file": "page 94,vocabulary.mp3",
+      "transcript": "Prepositions of place: on, in, under. This is a box. The box is on the table. The box is under the table. The books are in the box. The picture is on the wall. The clock is on the wall. The book is in the box."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "CALENDAR", "uz": "taqvim"},
+        {"en": "WEEKEND", "uz": "dam olish kunlari"},
+        {"en": "TOMORROW", "uz": "ertaga"},
+        {"en": "TODAY", "uz": "bugun"},
+        {"en": "MONDAY", "uz": "dushanba"},
+        {"en": "FRIDAY", "uz": "juma"},
+        {"en": "WALL", "uz": "devor"},
+        {"en": "BOX", "uz": "quti"}
+      ]
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "today", "uz": "bugun"},
+        {"en": "tomorrow", "uz": "ertaga"},
+        {"en": "week", "uz": "hafta"},
+        {"en": "day", "uz": "kun"},
+        {"en": "time", "uz": "vaqt"},
+        {"en": "wall", "uz": "devor"},
+        {"en": "under", "uz": "ostida"},
+        {"en": "on", "uz": "ustida"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Answer the questions in complete sentences: 1) What's today? 2) What's tomorrow? 3) Is a week seven days? 4) What's a weekend? Savollarga to'liq gap bilan javob yozing."
+    },
+    {
+      "type": "audio",
+      "file": "EE-19,Ex A.mp3",
+      "transcript": "Evaluation Exercises — Lesson 4, Exercise A. Tinglang va eshitgan so'z hamda gaplaringiz bo'yicha mashqni bajaring."
+    }
+  ],
+  "vocab": [
+    {"term": "box", "translation": "quti", "transcription": "/bɑːks/", "example": "The box is on the table."},
+    {"term": "calendar", "translation": "taqvim", "transcription": "/ˈkæləndər/", "example": "This is a calendar."},
+    {"term": "day", "translation": "kun", "transcription": "/deɪ/", "example": "A week is seven days."},
+    {"term": "time", "translation": "vaqt", "transcription": "/taɪm/", "example": "What time is it?"},
+    {"term": "today", "translation": "bugun", "transcription": "/təˈdeɪ/", "example": "Today is Thursday."},
+    {"term": "tomorrow", "translation": "ertaga", "transcription": "/təˈmɑːroʊ/", "example": "Tomorrow is Friday."},
+    {"term": "wall", "translation": "devor", "transcription": "/wɔːl/", "example": "The clock is on the wall."},
+    {"term": "week", "translation": "hafta", "transcription": "/wiːk/", "example": "A week is seven days."},
+    {"term": "weekend", "translation": "dam olish kunlari", "transcription": "/ˈwiːkɛnd/", "example": "Saturday and Sunday are the weekend."},
+    {"term": "put", "translation": "qo'ymoq", "transcription": "/pʊt/", "example": "Put my book on the desk."},
+    {"term": "o'clock", "translation": "soat (aniq vaqt)", "transcription": "/əˈklɑːk/", "example": "It's 9 o'clock."},
+    {"term": "Sunday", "translation": "yakshanba", "transcription": "/ˈsʌndeɪ/", "example": "Sunday is the weekend."},
+    {"term": "Monday", "translation": "dushanba", "transcription": "/ˈmʌndeɪ/", "example": "Monday is a workday."},
+    {"term": "Wednesday", "translation": "chorshanba", "transcription": "/ˈwɛnzdeɪ/", "example": "Today is Tuesday, and tomorrow is Wednesday."},
+    {"term": "Friday", "translation": "juma", "transcription": "/ˈfraɪdeɪ/", "example": "Tomorrow is Friday."},
+    {"term": "Saturday", "translation": "shanba", "transcription": "/ˈsætərdeɪ/", "example": "Saturday and Sunday are the weekend."},
+    {"term": "under", "translation": "ostida", "transcription": "/ˈʌndər/", "example": "The box is under the table."},
+    {"term": "on", "translation": "ustida", "transcription": "/ɑːn/", "example": "The picture is on the wall."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "It's 10:15. — Xuddi shu vaqtni boshqacha ayting.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It's a quarter past ten."},
+          {"id": "b", "text": "It's half past ten."},
+          {"id": "c", "text": "It's a quarter to ten."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "10:15 — a quarter past ten (o'ndan chorak o'tdi).",
+      "topic_tag": "time"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "Today is Thursday. Tomorrow is ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["Friday"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Payshanbadan keyingi kun — juma (Friday).",
+      "topic_tag": "days"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Saturday and Sunday are the weekend.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: shanba va yakshanba — dam olish kunlari (weekend).",
+      "topic_tag": "days"
+    },
+    {
+      "type": "matching",
+      "prompt": "Hafta kunlarini tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "Monday", "right": "dushanba"},
+          {"left": "Wednesday", "right": "chorshanba"},
+          {"left": "Friday", "right": "juma"},
+          {"left": "Sunday", "right": "yakshanba"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Monday — dushanba, Wednesday — chorshanba, Friday — juma, Sunday — yakshanba.",
+      "topic_tag": "days"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan to'g'ri buyruq gap tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Put"},
+          {"id": "w2", "text": "my"},
+          {"id": "w3", "text": "book"},
+          {"id": "w4", "text": "on"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "desk"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri gap: «Put my book on the desk» — kitobimni parta ustiga qo'y.",
+      "topic_tag": "prepositions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The books are ___ the box.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "in"},
+          {"id": "b", "text": "on"},
+          {"id": "c", "text": "at"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Quti ICHIDA — «in the box».",
+      "topic_tag": "prepositions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "A week is ___ days.",
+        "blanks": [
+          {"id": 1, "accepted": ["seven", "7"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bir hafta — yetti (seven) kun.",
+      "topic_tag": "days"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "It's half past ten. — Soat nechchi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "10:30"},
+          {"id": "b", "text": "10:15"},
+          {"id": "c", "text": "9:30"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Half past ten — o'n yarim, ya'ni 10:30.",
+      "topic_tag": "time"
+    }
+  ]
+}

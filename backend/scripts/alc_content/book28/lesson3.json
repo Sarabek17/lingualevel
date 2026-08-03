@@ -1,0 +1,509 @@
+{
+ "book": 28,
+ "lesson": 3,
+ "title": "War Games",
+ "title_uz": "Urush o'yinlari",
+ "skill": "grammar",
+ "is_checkpoint": false,
+ "xp_reward": 15,
+ "pass_threshold": 60,
+ "sections": [
+  {
+   "type": "text",
+   "md": "# War Games — Urush o'yinlari\n\n*What would you do if you were caught in an enemy ambush?*\n\nBu darsda harbiy mashqlar (war games) mavzusidagi lug'atni o'rganasiz va **faraz qilishni** (hypothesizing) mashq qilasiz: *If I were you, I'd... / If I had known, I would have...*\n\n**Darsda nimalar bor:**\n- **Function** — hypothesizing about actions and conditions\n- **Vocabulary** — war games; harbiy va texnik so'zlar\n- **Grammar** — *if*-clauses (review), noun suffixes (review), restrictive va nonrestrictive adjective clauses\n- **Reading skills** — maqola va rasm izohi bo'yicha savollar, bog'lovchilarni tanlash va qo'yish\n- **Writing** — *if* bilan gaplarni birlashtirish, tavsif yozish\n- **Speaking/Listening** — compound noun va verb + adverbial urg'usi"
+  },
+  {
+   "type": "text",
+   "md": "## Vocabulary: The Army Might — Harbiy mashqlar\n\nMatnni o'qing va yangi so'zlarga e'tibor bering.\n\nWar games are designed to test ideas **relating to** military strategy. One type is played on a computer or game board. The other is a military operation designed to imitate a real-life situation. In a combined operation, different branches of the service **unite** to practice **offense**, defense, and **resistance**, or opposition, in order to improve their ability to carry out their missions. Although each of the various units involved **takes on** specific responsibilities, **in the course of** the exercise they coordinate their actions carefully.\n\nThe army's role in a joint exercise might involve having two units oppose each other. The troops would set up **storage** areas behind the lines for equipment and supplies, dig **trenches** for self defense, **issue** weapons to each soldier, and capture **prisoners**. In other words, **in the face of** the \"enemy army,\" each would do all it could to **fight off** the other. The first to surrender, or **give in**, would lose the battle.\n\nAir Force personnel might take part in simulated bombing missions in which aircraft are sent to attack sites where supplies of **petroleum** or weapons have been **stored** by the enemy. The pilots would practice takeoffs, **ascents** to safe altitudes, and **descents** to the target areas.\n\nThe navy's role in the war game might be to test **theories** of naval offense involving attacks on the enemy's shoreline or on enemy ships. Any exercise calling for the firing of long-range missiles or complicated maneuvers would take place in a **remote** area of the ocean, far from busy shipping lanes. After the exercise, the **input** or data gathered during the exercise would be used to make decisions about future military actions."
+  },
+  {
+   "type": "text",
+   "md": "## You Can Say It Both Ways — Bir fikrni ikki xil aytish\n\nChap ustundagi gapga o'ng ustundagi ma'nodosh gapni moslang.\n\n- New weapons were **issued** to the troops. → Guns were given out.\n- The **offense** was successful. → The attack succeeded.\n- Finally they had to **give in**. → They stopped opposing the enemy.\n- The aircraft's **descent** was frightening. → It was scary when the plane came down.\n- The services practiced joint **resistance** to the enemy. → All branches opposed the enemy's forces.\n- Each branch **took on** its special duties. → They agreed to do their particular jobs.\n- They **fought off** the enemy as long as they could. → They tried to prevent the enemy's success.\n- Those islands are very **remote**. → They're far away from everything.\n- **In the course of** the project there were several major delays. → While the work was in progress, it was slowed down several times.\n- The troops dug **trenches**. → Long, deep ditches were dug.\n- **Prisoners** were taken. → Captured enemy soldiers were confined to a certain area.\n- The **input** from all the officers was helpful. → Everyone provided some type of information.\n- **Petroleum** supplies are adequate. → There is enough oil and gasoline.\n- He had only **theories**. → He had no proven facts.\n- **In the face of** the enemy, the soldiers performed bravely. → The soldiers did well when they were up against the other army.\n- The workers **united** to demand higher salaries. → The employees joined forces to ask for better pay.\n- The aircraft **ascended** rapidly. → The plane rose quickly."
+  },
+  {
+   "type": "game",
+   "game_type": "word_scramble",
+   "pairs": [
+    {
+     "en": "offense",
+     "uz": "hujum"
+    },
+    {
+     "en": "resistance",
+     "uz": "qarshilik"
+    },
+    {
+     "en": "trench",
+     "uz": "xandaq"
+    },
+    {
+     "en": "prisoner",
+     "uz": "asir, mahbus"
+    },
+    {
+     "en": "theory",
+     "uz": "nazariya"
+    },
+    {
+     "en": "remote",
+     "uz": "uzoq, chekka"
+    },
+    {
+     "en": "unite",
+     "uz": "birlashmoq"
+    },
+    {
+     "en": "ascend",
+     "uz": "ko'tarilmoq"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Moonstruck — Oy sehri\n\nSarlavha, birinchi va oxirgi xatboshi hamda mavzu gaplarini o'qing, so'ng savollarga javob bering.\n\nSince ancient times the moon has fascinated men. Egyptian, Greek, Roman, Aztec, and other ancient peoples thought that the moon was a god. Scientists have always viewed the moon as an enormously important source of geological and astronomical information. Through the years, however, still other people have looked at this bright disk with dark spots in the night sky and have imagined that strange beings lived there. These stories of life on the moon have been talked about and written about in many parts of the world for over 1,700 years.\n\n**The first stories of a trip to the moon were written in the second century A.D.** by a man of ancient Syria named Lucian. In his first story he told of flying to the moon with bird's wings and finding the spirits of dead earthmen. In his next story he went to the moon on a sailing ship and found bald men with long beards who could remove their eyeballs to see around corners.\n\n**Another story, written by Francis Godwin in 1638, was especially interesting because it talked about gravity more than 50 years before Sir Isaac Newton discovered the law of gravity.** In this account a man was flown to the moon by a flock of birds. He described a feeling of diminishing gravitation which sounded like what is called the state of weightlessness today. The moonmen he found were twice as tall as earthmen and traveled by jumping great distances.\n\n**As late as 1835 a newspaper reporter from New York named Richard Adam Locke was able to trick his readers into believing that men really lived on the moon** by telling them he had used a special, powerful telescope. He described in great detail men who looked like monkeys and had batlike wings. For more than a year people really believed that he had actually seen all the things he reported.\n\n**Perhaps the most famous stories of all came from the facelike features of the moon's surface which led men to believe that there was a Man in the Moon.** Scientists now know that the \"eyes\" we see are really large, flat places on the moon's surface. The Germans thought the Man in the Moon was a cabbage thief who was sent there for punishment. For other people he was a sheep stealer, and the Polynesians thought he was a common thief. To the Romans and Greeks it wasn't a man at all, but a woman wearing a beautiful necklace.\n\nAlthough scientists and astronauts have now disproved these stories, they cannot destroy the romance of the moon nor the belief that the moon can affect life on earth. Farmers still plant and harvest by the moon, and others believe that the moon can affect marriage, money, birth, death, and human behavior. It will continue to be a place of mystery, dreams, and romance for all time.\n\n*moonstruck = to be affected or influenced by the moon*\n\n**Savollar:** What is this article about? When was the first story about moon trips written? Why would Godwin's story be of special interest to scientists? How was Locke able to make people think his moon stories were true? In what ways do people still believe that the moon affects their lives?"
+  },
+  {
+   "type": "text",
+   "md": "## He's Working in the Control Tower — Dispetcher minorasida\n\nQisqa dialoglarni o'qing.\n\n**Ted:** Was Harry hired for the job at the airport?\n**Val:** Yes, he was **taken on** because of his past experience in the Air Force.\n**Ted:** I believe that. Don't ever **minimize** past experience. Give it full credit. Will he be working on the planes?\n**Val:** No. He'll be in the **tower**, talking to the pilots on the radio, telling them when to **ascend** and when to **descend**.\n\n**Ann:** Is the factory going to increase its **output** of cars?\n**Dan:** No. In fact, I've heard it's going to produce fewer.\n\n**Ned:** Can we work on this **diesel** now?\n**Hal:** I'll be ready for that engine after I've **calibrated** this timing device. It won't be accurate otherwise.\n**Ned:** Frank was pretty **vague** about the trouble he was having with the engine.\n**Hal:** You're right. He wasn't very clear, but that's okay. We'll just give it a good **systematic** going over.\n\n**Reporter:** What **offense** did your client commit?\n**Lawyer:** He was arrested for robbery. He hasn't told me much about it, but I don't think he acted alone.\n**Reporter:** Have you made it clear that he may go to **prison** if he's found guilty?\n**Lawyer:** So far, all of the notes he's sent me from the jail have looked like they were written in **code**. Maybe when all the publicity about the case **dies down**, he'll be more cooperative."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: If-Clauses — Shart gaplar (real conditions)\n\n*If*-ergash gapi bo'lgan gaplar **shart gaplar** (conditional sentences) deyiladi. Ularda ikki qism bor: bosh gap (main clause) va shart gap (*if*-clause). Uch turi bor: **present real**, **present unreal** va **past unreal**.\n\n### REAL CONDITIONS — Haqiqiy shartlar\nHozir mavjud, ehtimoli katta yoki ro'y berishi mumkin bo'lgan shartlar. *If*-gapda **hozirgi zamon** (simple present, present progressive yoki present perfect) ishlatiladi. Bosh gapda hozirgi, kelasi zamon yoki buyruq shakli, shuningdek *can, should, might, may* kabi modal fe'llar kelishi mumkin.\n\n- **If I study hard**, I always pass the test.\n- **If I am studying**, please do not disturb me.\n- **If you need to talk to me**, you can call me later.\n- **If I study hard**, I will pass the test.\n- Study hard **if you want to pass the test**.\n- You may leave **if you have finished**.\n\n**Vergul qoidasi:** shart gap gap boshida kelsa, vergul qo'yiladi. Bosh gapdan keyin kelsa — vergul qo'yilmaydi."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Unreal Conditions — Noreal shartlar\n\n**Unreal (contrary-to-fact)** shartlar — imkonsiz, ehtimoldan uzoq yoki ro'y bermagan holatlar. Ular hozirgi yoki o'tgan zamonga tegishli bo'ladi.\n\n### Present unreal — Hozirgi noreal shart\n*If*-gapda **o'tgan zamon**, bosh gapda **would/could/might + fe'lning sof shakli**. *Was* o'rniga **were** ishlatiladi.\n- **If I studied hard**, I could pass the test.\n- **If I were you**, I would study harder.\n\n### Past unreal — O'tgan zamon noreal shart\n*If*-gapda **past perfect**, bosh gapda **would/could/might + have + past participle**.\n- **If I had studied harder**, I could have passed the test.\n- **If you had studied harder**, would you have passed the test?\n\n### Dialoglar\n- What do you normally do if the weather is nice? — **If the weather is nice**, I usually jog in the park.\n- Have you seen Jim? — No, he's on vacation. — **If I were on vacation**, I'd go to Washington, D.C.\n- What should I do with this tie? The color doesn't match. — **If I were you**, I'd give it to Tom.\n- Did you know that Terry was in the hospital last week? — No. **If I had known** she was there, I would have sent her some flowers.\n- You missed diving practice last night! — I would have been there **if I had known** about it.\n- Look at my new jacket. — **If I'd had the money**, I would have gone shopping with you.\n\n### Mashq (namunaviy javoblar)\n- If I knew Jim's number, I **would call** him.\n- We won't have to stand in line if we **get** our tickets ahead of time.\n- If I find your book, I **will bring** it with me.\n- I **would have enjoyed** the movie if I had read the book.\n- We **will ride** our bicycles if the weather is nice.\n- He would have graduated if he **had passed** the exam.\n- If Joe **had left** at five o'clock, he would have been here by now.\n- I **would buy** a new car if I were you."
+  },
+  {
+   "type": "game",
+   "game_type": "word_match",
+   "pairs": [
+    {
+     "en": "issue",
+     "uz": "tarqatmoq, bermoq"
+    },
+    {
+     "en": "give in",
+     "uz": "taslim bo'lmoq"
+    },
+    {
+     "en": "fight off",
+     "uz": "qaytarmoq, qarshilik ko'rsatmoq"
+    },
+    {
+     "en": "minimize",
+     "uz": "kamsitmoq, kichraytirmoq"
+    },
+    {
+     "en": "vague",
+     "uz": "noaniq, mavhum"
+    },
+    {
+     "en": "systematic",
+     "uz": "tizimli"
+    },
+    {
+     "en": "petroleum",
+     "uz": "neft"
+    },
+    {
+     "en": "descent",
+     "uz": "pastga tushish"
+    }
+   ]
+  },
+  {
+   "type": "writing",
+   "prompt": "Combine each pair of sentences into one sentence with an if-clause. The new sentence should contain a dependent and an independent clause. Example: \"I have enough money. I'll go to the soccer game.\" -> \"If I have enough money, I'll go to the soccer game.\" Quyidagi juftliklar bilan ishlang: 1) You want to pass the test. You should study hard. 2) You like this chocolate cake. I'll bake another one. 3) Go to the post office. You need to buy stamps. 4) The doctor will see you now. You have an appointment. 5) You may leave now. You have already finished your work. Shart gap gap boshida kelsa vergul qo'yishni unutmang."
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Noun Suffixes — Ot yasovchi qo'shimchalar (takror)\n\nIngliz tilida ko'p so'zlar o'zakka **prefiks** (old qo'shimcha) yoki **suffiks** (orqa qo'shimcha) qo'shish bilan yasaladi. Prefiks so'zning **ma'nosini**, suffiks esa **so'z turkumini** o'zgartiradi.\n\nMisol: *rely* (fe'l) → **reliable** (sifat, -able) → **unreliable** (teskari ma'no, un-). Boshqa so'zdan yasalgan so'z **derivative** deyiladi.\n\n### -ness, -ty, -ity (sifatdan ot)\nHolat yoki xususiyat nomini bildiradi.\n- blind + -ness = **blindness**; conscious + -ness = **consciousness**; kind + -ness = **kindness**\n- safe + -ty = **safety**\n- complex + -ity = **complexity**; electric + -ity = **electricity**; familiar + -ity = **familiarity**\n- *Yana:* inflexibility, eagerness, reality, entirety, bitterness, seniority, elasticity\n\n### -er, -or, -ist (\"bajaruvchi shaxs yoki narsa\")\n- sing + -er = **singer**; teach + -er = **teacher**; print + -er = **printer**\n- visit + -or = **visitor**; collect + -or = **collector**; govern + -or = **governor**; operate + -or = **operator**\n- guitar + -ist = **guitarist**; tour + -ist = **tourist**; violin + -ist = **violinist**; allergy + -ist = **allergist**\n\n### -ion, -ation, -tion, -sion (fe'ldan ot)\nHarakat, holat yoki natija nomini bildiradi.\n- instruct + -ion = **instruction**; observe + -ation = **observation**; intend + -tion = **intention**; decide + -sion = **decision**\n- *Mashq:* John's **interpretation** of the statement was wrong. The **obstruction** in front of us prevented us from seeing the players. What **contribution** did you make in class today? The instructor gave a long **explanation** of how to do the homework.\n\n### -al, -ance, -ence, -ment, -y (fe'ldan ot)\n- approve + -al = **approval**; allow + -ance = **allowance**; refer + -ence = **reference**; employ + -ment = **employment**; recover + -y = **recovery**\n- *Yana:* dismissal, refusal, attachment, existence, involvement, annoyance, measurement, accomplishment, disagreement, advancement"
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Captions — Rasm izohlari\n\nRasm ostidagi izohni o'qib, faqat undagi ma'lumotga tayanib javob bering.\n\n> **A Prison in Atlanta:** Model of the Brooks Federal Maximum Security Prison target for construction in Atlanta, Georgia. The new facility will accommodate 1,200 prisoners.\n\n- The prison shown in the picture requires — **heavy security**.\n- According to the caption, this facility — **has not** been built.\n- This picture shows — **a representation (model) of the prison**.\n\n> **A Smooth Takeoff:** The space shuttle Discovery taking off from Edwards Air Force Base atop a 747 on its way to Cape Kennedy, Florida. The shuttle landed on Monday after spending nine days in space and conducting experiments.\n\n- Which of the space shuttles is shown? — **The Discovery.**\n- Where is the shuttle taking off? — **From Edwards Air Force Base.**\n- How is the shuttle traveling to Cape Kennedy? — **On top of a 747 airplane.**"
+  },
+  {
+   "type": "text",
+   "md": "## Function: Hypothesizing — Faraz qilish\n\n**Faraz qilish** (to hypothesize) — muayyan vaziyatda nima bo'lishini taxmin qilish. Buning uchun hozirgi va o'tgan zamon noreal shart gaplaridan foydalanamiz.\n\n**Present unreal** — hozir mavjud bo'lmagan holatlar. Ma'nosi hozirgi zamon bo'lsa ham, *if*-gapda fe'l o'tgan zamonda turadi. Ko'pincha orzu bildirish yoki maslahat berish uchun ishlatiladi.\n- *If Abraham Lincoln **were** alive, I **would ask** him about the Civil War.*\n\n**Past unreal** — ro'y bermagan ishlar haqida. Bajarilmay qolgan ish yoki uzr bildirish uchun ishlatiladi. *If*-gapda past perfect bo'ladi.\n- *If the South **had won** the Civil War, the United States **would have been** different.*\n\n### If You Hadn't Joined the Army...\n**Jeff:** If you were a civilian, what would you be doing now?\n**Sgt Dunn:** If I hadn't joined the Army, I'd probably be an artist. But I like being in the Army.\n**Jeff:** What did you like most about your military training?\n**Sgt Dunn:** I liked the war games, especially those that dealt with training in special types of combat.\n**Jeff:** Was the training very rigid?\n**Sgt Dunn:** Yes. If one of the teams had made a serious mistake, the whole unit would have had to retrain.\n**Jeff:** What would have happened if you hadn't successfully accomplished the training?\n**Sgt Dunn:** If I hadn't completed the training, I wouldn't have become a member of the special combat force. I wouldn't have been promoted, either.\n**Jeff:** If I were in the military, I'd want to be a member of the same group. Do you think I'd qualify?\n**Sgt Dunn:** I'd talk to an Army recruiter if I were you."
+  },
+  {
+   "type": "speaking",
+   "prompt": "Ikki qismli mashq. 1) Sherigingiz o'tgan zamondagi noreal voqea haqida savol bersin, siz if-clause bilan javob bering: What would have happened if you had lost your I.D. card? / if you had failed the test? / if you had won the lottery Saturday? / if you hadn't graduated from high school? 2) Quyidagi muammolarga \"If I were you, I'd...\" bilan maslahat bering: My friend wants to visit me, but I don't have an extra bed. This meat looks almost raw. I've lost a library book. My roommate hasn't repaid the $20 I lent him.",
+   "reference": "If I had lost my passport, I wouldn't have been able to leave my country. — If I had won the lottery, I would have bought a house for my parents. — If I were you, I'd buy a sofa bed. — If I were you, I'd send it back to the kitchen. — If I were you, I'd tell the librarian and pay for the book. — If I were you, I'd remind him politely."
+  },
+  {
+   "type": "text",
+   "md": "## Speaking/Listening: Compound Noun vs. Verb + Adverbial\n\nModifier + noun va verb + noun birikmalaridagi kabi, **verb + adverbial** birikmasida ham asosiy urg'u **ikkinchi** so'zga tushadi. Bunday birikmalar odatda ikki so'zli fe'llar (two-word verbs) bo'lib, og'zaki amerikacha ingliz tilida juda keng tarqalgan. Compound noun'da esa urg'u **birinchi** so'zda bo'ladi.\n\n- **TAKE**off was scheduled for 2:00. *(compound noun)* — We didn't take **OFF** on time. *(verb + adverbial)*\n- We worked all day without a **BREAK**. — Let's break **UP** the meeting.\n- They had a little **MAKE**up. — Let's argue and then make **UP**.\n\n**Mashq juftliklari (compound noun / verb + adverbial):**\n- **FLY**by / fly **BY**\n- **TRADE**-in / trade **IN**\n- **BREAK**down / break **DOWN**\n- **TRY**out / try **OUT**\n- **BUILD**up / build **UP**\n- **HIDE**away / hide **AWAY**\n- **SING**-along / sing **ALONG**\n- **HOLD**over / hold **OVER**\n- **LAY**off / lay **OFF**\n- **RUN**off / run **OFF**"
+  },
+  {
+   "type": "text",
+   "md": "## Grammar: Restrictive vs. Nonrestrictive Adjective Clauses\n\n**Adjective clause** (sifat ergash gap) gapdagi otni aniqlaydi va doim o'zi tegishli otdan **keyin** keladi.\n- The boy **who spoke to us** is John.\n- John is the boy **who spoke to us**.\n\nErgash gapni *who, whom, that, which, whose, where, when* so'zlari boshlaydi. *Who, whom, whose, that* — shaxsga; *which, that* — narsaga; *when* — vaqtga; *where* — joyga ishora qiladi.\n\n### Restrictive (cheklovchi)\nOtni **aniqlaydi**, gap ma'nosi uchun **zarur** va vergul bilan ajratilmaydi.\n- The boy **who waved to us** is my brother.\n\nBu ergash gapsiz \"akam kim ekani\" noaniq qoladi. *That* bilan boshlangan ergash gaplar **doim** restrictive bo'ladi.\n\n### Nonrestrictive (cheklovchi bo'lmagan)\nQo'shimcha, **zarur bo'lmagan** ma'lumot beradi; usiz ham gap tushunarli. Odatda atoqli otlarni yoki *this/that* bilan aniqlangan otlarni izohlaydi va **vergul(lar) bilan** ajratiladi. *Who, whom, which* ishlatiladi; *that* ishlatilmaydi.\n- Mr. Smith, **who lives next door**, is moving to Ohio.\n\n### Mashq (R = restrictive, N = nonrestrictive)\n- Next week I'm going to Dallas, where my brother lives. — **N**\n- Anna, whose father is in the military, has traveled all over the world. — **N**\n- Jim returned the shirt to the store where he bought it. — **R**\n- The supervisor is the man who answered the phone. — **R**\n- The grammar exercises that we did in class were hard. — **R**\n- Jack, whom I've known for five years, has been promoted to captain. — **N**\n- We often visit our friends who live in California. — **R**\n\n**To'g'ri tinish belgilari:**\n- Tom went to Houston, where his uncle lives.\n- Billy, whom I've known for six years, won the race.\n- We like the country where we live.\n- The Air Force Academy, which we visited, is a beautiful place.\n- Bob bought a jacket that doesn't fit well.\n- Tom, whose car wouldn't start, was late for work."
+  },
+  {
+   "type": "text",
+   "md": "## Reading Skill: Connectives — Bog'lovchilarni o'rniga qo'yish\n\n### Now You're Cooking!\nSince Americans have become more aware of their health in the last couple of decades, their eating habits have changed considerably. **For example**, some vegetables have become popular substitutes for meat. The potato is one of those vegetables **because** it is inexpensive, provides many vitamins, **and** can be prepared easily. Here is one easy recipe for potatoes:\n\n**First** you need two large potatoes which have already been baked. You may use small potatoes if you prefer; **however**, large potatoes will feed more people. Preheat your oven to 400°F and wait for it to warm up. **Then** cut your potatoes in half. **Next** remove the insides and mix them with 1/3 cup milk. **After** that, mix the potato-and-milk mixture with small pieces of cheese, salt and pepper. **In addition to** these ingredients, you can also add onion or tomato. **After** doing this, refill the potato halves with the mixture and put them in the oven. Bake them for at least ten minutes, **but** be careful not to let them burn. Remove them from the oven and, **at last**, you have a great-tasting, healthy vegetable dish for dinner!\n\n### An Unlikely Hero\nAudie Murphy was a very unlikely war hero. When he was sixteen years old, he tried to enlist in the marine corps. The recruiter looked at him **and** decided that Murphy was too small and thin to be a good marine, **so** he refused to accept him. **Then** he tried to join the paratroopers, **but** they also rejected him. **Finally** he was accepted by the infantry. Murphy was rather small to be a combat infantryman; **however**, he was a skillful fighter.\n\nOn January 26, 1945, Lt Murphy and his company were attacked. **First** six enemy tanks appeared. **Next** came attacking infantrymen. Murphy quickly grabbed the radio and called for artillery fire. **Then** he ordered his men to fall back. **Because** of his own order, Murphy now faced the enemy alone. He was by himself, **but** he was able to fight off the enemy by operating the machine gun of a burning tank **and** by calling for artillery support to fire on his own position. Minutes **after** Murphy jumped off the tank it exploded. **Later** Murphy returned to the US. He received the Congressional Medal of Honor **and** many other awards. Audie Murphy had proved that, **although** he was small in build, he was \"big\" in courage."
+  },
+  {
+   "type": "game",
+   "game_type": "sentence_builder",
+   "sentences": [
+    "If I were you, I would study harder.",
+    "The troops dug trenches for self defense.",
+    "The aircraft ascended rapidly.",
+    "They fought off the enemy for hours.",
+    "He will go to prison if he is guilty."
+   ]
+  },
+  {
+   "type": "writing",
+   "prompt": "Write a description of less than 100 words of an object or a topic your instructor assigns (for example, a piece of equipment, a vehicle, or a place you know well). Include as many details as you can. Tavsifda o'lcham, rang, material va vazifani bering; darsdagi sifat ergash gaplardan (who, which, that) kamida bittasini ishlating."
+  },
+  {
+   "type": "text",
+   "md": "## Enrichment: Troublesome English — *to / too / two*\n\nBu uch so'z bir xil talaffuz qilinadi, lekin ma'nosi butunlay boshqa.\n\n**to** — predlog yoki infinitiv qismi (*to* + fe'lning sof shakli):\n- We will go **to** the museum next Friday.\n- David doesn't want **to** study now.\n\n**too** — ravish: \"ham\", \"juda\", \"haddan tashqari\":\n- Mary asked about you, **too**.\n- We had **too** much food at the party last night.\n\n**two** — son (2), odatda sifat vazifasida:\n- Jane has **two** beautiful plants on her desk.\n\nUchalasi bir gapda: *I was **too** hungry and **too** tired to work for **two** more hours.*\n\n### Idiom: UP IN THE AIR\n**Ma'nosi:** not settled, undecided, uncertain (hal qilinmagan, noaniq).\n- We don't know where we're going to spend our vacation; our plans are still **up in the air**.\n- The war games are over, but the commander's decision about the winning side is still **up in the air**."
+  }
+ ],
+ "vocab": [
+  {
+   "term": "unite",
+   "translation": "birlashmoq, kuch qo'shmoq",
+   "transcription": "/juˈnaɪt/",
+   "example": "Different branches of the service unite to practice offense and defense."
+  },
+  {
+   "term": "offense",
+   "translation": "hujum; qonunbuzarlik",
+   "transcription": "/əˈfens/",
+   "example": "The offense was successful — the attack succeeded."
+  },
+  {
+   "term": "resistance",
+   "translation": "qarshilik",
+   "transcription": "/rɪˈzɪstəns/",
+   "example": "The services practiced joint resistance to the enemy."
+  },
+  {
+   "term": "take on",
+   "translation": "o'z zimmasiga olmoq; ishga olmoq",
+   "transcription": "/ˌteɪk ˈɒn/",
+   "example": "Each unit takes on specific responsibilities."
+  },
+  {
+   "term": "in the course of",
+   "translation": "davomida, jarayonida",
+   "transcription": "/ɪn ðə ˈkɔːrs əv/",
+   "example": "In the course of the exercise they coordinate their actions carefully."
+  },
+  {
+   "term": "trench",
+   "translation": "xandaq, chuqur ariq",
+   "transcription": "/trentʃ/",
+   "example": "The troops dug trenches for self defense."
+  },
+  {
+   "term": "issue",
+   "translation": "tarqatmoq, bermoq",
+   "transcription": "/ˈɪʃuː/",
+   "example": "New weapons were issued to the troops."
+  },
+  {
+   "term": "prisoner",
+   "translation": "asir, mahbus",
+   "transcription": "/ˈprɪzənər/",
+   "example": "Each side would try to capture prisoners."
+  },
+  {
+   "term": "in the face of",
+   "translation": "(xavf) oldida, ro'para bo'lganda",
+   "transcription": "/ɪn ðə ˈfeɪs əv/",
+   "example": "In the face of the enemy, the soldiers performed bravely."
+  },
+  {
+   "term": "fight off",
+   "translation": "qaytarmoq, kurashib yengmoq",
+   "transcription": "/ˌfaɪt ˈɔːf/",
+   "example": "Each side would do all it could to fight off the other."
+  },
+  {
+   "term": "give in",
+   "translation": "taslim bo'lmoq, yon bermoq",
+   "transcription": "/ˌɡɪv ˈɪn/",
+   "example": "The first to surrender, or give in, would lose the battle."
+  },
+  {
+   "term": "petroleum",
+   "translation": "neft",
+   "transcription": "/pəˈtroʊliəm/",
+   "example": "Aircraft attack sites where supplies of petroleum have been stored."
+  },
+  {
+   "term": "ascend",
+   "translation": "ko'tarilmoq",
+   "transcription": "/əˈsend/",
+   "example": "The aircraft ascended rapidly."
+  },
+  {
+   "term": "descent",
+   "translation": "pastga tushish",
+   "transcription": "/dɪˈsent/",
+   "example": "The aircraft's descent was frightening."
+  },
+  {
+   "term": "remote",
+   "translation": "uzoq, chekka",
+   "transcription": "/rɪˈmoʊt/",
+   "example": "The exercise would take place in a remote area of the ocean."
+  },
+  {
+   "term": "theory",
+   "translation": "nazariya",
+   "transcription": "/ˈθɪəri/",
+   "example": "The navy would test theories of naval offense."
+  },
+  {
+   "term": "input",
+   "translation": "kiritilgan ma'lumot, fikr",
+   "transcription": "/ˈɪnpʊt/",
+   "example": "The input from all the officers was helpful."
+  },
+  {
+   "term": "minimize",
+   "translation": "kamsitmoq, kichraytirmoq",
+   "transcription": "/ˈmɪnɪmaɪz/",
+   "example": "Don't ever minimize past experience."
+  },
+  {
+   "term": "vague",
+   "translation": "noaniq, mavhum",
+   "transcription": "/veɪɡ/",
+   "example": "Frank was pretty vague about the trouble he was having."
+  },
+  {
+   "term": "systematic",
+   "translation": "tizimli, tartibli",
+   "transcription": "/ˌsɪstəˈmætɪk/",
+   "example": "We'll just give it a good systematic going over."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq_single",
+   "prompt": "In a combined operation, what do different branches of the service do?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They unite to practice offense, defense, and resistance"
+     },
+     {
+      "id": "b",
+      "text": "They compete for cash awards"
+     },
+     {
+      "id": "c",
+      "text": "They stop all training exercises"
+     },
+     {
+      "id": "d",
+      "text": "They store petroleum in remote areas only"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "Qo'shma mashqda harbiy qismlar birlashib (unite) hujum, mudofaa va qarshilikni mashq qiladi.",
+   "topic_tag": "war-games"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Present unreal shart gapini to'ldiring.",
+   "payload": {
+    "text_template": "If I ___ you, I would study harder.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "were"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "Hozirgi noreal shartda *was* emas, subjunktiv shakl *were* ishlatiladi: If I were you...",
+   "topic_tag": "if-clauses"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Choose the correct past unreal conditional: \"If they ___ at the stop sign, the policeman wouldn't have given them a ticket.\"",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "had stopped"
+     },
+     {
+      "id": "b",
+      "text": "stopped"
+     },
+     {
+      "id": "c",
+      "text": "would stop"
+     },
+     {
+      "id": "d",
+      "text": "will stop"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "O'tgan zamon noreal shartda if-gap past perfect bo'ladi: had stopped.",
+   "topic_tag": "if-clauses"
+  },
+  {
+   "type": "true_false",
+   "prompt": "A nonrestrictive adjective clause is set off by commas and can be introduced by \"that.\"",
+   "payload": {
+    "answer": false
+   },
+   "points": 1,
+   "explanation": "Nonrestrictive ergash gap vergul bilan ajratiladi, lekin *that* bilan boshlanmaydi — faqat who, whom, which ishlatiladi.",
+   "topic_tag": "adjective-clauses"
+  },
+  {
+   "type": "matching",
+   "prompt": "So'zlarni o'zbekcha ma'nosi bilan moslang.",
+   "payload": {
+    "pairs": [
+     {
+      "left": "trench",
+      "right": "xandaq"
+     },
+     {
+      "left": "give in",
+      "right": "taslim bo'lmoq"
+     },
+     {
+      "left": "remote",
+      "right": "uzoq, chekka"
+     },
+     {
+      "left": "vague",
+      "right": "noaniq"
+     },
+     {
+      "left": "petroleum",
+      "right": "neft"
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "Bu so'zlar harbiy mashqlar mavzusidagi lug'atdan olingan.",
+   "topic_tag": "vocabulary"
+  },
+  {
+   "type": "ordering",
+   "prompt": "Shart gapni to'g'ri tartibda tuzing.",
+   "payload": {
+    "items": [
+     {
+      "id": "w1",
+      "text": "If"
+     },
+     {
+      "id": "w2",
+      "text": "I"
+     },
+     {
+      "id": "w3",
+      "text": "were"
+     },
+     {
+      "id": "w4",
+      "text": "you,"
+     },
+     {
+      "id": "w5",
+      "text": "I"
+     },
+     {
+      "id": "w6",
+      "text": "would"
+     },
+     {
+      "id": "w7",
+      "text": "wait"
+     }
+    ],
+    "correct_order": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "points": 1,
+   "explanation": "Present unreal: If + past tense (were), bosh gapda would + fe'lning sof shakli.",
+   "topic_tag": "if-clauses"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Which noun is correctly formed from the verb \"recover\"?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "recovery"
+     },
+     {
+      "id": "b",
+      "text": "recoverness"
+     },
+     {
+      "id": "c",
+      "text": "recoverion"
+     },
+     {
+      "id": "d",
+      "text": "recoverance"
+     }
+    ],
+    "correct_option_ids": [
+     "a"
+    ]
+   },
+   "points": 1,
+   "explanation": "recover + -y = recovery (sog'ayish). Boshqa fe'llar boshqa qo'shimcha oladi: approve → approval, employ → employment.",
+   "topic_tag": "noun-suffixes"
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Mos so'zni qo'ying: samolyot tez ko'tarildi.",
+   "payload": {
+    "text_template": "The aircraft ___ rapidly to a safe altitude.",
+    "blanks": [
+     {
+      "id": 1,
+      "accepted": [
+       "ascended"
+      ],
+      "case_sensitive": false
+     }
+    ]
+   },
+   "points": 1,
+   "explanation": "*Ascend* — ko'tarilmoq; uning teskarisi *descend* — pastga tushmoq.",
+   "topic_tag": "vocabulary"
+  }
+ ]
+}

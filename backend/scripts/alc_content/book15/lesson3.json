@@ -1,0 +1,253 @@
+{
+  "book": 15,
+  "lesson": 3,
+  "title": "Stamp Collecting",
+  "title_uz": "Marka yig'ish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Stamp Collecting\n\nBu darsda marka yig'ish, dunyo qit'alari va chet elga safar haqida gaplashamiz. Grammatikada o'tmishdagi o'zgargan rejalarni ifodalashni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **stamps**, collections, history, and famous people\n- name the seven **continents** of the world\n- ask about and express **plans to travel**: *Where are you going for your vacation?*\n- use **was / were going to** for past intentions: *Henry was going to play baseball, but he couldn't find his glove.*\n- use **else**: *Does anyone else want to work late? — No, no one else wants to.*\n- write the **topic** and **main idea**, make **inferences**, and write a **paraphrase**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A whole world of stamps\n\n**Why do people collect stamps? Who do we see on stamps?**\n\nSome of us don't **notice** the small piece of paper that we stick on envelopes, but there are millions of people who look at stamps very closely. These stamp collectors can't wait to buy the newest stamps at the post office, and they hunt everywhere for **unusually** old or uncommon ones.\n\nStamps aren't only for collectors. We all can learn a lot when we notice those sticky little pictures. Stamps are much more than just a way to pay for a letter; they show us our world and help us remember our **history**.\n\nStamps also help us remember the **lives** of famous or important people from around the world. People from history or entertainment are the **usual** subjects for stamps. In some countries, stamps show people who are still **alive**. In the US, a stamp can show only people who have been **dead** for ten or more years. There's a good **reason** for this rule: We need ten years after a person's **death** to understand the importance of his or her **life**.\n\nThe exception to this rule is for US presidents. They **earn** their place on stamps sooner. After a president **dies**, the United States Postal Service puts his picture on a special stamp. We can buy this stamp on the president's first birthday after the anniversary of his death.\n\n**True or false?**\n\n1. In the US, stamps can show people who are alive. — **False**\n2. Some people don't really notice the stamps they put on envelopes. — **True**\n3. There is a reason that only dead people's pictures are on US stamps. — **True**\n4. The usual subjects for stamps are common people. — **False**\n5. Stamps help people remember history. — **True**\n6. Collectors enjoy finding unusually old stamps. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: What else do we find on stamps?\n\nIn addition to pictures of people, we can find stamps with pictures of almost anything. They come from all the countries on every **continent** of the world. Stamps celebrate everything from **holidays** and history to paintings in **museums** and **photographs** of the outdoors.\n\nPeople love to collect stamps with unusually beautiful or entertaining pictures. Some collectors choose stamps with pretty flowers or different kinds of animals. Other collectors might like stamps that show military topics. Stamps with airplanes, cars, and ships are always popular. There certainly is a stamp for everyone.\n\n**Have you ever thought about collecting stamps?**\n\nYou can easily afford to start a stamp collection. Just save the stamps from the letters you receive in the mail. You can **leave** the stamps on the envelopes or take them off. Then keep your collection together by putting your stamps in a special book. When you're not looking at your collection, keep it in a safe place with low humidity. Soon you'll probably begin buying old and expensive stamps which are **unusual** and difficult to find. As your collection grows, you'll enjoy talking about your stamps, showing them to friends, and exchanging them with other collectors.\n\n**Word meanings:** *holiday* — a special day when people don't work; *in addition to* — as well as, besides; *museum* — a building with interesting things for people to see; *photograph* — a picture you take with a camera; *unusual* — not common; *continent* — one of the seven large areas of land in the world."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "stamp", "uz": "marka"},
+        {"en": "history", "uz": "tarix"},
+        {"en": "museum", "uz": "muzey"},
+        {"en": "holiday", "uz": "bayram, dam olish kuni"},
+        {"en": "photograph", "uz": "surat, fotosurat"},
+        {"en": "continent", "uz": "qit'a"},
+        {"en": "unusual", "uz": "g'ayrioddiy"},
+        {"en": "reason", "uz": "sabab"},
+        {"en": "notice", "uz": "sezmoq, e'tibor bermoq"},
+        {"en": "earn", "uz": "topmoq, qozonmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The prefix *un-* and the words *life* and *death*\n\n### The prefix *un-* means *not*\n\n- usual → **unusual**\n- usually → **unusually**\n- common → **uncommon**\n- certain → **uncertain**\n- comfortable → **uncomfortable**\n- happy → **unhappy**\n- pleasant → **unpleasant**\n- safe → **unsafe**\n- important → **unimportant**\n- healthy → **unhealthy**\n\n### Word families: *live / life / death*\n\n- **Adjectives:** alive, dead\n- **Nouns:** life, lives, death, deaths\n- **Verbs:** live, lived, die, dies, died\n\n**Read the story:**\n\nThis morning Tom **noticed** a sad article in the newspaper. One of his friends from college, Billy Cole, **died** last night. They both earned their degrees in **history** in 2002. The **reason** for Billy's **death** was a car accident.\n\nThe article described Billy's **life** because he was very popular in town. When Billy was **alive**, he helped make many people's **lives** better. He was **unusually** nice and spent his free time helping his neighbors. He certainly **earned** many people's friendship.\n\nTom's upset now because his friend is **dead**, but he realizes that death is a **usual** part of life. He'll never forget the good times he had with Billy in college."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *was / were going to* for past intentions\n\nO'tmishda reja qilgan, lekin bajarilmagan ishlar haqida **was / were going to** ishlatiladi.\n\n- I **was going to** ...\n- Jim **was going to** ...\n- We **were going to** ...\n\n**Complete sentences:**\n\n- I was going to study, **but I fell asleep**.\n- Jim was going to lift weights, **but he hurt his arm**.\n- We were going to swim, **but it rained**.\n- It was going to be a long briefing, **but we finished early**.\n- Mary wasn't going to go to the party, **but she changed her mind**.\n- The Smiths weren't going to call, **but they missed their son**.\n\n**Questions and answers:**\n\n- **Were** you **going to** eat more? — No, I **wasn't going to**, but the cake looked really good.\n- **Was** your brother **going to** run in the race? — Yes, he **was going to** run before he hurt his knee.\n- Where **were** you **going to** fly before the flight was canceled? — We **were going to** fly to Paris.\n- What **was** your sister **going to** do before she forgot? — My sister **was going to** buy more milk.\n\n**More examples:**\n\n- We were going to bake you a cake, but our oven broke.\n- They were going to show us the city, but they didn't have time.\n- She was going to start a diet, but she ate too much.\n- Sergeant Larson was going to do some exercise, but she decided to read a good book instead."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary and Reading: The continents of the world\n\nDunyoda yettita qit'a bor. Harflarni tartibga soling:\n\n- uaialarst → **Australia**\n- peuore → **Europe**\n- hnrto acrieam → **North America**\n- aatriccant → **Antarctica**\n- htosu ramciea → **South America**\n- saai → **Asia**\n- fciara → **Africa**\n\n### Reading: Writing the topic and main idea — The Lost Continent\n\nThere are many stories about the lost continent of Atlantis. One story is from the great thinker, Plato, who wrote the first story about Atlantis around 2,300 years ago. His story of Atlantis has one false idea, but his basic story is probably true. He believed that the island was west of the Mediterranean Sea, in the Atlantic Ocean. He also thought that the people who lived there were advanced in business. Plato wrote that high sea water destroyed the island long ago.\n\nThe truth about Atlantis is probably a little different from Plato's story. People who study history believe that there was an advanced island city long ago, but they think that it was near the island of Crete in the Mediterranean Sea. So perhaps Plato's idea of a lost continent in the Atlantic Ocean wasn't exactly correct. But he had the right idea about some other parts of the story. The people of the Mediterranean island probably were good businessmen, teachers, and builders just like Plato thought. He was also correct to think that the sea covered Atlantis and destroyed it. But the water didn't destroy the island completely. This destruction happened because the island was on a volcano. Long ago, fire and smoke inside the mountain increased and caused the island to shake. Afterwards, the water in the sea rose very quickly and destroyed part of the island and its people.\n\nThe island's terrible destruction is probably the real history of Atlantis, but people don't know for sure if it was Plato's Atlantis or not. Some people think Atlantis was somewhere else. Plato's main idea about the sea destroying an island was correct, but that's all we really know. We can only guess about Atlantis: Where was it? What was it like? What really happened to it? The whole truth about this island continent is still a secret under the sea.\n\n**TOPIC:** the lost continent of Atlantis\n\n**MAIN IDEA:** Plato's story about Atlantis was partly correct, but the whole truth about the island is still unknown."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "postpone", "uz": "keyinga qoldirmoq"},
+        {"en": "apply", "uz": "ariza bermoq"},
+        {"en": "require", "uz": "talab qilmoq"},
+        {"en": "overseas", "uz": "chet elda, dengiz ortida"},
+        {"en": "document", "uz": "hujjat"},
+        {"en": "visa", "uz": "viza"},
+        {"en": "notice", "uz": "e'tibor bermoq"},
+        {"en": "museum", "uz": "muzey"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: We're going overseas\n\nGloria erining onasiga elektron xat yozmoqda.\n\n> **From:** Gloria Thompson **To:** Elizabeth Thompson **Subject:** Big news!\n\nElizabeth,\n\nWe have great news! Bill just got **orders** to go **overseas**. He'll be stationed at a navy base in Japan for **a while**, but we don't know exactly how long yet. His commander **ordered** him to **leave** next week, so he's already packing his bags. The children and I will join him in **around** three weeks.\n\nThere's one small problem. I've found all of Bill's important **documents** except his civilian passport. He hasn't used it since he was in college, so could you please look for it?\n\nWe want to travel around Asia during the **holidays**. We'll have some extra money to spend because Bill's going to **earn** more than **usual** while we're in Japan. I've been busy looking on the Internet to find out which countries **require** travel **visas**. We'll have to send our visa **applications** right away.\n\nWe'll call on Sunday. Thanks for your help. — Gloria\n\n> **From:** Elizabeth Thompson **To:** Gloria Thompson **Subject:** Re: Big news!\n\nGloria,\n\nWow! That's the best news I've heard in quite a while. I've always wanted to travel overseas. Where exactly in Japan will Bill be stationed? Will you **apply** for a job over there? I'm sure you'll all like the assignment.\n\nI found Bill's passport, so I'll send it to you this afternoon. Are you planning to travel around Asia **by air** or by ship? Don't leave your camera at home. **Take** lots of **photographs** of the wonderful places you'll see. I want to see all the photos when you return. Also, please bring back some stamps for my overseas collection.\n\nI guess we'll have to **postpone** the family vacation that we **were going to** take together in the Colorado mountains. I was looking forward to taking a boat **ride** down the Colorado River with you all, but I can wait. We'll plan a long vacation together after you return.\n\nTell Bill that his father and I are very proud of him. We miss you and the children already. — Elizabeth\n\n**Word meanings:** *application* — a paper used to ask for a job or permission; *to order* — to tell someone to do something; *a while* — an amount of time; *document* — any important paper with writing on it; *to apply* — to fill out an application; *overseas* — abroad; *to require* — to need something; *visa* — a document that allows travel; *around* — a little more or a little less; *earn* — to gain money for doing work."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *else*\n\n**else** — \"boshqa\" yoki \"yana bir\" degan ma'noni bildiradi.\n\n**Dora:** Can I go to the movies with my friends?\n**Mom:** Yes, but only go to the movies. Don't go **anywhere else**.\n**Dora:** But **everyone else** is going **somewhere else** after the movies.\n**Dad:** Everyone else may be going somewhere else, but you may only go to the movies. **Nowhere else!**\n**Mom:** Is **anyone else** going with you?\n**Dora:** No, **nobody else** is going with us.\n**Dad:** Go only with your friends. Don't go with **anybody else**!\n\n**Yasalishi:** some / any / no / every + body, one, thing, where + **else**\n\n- **-body / -one + else** — boshqa yoki qo'shimcha odam: *someone else, anyone else, no one else, everybody else*\n- **-thing + else** — boshqa narsa: *something else, anything else, nothing else, everything else*\n- **-where + else** — boshqa joy: *somewhere else, anywhere else, nowhere else, everywhere else*\n\n**Put the words in order:**\n\n1. Let's go somewhere else.\n2. Would you like something else to drink?\n3. Is there anything else to do here?\n4. Nobody else saw the accident.\n\n**Practice:**\n\n- Sorry, I can't drink soda. Do you have **something else**?\n- I've heard that restaurant isn't very good. Could we go **somewhere else**?\n- Where's **everyone else**? — **Everyone else** has gone home.\n- Can I get you **anything else**? — No, thank you. I don't need **anything else**.\n- I don't love **anyone else**. I love **no one else** but you."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "museum", "uz": "muzey"},
+        {"en": "history", "uz": "tarix"},
+        {"en": "holiday", "uz": "bayram"},
+        {"en": "reason", "uz": "sabab"},
+        {"en": "document", "uz": "hujjat"},
+        {"en": "continent", "uz": "qit'a"},
+        {"en": "overseas", "uz": "chet elda"},
+        {"en": "postpone", "uz": "keyinga qoldirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Speaking: Practicing pronunciation\n\nFe'ldan ot yasalganda urg'u boshqa bo'g'inga ko'chadi. Katta harflar urg'uli bo'g'inni ko'rsatadi.\n\n1. **AC**cident — acci**DEN**tally\n2. intro**DUCE** — intro**DUC**tion\n3. **CEL**ebrate — cele**BRA**tion\n4. pre**PARE** — prepa**RA**tion\n5. in**VITE** — invi**TA**tion\n6. ap**PLY** — appli**CA**tion\n7. re**DUCE** — re**DUC**tion\n8. sign — **SIG**nal\n\n**Read the sentences with correct word stress:**\n\n1. The man accidentally went through the red light and caused an accident.\n2. The first two pages of each lesson are the introduction. These pages introduce students to new words and grammar.\n3. My favorite celebration is on December 31st. I love to celebrate the new year.\n4. If you want to prepare for a career in the military, you need to study hard and plan ahead. When you have good preparation, you'll have a good future.\n5. I invited John to the party, but he didn't get the invitation in the mail.\n6. You need to fill out an application for a travel visa. If you apply several weeks before you travel overseas, you'll receive the visa in time.\n7. Many heavy people with health problems try to reduce their weight. Doctors say that weight reduction makes people healthier.\n8. The car's flashing turn signal was a sign that the driver wanted to turn right."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences and summarizing\n\n### Making inferences\n\nMatndagi ma'lumotga tayanib xulosa chiqaring.\n\n1. *John entered the tall building and looked for the personnel office. When he found the right office, he filled out an application and returned it to the secretary. Then the secretary told him that he would need to wait for thirty minutes. After 20 minutes, he decided that he would talk to the manager about being a salesman or a phone operator.* — What was John doing? **applying for a new job**\n2. *At first, everything went smoothly, but then the ride became rough. The storm outside was bad, and everything was shaking. The captain told the passengers not to worry and to fasten their seat belts for safety. Some people were worried about the pilot not being able to land safely.* — What kind of trip is this? **a plane trip**\n3. *The month before last, the office workers got a small cake to celebrate Janet's birthday. Last month they got another cake for Brian's birthday. This month they got a cake for Robert's birthday.* — What is probably true? **People often celebrate birthdays with a cake.**\n\n### Summarizing a text orally — A Holiday for Giving Thanks\n\n**Paragraph 1:** Family, food, and football. If you ask Americans to describe Thanksgiving Day, they will probably think of these three words. Every fourth Thursday in November, people in the US celebrate a special day for giving thanks. For Americans, Thanksgiving is, first of all, about family. People often travel long distances to be with the rest of their family on this day. Second, food is very important. Turkey, potatoes, corn, and pumpkin pie are popular on many American Thanksgiving tables. Third, it is a day that Americans celebrate at home. After eating a large Thanksgiving meal, many people like to watch football on television. Others enjoy relaxing, talking with the family, or playing games.\n\n**Paragraph 2:** What is the history of the Thanksgiving holiday? History books tell us that the Pilgrims celebrated the first Thanksgiving in 1621. The Pilgrims arrived in America from Europe in 1620. Their first year was very difficult, and because of a cold winter, many people died. But with help from Native American friends, the Pilgrims had a very good harvest the next year. That autumn, the two groups got together for a large meal to give thanks for the harvest, their health, their friends, and their families. Today Thanksgiving is also a time when Americans remember that they are very lucky for all of the good things in life."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Talking about travel plans\n\n**Mary:** Beth, where are you going on vacation?\n**Beth:** Well, we **were going to** go to Florida to see my brother, but he's going to be out of town.\n**Mary:** Are you **postponing** the trip?\n**Beth:** No, we're thinking about going to San Francisco for a few weeks instead.\n**Mary:** San Francisco's a beautiful city. I was there last year.\n\n***\n\n**Lt Dean:** Someone told me you got **orders** to Japan.\n**Lt May:** That's right. I'm **leaving** in a month.\n**Lt Dean:** Will your family be able to go with you?\n**Lt May:** No, not immediately. They'll leave as soon as I find an apartment.\n**Lt Dean:** How long is your assignment?\n**Lt May:** Three years.\n**Lt Dean:** That's a long time! Are you looking forward to it?\n**Lt May:** You bet. It's our first trip **overseas**. My wife and the kids are excited.\n\n**Questions you can ask about travel orders or a trip:**\n\n1. Where are you going for your vacation?\n2. Were you going to travel somewhere else?\n3. When are you leaving?\n4. What documents do you need?\n5. How long is your assignment?\n6. Will your family go with you?\n7. Are you looking forward to it?"
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Working with paraphrases\n\nQuyidagi paraphrase to'ldirilgan holda berilgan. Uni o'qing va o'z paraphrase'ingizni yozishga harakat qiling.\n\n### Paraphrase of *Shah Jehan's Love*\n\nA rich man whose name was Shah Jehan **lived in India** in the 1600s. Jehan and his wife were married **for 18 years** and had 14 children. When the **last child** was born, Jehan's wife died. He was very upset, and he made a **promise** to build a great place to keep her body.\n\nThere were 20,000 workers who **built** the Taj Mahal. The building has beautiful **white stone** which changes colors **with the sun**. The Taj Mahal has **famous writings** and art inside.\n\nJehan loved his wife when she was alive and after she **died**. The Taj Mahal **helps us** remember this man's love for **his wife**."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short e-mail (6-8 sentences) to a friend or a family member about a trip you are planning. Say where you are going, when you are leaving, how long you will stay, and which documents you need (passport, visa, application). Also write about one plan that changed, using *was / were going to ... but ...*. Do'stingizga yoki qarindoshingizga rejalashtirgan safaringiz haqida qisqa xat yozing: qayerga, qachon, qancha muddatga borasiz va qanday hujjatlar kerak. O'zgargan bitta rejani *was/were going to ... but ...* bilan yozing."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner. Student A has just received orders to go overseas; Student B asks about the travel plans: where, when, how long, who is going, and which documents are required. Then change roles and talk about a plan that changed, using *was / were going to*. Sherigingiz bilan rolli suhbat: biri chet elga buyruq olgan harbiy xizmatchi, ikkinchisi savol beruvchi do'sti. So'ng rollarni almashtiring va o'zgargan rejalar haqida gapiring.",
+      "reference": "B: Someone told me you got orders to Japan. — A: That's right. I'm leaving in a month. B: Will your family be able to go with you? — A: No, not immediately. They'll leave as soon as I find an apartment. B: How long is your assignment? — A: Three years. It's our first trip overseas. B: Do you need any special documents? — A: Yes. I've found all my important documents except my civilian passport, and we have to send our visa applications right away because some countries require travel visas. B: Where were you going to go on vacation this year? — A: We were going to visit family in Florida, but we decided to go to San Francisco instead."
+    }
+  ],
+  "vocab": [
+    {"term": "notice", "translation": "sezmoq, e'tibor bermoq", "transcription": "/ˈnoʊtɪs/", "example": "Some of us don't notice the small piece of paper on envelopes."},
+    {"term": "history", "translation": "tarix", "transcription": "/ˈhɪstəri/", "example": "Stamps show us our world and help us remember our history."},
+    {"term": "reason", "translation": "sabab", "transcription": "/ˈriːzən/", "example": "There's a good reason for this rule."},
+    {"term": "alive", "translation": "tirik", "transcription": "/əˈlaɪv/", "example": "In some countries, stamps show people who are still alive."},
+    {"term": "dead", "translation": "o'lgan, marhum", "transcription": "/ded/", "example": "A US stamp can show only people who have been dead for ten or more years."},
+    {"term": "death", "translation": "o'lim", "transcription": "/deθ/", "example": "The reason for Billy's death was a car accident."},
+    {"term": "die", "translation": "vafot etmoq", "transcription": "/daɪ/", "example": "After a president dies, the Postal Service puts his picture on a special stamp."},
+    {"term": "earn", "translation": "topmoq, qozonmoq (mehnat bilan)", "transcription": "/ɜːrn/", "example": "US presidents earn their place on stamps sooner."},
+    {"term": "unusual", "translation": "g'ayrioddiy, kam uchraydigan", "transcription": "/ʌnˈjuːʒuəl/", "example": "Old stamps which are unusual are difficult to find."},
+    {"term": "continent", "translation": "qit'a", "transcription": "/ˈkɑːntɪnənt/", "example": "Stamps come from all the countries on every continent of the world."},
+    {"term": "museum", "translation": "muzey", "transcription": "/mjuˈziːəm/", "example": "Stamps celebrate everything from holidays to paintings in museums."},
+    {"term": "holiday", "translation": "bayram, dam olish kuni", "transcription": "/ˈhɑːlədeɪ/", "example": "We want to travel around Asia during the holidays."},
+    {"term": "photograph", "translation": "surat, fotosurat", "transcription": "/ˈfoʊtəɡræf/", "example": "Take lots of photographs of the wonderful places you'll see."},
+    {"term": "overseas", "translation": "chet elda, dengiz ortida", "transcription": "/ˌoʊvərˈsiːz/", "example": "Bill just got orders to go overseas."},
+    {"term": "orders", "translation": "harbiy buyruq (tayinlov)", "transcription": "/ˈɔːrdərz/", "example": "Someone told me you got orders to Japan."},
+    {"term": "document", "translation": "hujjat", "transcription": "/ˈdɑːkjumənt/", "example": "I've found all of Bill's important documents except his passport."},
+    {"term": "visa", "translation": "viza", "transcription": "/ˈviːzə/", "example": "I'm finding out which countries require travel visas."},
+    {"term": "application", "translation": "ariza, so'rovnoma", "transcription": "/ˌæplɪˈkeɪʃən/", "example": "We'll have to send our visa applications right away."},
+    {"term": "apply", "translation": "ariza bermoq", "transcription": "/əˈplaɪ/", "example": "Will you apply for a job over there?"},
+    {"term": "require", "translation": "talab qilmoq", "transcription": "/rɪˈkwaɪər/", "example": "The military often requires personnel to travel."},
+    {"term": "postpone", "translation": "keyinga qoldirmoq", "transcription": "/poʊstˈpoʊn/", "example": "We'll have to postpone the family vacation."},
+    {"term": "a while", "translation": "bir muddat", "transcription": "/ə waɪl/", "example": "He'll be stationed at a navy base in Japan for a while."},
+    {"term": "ride", "translation": "sayr, yo'lda ketish", "transcription": "/raɪd/", "example": "I was looking forward to taking a boat ride down the Colorado River."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "In the US, whose picture can appear on a stamp?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "only people who have been dead for ten or more years"},
+          {"id": "b", "text": "only people who are still alive"},
+          {"id": "c", "text": "only stamp collectors"},
+          {"id": "d", "text": "anyone who asks the Postal Service"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Qoidaga ko'ra AQSh markalarida kamida o'n yil avval vafot etgan insonlar tasvirlanadi (prezidentlar bundan mustasno).",
+      "topic_tag": "stamps"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Antarctica is one of the seven continents of the world.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Yettita qit'a: Africa, Antarctica, Asia, Australia, Europe, North America, South America.",
+      "topic_tag": "continents"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence about a past intention.",
+      "payload": {
+        "text_template": "Henry ___ going to play baseball, but he couldn't find his glove.",
+        "blanks": [{"id": 1, "accepted": ["was"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*Henry* — birlik ega, shuning uchun *was going to*. Ko'plikda esa *were going to*.",
+      "topic_tag": "was-going-to"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "visa", "right": "a document that allows travel"},
+          {"left": "application", "right": "a paper used to ask for a job or permission"},
+          {"left": "overseas", "right": "abroad, in another country across the sea"},
+          {"left": "postpone", "right": "to move something to a later time"},
+          {"left": "a while", "right": "an amount of time"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Sayohat va hujjatlar bilan bog'liq asosiy so'zlar.",
+      "topic_tag": "travel"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Would"},
+          {"id": "w2", "text": "you"},
+          {"id": "w3", "text": "like"},
+          {"id": "w4", "text": "something"},
+          {"id": "w5", "text": "else"},
+          {"id": "w6", "text": "to"},
+          {"id": "w7", "text": "drink"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "*else* har doim someone / something / somewhere kabi so'zdan keyin keladi: something else.",
+      "topic_tag": "else"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"It's noisy here. Let's go ___ to study.\" Which word completes the sentence?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "somewhere else"},
+          {"id": "b", "text": "else somewhere"},
+          {"id": "c", "text": "nowhere else"},
+          {"id": "d", "text": "anything else"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Boshqa joyga borishni taklif qilamiz: *somewhere else*.",
+      "topic_tag": "else"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use the prefix *un-* to make the opposite of the word in the sentence.",
+      "payload": {
+        "text_template": "This stamp is very old and ___. There are only five like it in the world.",
+        "blanks": [{"id": 1, "accepted": ["unusual", "uncommon"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*un-* prefiksi \"not\" ma'nosini beradi: usual → unusual, common → uncommon.",
+      "topic_tag": "prefix-un"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"John filled out an application and returned it to the secretary. Then he decided that he would talk to the manager about being a salesman or a phone operator.\" What was John doing?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "applying for a new job"},
+          {"id": "b", "text": "attempting to get a travel visa"},
+          {"id": "c", "text": "waiting for an examination"},
+          {"id": "d", "text": "complaining to the manager"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ariza to'ldirish va ish o'rinlari haqida gaplashish — ishga ariza berayotganini bildiradi.",
+      "topic_tag": "reading-inferences"
+    }
+  ]
+}

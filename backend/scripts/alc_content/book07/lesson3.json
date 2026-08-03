@@ -1,0 +1,232 @@
+{
+  "book": 7,
+  "lesson": 3,
+  "title": "American Homes",
+  "title_uz": "Amerika uylari",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# American Homes\n\nBu darsda uy va hovli haqidagi so'zlar, joylashuvni bildiruvchi predloglar (*above*, *below*, *next to*, *around*), yosh so'rash (*How old ...?*) va **superlative** (eng ...) shakli o'rganiladi.\n\nIn this lesson you will learn to:\n\n- describe a **house**, a **yard**, and a **garage**\n- talk about **location**: above, below, next to, around, by, in front of, in the rear\n- ask and answer **How old is it?**\n- use the **superlative**: *the tallest*, *the oldest*, *the lowest*\n- read newspaper ads to find a place to live"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Make your house a home\n\nJim va Jon uylari haqida gaplashadi. Dialogni o'qing va yangi so'zlarga e'tibor bering.\n\n**John:** Where do you live?\n**Jim:** I live outside the city with my family. Our home has five rooms and a **garage** for both cars. There's one room over the garage.\n**John:** What does your house look like?\n**Jim:** It's white and has a red **roof**. The house has a small **yard** in the front and a larger yard in the back. Because we have dogs, there is a **fence** around the **backyard**. The fence has a **gate** to keep the dogs in the backyard. In the summer, we have many **flowers**. There are two tall trees. They are **higher** than the roof of the house. Their **leaves** change color in the fall.\n**John:** You have a great house!\n**Jim:** Our boys like to play soccer on the **grass** in the backyard. We always have to close the **rear** gate. Where do you live, John?\n**John:** In a town house. It has an upstairs; we have rooms on two floors. In the **past**, my family and I lived in an apartment. It was in a tall building and it was very small. The town home is just right."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "roof", "uz": "tom"},
+        {"en": "yard", "uz": "hovli"},
+        {"en": "fence", "uz": "devor, panjara"},
+        {"en": "gate", "uz": "darvoza"},
+        {"en": "garage", "uz": "garaj"},
+        {"en": "grass", "uz": "o't, maysazor"},
+        {"en": "flower", "uz": "gul"},
+        {"en": "hill", "uz": "tepalik"},
+        {"en": "river", "uz": "daryo"},
+        {"en": "animal", "uz": "hayvon"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Good land in the country on a hill\n\nPiter va Pol o'z uylarini qanday o'zgartirganlari haqida gaplashadi.\n\n**Peter:** My wife and I bought an older home. They called it a fixer-upper, and we made many changes to the building. To fix it up, we added two rooms in the back of the house. I added a new back gate. It took us a year to fix everything and move in.\n**Paul:** I didn't like any of the houses I saw. We wanted a place for our children to be able to run around, **climb** hills, and swim in the **river**. I made the drawings for the house we live in now.\n**Peter:** My wife is changing the look of our yard with flowers and some trees. We also have some pets, a dog and three cats. We keep our **animals** in the backyard.\n**Paul:** It's nice to buy a house. You can change it to look like you want it to. Our dogs stay outside, and the **birds** are inside."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Talking about location\n\nJoylashuvni bildiruvchi so'zlar: **above** (ustida), **below** (ostida), **next to** (yonida), **around** (atrofida), **by** (yaqinida), **in front of** (oldida), **in the rear / in the back of** (orqasida), **over** (tepasidan).\n\n- Where's the pencil? — It's **next to** the book.\n- Where are the pens? — They're **in front of** you.\n- Where's your desk? — It's **in the rear**.\n- Where's the TV? — It's **by** the window.\n- Where's the clock? — It's **above** the door.\n- What number is **below** 'C'? — The number '7'.\n- What goes **around** the chart? — A line.\n\n**More examples from the book:**\n\n1. The mailman left the package **in front of** the door.\n2. The road is **below** the hill.\n3. They bought a house with a fence **around** it.\n4. Many birds fly **over** our house in the summer.\n5. The **rear** door is in back of the house."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "above", "uz": "ustida"},
+        {"en": "below", "uz": "ostida"},
+        {"en": "next to", "uz": "yonida"},
+        {"en": "around", "uz": "atrofida"},
+        {"en": "front", "uz": "old tomon"},
+        {"en": "rear", "uz": "orqa tomon"},
+        {"en": "high", "uz": "baland"},
+        {"en": "low", "uz": "past"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: How old is your house?\n\nYosh so'rash: **How old is/are ...?** Javobda uy uchun *... years old* ishlatiladi.\n\n**Tom:** When did you buy your house?\n**Jeff:** We bought it four years ago.\n**Tom:** Oh. I thought it was new. How old is it?\n**Jeff:** It was three years old then. It's seven years old now. When did you buy yours?\n**Tom:** Ten years ago. It was new then. We needed more rooms for our five children. We wanted a large yard with a fence for the dogs.\n**Jeff:** How old are your kids?\n**Tom:** John is twelve, and Charles is nine.\n**Jeff:** We have a daughter and two sons. Mary is eleven. Peter is fourteen, and David is twelve.\n\n**Practice questions:**\n\n- How old is your apartment?\n- How old are your children?\n- How old is your car?\n- How old is your computer?"
+    },
+    {
+      "type": "text",
+      "md": "## Reading: American homes — past and present\n\nO'tmishdagi va hozirgi Amerika uylari haqida o'qing.\n\n**In the past**, some people lived in **tepees**, homes made of long poles and animal skins. The bottom had the shape of a circle. They were early mobile homes. People often took them down, packed them up, and moved to find food. Today's **mobile homes** can be moved, too. They're rectangular homes that can be put on the backs of trucks.\n\nOther people in the past lived in **adobe homes** (made of clay and vegetables dried in the sun). These homes were good where the weather was hot and had little rain. Many families lived in each room. When the families got bigger, they added more rooms **above** the rooms **below**. They looked like today's apartments and town houses.\n\nOther people lived in **longhouses** that looked like rectangles and had curved roofs. Many families slept together in one large room. Today, there is often only one family in each American home.\n\n**At present**, most people don't live in a tepee, adobe, or longhouse in the US. You can only see them in a museum or when you travel to special places in the country."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The sun, earth, moon, and stars\n\nOsmon jismlari haqidagi so'zlar: **sun**, **earth**, **moon**, **star**, **world**.\n\nMany years ago some sailors wanted to find new land and food. They sailed the **world's** widest oceans in ships. They traveled around the circumference of the **earth** with the **stars** as their map.\n\n- The **sun** is a star. It looks bigger than the stars at night because it's much closer to the earth than the other stars.\n- The **moon** travels around the earth every 29½ days.\n- The moon is closer to the earth than the sun. It changes shape, and sometimes you can't see it at all. When you can't see the moon, it's called a **new moon**.\n- No one lives on the moon because there are no lakes, **rivers**, or oceans.\n- From the moon, the earth looks blue and white. You can see pieces of **land**, a lot of blue water, and white clouds."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The superlative\n\nUchta yoki undan ko'p narsani solishtirganda **the + sifat + -est** ishlatiladi.\n\n**Tom:** These prices are low. They're **lower than** the ones at the restaurant yesterday.\n**Betty:** Yes. We paid very high prices for food there.\n**Tom:** These prices at The Hills are **the lowest** of all the restaurants on our trip.\n\n**Spelling rules:**\n\n1. Most words — add **-est**: tall → the tallest, clean → the cleanest, narrow → the narrowest, weak → the weakest\n2. Words ending in silent **-e** — add **-st**: nice → the nicest, large → the largest, late → the latest, wide → the widest\n3. One-syllable C-V-C words — double the consonant, add **-est**: wet → the wettest, big → the biggest, sad → the saddest, hot → the hottest\n4. Words ending in **-y** — change y to i, add **-est**: happy → the happiest, heavy → the heaviest, rainy → the rainiest, hungry → the hungriest\n\n**Example family:** Peter is 3. He's **the youngest** in the family. Tom is 36. He's **the oldest**. Bill is tall, and Mary is taller than Bill, but John is **the tallest** person."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "There is a fence around the backyard.",
+        "The clock is above the door.",
+        "The house is seven years old now.",
+        "John is the tallest person of the three.",
+        "The moon travels around the earth.",
+        "Many birds fly over our house."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Looking in the newspaper for a place to live\n\nGazetadagi e'lonlar orqali uy izlash dialoglari.\n\n**Dialog 1**\n\n**Tom:** Look at this ad. This apartment is good.\n**Tim:** Yes, it's by a grocery store.\n**Tom:** That's right. And we don't have a car.\n**Tim:** The newspaper says it's near a bus stop. We need the bus to get to work in the morning.\n**Tom:** That's good, too. Let's take a look at it.\n\n**Dialog 2**\n\n**Tom:** Look at this ad. This town house costs only $600 a month.\n**Tim:** When we divide the money in half, we'll have to pay only $300 each.\n**Tom:** It's near work, grocery stores, and buses.\n**Tim:** We're here for only 3 months. It'll be OK for us.\n\n**Sample ad:** *The River in the Hills* — 5 rooms and large fenced yard with many trees. Garage for 2 cars. Near schools, hospitals, and shopping."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play with a partner: one of you is looking for a place to live, the other one has an ad. Ask and answer questions about the rooms, the yard, pets, price, and location (near schools? by a bus stop? next to the base?). Uy izlash suhbatini o'ynang: xonalar soni, hovli, uy hayvonlari, narx va joylashuv haqida savol-javob qiling.",
+      "reference": "A: Look at this ad. This mobile home has three large rooms. B: Is it near the shopping center? A: Yes, it's next to the military base and restaurants. It has a small yard with a fence, and pets are OK. B: How much is it? A: Only $650 a month. Let's take a look at it."
+    },
+    {
+      "type": "writing",
+      "prompt": "Read the model paragraph and then write a description of your home (6-8 sentences): the rooms, the roof and its color, the yard, the fence and the gate, the trees and flowers, and how old the house is. Use at least two location words (next to, around, above, in front of). O'z uyingiz haqida paragraf yozing va kamida ikkita joylashuv so'zini ishlating."
+    }
+  ],
+  "vocab": [
+    {"term": "roof", "translation": "tom", "transcription": "/ruːf/", "example": "It's white and has a red roof."},
+    {"term": "yard", "translation": "hovli", "transcription": "/jɑːrd/", "example": "The house has a small yard in the front."},
+    {"term": "backyard", "translation": "orqa hovli", "transcription": "/ˈbækjɑːrd/", "example": "There is a fence around the backyard."},
+    {"term": "fence", "translation": "devor, panjara", "transcription": "/fens/", "example": "The fence has a gate to keep the dogs in."},
+    {"term": "gate", "translation": "darvoza", "transcription": "/ɡeɪt/", "example": "We always have to close the rear gate."},
+    {"term": "garage", "translation": "garaj", "transcription": "/ɡəˈrɑːʒ/", "example": "Our home has a garage for both cars."},
+    {"term": "grass", "translation": "o't, maysazor", "transcription": "/ɡræs/", "example": "Our boys like to play soccer on the grass."},
+    {"term": "flower", "translation": "gul", "transcription": "/ˈflaʊər/", "example": "In the summer, we have many flowers."},
+    {"term": "leaf", "translation": "barg", "transcription": "/liːf/", "example": "Their leaves change color in the fall."},
+    {"term": "hill", "translation": "tepalik", "transcription": "/hɪl/", "example": "The children climb hills near the river."},
+    {"term": "river", "translation": "daryo", "transcription": "/ˈrɪvər/", "example": "They swim in the river."},
+    {"term": "animal", "translation": "hayvon", "transcription": "/ˈænɪməl/", "example": "We keep our animals in the backyard."},
+    {"term": "climb", "translation": "chiqmoq, tirmashmoq", "transcription": "/klaɪm/", "example": "The children can climb hills."},
+    {"term": "above", "translation": "ustida, tepasida", "transcription": "/əˈbʌv/", "example": "The clock is above the door."},
+    {"term": "below", "translation": "ostida, pastida", "transcription": "/bɪˈloʊ/", "example": "The road is below the hill."},
+    {"term": "next to", "translation": "yonida", "transcription": "/ˈnekst tuː/", "example": "It's next to the book."},
+    {"term": "around", "translation": "atrofida", "transcription": "/əˈraʊnd/", "example": "They bought a house with a fence around it."},
+    {"term": "rear", "translation": "orqa tomon", "transcription": "/rɪr/", "example": "The rear door is in back of the house."},
+    {"term": "earth", "translation": "yer (sayyora)", "transcription": "/ɜːrθ/", "example": "The moon travels around the earth."},
+    {"term": "star", "translation": "yulduz", "transcription": "/stɑːr/", "example": "They traveled with the stars as their map."}
+  ],
+  "questions": [
+    {
+      "type": "true_false",
+      "prompt": "Jim lives outside the city, and his house has a fence around the backyard.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Dialogda Jim shahar tashqarisida yashashini va itlari uchun orqa hovli atrofida devor borligini aytadi.",
+      "topic_tag": "homes"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Where's the clock? It's ___ the door.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "above"},
+          {"id": "b", "text": "below"},
+          {"id": "c", "text": "around"},
+          {"id": "d", "text": "between"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Soat eshik tepasida — \"above the door\".",
+      "topic_tag": "location"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the superlative sentences.",
+      "payload": {
+        "text_template": "Bill is tall, and Mary is taller than Bill, but John is the ___ person. Peter is 3; he is the ___ in the family.",
+        "blanks": [
+          {"id": 1, "accepted": ["tallest"], "case_sensitive": false},
+          {"id": 2, "accepted": ["youngest"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Uchtadan ko'p narsani solishtirganda \"the -est\" shakli: the tallest, the youngest.",
+      "topic_tag": "superlative"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English words with their meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "roof", "right": "tom"},
+          {"left": "gate", "right": "darvoza"},
+          {"left": "yard", "right": "hovli"},
+          {"left": "leaf", "right": "barg"},
+          {"left": "hill", "right": "tepalik"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Uy va tabiat bilan bog'liq asosiy so'zlar.",
+      "topic_tag": "home-vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is a correct answer to \"How old is your house?\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It's seven years old."},
+          {"id": "b", "text": "It's very big and white."},
+          {"id": "c", "text": "We bought it in the city."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"How old ...?\" yosh haqida so'raydi, javob \"... years old\" bo'ladi.",
+      "topic_tag": "how-old"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The"},
+          {"id": "w2", "text": "moon"},
+          {"id": "w3", "text": "travels"},
+          {"id": "w4", "text": "around"},
+          {"id": "w5", "text": "the"},
+          {"id": "w6", "text": "earth"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Oy Yer atrofida aylanadi: The moon travels around the earth.",
+      "topic_tag": "earth-moon-stars"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the past, tepees were homes made of long poles and animal skins, and people could move them.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Matnda tepee uzun yog'ochlar va hayvon terisidan yasalgani, ko'chma uy bo'lgani aytilgan.",
+      "topic_tag": "homes-past"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with a location word.",
+      "payload": {
+        "text_template": "They bought a house with a fence ___ it, and the mailman left the package in ___ of the door.",
+        "blanks": [
+          {"id": 1, "accepted": ["around"], "case_sensitive": false},
+          {"id": 2, "accepted": ["front"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Devor uy atrofida — around; paket eshik oldida — in front of.",
+      "topic_tag": "location"
+    }
+  ]
+}

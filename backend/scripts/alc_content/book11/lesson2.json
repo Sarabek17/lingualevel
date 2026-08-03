@@ -1,0 +1,252 @@
+{
+  "book": 11,
+  "lesson": 2,
+  "title": "Rules of the Road",
+  "title_uz": "Yo'l qoidalari",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Rules of the Road\n\nBu darsda haydovchilik, yo'l belgilari va xavfsiz harakatlanish haqida gaplashamiz. Grammatikada **get / become**, noaniq olmoshlar va sifat ergash gaplar (*adjective clauses*) o'rganiladi.\n\nIn this lesson you will learn to:\n\n- talk about **driving** and **road signs**\n- use the linking verbs **get** and **become**\n- use **indefinite pronouns**: somebody, anybody, nobody, no one\n- use **adjective clauses** with *who*, *which*, and *that*\n- find the **topic** and the **main idea** of a paragraph\n\n**Language function — ask for and give information about driver safety:**\n\n- What should you do when you see a yield sign?\n- You should slow down and give the right-of-way to traffic."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Young drivers\n\nAQShda yosh haydovchilar statistikasi haqida matn. O'qing va raqamlarga e'tibor bering.\n\n**Are Teenagers Safe Drivers?**\n\nThere are thousands of traffic accidents every day in the United States. Every ten minutes across the 50 states, **somebody** gets into a traffic accident. And it doesn't happen to just bad drivers. It can happen to **anybody**. **No one** is completely safe behind the **steering wheel**. But we know that adults are usually safer drivers than teenagers. Teenage drivers, those between 16 and 19 years old, have the most accidents in the US.\n\n**Facts about teen drivers:**\n\n- There are 190 million drivers in the US, but only 7% of them are 16-19 years old. These teenage drivers have 20% of all accidents.\n- In their first year of driving, 1 out of 5 teens has an accident.\n- Driver error causes 82% of teen accidents.\n- Teenage drivers have more accidents when there are other teens in the car with them.\n- Of the teen drivers who lose their lives in accidents, 1/3 of them **speed**, or drive very fast."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Getting ready to drive\n\nMark haydashni o'rganmoqda. Otasi bilan suhbatni o'qing.\n\n**Dad:** Are you ready for your driving lesson?\n**Mark:** Yes, but I get **nervous** behind the steering wheel.\n**Dad:** You'll become more **relaxed** after some lessons with an **instructor**. He'll teach you how to drive **cautiously**, and how to keep your **mind** on the road.\n\n*Later that same day ...*\n\n**Dad:** How was your driving lesson?\n**Mark:** It was great, Dad! I feel a lot better now. The instructor showed me how to be a **cautious** driver and how to **follow** all the rules of the road. I learned how to make a safe **turn** and how to **pass** other cars safely.\n**Dad:** Good. After three more lessons, you'll be ready for the test.\n\n### Mark's e-mail to his friend Jake\n\nJake,\n\nI finally drove the car alone. Here's what happened. My dad gave me the keys to the car and said I could use it to go to the movies. Well, on my way to the movies, I **got lost**. I didn't stop to ask for directions; I just kept looking for the correct street. I was trying to be cautious.\n\nThen, the street **signs confused** me. Next, I turned, but I **failed to signal**. I thought **nobody** was behind me, but a police officer was following me. His car lights were **flashing**, and I got very nervous. I **sped up**. The police officer didn't like that. He drove **ahead of** me, and he used a hand signal to tell me to **pull over**. He said I was driving 20 **miles an hour** above the **speed limit**. The officer didn't want to hear my story, and he gave me a ticket!\n\nI thought my dad would be angry, but he wasn't. He said I needed to learn to drive with **caution**. Then, he said I had to work for the money to pay for the ticket. That's okay, I guess. But he also said I couldn't drive for a month! That's not okay! What do you think?\n\nMark\n\n**Word note:** *cautious* — sifat (*Be cautious when you drive at night.*), *cautiously* — ravish (*Drive cautiously at night.*), *caution* — ot (*Use caution when you drive at night.*). *Sign* — belgi/lavha, *signal* — ishora bermoq."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "speed limit", "uz": "tezlik chegarasi"},
+        {"en": "steering wheel", "uz": "rul"},
+        {"en": "pedestrian", "uz": "piyoda"},
+        {"en": "sidewalk", "uz": "piyodalar yo'lkasi"},
+        {"en": "intersection", "uz": "chorraha"},
+        {"en": "lane", "uz": "yo'l bo'lagi, qator"},
+        {"en": "instructor", "uz": "o'qituvchi, murabbiy"},
+        {"en": "caution", "uz": "ehtiyotkorlik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The linking verbs get and become\n\n**get** va **become** — holat o'zgarishini bildiruvchi bog'lovchi fe'llar. **get** dan keyin faqat SIFAT, **become** dan keyin sifat ham, OT ham kelishi mumkin.\n\n**James:** You sure look tired, Ralph!\n**Ralph:** I am! I **get tired** after long games.\n**James:** Why do you play so long?\n**Ralph:** I enjoy it, and I want to **get better**.\n**James:** You already play very well.\n**Ralph:** Thanks, but I want to **become better**. So, what are you doing here?\n**James:** I'm getting ready to work out. I'm trying to **become a healthier person**.\n**James:** Hey, I have some good news. I **became a father** on Monday.\n**Ralph:** Congratulations! I have news, too. I **became a captain** last week.\n\n**Examples:**\n\n- He got tired. / He got better. / He got lost. / He got wet.\n- He became healthier. / He became a captain. / She'll become a doctor.\n- When Emily has nothing to do, she **gets bored**.\n- Every time the bus is late, the riders **get angry**.\n- When the officer stopped Jim, he **became nervous**."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Road signs and rules of the road\n\nYo'l belgilari haydovchiga qoida, ko'rsatma yoki yo'nalish beradi. Har bir belgining ma'nosini o'qing.\n\n- **Stop sign** — tells you to make a full stop.\n- **Yield sign** — tells you to slow down and **yield** to other cars. Give them the **right-of-way**.\n- **Pedestrian crossing** — pedestrians don't walk in the street, they walk on the **sidewalk**. This sign shows where they may cross the street.\n- **Intersection ahead** — two roads cross. Slow down and look carefully in all directions.\n- **One-way street** — you may drive in only one direction. Most streets are **two-way**.\n- **All-way stop** — all traffic at the intersection must stop.\n- **Speed limit** — tells the speed, or **miles per hour (m.p.h.)**, you can drive. You should not drive faster than the speed limit.\n- **Railroad crossing** — slow down, look both ways, and stop when you see or hear a train.\n- **Flashing yellow light** — means use caution. Go slowly and yield to other traffic.\n- **Turn signal** — before you turn, signal with your car lights or use hand signals. Signal **in advance**.\n\nDrive in the right **lane** of a two-way street until you want to **pass** or go **ahead of** another car.\n\n**Word pairs:** two-way *street* · turn *signal* · slow *down* · speed *limit* · flashing *light* · wrong *way* · stop *ahead* · left *lane* · railroad *crossing* · follow *rules*."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "yield", "uz": "yo'l bermoq"},
+        {"en": "signal", "uz": "ishora bermoq"},
+        {"en": "pass", "uz": "quvib o'tmoq"},
+        {"en": "turn", "uz": "burilish; burilmoq"},
+        {"en": "nervous", "uz": "asabiy, hayajonli"},
+        {"en": "relaxed", "uz": "xotirjam"},
+        {"en": "cautious", "uz": "ehtiyotkor"},
+        {"en": "confuse", "uz": "chalkashtirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Talking about safe driving\n\nBelgi ma'nosi va nima qilish kerakligini so'rashni mashq qiling.\n\n**Student 1:** What does that sign mean?\n**Student 2:** It means trains cross the road here.\n**Student 1:** What should you do when you see it?\n**Student 2:** Slow down and look both ways. Stop when a train is coming.\n\n**What each sign tells you to do:**\n\n1. There's a stop ahead. You must stop before continuing. Don't just slow down!\n2. Traffic moves only one way on this street. You must drive and turn in that direction.\n3. Slow down and look both ways at the railroad crossing. When a train is coming, stop and wait until it passes.\n4. This sign tells you the speed limit in miles per hour. Do not drive faster than the speed limit on the sign.\n5. There's an intersection ahead. Look to the right and left for other traffic.\n6. Slow down or stop to give the right-of-way to vehicles on the other road.\n7. Ahead, two lanes will become one. Move from the right lane to the left lane, and yield to other cars.\n8. You may not turn here to go in the opposite direction.\n9. Don't turn left at this intersection.\n10. You are near a school. Watch for children. Slow down and be ready to stop.\n11. There's a curve ahead. Slow down and keep right. Don't pass in the curve.\n12. Pedestrians may cross the street here. Slow down, and watch for people on foot. Be ready to stop.\n\n**Pedestrian safety:** Pedestrians should use the **sidewalk** and not walk in the street. Vehicles have the **right-of-way** in the street, and they may not be able to **yield** to pedestrians. Pedestrians should cross the street only at the **crossing**, never between intersections. Before they cross, they need to look both **ways** and be **cautious**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Indefinite pronouns\n\nNoaniq olmoshlar — shaxsi noma'lum bo'lgan odamni bildiradi.\n\n**Woman:** Look! Somebody broke the window!\n**Man:** I didn't see anybody do it.\n\n- **someone / somebody** (bir kishi, lekin kim ekani noma'lum) — *Someone broke his window.* · *Did somebody break his window?*\n- **no one / nobody** (hech kim) — *No one broke the window.* · *Nobody in this room broke the window.*\n- **anyone / anybody** (har qanday kishi) — *Anyone could break a window.* · *Did anyone hear the window break?* · *He didn't see anybody break the window.*\n\n*Muhim qoida:* bo'lishsiz gapda va savolda odatda **anyone/anybody** ishlatiladi; **nobody/no one** o'zi bo'lishsiz ma'no beradi, shuning uchun fe'l bo'lishli bo'ladi.\n\n### Reading: Police look for truck driver\n\n*Heartville, Texas — Sunday, March 23*\n\nThere was an accident at the corner of Main Avenue and 7th Street late last night. A truck came down Main Street and ran into a store window. **No one** saw the accident, but **someone** heard the noise and called the police. When the police arrived, they found the truck, but not the driver. The police are now looking for the driver of the truck. They are asking **anyone** with information to call 555-4321."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic and main idea\n\n**Topic** — paragraf nima haqida (1-3 so'z). **Main idea** — shu mavzu haqida aytilgan asosiy fikr (to'liq gap).\n\n**Paragraph 1.** A fever can be a symptom of other problems, and it can mean a person is very sick. Ear pain with fever can mean that the person needs to see a doctor and take some medicine. A cough, runny nose, and body aches with fever mean a person has more than just a cold.\n→ *Topic:* fever · *Main idea:* A fever can be a symptom of a serious problem.\n\n**Paragraph 2.** Speed limits are not the same on all streets and highways. There are different speed limits for different kinds of roads. For example, narrow, curved roads with one or two lanes need lower speed limits than wide, straight roads with many lanes. Highways between cities need higher speed limits than crowded city streets.\n→ *Topic:* speed limits · *Main idea:* Different kinds of roads have different speed limits.\n\n**Paragraph 3.** You should think about others when you have a cold. Cover your nose when you sneeze. Cover your mouth when you cough. Take your medicine and follow your doctor's advice. When you have a fever or your cold gets worse, stay home and rest.\n→ *Topic:* having a cold · *Main idea:* You should think about other people when you have a cold."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adjective clauses with who, which, that\n\n*Adjective clause* — otni yoki olmoshni tavsiflovchi so'zlar guruhi. U **who**, **which** yoki **that** bilan boshlanadi.\n\n- **who** — odamlarga ishora qiladi\n- **which** — narsalarga ishora qiladi\n- **that** — odamlarga ham, narsalarga ham\n\n**Examples:**\n\n- A nurse is a person **who helps a doctor**.\n- A sneeze is a symptom **which comes with a cold**.\n- A barber is someone **that cuts your hair**.\n- A knife is something **that cuts**.\n- Pilots are people **that fly planes**.\n- Dogs are animals **that can work for people**.\n- A boot is a kind of shoe **which covers the ankle**.\n\n**Combining two sentences:**\n\n- This is the bus. It goes downtown. → This is the bus **which/that goes downtown**.\n- The driver missed the turn. He was speeding. → The driver **who was speeding** missed the turn.\n- I can't find the clerk. He helped me. → I can't find the clerk **who helped me**.\n\n*Diqqat:* sifat ergash gap o'zi tavsiflayotgan otdan darhol keyin keladi — gap oxirida ham, ega bilan kesim orasida ham bo'lishi mumkin: *The man **who lost his wallet** found it.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "You must stop at the stop sign.",
+        "A nurse is a person who helps a doctor.",
+        "Nobody saw the accident last night.",
+        "He became a captain last week.",
+        "Pedestrians should walk on the sidewalk.",
+        "Do not drive faster than the speed limit."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play in pairs. Student A is a police officer: the driver ahead failed to signal a turn and is driving 20 miles an hour over the speed limit. Stop the vehicle, find out why the driver is in a hurry, and give a ticket. Student B is Mark: explain that you are a new driver, that you were trying to drive cautiously, and that you didn't know you were speeding. Sherigingiz bilan yo'l politsiyasi va yosh haydovchi suhbatini o'ynang.",
+      "reference": "Officer: You were speeding! You didn't signal your turn either. May I see your license? — Mark: I'm sorry, officer. I'm a new driver. I was trying to drive cautiously, but I got lost and the street signs confused me. I didn't know that I was speeding. — Officer: You were driving 20 miles an hour over the speed limit. I have to give you a ticket. — Mark: I understand. I'll never do that again."
+    },
+    {
+      "type": "writing",
+      "prompt": "Draw or describe a traffic sign from your country and write the rule for it in English (3-4 sentences): what the sign shows, what a driver must do, and why it is important. O'z mamlakatingizdagi bir yo'l belgisini tanlab, uning qoidasini inglizcha yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "signal", "uz": "ishora bermoq"},
+        {"en": "yield", "uz": "yo'l bermoq"},
+        {"en": "lane", "uz": "harakat qatori"},
+        {"en": "speed", "uz": "tezlik"},
+        {"en": "sidewalk", "uz": "piyodalar yo'lkasi"},
+        {"en": "nervous", "uz": "asabiy"},
+        {"en": "cautious", "uz": "ehtiyotkor"},
+        {"en": "instructor", "uz": "o'qituvchi"}
+      ]
+    }
+  ],
+  "vocab": [
+    {"term": "speed limit", "translation": "tezlik chegarasi", "transcription": "/ˈspiːd ˌlɪmɪt/", "example": "Do not drive faster than the speed limit."},
+    {"term": "steering wheel", "translation": "rul", "transcription": "/ˈstɪrɪŋ wiːl/", "example": "No one is completely safe behind the steering wheel."},
+    {"term": "intersection", "translation": "chorraha", "transcription": "/ˌɪntərˈsekʃən/", "example": "There's an intersection ahead. Two roads cross."},
+    {"term": "pedestrian", "translation": "piyoda", "transcription": "/pəˈdestriən/", "example": "Pedestrians may cross the street here."},
+    {"term": "sidewalk", "translation": "piyodalar yo'lkasi", "transcription": "/ˈsaɪdwɔːk/", "example": "Pedestrians should use the sidewalk."},
+    {"term": "lane", "translation": "harakat qatori", "transcription": "/leɪn/", "example": "Drive in the right lane until you want to pass."},
+    {"term": "yield", "translation": "yo'l bermoq", "transcription": "/jiːld/", "example": "Slow down and yield to other cars."},
+    {"term": "right-of-way", "translation": "o'tish huquqi", "transcription": "/ˌraɪt əv ˈweɪ/", "example": "Give them the right-of-way."},
+    {"term": "signal", "translation": "ishora bermoq; signal", "transcription": "/ˈsɪɡnəl/", "example": "Always signal before you turn."},
+    {"term": "sign", "translation": "belgi, lavha", "transcription": "/saɪn/", "example": "The street's name is on the sign."},
+    {"term": "caution", "translation": "ehtiyotkorlik", "transcription": "/ˈkɔːʃən/", "example": "Use caution when you drive at night."},
+    {"term": "cautious", "translation": "ehtiyotkor", "transcription": "/ˈkɔːʃəs/", "example": "The instructor showed me how to be a cautious driver."},
+    {"term": "nervous", "translation": "asabiy, hayajonlangan", "transcription": "/ˈnɜːrvəs/", "example": "I get nervous behind the steering wheel."},
+    {"term": "relaxed", "translation": "xotirjam", "transcription": "/rɪˈlækst/", "example": "You'll become more relaxed after some lessons."},
+    {"term": "instructor", "translation": "o'qituvchi, ustoz", "transcription": "/ɪnˈstrʌktər/", "example": "He had some lessons with an instructor."},
+    {"term": "confuse", "translation": "chalkashtirmoq", "transcription": "/kənˈfjuːz/", "example": "The street signs confused me."},
+    {"term": "pull over", "translation": "yo'l chetiga to'xtamoq", "transcription": "/ˌpʊl ˈoʊvər/", "example": "He used a hand signal to tell me to pull over."},
+    {"term": "pass", "translation": "quvib o'tmoq", "transcription": "/pæs/", "example": "I learned how to pass other cars safely."},
+    {"term": "become", "translation": "bo'lmoq, aylanmoq", "transcription": "/bɪˈkʌm/", "example": "I became a captain last week."},
+    {"term": "get lost", "translation": "adashib qolmoq", "transcription": "/ˌɡet ˈlɔːst/", "example": "On my way to the movies, I got lost."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What should you do when you see a yield sign?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Slow down and give the right-of-way to other traffic."},
+          {"id": "b", "text": "Speed up and pass the other cars."},
+          {"id": "c", "text": "Turn around immediately."},
+          {"id": "d", "text": "Park on the sidewalk."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Yield belgisi tezlikni sekinlatib, boshqa transportga yo'l berishni bildiradi.",
+      "topic_tag": "road-signs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct form: cautious, cautiously or caution.",
+      "payload": {
+        "text_template": "Be ___ when you drive at night, and always drive ___ in the rain.",
+        "blanks": [
+          {"id": 1, "accepted": ["cautious"], "case_sensitive": false},
+          {"id": 2, "accepted": ["cautiously"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Be\" fe'lidan keyin sifat (cautious), \"drive\" fe'lini izohlash uchun ravish (cautiously) keladi.",
+      "topic_tag": "word-forms"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You may drive in only one direction on a one-way street.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "One-way street — bir tomonlama ko'cha, faqat bitta yo'nalishda harakatlanish mumkin.",
+      "topic_tag": "road-signs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "When I called the library, ___ answered the phone.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "nobody"},
+          {"id": "b", "text": "anybody"},
+          {"id": "c", "text": "somebody's"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bo'lishli fe'l bilan inkor ma'no berish uchun \"nobody\" ishlatiladi: hech kim javob bermadi.",
+      "topic_tag": "indefinite-pronouns"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with who or which.",
+      "payload": {
+        "text_template": "My teacher is the person ___ is at the front of the class, and this is the refrigerator ___ isn't very expensive.",
+        "blanks": [
+          {"id": 1, "accepted": ["who", "that"], "case_sensitive": false},
+          {"id": 2, "accepted": ["which", "that"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Who\" odamga, \"which\" narsaga ishora qiladi; ikkalasi o'rniga \"that\" ham ishlatilishi mumkin.",
+      "topic_tag": "adjective-clauses"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "flash", "right": "to shine light suddenly"},
+          {"left": "ahead of", "right": "in front of"},
+          {"left": "speed limit", "right": "the fastest you may drive"},
+          {"left": "instructor", "right": "teacher"},
+          {"left": "steering wheel", "right": "the thing you turn to make the car go where you want"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar haydovchilik lug'atidan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "A"},
+          {"id": "w2", "text": "nurse"},
+          {"id": "w3", "text": "is"},
+          {"id": "w4", "text": "a person"},
+          {"id": "w5", "text": "who"},
+          {"id": "w6", "text": "helps"},
+          {"id": "w7", "text": "a doctor."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Sifat ergash gap (who helps a doctor) o'zi tavsiflayotgan ot (a person) dan keyin keladi.",
+      "topic_tag": "adjective-clauses"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He got a captain last week."},
+          {"id": "b", "text": "He became a captain last week."},
+          {"id": "c", "text": "He became tiredly last week."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "\"Get\" dan keyin faqat sifat keladi, ot kelmaydi; ot bilan \"become\" ishlatiladi.",
+      "topic_tag": "get-become"
+    }
+  ]
+}

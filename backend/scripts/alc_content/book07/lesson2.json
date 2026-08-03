@@ -1,0 +1,236 @@
+{
+  "book": 7,
+  "lesson": 2,
+  "title": "Understanding Math",
+  "title_uz": "Matematikani tushunish",
+  "skill": "reading",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Understanding Math\n\nBu darsda matematik amallar (qo'shish, ayirish, ko'paytirish, bo'lish), doiraning qismlari, hamda o'qishda mavzu (topic) va asosiy fikrni (main idea) topish o'rganiladi.\n\nIn this lesson you will learn to:\n\n- solve and explain **math problems**\n- describe the parts of a **circle**\n- find the **topic** and the **main idea** of a paragraph\n- use **comparative adjectives** (*bigger than*, *easier than*)\n- use *both*, *other*, *some*, and *any* as indefinite pronouns"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Solving a hard math problem\n\nJuli uy vazifasida xato qilgan. Onasi bilan birga xatoni topadilar. Dialogni o'qing.\n\n**Julie:** Mom, I was **absent** from school last Friday. Now I don't **understand** this math **problem**. It's **hard**. My answer was $135, but it's wrong. I made a **mistake**. Can you **explain** it to me?\n**Mom:** Well, let's look at it together and see if we can find your **error**. **Count** the CDs again. How many are there in all?\n**Julie:** There are ten. Oh, I counted only nine before. That was my mistake. The **price** is $15.00 **each**. I **multiply** 10 **times** $15 to get the **total** $150. This problem is **easy**, and I understand it now. Thanks for your **explanation**.\n\n**Same or opposite?**\n\n- *error* and *mistake* — the same\n- *difficult* and *hard* — the same\n- *price* and *cost* — the same\n- *easy* and *hard* — opposites\n- *wrong* and *right* — opposites\n- *buy* and *sell* — opposites"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "add", "uz": "qo'shmoq"},
+        {"en": "subtract", "uz": "ayirmoq"},
+        {"en": "multiply", "uz": "ko'paytirmoq"},
+        {"en": "divide", "uz": "bo'lmoq"},
+        {"en": "count", "uz": "sanamoq"},
+        {"en": "total", "uz": "jami, umumiy son"},
+        {"en": "error", "uz": "xato"},
+        {"en": "price", "uz": "narx"},
+        {"en": "absent", "uz": "yo'q, kelmagan"},
+        {"en": "explain", "uz": "tushuntirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Describing parts of a circle\n\nDoira qismlari: **diameter** (diametr), **radius** (radius), **circumference** (aylana uzunligi), **center** (markaz).\n\n**Mr. Smith:** Good morning, students. I see only nine of you are **present** today. Who's **absent**?\n**Tim:** Mary's sick. She won't be here today.\n**Mr. Smith:** Thank you, Tim. Today we're going to study the circle, and we'll learn words to describe circles.\n\n- A **diameter** is a straight line that goes from one side of a circle to the other side. It crosses the **center**. It **divides** a circle in **half**, into two **equal** parts.\n- A **radius** is a straight line between the center of the circle and any point on its outside edge. It is half of a diameter.\n- The **circumference** is the line that goes around a circle or any other curved shape."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: More math problems\n\nMatematik amallarni inglizcha o'qishni o'rganing.\n\n- 5 + 2 = 7 → Five **plus** two equals seven. / Five and two is seven.\n- 7 − 5 = 2 → Seven **minus** five equals two. / Five from seven is two.\n- 6 × 3 = 18 → Six **multiplied by** three is eighteen. / Six **times** three equals eighteen.\n- 18 ÷ 3 = 6 → Eighteen **divided by** three equals six. / Three goes into eighteen six times.\n\n**Symbols:**\n\n- \\+ is for addition\n- − is for subtraction\n- × is for multiplication\n- ÷ is for division\n- = is for equals\n\n**Useful sentences:**\n\n1. Add two to five to get seven.\n2. What is five subtracted from seven?\n3. Can you divide forty-eight by twelve?\n4. Add all of the numbers together to get the total."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "divide", "uz": "bo'lmoq"},
+        {"en": "multiply", "uz": "ko'paytirmoq"},
+        {"en": "subtract", "uz": "ayirmoq"},
+        {"en": "total", "uz": "jami"},
+        {"en": "radius", "uz": "radius"},
+        {"en": "diameter", "uz": "diametr"},
+        {"en": "understand", "uz": "tushunmoq"},
+        {"en": "half", "uz": "yarim"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic and main idea\n\n**Topic** — paragrafning mavzusi (nima haqida?). **Main idea** — barcha gaplar birgalikda mavzu haqida aytayotgan asosiy fikr.\n\nA **topic** is the subject of a paragraph. Ask, \"What is this paragraph about?\" The word or group of words that answers that question is the topic.\n\nThe **main idea** is what all of the sentences of a paragraph together say about the topic. Sometimes one sentence adds together what the other sentences say.\n\n**Example:**\n\n- triangle, square, circle → the topic is **shapes**\n- swimming, soccer, basketball → the topic is **sports**\n- John is a good swimmer. Mary plays soccer. Jack likes basketball. → the main idea: **My friends like sports.**\n\n**Practice paragraph:**\n\nMy brother Mickey works in a barbershop in a building downtown. Every morning he leaves his house at 8:00 a.m. and goes to work. He cuts men's hair and shaves men's faces all day long. At 6:00 p.m., he locks the door and goes home. He has about 25 customers every day.\n\nMain idea: *Mickey is a barber, and he is busy all day long.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Comparative adjectives\n\nIkki narsani solishtirganda sifatga **-er** qo'shiladi va **than** ishlatiladi.\n\n**Mr. Smith:** Today we'll talk about things that are **light** and **heavy**. When you **weigh** a thing you find out how heavy it is.\n**Jim:** A tennis ball is light and a baseball is heavy, but they're both the same size.\n**Mr. Smith:** That's right. A baseball weighs **more than** a tennis ball. It's **heavier**. What other ball is **lighter than** a baseball?\n**Tim:** How about a table tennis ball?\n**Mr. Smith:** You're right. The **smaller** ball is lighter.\n\n**Spelling rules:**\n\n1. Most words — add **-er**: tall → taller, clean → cleaner, narrow → narrower, weak → weaker\n2. Words ending in silent **-e** — add **-r**: nice → nicer, large → larger, late → later, wide → wider\n3. One-syllable consonant-vowel-consonant words — double the consonant, add **-er**: wet → wetter, big → bigger, sad → sadder, hot → hotter\n4. Words ending in **-y** — change y to i, add **-er**: happy → happier, heavy → heavier, rainy → rainier, hungry → hungrier\n\n**Examples:**\n\n- The left belt is wider than the right belt.\n- The second problem is harder than the first problem.\n- My country is hotter than your country."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "A baseball is heavier than a tennis ball.",
+        "The second problem is harder than the first.",
+        "A diameter divides a circle in half.",
+        "Six times three equals eighteen.",
+        "Both girls have short brown hair.",
+        "I don't want any coffee, thanks."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: both, other, some, any\n\n**Both** — ikkalasi ham; **the other** — ikkinchisi; **some** — tasdiqda; **any** — inkorda.\n\nI have two sisters. They are twins. They **both** have the same birthday. **Both** are tall, and **both** have short brown hair. **Both** like sports, but one likes basketball, and **the other** likes soccer. One likes to read books, but **the other** doesn't.\n\n**both:**\n\n- Do you want milk or coffee? I'll have **both**, please.\n- The first test was hard. The second test was hard, too. **Both** were hard.\n\n**other:**\n\n- One student is from Europe. **The other** is from Africa.\n- There's only one shoe here. Where's **the other**?\n\n**some / any:** Use *some* in positive statements. Use *any* in negative statements. Use *some* or *any* in questions.\n\n**Jan:** I made **some** coffee. Do both of you want **some**?\n**Debbie:** Sure. I'll have **some**.\n**Sally:** No, thanks. I don't want **any**. I already had six cups today."
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Comparing and contrasting\n\nEgizak opa-singillarni solishtirish dialogi. Qaysi so'zlar o'xshashlikni, qaysilari farqni ko'rsatayotganiga e'tibor bering.\n\n**Jim:** Say, do you have two sisters?\n**Tim:** Yes, I do. They're twins. Their names are Julie and Judy.\n**Jim:** Do they look the same?\n**Tim:** Well, yes and no. Both have brown hair and blue eyes. But Julie is taller than Judy, and they always make sure they're wearing different clothes.\n**Jim:** What are they like?\n**Tim:** Judy is very good in school. She gets higher test scores than Julie. She also reads longer books than Julie does. Julie is very good at sports. She plays on a basketball team.\n**Jim:** I see. They're both good at something, but they're good at different things.\n**Tim:** Yes, that's right."
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, choose a topic and compare two things: two teachers you know, the weather in two different places, two of your friends, or two seasons in your country. Say what is the SAME and what is DIFFERENT. Ikkita narsani solishtirib gapiring: o'xshashligini *both* bilan, farqini *one ... the other* va *-er than* bilan ayting.",
+      "reference": "Both of my friends are students at the same school. Both are tall and like sports. But Aziz is taller than Bekzod, and he is better at basketball. One likes to read books, but the other doesn't. They are good at different things."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short paragraph (5-7 sentences) about a math problem you solved or about your school day. Then write the TOPIC and the MAIN IDEA of your paragraph. Bir paragraf yozing va uning mavzusi hamda asosiy fikrini alohida yozib ko'rsating."
+    }
+  ],
+  "vocab": [
+    {"term": "add", "translation": "qo'shmoq", "transcription": "/æd/", "example": "Add two to five to get seven."},
+    {"term": "subtract", "translation": "ayirmoq", "transcription": "/səbˈtrækt/", "example": "What is five subtracted from seven?"},
+    {"term": "multiply", "translation": "ko'paytirmoq", "transcription": "/ˈmʌltɪplaɪ/", "example": "Multiply five times three."},
+    {"term": "divide", "translation": "bo'lmoq", "transcription": "/dɪˈvaɪd/", "example": "Can you divide forty-eight by twelve?"},
+    {"term": "count", "translation": "sanamoq", "transcription": "/kaʊnt/", "example": "Count the CDs again."},
+    {"term": "total", "translation": "jami, umumiy son", "transcription": "/ˈtoʊtl/", "example": "The total price of the CDs was $150."},
+    {"term": "problem", "translation": "masala, muammo", "transcription": "/ˈprɑːbləm/", "example": "I don't understand this math problem."},
+    {"term": "error", "translation": "xato", "transcription": "/ˈerər/", "example": "Let's find your error."},
+    {"term": "explain", "translation": "tushuntirmoq", "transcription": "/ɪkˈspleɪn/", "example": "Can you explain it to me?"},
+    {"term": "understand", "translation": "tushunmoq", "transcription": "/ˌʌndərˈstænd/", "example": "I understand it now."},
+    {"term": "absent", "translation": "yo'q, darsga kelmagan", "transcription": "/ˈæbsənt/", "example": "I was absent from school last Friday."},
+    {"term": "present", "translation": "hozir, darsda bor", "transcription": "/ˈpreznt/", "example": "Only nine of you are present today."},
+    {"term": "price", "translation": "narx", "transcription": "/praɪs/", "example": "The price is $15.00 each."},
+    {"term": "hard", "translation": "qiyin", "transcription": "/hɑːrd/", "example": "This math problem is hard."},
+    {"term": "easy", "translation": "oson", "transcription": "/ˈiːzi/", "example": "This problem is easy now."},
+    {"term": "heavy", "translation": "og'ir", "transcription": "/ˈhevi/", "example": "A baseball is heavier than a tennis ball."},
+    {"term": "light", "translation": "yengil", "transcription": "/laɪt/", "example": "A piece of paper is usually light."},
+    {"term": "diameter", "translation": "diametr", "transcription": "/daɪˈæmɪtər/", "example": "A diameter crosses the center of the circle."},
+    {"term": "radius", "translation": "radius", "transcription": "/ˈreɪdiəs/", "example": "A radius is half of a diameter."},
+    {"term": "half", "translation": "yarim", "transcription": "/hæf/", "example": "A diameter divides a circle in half."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "To answer 6 x 2 = ?, you ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "multiply"},
+          {"id": "b", "text": "add"},
+          {"id": "c", "text": "divide"},
+          {"id": "d", "text": "subtract"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"x\" belgisi ko'paytirish (multiply) amalini bildiradi.",
+      "topic_tag": "math-operations"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The line that goes around a circle is the ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "radius"},
+          {"id": "b", "text": "circumference"},
+          {"id": "c", "text": "diameter"},
+          {"id": "d", "text": "center"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Doira atrofidagi chiziq — circumference (aylana uzunligi).",
+      "topic_tag": "circle-parts"
+    },
+    {
+      "type": "true_false",
+      "prompt": "A radius is half of a diameter.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Radius diametrning yarmiga teng — to'g'ri.",
+      "topic_tag": "circle-parts"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the comparative form.",
+      "payload": {
+        "text_template": "A baseball is ___ than a tennis ball, and the second problem is ___ than the first one.",
+        "blanks": [
+          {"id": 1, "accepted": ["heavier"], "case_sensitive": false},
+          {"id": 2, "accepted": ["harder"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "heavy → heavier (y i ga o'zgaradi), hard → harder (-er qo'shiladi).",
+      "topic_tag": "comparatives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with some or any.",
+      "payload": {
+        "text_template": "I made ___ coffee. Do you want a cup? No, thanks. I don't want ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["some"], "case_sensitive": false},
+          {"id": 2, "accepted": ["any"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Tasdiq gapda \"some\", inkor gapda \"any\" ishlatiladi.",
+      "topic_tag": "some-any"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words to their meanings.",
+      "payload": {
+        "pairs": [
+          {"left": "count", "right": "find how many"},
+          {"left": "error", "right": "something that is wrong"},
+          {"left": "explain", "right": "tell how to do something"},
+          {"left": "price", "right": "how much something costs"},
+          {"left": "absent", "right": "not in class"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Har bir so'zning ma'nosi kitobdagi lug'at mashqidan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Read: \"John is a good swimmer. Mary plays soccer. Jack is on a basketball team.\" Which sentence gives the MAIN IDEA?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "My friends like sports."},
+          {"id": "b", "text": "John is a good swimmer."},
+          {"id": "c", "text": "Basketball is a hard sport."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Asosiy fikr — barcha gaplarni birlashtiruvchi gap: do'stlar sportni yaxshi ko'radi.",
+      "topic_tag": "main-idea"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Eighteen"},
+          {"id": "w2", "text": "divided"},
+          {"id": "w3", "text": "by"},
+          {"id": "w4", "text": "three"},
+          {"id": "w5", "text": "equals"},
+          {"id": "w6", "text": "six"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "18 ÷ 3 = 6 ni inglizcha o'qilishi: Eighteen divided by three equals six.",
+      "topic_tag": "math-operations"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "book": 12,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 12\n\nBu nazorat darsi. 1-4 darslarda o'rganilgan barcha grammatika va lug'atni takrorlaymiz.\n\n**Takrorlanadigan mavzular:**\n\n1. **Conditional** — *If we have free time, we'll go to the beach.*\n2. **Present perfect** — *I've lived here for a year. / since 2003.*\n3. **Adverbs of time** — *already, still, yet, no longer, anymore, any longer*\n4. **or / so** bog'lovchilari va *and, but*\n5. **could / may / might** — taxmin\n6. **-ed / -ing** sifatlari\n7. **Reported speech** — *He said that he was busy.*\n8. **used to / would** — o'tmishdagi odatlar\n9. **Comparative adverbs** — *faster, earlier, farther, nearer*\n10. Lug'at: ob-havo va sayohat, ta'lim, uy-joy, ov va baliq ovi"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 1: Conditional and present perfect\n\n### Shart gaplar (*if*)\n\n- If-gapda hozirgi zamon, asosiy gapda **will / be going to** yoki **modal** ishlatiladi.\n- **If you have time to travel this summer, where will you go?**\n- Misollar: *If a good movie comes on TV at 9:00 p.m., I won't go to bed early. • If I have time, I'll call my family today. • If it rains this weekend, I'll stay home.*\n\n### Present perfect (have / has + past participle)\n\n- **for** + davr: for a week, for nine days, for a few weeks, for a quarter of an hour, for about a month\n- **since** + vaqt nuqtasi: since last Tuesday, since 2003, since September 4th, since 3:00 p.m., since noon\n\n**Misollar:**\n\n1. Bill hasn't studied Spanish **since** he was a child.\n2. Kevin has worked at the post office **for** more than 20 years.\n3. We've seen that movie twice **since** it opened a month ago.\n4. I've been here **for** three months.\n5. Mr. Kent has taught math **for** about 11 years.\n6. Sue and Jane haven't visited their mother **since** last summer.\n\n**Past participle mashqi:** eat → eaten • ring → rung • make → made • go → gone • drive → driven • sell → sold • hide → hidden • forget → forgotten • shoot → shot • tell → told • show → shown • teach → taught • catch → caught • hang → hung\n\n**Have you ever ...?**\n\n- Have you ever eaten cherries? • Have you ever seen a deer? • Have you ever gone to Japan? • Have you ever studied French? • Have you ever found $20 or more?\n- *Yes, I have. I found a $20 bill in the street ten years ago.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 2: Adverbs of time, *or* and *so*\n\n### already, still, yet, no longer, anymore, any longer\n\n1. You're only 15. Are you **already** preparing to go to college?\n2. Don now works at a different bank. He doesn't work here **anymore**.\n3. Has Wendy **already** gotten her degree?\n4. Have they visited New York **yet**?\n5. We moved. We **no longer** live in Chicago.\n6. Mary **still** doesn't have her diploma.\n7. Ed hasn't made up his mind about his career **yet**.\n8. I haven't stopped. I'm **still** taking courses in French.\n9. We've made up our minds. We don't want to discuss it **any longer**.\n\n### and, or, but, so\n\n- **and** — qo'shimcha ma'lumot • **but** — qarama-qarshilik • **or** — tanlov • **so** — natija\n\n1. Do you have to leave today, **or** can you wait until tomorrow?\n2. We like to go hunting, **and** we like to go fishing, too.\n3. I'd like to go with you, **but** I don't feel well.\n4. Lt Kidd doesn't play soccer often, **but** he plays well.\n5. Ann broke her CD player last week, **so** she bought a new one.\n6. Fred's rifle doesn't work anymore, **and** his pistol needs repairs.\n7. Henry took several shots at the ducks, **but** he didn't hit any.\n8. Emily no longer wants to work in Chicago, **so** she's accepted a job in Dallas."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 3: *could*, reported speech, *-ed / -ing* adjectives\n\n### could / may / might — taxmin\n\n**Dave:** Where's Dan? We planned to get together and study tonight.\n**Mark:** He **could** be in the barracks. I saw him there a minute ago.\n**Dave:** I've already looked there. Where else **could** he be?\n**Mark:** He has a test tomorrow, so he **might** be in the library.\n**Dave:** Which one? The base library or the school library?\n**Mark:** I'm not sure. He **may** be at the school library, but I know he uses both.\n\n**Lee:** Harry called. He said he **would** be late because he's having trouble with his car. What **could** be the matter with his car?\n**Robin:** It **could** be anything. His car is very old.\n**Lee:** It **may** be the motor. It really sounded noisy.\n**Robin:** Or it **might** be the tires. They seemed low yesterday.\n\n### Reported speech\n\n- Ann: Do they want to enlarge their house? Ben: Yes, they want to add on a den and a patio. → **Ben said that they wanted to add on a den and a patio.**\n- Ann: Can we heat the chicken in the oven? Alice: Yes, but the microwave heats food faster than the oven. → **Alice said that the microwave heated food faster than the oven.**\n- Ann: Where are the bedrooms? Alice: They're upstairs. → **Alice said that the bedrooms were upstairs.**\n- Ann: Is your dining room big enough for the whole family? Alice: No, some of the children eat in the kitchen. → **Alice said that some of the children ate in the kitchen.**\n\n### -ed / -ing sifatlari\n\n1. The builder was **confused** by the plans.\n2. They were **interested** in the plans for the get-together.\n3. Emma was **excited** about Dan's ideas for the party.\n4. The movie on the TV was **boring**.\n5. The **frightened** child wanted the light on to fall asleep.\n6. The exercises were **tiring** for the new people.\n7. The solution to the problem is **confusing** to me.\n8. The storm last night was too **frightening** to get any sleep.\n9. The language CDs were **interesting** to us.\n10. Jim went to bed late. The next day he was very **tired**."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "confused", "uz": "chalkashgan (odam)"},
+        {"en": "confusing", "uz": "chalkashtiradigan (narsa)"},
+        {"en": "excited", "uz": "hayajonlangan"},
+        {"en": "exciting", "uz": "hayajonli"},
+        {"en": "tired", "uz": "charchagan"},
+        {"en": "tiring", "uz": "charchatadigan"},
+        {"en": "frightened", "uz": "qo'rqqan"},
+        {"en": "frightening", "uz": "qo'rqinchli"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar review 4: *used to*, *would*, comparative adverbs\n\n### used to va would\n\n- What did you use to do before you started the job you have now?\n- When you were younger, did you use to play any sports?\n- Did you use to live in a city or in the country when you were little?\n- When you were a child, what would you do during summer vacation?\n- Who would you spend the most time with before you graduated from school?\n\n*Namuna javoblar:* **I used to work at a store before I started this job. • When I was a child, I would play soccer with my friends every afternoon. • We used to live in the country, not in a city.**\n\n### -er qo'shimchali qiyosiy ravishlar\n\n1. John arrived at 0900. Bob arrived at 1000. → *John arrived **earlier** than Bob did.*\n2. Bill drives 55 m.p.h. Sara drives 65 m.p.h. → *Sara drives **faster** than Bill does.*\n3. Sam went 200 miles to hunt deer. Henry went 150 miles. → *Sam went **farther** than Henry did.*\n4. Frank walks two miles in an hour. Ted walks four miles in an hour. → *Frank walks **slower** than Ted does.*\n5. Mary's flight lasted eight hours. Jane's flight lasted four hours. → *Mary's flight lasted **longer** than Jane's did.*\n6. Hank shot the target once. Will shot the target every time. → *Will shot **straighter** than Hank did.*\n7. Jan lives next door to me. Pat lives across town. → *Jan lives **nearer** than Pat does.*\n8. Sam got to class at 7:45. Dan got to class at 8:00. → *Dan got to class **later** than Sam did.*"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review\n\n### Gaplarni to'ldiring (1-guruh)\n\n1. Linda wants to **remain** here until the summer.\n2. The movie **lasted** more than three hours.\n3. Pete **slipped** on the icy road and fell.\n4. Lt Dunn **expects to** travel to Egypt next week.\n5. Fred doesn't have any books, so **none** of those books are his.\n6. This hot afternoon is **humid** because it rained this morning.\n7. Everyone is here **except** Mary. She's sick.\n8. He doesn't like movies. He doesn't **ever** go to the movies.\n9. It's too hot outdoors. I'll stay indoors **instead**.\n\n### Gaplarni to'ldiring (2-guruh)\n\n1. Rob will **turn down** the job offer. He doesn't want it.\n2. When the weather's great all the time, we say the **climate** is pleasant.\n3. Next year, I want to **take** some courses at the college.\n4. We **no longer** live in New York. We moved to Florida.\n5. The **sea** is full of salty water.\n6. They want to leave now. Will the show **be over** soon?\n7. Did you study the **whole** book or just parts of it?\n8. We need more than two pens. Please give us **several**.\n9. Where will the meeting **take place**?\n\n### So'z birikmalari\n\n- go for a **walk** • take some **courses** • turn down **a job offer** • make up **your mind** • retire **from a career** • solve **a problem** • the great **outdoors** • freezing **weather**\n\n### Qarama-qarshi ma'noli so'zlar\n\n- turn down — **accept** • several — **few** • quiet — **noisy** • be over — **begin** • further — **nearer** • dangerous — **safe** • freezing — **hot** • low — **high** • plenty — **not enough** • problem — **solution**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "unpleasant", "uz": "yoqimsiz"},
+        {"en": "education", "uz": "ta'lim"},
+        {"en": "builder", "uz": "quruvchi"},
+        {"en": "hunting", "uz": "ov qilish"},
+        {"en": "slippery", "uz": "sirpanchiq"},
+        {"en": "instead", "uz": "buning o'rniga"},
+        {"en": "solution", "uz": "yechim"},
+        {"en": "outdoors", "uz": "ochiq havoda"},
+        {"en": "diploma", "uz": "attestat"},
+        {"en": "weapon", "uz": "qurol"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading review: Word clues and Maria Montessori\n\n### Ma'noni ipuchlardan toping\n\n1. Ann **volunteers** twice a week without pay to help her son's teacher. → *To volunteer means to work for no money.*\n2. I don't want to live in a **metropolis** that is big, noisy, and crowded with too many cars, trains, and people. → *A metropolis is a big city.*\n3. Let's go to the **firing range** after work to get ready to go hunting in a week. → *A firing range is a place to practice shooting a gun.*\n4. Henry wasn't happy with his **income**, so he wanted to change jobs to get more money. → *An income is the money you receive for working.*\n\n### Maria Montessori: an Italian educator\n\n**1.** Maria Montessori was a doctor and educator in Italy almost 100 years ago. In 1907, she started a different kind of school for children in a poor neighborhood near Rome. The school was called The Children's House. The school became very famous quickly because the children learned so much in a short time. Professionals came from all over the world to watch her classes and teachers. By 1915, more than a hundred Montessori schools opened in countries around the world, most in the USA.\n\n**2.** At first, there were many Montessori schools in the USA. Then in 1914, two famous professionals in American education said that Dr. Montessori's schools were not good. After that, most of them closed. Today, there are again many Montessori schools in the USA because parents now think that they are very good. Most of them are private schools, and parents have to pay to send their children there. These schools give a choice to parents who want a different kind of school for their child.\n\n**3.** What is so different about Montessori schools? Dr. Montessori had a new way of thinking about children and education. She believed that children love to learn if the teacher gives them choices about what to learn and when to learn it. The teacher is supposed to watch carefully to see when a child is ready to learn something new. Then the teacher has to give the child the right tools and the right instructions. This kind of education follows the idea that teaching should take place only when a child is ready to learn, not when the school schedule says it's time to teach something.\n\n**Topic:** Maria Montessori va uning maktablari. **Main idea:** Montessori bolalarga tanlov beradigan yangi ta'lim usulini yaratdi va uning maktablari butun dunyoga tarqaldi."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "If it rains this weekend, I will stay home.",
+        "We no longer live in New York.",
+        "He said that the bedrooms were upstairs.",
+        "Sara drives faster than Bill does.",
+        "I used to live in the country.",
+        "They have not made a decision yet."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Choose one paragraph about Maria Montessori and summarize it orally for a partner in 3-4 sentences. Then answer: Would you like to send your child to a Montessori school? Why or why not? Maria Montessori haqidagi bir paragrafni tanlab, sherigingizga 3-4 gapda qisqacha so'zlab bering, so'ng o'z fikringizni ayting.",
+      "reference": "Maria Montessori was an Italian doctor and educator. In 1907, she started a school called The Children's House near Rome. It became famous quickly because the children learned so much in a short time, and by 1915 more than a hundred Montessori schools had opened around the world. I would like to send my child to a Montessori school because children can choose what they want to learn."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short text (8-10 sentences) about a big change in your life. Use: one conditional sentence with if, one present perfect sentence with for or since, one sentence with used to or would, one sentence with so or or, and one -ed or -ing adjective. Hayotingizdagi katta o'zgarish haqida 8-10 gap yozing va Book 12 ning barcha asosiy grammatik qoliplaridan foydalaning."
+    }
+  ],
+  "vocab": [
+    {"term": "expect to", "translation": "kutmoq, niyat qilmoq", "transcription": "/ɪkˈspekt tuː/", "example": "Lt Dunn expects to travel to Egypt next week."},
+    {"term": "remain", "translation": "qolmoq", "transcription": "/rɪˈmeɪn/", "example": "Linda wants to remain here until the summer."},
+    {"term": "except", "translation": "dan tashqari", "transcription": "/ɪkˈsept/", "example": "Everyone is here except Mary. She's sick."},
+    {"term": "none", "translation": "hech biri", "transcription": "/nʌn/", "example": "None of those books are his."},
+    {"term": "be over", "translation": "tugamoq", "transcription": "/biː ˈoʊvər/", "example": "They want to leave now. Will the show be over soon?"},
+    {"term": "take place", "translation": "bo'lib o'tmoq", "transcription": "/teɪk pleɪs/", "example": "Where will the meeting take place?"},
+    {"term": "turn down", "translation": "rad etmoq", "transcription": "/tɜːrn daʊn/", "example": "Rob will turn down the job offer."},
+    {"term": "make up one's mind", "translation": "qaror qilmoq", "transcription": "/meɪk ʌp wʌnz maɪnd/", "example": "Do you know what you want? Did you make up your mind?"},
+    {"term": "no longer", "translation": "endi emas", "transcription": "/noʊ ˈlɔːŋɡər/", "example": "We no longer live in New York."},
+    {"term": "instead", "translation": "buning o'rniga", "transcription": "/ɪnˈsted/", "example": "It's too hot outdoors. I'll stay indoors instead."},
+    {"term": "several", "translation": "bir nechta", "transcription": "/ˈsevrəl/", "example": "We need more than two pens. Please give us several."},
+    {"term": "whole", "translation": "butun", "transcription": "/hoʊl/", "example": "Did you study the whole book or just parts of it?"},
+    {"term": "slippery", "translation": "sirpanchiq", "transcription": "/ˈslɪpəri/", "example": "Pete slipped on the icy road and fell."},
+    {"term": "humid", "translation": "nam, dim", "transcription": "/ˈhjuːmɪd/", "example": "This hot afternoon is humid because it rained this morning."},
+    {"term": "solution", "translation": "yechim", "transcription": "/səˈluːʃən/", "example": "The solution to the problem is confusing to me."},
+    {"term": "income", "translation": "daromad", "transcription": "/ˈɪnkʌm/", "example": "An income is the money you receive for working."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Bill: Where do you live now? Tim: In Chicago. ___ there for a year.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I've lived"},
+          {"id": "b", "text": "I live"},
+          {"id": "c", "text": "I'm living"},
+          {"id": "d", "text": "I lived"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"For a year\" hozirgacha davom etayotgan davrni bildiradi, shuning uchun present perfect kerak.",
+      "topic_tag": "present-perfect"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "If ___ time to travel this summer, where will you go?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "have you"},
+          {"id": "b", "text": "you have"},
+          {"id": "c", "text": "you will have"},
+          {"id": "d", "text": "will you have"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "If-gap so'roq shaklida emas, oddiy tartibda va hozirgi zamonda bo'ladi: if you have.",
+      "topic_tag": "conditional"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Further\" can mean both \"farther\" and \"more\".",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Further ham \"uzoqroq\", ham \"ko'proq, qo'shimcha\" ma'nosini beradi: I want further instructions.",
+      "topic_tag": "comparative-adverbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use for or since.",
+      "payload": {
+        "text_template": "Kevin has worked at the post office ___ more than 20 years, and Betty has had her house ___ 2003.",
+        "blanks": [
+          {"id": 1, "accepted": ["for"], "case_sensitive": false},
+          {"id": 2, "accepted": ["since"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "for + davr (20 years), since + vaqt nuqtasi (2003).",
+      "topic_tag": "for-since"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "turn down", "right": "accept"},
+          {"left": "quiet", "right": "noisy"},
+          {"left": "dangerous", "right": "safe"},
+          {"left": "freezing", "right": "hot"},
+          {"left": "problem", "right": "solution"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar takrorlash darsidagi qarama-qarshi so'zlar mashqidan olingan.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make reported speech.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Alice"},
+          {"id": "w2", "text": "said"},
+          {"id": "w3", "text": "that"},
+          {"id": "w4", "text": "the bedrooms"},
+          {"id": "w5", "text": "were"},
+          {"id": "w6", "text": "upstairs"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "O'zga gapda \"are\" fe'li \"were\" ga aylanadi: said that the bedrooms were upstairs.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Choose the correct adjective form (excite / bore).",
+      "payload": {
+        "text_template": "Emma was ___ about Dan's ideas for the party, but the movie on the TV was ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["excited"], "case_sensitive": false},
+          {"id": 2, "accepted": ["boring"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Odam his qiladi — excited (-ed); narsa his uyg'otadi — boring (-ing).",
+      "topic_tag": "ed-ing-adjectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "They haven't called my name ___.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "no longer"},
+          {"id": "b", "text": "instead"},
+          {"id": "c", "text": "yet"},
+          {"id": "d", "text": "still"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Inkor gapda kelajakda kutilayotgan ish uchun \"yet\" ishlatiladi va gap oxirida turadi.",
+      "topic_tag": "adverbs-of-time"
+    }
+  ]
+}

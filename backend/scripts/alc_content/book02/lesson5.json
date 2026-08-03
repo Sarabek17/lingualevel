@@ -1,0 +1,205 @@
+{
+  "book": 2,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — 2-kitob takrorlash darsi\n\nBu nazorat darsida 1–4 darslarda o'rgangan barcha mavzularni takrorlaysiz:\n\n- **Family** — oila a'zolari va ularning munosabatlari\n- **Adjectives** — sifatlar va ularning zidlari, *or* bilan savollar\n- **Numbers** — 101 dan 1,000,000 gacha, dollar va sentlar\n- **Food and drinks** — ovqat, ichimlik, ovqatlanish vaqtlari\n- **Buildings** — bazadagi binolar\n- **Grammar** — Present Progressive; *Who / What / Where / Whose* savollari; *and* bilan gaplarni birlashtirish\n\nHar bo'limni diqqat bilan ko'rib chiqing, keyin test savollariga o'ting."
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Family — Oila\n\nOila daraxtingizni tuzing: har bir a'zoning ismi va sizga kimligini yozing (*father, mother, brother, sister, son, daughter, husband, wife*).\n\nOilangizda nechta erkak, ayol va bola borligini ayting:\n- **Three men are in my family.**\n- Two women are in my family.\n- Four children are in my family.\n\nEsda tuting — noqonuniy ko'plik shakllari: *man → men, woman → women, child → children, person → people*."
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Opposites and *or* Questions — Zid so'zlar va *or* savollari\n\n**Zid so'zlar:**\n- inside — outside\n- hot — cold\n- different — same\n- sick — well\n- young — old\n- happy — sad\n- small — big\n- husband — wife\n- correct — wrong\n- right — wrong\n\n**Bu so'zlardan *or* bilan savol tuzing:**\n- Are you young **or** old?\n- Is the classroom hot **or** cold?\n- Is your answer correct **or** wrong?\n- Is your family big **or** small?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "hot", "uz": "issiq"},
+        {"en": "cold", "uz": "sovuq"},
+        {"en": "sick", "uz": "kasal"},
+        {"en": "well", "uz": "sog'lom"},
+        {"en": "same", "uz": "bir xil"},
+        {"en": "different", "uz": "boshqacha"},
+        {"en": "inside", "uz": "ichkarida"},
+        {"en": "outside", "uz": "tashqarida"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Numbers — Raqamlar\n\nSo'z bilan yozilgan raqamlarni raqamga aylantiring:\n\n- four hundred and sixty thousand — 460,000\n- three hundred and fifteen thousand — 315,000\n- two hundred and seventy-five thousand — 275,000\n- one hundred and fifty — 150\n- two hundred thousand — 200,000\n- three hundred and fifty — 350\n- thirteen thousand — 13,000\n- one hundred and eighty thousand — 180,000\n- five thousand — 5,000\n- four hundred and twenty thousand — 420,000\n- nineteen thousand — 19,000\n- four hundred and ninety thousand — 490,000"
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Food, Drinks, Buildings — Ovqat, ichimlik, binolar\n\nSo'zlarni to'g'ri guruhga ajrating:\n\n- **BUILDING:** dispensary, commissary, BX, library, hospital, dining hall\n- **FOOD:** fish, breakfast items, fruit, rice, beef, salad\n- **DRINK:** water, milk, coffee, tea, juice\n- **FAMILY:** sister, brother, mother, husband, father, son, wife, daughter\n- **MEAL:** breakfast, lunch, dinner\n\nBir necha so'z bir nechta guruhga tushishi mumkin — masalan, *breakfast* ham MEAL, ham FOOD bo'lishi mumkin."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "library", "uz": "kutubxona"},
+        {"en": "hospital", "uz": "kasalxona"},
+        {"en": "coffee", "uz": "qahva"},
+        {"en": "daughter", "uz": "qiz (farzand)"},
+        {"en": "breakfast", "uz": "nonushta"},
+        {"en": "money", "uz": "pul"},
+        {"en": "hungry", "uz": "och"},
+        {"en": "wrong", "uz": "noto'g'ri"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Combining with *and* — *and* bilan birlashtirish\n\nIkki gapni bitta qiling:\n\n- Liz is a barber. Bill's a barber, too. → **Liz and Bill are barbers.**\n- Mark's a cook. Rita's a cook, too. → **Mark and Rita are cooks.**\n- Joe's a mechanic. Sue's a mechanic, too. → **Joe and Sue are mechanics.**\n\nVaqt va harakatni ham birlashtirish mumkin:\n\n- It's 7:00. Tom's eating breakfast in the mess hall. → **It's 7:00, and he's eating breakfast in the mess hall.**\n- It's 10 o'clock. Bob's studying in the library. → It's 10 o'clock, and he's studying in the library.\n- It's 9 o'clock. We're studying English in our barracks. → It's 9 o'clock, and we're studying English in our barracks."
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: *Whose*, *Where*, *What* — Savollar\n\n**Whose (kimniki):**\n- Those are your books. (teacher) → Whose books are these? — Those are our teacher's books.\n- That's my pencil. (Anne) → Whose pencil is that? — It's Anne's pencil.\n- This is our classroom. (Mr. Martin) → Whose classroom is this? — It's Mr. Martin's classroom.\n\n**Where + What (dialog namunasi):**\n\n**S1:** Where are they?\n**S2:** They're in the mess hall.\n**S1:** What are they doing?\n**S2:** They're eating."
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Intonation — Ohang\n\nSherigingiz bilan dialoglarni ohangiga rioya qilib o'qing. Savolda ovoz ko'tariladi ↗, javobda tushadi ↘.\n\n**Joe:** Is this your money?\n**Bill:** No, it isn't.\n**Joe:** Whose money is it?\n**Bill:** It's Bob's.\n\n**Bob:** Ms. Adams, this is my friend, Zack.\n**Ms. Adams:** How are you, Zack?\n**Zack:** Fine, thanks. How are you?\n\n**Ms. Carson:** Ms. Jones, what's your phone number?\n**Ms. Jones:** It's 506-3660."
+    },
+    {
+      "type": "text",
+      "md": "## Review 8: Stress Patterns — Urg'u qoliplari\n\nSo'zlarni urg'u qolipiga qarab guruhlang:\n\n- 1 bo'g'in: *boy, shave, friend*\n- 2 bo'g'in, urg'u birinchida: *AN-gry, CLASS-room, OR-ange*\n- 2 bo'g'in, urg'u ikkinchida: *be-LONG, to-DAY, B-X*\n- 3 bo'g'in, urg'u birinchida: *AL-pha-bet, HOS-pi-tal, LI-brar-y, DIN-ing hall*\n- 3 bo'g'in, urg'u ikkinchida: *ba-NA-na, me-CHAN-ic*\n- 3 bo'g'in, urg'u oxirida: *af-ter-NOON, sev-en-TEEN*"
+    },
+    {
+      "type": "audio",
+      "file": "page 106, Ex u.mp3",
+      "transcript": "Listen and choose the stress pattern of the word you hear. Words: angry, boy, belong, BX, shave, orange, alphabet, dining hall, afternoon, hospital, library, banana, orange juice, mechanic, seventeen."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Liz and Bill are barbers.",
+        "They are eating in the mess hall.",
+        "Whose books are these?",
+        "It is time for lunch now.",
+        "Where is Jennifer going?"
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Look at a picture of people and ask two questions with Where and What, then answer them. Rasmga qarab Where va What bilan ikkita savol bering va javob bering.",
+      "reference": "S1: Where are they? S2: They're in the mess hall. S1: What are they doing? S2: They're eating."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write short answers about yourself: Where do you study? What do you eat for breakfast? Where do you eat lunch? What do you drink for lunch? O'zingiz haqingizda qisqa javoblar yozing (masalan: In the library.)."
+    }
+  ],
+  "vocab": [
+    {"term": "family", "translation": "oila", "transcription": "/ˈfæməli/", "example": "Three men are in my family."},
+    {"term": "husband", "translation": "er, turmush o'rtoq", "transcription": "/ˈhʌzbənd/", "example": "The opposite of husband is wife."},
+    {"term": "wife", "translation": "xotin, rafiqa", "transcription": "/waɪf/", "example": "This is my wife."},
+    {"term": "daughter", "translation": "qiz (farzand)", "transcription": "/ˈdɔːtər/", "example": "My daughter's name is Sarah."},
+    {"term": "children", "translation": "bolalar", "transcription": "/ˈtʃɪldrən/", "example": "Four children are in my family."},
+    {"term": "hot", "translation": "issiq", "transcription": "/hɑːt/", "example": "Is the classroom hot or cold?"},
+    {"term": "cold", "translation": "sovuq", "transcription": "/koʊld/", "example": "I'm cold. Let's go inside."},
+    {"term": "same", "translation": "bir xil", "transcription": "/seɪm/", "example": "They look the same."},
+    {"term": "different", "translation": "boshqacha, har xil", "transcription": "/ˈdɪfrənt/", "example": "No, they're different."},
+    {"term": "correct", "translation": "to'g'ri", "transcription": "/kəˈrekt/", "example": "Is your answer correct?"},
+    {"term": "wrong", "translation": "noto'g'ri", "transcription": "/rɔːŋ/", "example": "No, that's wrong."},
+    {"term": "inside", "translation": "ichkarida", "transcription": "/ɪnˈsaɪd/", "example": "It's inside Room 219."},
+    {"term": "outside", "translation": "tashqarida", "transcription": "/ˌaʊtˈsaɪd/", "example": "People are outside at the bus stop."},
+    {"term": "library", "translation": "kutubxona", "transcription": "/ˈlaɪbreri/", "example": "I study in the library."},
+    {"term": "hospital", "translation": "kasalxona", "transcription": "/ˈhɑːspɪtl/", "example": "Doctors are at the hospital."},
+    {"term": "commissary", "translation": "oziq-ovqat do'koni (bazada)", "transcription": "/ˈkɑːməseri/", "example": "We buy food at the commissary."},
+    {"term": "breakfast", "translation": "nonushta", "transcription": "/ˈbrekfəst/", "example": "What do you eat for breakfast?"},
+    {"term": "juice", "translation": "sharbat", "transcription": "/dʒuːs/", "example": "Orange juice is a drink."},
+    {"term": "money", "translation": "pul", "transcription": "/ˈmʌni/", "example": "Is this your money?"},
+    {"term": "million", "translation": "million", "transcription": "/ˈmɪljən/", "example": "1,000,000 is one million."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "It's 12:00. Is Joe eating lunch?",
+      "payload": {"options": [{"id": "a", "text": "Yes, he is."}, {"id": "b", "text": "Yes, he isn't."}, {"id": "c", "text": "No, they aren't."}, {"id": "d", "text": "Yes, they are."}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "\"Is Joe...?\" savoliga qisqa javob: Yes, he is.",
+      "topic_tag": "present-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "A: What are they doing? B: They're ___.",
+      "payload": {"options": [{"id": "a", "text": "study"}, {"id": "b", "text": "tired"}, {"id": "c", "text": "talking"}, {"id": "d", "text": "pilots"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "\"What are they doing?\" savoliga -ing shaklidagi fe'l bilan javob beriladi: They're talking.",
+      "topic_tag": "present-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "215,000 — choose the correct words.",
+      "payload": {"options": [{"id": "a", "text": "two thousand and fifteen"}, {"id": "b", "text": "two hundred thousand and fifteen"}, {"id": "c", "text": "two hundred and fifteen thousand"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "215,000 = two hundred and fifteen thousand.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct preposition.",
+      "payload": {"text_template": "The clock is ___ the wall.", "blanks": [{"id": 1, "accepted": ["on"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Devordagi narsalar uchun \"on the wall\" ishlatiladi.",
+      "topic_tag": "location"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question word.",
+      "payload": {"text_template": "A: ___ is Sue studying? B: In her room.", "blanks": [{"id": 1, "accepted": ["Where", "where"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "Javob joyni bildiryapti (In her room), demak savol \"Where\" bilan.",
+      "topic_tag": "where-questions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Liz is a barber. Bill's a barber, too.\" can be combined as \"Liz and Bill are barbers.\"",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: ikki ega \"and\" bilan birlashganda fe'l \"are\" va ot ko'plikda bo'ladi.",
+      "topic_tag": "and-combining"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the words with their opposites.",
+      "payload": {"pairs": [{"left": "inside", "right": "outside"}, {"left": "sick", "right": "well"}, {"left": "correct", "right": "wrong"}, {"left": "husband", "right": "wife"}, {"left": "big", "right": "small"}]},
+      "points": 1,
+      "explanation": "Zid ma'noli so'zlar juftligi.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {"items": [{"id": "w1", "text": "Whose"}, {"id": "w2", "text": "books"}, {"id": "w3", "text": "are"}, {"id": "w4", "text": "these?"}], "correct_order": ["w1", "w2", "w3", "w4"]},
+      "points": 1,
+      "explanation": "Whose + ko'plik ot + are + these: Whose books are these?",
+      "topic_tag": "possession"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "A: Whose classroom is this? B: It's ___.",
+      "payload": {"options": [{"id": "a", "text": "in the building"}, {"id": "b", "text": "Mr. Johnson"}, {"id": "c", "text": "studying"}, {"id": "d", "text": "our classroom"}], "correct_option_ids": ["d"]},
+      "points": 1,
+      "explanation": "\"Whose\" savoliga egalik bilan javob beriladi: It's our classroom.",
+      "topic_tag": "possession"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Tom's a pilot, ___ Steve's a mechanic.",
+      "payload": {"options": [{"id": "a", "text": "or"}, {"id": "b", "text": "and"}, {"id": "c", "text": "who"}, {"id": "d", "text": "are"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "Ikki darak gapni bog'lash uchun \"and\" ishlatiladi.",
+      "topic_tag": "and-combining"
+    }
+  ]
+}

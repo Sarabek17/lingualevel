@@ -1,0 +1,227 @@
+{
+  "book": 7,
+  "lesson": 1,
+  "title": "Shapes and Lines",
+  "title_uz": "Shakllar va chiziqlar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Shapes and Lines\n\nBu darsda geometrik shakllar (doira, kvadrat, uchburchak) va chiziqlar haqida gaplashishni, narsalarni solishtirish va tasvirlashni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **shapes** and **lines**\n- **compare** things that are alike and **contrast** things that are different\n- use *one ... the other* and *both*\n- put adjectives in front of nouns\n- **describe** people, places, and things"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Talking about shapes\n\nJim Smit — matematika o'qituvchisi. U shakllarni chizadi va ularni qanday yasashni tushuntiradi. Matnni o'qing.\n\nJim Smith is a teacher. He teaches **mathematics**. Mathematicians study numbers and **shapes**. A shape is a drawing made of **lines**. Jim draws a shape on the board and **describes** the lines he has to draw to make it.\n\n- Look at these three shapes. Each of the shapes has three **sides**. A shape with three sides is called a **triangle**.\n- Here are two shapes. Each one has four sides. Both shapes are **rectangles**, but they don't look the same.\n- Let's **compare** them. The shape on the right is a **square** because all its sides are the same. The other shape is not a square. It's a rectangle.\n- Rectangles must have four **straight** sides and four angles. All the angles must be ninety degrees (90°).\n- The last shape is a **circle**. It is **round** like a ball, but it's flat. You draw a circle with only one line. The line of a circle is **curved**, not straight.\n\n**Asking about shapes:**\n\n**Student 1:** What's this shape called?\n**Student 2:** It's called a circle. It's a large circle.\n\n**Student 1:** What are these called? How many are there?\n**Student 2:** They're circles. There are five small circles."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "circle", "uz": "doira"},
+        {"en": "square", "uz": "kvadrat"},
+        {"en": "triangle", "uz": "uchburchak"},
+        {"en": "rectangle", "uz": "to'rtburchak"},
+        {"en": "line", "uz": "chiziq"},
+        {"en": "shape", "uz": "shakl"},
+        {"en": "side", "uz": "tomon"},
+        {"en": "edge", "uz": "chet, qirra"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Comparing and contrasting lines and shapes\n\nMatnda shakllarni solishtirish (comparing) va farqlash (contrasting) qanday bo'lishini ko'rasiz.\n\nJim Smith is a very good mathematician. He's also a very good teacher. When Jim talks about mathematics, the students sit on the **edge** of their chairs. They listen to every word.\n\nFirst, he draws the shapes. Then, he describes them. Finally, he compares the shapes to other shapes.\n\nHe shows that some shapes are **alike**. For example, he draws a square and a rectangle and compares them. **Both** shapes are rectangles, but not all rectangles are squares. Both have four sides and four right angles (90°), but a square must have four sides that are the same.\n\nThen he draws a rectangle and a circle. He contrasts them and explains how they are **different**. The first is made of four straight lines, and it has four sides. The **other** shape is round. It is made with one curved line. That line is the outside edge of the circle.\n\nJim's students don't make **mistakes** because they learn well. All of Jim's students like **math** a lot, so Jim likes his **job** as a math teacher, too."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: One ... the other / Both\n\nIkkita narsani farqlash uchun *one ... the other*, o'xshashligini aytish uchun *both* ishlatiladi.\n\n**Contrasting two things that are different:**\n\n- One ship is new. **The other** ship is old.\n- One boy is sad. **The other** boy is happy.\n- Sam had two sandwiches. He ate one sandwich. He didn't eat **the other one**.\n- Tom has two books. One is a language book. **The other** book is a math book.\n\n**Comparing two things that are alike:**\n\n- Marilyn has two brothers. One brother is a cook. The other brother is a cook, too. **Both** brothers are cooks.\n- This restaurant is crowded. The restaurant next to it is also crowded. **Both** restaurants are crowded.\n- We visited Los Angeles and Chicago. We flew to **both** cities."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Opposites\n\nQarama-qarshi ma'noli so'zlar — *opposites*. Quyidagi juftliklarni yodlab oling.\n\n- **long** — **short** (Short is the opposite of long.)\n- **wide** — **narrow** (Wilshire Boulevard is a very wide street. Water Street is a narrow one-way street.)\n- **top** — **bottom** (Rudy sleeps in the bottom bed, and Max sleeps in the one on top.)\n- **fast** — **slow** (Jim can fly his jet 600 miles an hour. His plane is fast. Walking is slow.)\n- **strong** — **weak** (Marjorie made her tea with 4 tea bags. It's strong. Stephen's tea is weak.)\n- **big / large** — **small / little**\n- **right** — **wrong**\n- **up** — **down**\n\nTwo things can be **alike** (the same color, the same size) but still **different**. For example, two belts are alike because both are brown and 32 inches long, but one belt is wide and the other belt is narrow."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "circle", "uz": "doira"},
+        {"en": "square", "uz": "kvadrat"},
+        {"en": "triangle", "uz": "uchburchak"},
+        {"en": "narrow", "uz": "tor"},
+        {"en": "wide", "uz": "keng"},
+        {"en": "straight", "uz": "to'g'ri (chiziq)"},
+        {"en": "edge", "uz": "chet, qirra"},
+        {"en": "opposite", "uz": "qarama-qarshi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Placing adjectives in front of nouns\n\nSifat inglizchada otdan OLDIN keladi: *a large package*, *a fast car*.\n\n**Tom:** Hi, Tim. The mailman was here. He left a package. It's large.\n**Tim:** Did you say that the mailman brought **a large package** for me?\n**Tom:** That's right. It's **a big box**. It has your name on it.\n**Tim:** Well, that's **fast delivery**. I ordered it two days ago. It's my **new computer**.\n\nThree sentences can become one:\n\n- The man is old. He got off the bus. It was crowded. → **The old man got off the crowded bus.**\n- The pilot was young. He drives a car. The car is fast. → **The young pilot drives a fast car.**\n- The boy was strong. He moved the TV. It was large. → **The strong boy moved the large TV.**"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "A shape with three sides is a triangle.",
+        "The line of a circle is curved.",
+        "Both brothers are cooks.",
+        "The old man got off the crowded bus.",
+        "Short is the opposite of long.",
+        "The other belt is narrow."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Pronoun references\n\nOlmosh (pronoun) oldingi gapdagi otga ishora qiladi. Birlik olmosh — birlik otga, ko'plik olmosh — ko'plik otga.\n\n- A man walked into the library. **He** was looking for a book. (He = the man)\n- Mrs. Smith went to the drugstore. **She** was looking for shampoo. (She = Mrs. Smith)\n- Two soldiers went to the hospital. **They** needed a doctor. (They = the soldiers)\n- Alice's new umbrella didn't help her. **It** was at home. (It = the umbrella)\n\n**Reading tip — thought groups:** matnni so'zma-so'z emas, ma'noli guruhlar bilan o'qing. Read each group of words at a glance and move your eyes to the next line as quickly as possible. This will help you read faster."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Describing people, places, and things\n\nOdamlarni tasvirlashda ikki savol farqlanadi: *What does he look like?* (tashqi ko'rinishi) va *What is he like?* (fe'l-atvori).\n\n**Student 1:** Who's your mathematics teacher?\n**Student 2:** I have Mr. Smith for math. I like him.\n**Student 1:** I don't know Mr. Smith. What does he look like?\n**Student 2:** He's very tall. He has blue eyes and brown hair. It's very short. He always wears a suit, white shirt, and tie when he teaches.\n**Student 1:** Oh, yes. I usually see him in the dining hall at lunch. What's he like?\n**Student 2:** He's very nice. He smiles a lot, and he takes his time to teach us well.\n\n**Describing a place:**\n\n**Steve:** You're from Houston. I'm going there. Tell me what it's like.\n**David:** It's very green because it has many trees. It also has lots of tall buildings. It's crowded, too.\n**Steve:** What's the weather like?\n**David:** Hot! But you can swim in the ocean to cool off."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Describe your teacher or a friend. Say what he or she looks like (tall/short, hair, eyes, clothes) and what he or she is like (nice, funny, serious). O'qituvchingiz yoki do'stingizni og'zaki tasvirlab bering: tashqi ko'rinishi va fe'l-atvori haqida 4-5 gap ayting.",
+      "reference": "My teacher is very tall. He has blue eyes and short brown hair. He always wears a suit and tie. He's very nice. He smiles a lot, and he gives us lots of time to ask questions."
+    },
+    {
+      "type": "writing",
+      "prompt": "Look at a picture of a room or a street. Write a short description (5-6 sentences). Use shapes, sizes, and opposites: big/little, wide/narrow, top/bottom, one ... the other, both. Rasmni tanlab, undagi narsalarni yozma tasvirlab bering — sifatlarni ot oldiga qo'yishni unutmang."
+    }
+  ],
+  "vocab": [
+    {"term": "shape", "translation": "shakl", "transcription": "/ʃeɪp/", "example": "A shape is a drawing made of lines."},
+    {"term": "line", "translation": "chiziq", "transcription": "/laɪn/", "example": "You draw a circle with only one line."},
+    {"term": "circle", "translation": "doira", "transcription": "/ˈsɜːrkəl/", "example": "The line of a circle is curved, not straight."},
+    {"term": "square", "translation": "kvadrat", "transcription": "/skwer/", "example": "A square must have four sides that are the same."},
+    {"term": "rectangle", "translation": "to'rtburchak", "transcription": "/ˈrektæŋɡəl/", "example": "Rectangles must have four straight sides and four angles."},
+    {"term": "triangle", "translation": "uchburchak", "transcription": "/ˈtraɪæŋɡəl/", "example": "A shape with three sides is called a triangle."},
+    {"term": "side", "translation": "tomon", "transcription": "/saɪd/", "example": "Each of the shapes has three sides."},
+    {"term": "edge", "translation": "chet, qirra", "transcription": "/edʒ/", "example": "One student left her book on the edge of her chair."},
+    {"term": "top", "translation": "yuqori qism, ust", "transcription": "/tɑːp/", "example": "The belt on top is a narrow belt."},
+    {"term": "bottom", "translation": "past qism, tag", "transcription": "/ˈbɑːtəm/", "example": "Rudy sleeps in the bottom bed."},
+    {"term": "curved", "translation": "egri", "transcription": "/kɜːrvd/", "example": "The line of a circle is curved."},
+    {"term": "straight", "translation": "to'g'ri", "transcription": "/streɪt/", "example": "A rectangle has four straight sides."},
+    {"term": "wide", "translation": "keng", "transcription": "/waɪd/", "example": "Wilshire Boulevard is a very wide street."},
+    {"term": "narrow", "translation": "tor", "transcription": "/ˈnæroʊ/", "example": "Water Street is a narrow one-way street."},
+    {"term": "strong", "translation": "kuchli", "transcription": "/strɔːŋ/", "example": "Marjorie's tea is strong."},
+    {"term": "weak", "translation": "kuchsiz", "transcription": "/wiːk/", "example": "Stephen's tea is weak."},
+    {"term": "compare", "translation": "solishtirmoq", "transcription": "/kəmˈper/", "example": "Let's compare these two shapes."},
+    {"term": "describe", "translation": "tasvirlamoq", "transcription": "/dɪˈskraɪb/", "example": "Describe your teacher."},
+    {"term": "opposite", "translation": "qarama-qarshi, zid", "transcription": "/ˈɑːpəzɪt/", "example": "Short is the opposite of long."},
+    {"term": "mistake", "translation": "xato", "transcription": "/mɪˈsteɪk/", "example": "They don't make mistakes because they learn well."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "A shape with three sides is called a ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "triangle"},
+          {"id": "b", "text": "square"},
+          {"id": "c", "text": "circle"},
+          {"id": "d", "text": "rectangle"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Uch tomonli shakl — triangle (uchburchak) deb ataladi.",
+      "topic_tag": "shapes"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The line of a circle is straight.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Doira chizig'i to'g'ri emas, egri (curved) bo'ladi.",
+      "topic_tag": "shapes"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank.",
+      "payload": {
+        "text_template": "Tom has two books. One is a language book. The ___ book is a math book.",
+        "blanks": [{"id": 1, "accepted": ["other"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ikkinchi narsa haqida gapirganda \"the other\" ishlatiladi.",
+      "topic_tag": "one-the-other"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the opposites.",
+      "payload": {
+        "pairs": [
+          {"left": "wide", "right": "narrow"},
+          {"left": "strong", "right": "weak"},
+          {"left": "top", "right": "bottom"},
+          {"left": "fast", "right": "slow"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bular qarama-qarshi ma'noli so'zlar: keng-tor, kuchli-kuchsiz, ust-tag, tez-sekin.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "The"},
+          {"id": "w2", "text": "old"},
+          {"id": "w3", "text": "man"},
+          {"id": "w4", "text": "got"},
+          {"id": "w5", "text": "off"},
+          {"id": "w6", "text": "the"},
+          {"id": "w7", "text": "crowded bus"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Sifat otdan oldin keladi: the old man, the crowded bus.",
+      "topic_tag": "adjectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Your friend asks: \"What does your teacher look like?\" What is the best answer?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "He's very tall and has blue eyes."},
+          {"id": "b", "text": "He likes math a lot."},
+          {"id": "c", "text": "Yes, he does."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"What does ... look like?\" tashqi ko'rinish haqida so'raydi, shuning uchun bo'y va ko'z rangi haqidagi javob to'g'ri.",
+      "topic_tag": "descriptions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank.",
+      "payload": {
+        "text_template": "Marilyn has two brothers. One brother is a cook. The other brother is a cook, too. ___ brothers are cooks.",
+        "blanks": [{"id": 1, "accepted": ["Both", "both"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Ikkala narsa bir xil bo'lsa \"both\" (ikkalasi ham) ishlatiladi.",
+      "topic_tag": "both"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Alice walked to school. Her new umbrella didn't help her. It was at home. \"It\" refers to ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the school"},
+          {"id": "b", "text": "the umbrella"},
+          {"id": "c", "text": "the weather"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "\"It\" olmoshi oldingi gapdagi \"umbrella\" so'ziga ishora qiladi.",
+      "topic_tag": "pronoun-references"
+    }
+  ]
+}

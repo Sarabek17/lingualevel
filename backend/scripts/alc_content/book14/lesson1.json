@@ -1,0 +1,259 @@
+{
+  "book": 14,
+  "lesson": 1,
+  "title": "US Military Ranks and Insignia",
+  "title_uz": "AQSH harbiy unvonlari va nishonlari",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# US Military Ranks and Insignia\n\nBu darsda AQSH qurolli kuchlaridagi kasb imkoniyatlari, harbiy unvonlar (*ranks*), darajalar (*grades*) va ularning nishonlari (*insignia*) haqida gaplashamiz. Shuningdek, kelasi zamon davom fe'li va tenglikni bildiruvchi *as ... as* qurilmasini o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **career opportunities** in the armed forces\n- talk about **enlisting**, training, promotion, and retirement\n- name **officer ranks** (O-1 to O-6) and **enlisted ranks** (E-1 to E-6)\n- use the **future progressive**: *At 2 p.m. I'll be driving to Houston.*\n- use **as + adjective + as** and **as + adverb + as** to express equality\n- use **just** and **soon**\n- ask for and report a person's **name and military rank**\n- identify the **topic**, **main idea**, and **best title** of a text\n- write **summaries** and **paraphrases**"
+    },
+    {
+      "type": "text",
+      "md": "## Career Opportunities in the Armed Forces\n\nQuyida harbiy xizmatga taklif qiluvchi e'lon berilgan. Undagi so'zlar butun dars davomida takrorlanadi, shuning uchun ularni yaxshilab o'zlashtiring.\n\n**WHAT CAN THE MILITARY OFFER YOU? GREAT CAREER OPPORTUNITIES AND MORE!**\n\n- The chance to be **stationed** in the US or other countries around the world\n- Guaranteed **training** in a career field of your choice in the armed forces\n- Interesting **assignments**, excellent training, and important **duties**\n- Money to pay for your education and time to study for a higher degree\n- Opportunities for **promotion** that push you to do your best\n- Medical insurance for all **personnel** and their families\n- A chance for **retirement** which leaves you enough time for a second career\n\n*True or false?* A military career gives you a chance to have interesting assignments. — **True.** Military personnel usually live in only one place and do not travel. — **False.**"
+    },
+    {
+      "type": "text",
+      "md": "### Key words and their meanings\n\nHar bir so'zni ma'nosi bilan solishtiring — bu ta'riflar kitobdagi mashqdan olingan.\n\n- **opportunity** — a chance to do or see something\n- **armed forces** — a country's military\n- **training** — instruction to learn how to do a job\n- **duties** — the different things a worker must do on the job\n- **retirement** — the time after a person has stopped working in a certain career\n- **promotion** — a move up to a more important job or higher rank\n- **personnel** — people who work for the military or a company\n- **assignment** — work someone asks you to do or complete\n\nKo'p otlar fe'ldan yasaladi:\n\n1. assign → **assignment**\n2. promote → **promotion**\n3. serve → **service**\n4. train → **training**\n5. retire → **retirement**\n6. educate → **education**"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        { "en": "armed forces", "uz": "qurolli kuchlar" },
+        { "en": "opportunity", "uz": "imkoniyat" },
+        { "en": "promotion", "uz": "unvonda ko'tarilish" },
+        { "en": "assignment", "uz": "topshiriq, xizmat tayinlovi" },
+        { "en": "personnel", "uz": "shaxsiy tarkib, xodimlar" },
+        { "en": "insignia", "uz": "unvon nishoni" },
+        { "en": "recruit", "uz": "yangi chaqiriluvchi" },
+        { "en": "retirement", "uz": "nafaqaga chiqish" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Thinking About Enlisting in the Military (Part 1)\n\nJim bilan Alex harbiy xizmat haqida suhbatlashmoqda. Dialogni o'qing va Alexning otasi qanday martaba bosqichlarini bosib o'tganiga e'tibor bering.\n\n**Jim:** Did you see the ad in the newspaper about opportunities in the military?\n\n**Alex:** Yes, I read it this morning. I think I'm going to enlist.\n\n**Jim:** Which of the services are you thinking of?\n\n**Alex:** I'd like to join the Marine Corps, but I don't know what my dad will say. You see, he was in the air force, and he's a retired noncommissioned officer. He went into retirement two years ago after he served 20 years. I know he'd like me to join the air force.\n\n**Jim:** Oh, I see.\n\n**Alex:** Let me tell you about my dad's military career. He was a recruit at age 17 and went through basic training to become an airman. The commanders selected my dad each time he was up for promotion, so he was able to move through the ranks. About 10 years ago, he was stationed at Miller Air Force Base near here. I was about eight years old then. My dad was promoted to staff sergeant soon after we arrived. With that rank, he became an NCO. His duty station was at the local base, and we moved into town so I could go to school. Two years ago, my dad retired with the rank of master sergeant. He had a great career and appreciated the opportunities the military gave him.\n\n**Questions:** What's Alex thinking about doing? In which of the armed forces does Alex want to enlist? How long was Alex's father in the service? How did Alex's dad become a noncommissioned officer?"
+    },
+    {
+      "type": "text",
+      "md": "## Thinking About Enlisting in the Military (Part 2)\n\nSuhbat davom etadi. Bu qismda *follow-on training*, *advanced degree* va *special force* iboralariga e'tibor bering.\n\n**Jim:** Did you ever live in Germany or Japan during your dad's military career?\n\n**Alex:** Both. He was assigned to several bases in the US, too. He says his service was always interesting because he was able to change career fields a few times. Each time he changed, they stationed him in the US again and assigned him to a follow-on training base. They trained him to do new things well. He also took university classes in his free time and got an advanced degree in computer science. The military paid for all of his education. I know the air force was good for my dad, but I'd like to go into a different service. I'd like to be a Marine.\n\n**Jim:** Why's that?\n\n**Alex:** Because the Marine Corps is a special force. It's one of the smallest of the military forces. They don't accept everybody who wants to join. They give you great training. Also, Marines always arrive first in places that have problems. They get the most exciting assignments.\n\n**Jim:** Are you sure you should go into the military right out of high school? They don't promote enlisted servicemen to officer ranks. Officers need a college degree. If you study first, you'll have a better chance to be an officer.\n\n**Alex:** That's a good idea. I'll think about it."
+    },
+    {
+      "type": "text",
+      "md": "## US Military Ranks and Insignia\n\nQuyidagi matn nima uchun harbiylar formasida nishon taqishini tushuntiradi.\n\nThe US military is made up of several different armed forces. In this lesson, you will learn about the insignia of military grades that personnel in the US Army, Air Force, Navy, and Marine Corps wear on their uniforms. You'll see insignia for the officer grades **O-1 to O-6** and for the enlisted grades **E-1 to E-6**.\n\nThe insignia that soldiers, airmen, sailors, marines, and officers wear on their uniforms is made of metal or cloth and is an identification of rank. Officer insignia can be **stars**, **bars**, **leaves**, or **birds**. The insignia of enlisted personnel usually has one or more **stripes**. These stripes may be in the shape of the letter V — a shape called a **chevron**. Officers and enlisted personnel have several different uniforms, and they wear their insignia in different places on them: on the collar, shoulder boards, sleeves, or on a cap, hat, or beret.\n\nThe insignia on military uniforms allows people to quickly see which person has a higher rank and who may give orders. The military grade with its letter and number allows people to compare ranks between the different military services. Military personnel can't know everyone they see in the field, at follow-on training (FOT) bases, military academies, and universities, so the insignia tells servicemen and women how to politely greet other military personnel and how to correctly address them by rank.\n\n*Note:* stars are insignia for general officer ranks O-7 through O-10."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Future Progressive — will + BE + verb-ing\n\nBu zamon kelajakdagi ma'lum bir paytda **davom etayotgan** ish-harakatni bildiradi. O'zbekchada \"...ayotgan bo'laman\" ma'nosini beradi.\n\n**Form:** subject + *will (not)* + **be** + verb-**ing**\n\n- At 2 p.m. tomorrow, I **will be driving** to Houston.\n- At 2 p.m. tomorrow, I **'ll be studying** English.\n- What **will** you **be doing** at this time on Saturday?\n\n**Dialogs:**\n\n**Lt Lee:** Will the colonel be speaking tonight?\n\n**Lt Cox:** Yes, he will. He'll be speaking for two hours.\n\n**Bill:** Will Paul be enlisting in the navy after graduation?\n\n**Kent:** No, he won't. He'll be enlisting in the army after graduation.\n\n**Stan:** When will you be studying tonight?\n\n**Steve:** I'll be studying from 6 to 7 p.m.\n\n**Nancy:** What will your son be doing next month?\n\n**Carol:** He'll be preparing to go to college.\n\n**Practice with John's schedule:** 9:00 a.m. walk to school; 11:00 a.m. start math class; 12:30 p.m. eat lunch; 2:00 p.m. exercise at the gym; 4:30 p.m. study at the library; 7:00 p.m. eat dinner with parents.\n\n- Will John be eating dinner at 12:30 p.m.? — *No, he won't. He'll be eating lunch.*\n- Where will John be studying at 4:30 p.m.? — *He'll be studying at the library.*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        { "en": "enlist", "uz": "harbiy xizmatga yozilmoq" },
+        { "en": "serve", "uz": "xizmat qilmoq" },
+        { "en": "promote", "uz": "unvonini oshirmoq" },
+        { "en": "station", "uz": "xizmat joyiga joylashtirmoq" },
+        { "en": "train", "uz": "o'rgatmoq, tayyorlamoq" },
+        { "en": "assign", "uz": "tayinlamoq, biriktirmoq" },
+        { "en": "duty", "uz": "vazifa, burch" },
+        { "en": "grade", "uz": "daraja (harbiy toifa)" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## US Officer Ranks and Grades (O-1 to O-6)\n\nOfitser darajalari **O** harfi bilan belgilanadi. Bir xil daraja turli qo'shin turlarida boshqacha nomlanishiga e'tibor bering — ayniqsa harbiy-dengiz kuchlarida (Navy).\n\n**O-6** — Army: colonel (COL) · Air Force: colonel (Col) · Marine Corps: colonel (Col) · **Navy: captain (CAPT)**\n\n**O-5** — Army: lieutenant colonel (LTC) · Air Force: lieutenant colonel (Lt Col) · Marine Corps: lieutenant colonel (LtCol) · **Navy: commander (CDR)**\n\n**O-4** — Army, Air Force, Marine Corps: major (MAJ / Maj) · **Navy: lieutenant commander (LCDR)**\n\n**O-3** — Army, Air Force, Marine Corps: captain (CPT / Capt) · **Navy: lieutenant (LT)**\n\n**O-2** — Army: first lieutenant (1LT) · Air Force: first lieutenant (1st Lt) · Marine Corps: first lieutenant (1stLt) · **Navy: lieutenant junior grade (LTJG)**\n\n**O-1** — Army: second lieutenant (2LT) · Air Force: second lieutenant (2d Lt) · Marine Corps: second lieutenant (2ndLt) · **Navy: ensign (ENS)**\n\n**Listen and repeat:**\n\n1. An O-6 in the US Navy is a captain.\n2. An O-5 in the navy is a commander.\n3. An O-4 in the navy is a lieutenant commander.\n4. An O-3 in the navy is a lieutenant.\n5. An O-2 in the navy is a lieutenant junior grade.\n6. An O-1 in the navy is an ensign.\n\n**Ask and answer:** What's an O-6 in the US Marine Corps? — *An O-6 in the US Marine Corps is a colonel.*"
+    },
+    {
+      "type": "text",
+      "md": "## US Enlisted Ranks and Grades (E-1 to E-6)\n\nSerjantlar va safdagi xizmatchilar darajalari **E** harfi bilan belgilanadi. **NCO** — *noncommissioned officer*, ya'ni kichik komandirlar tarkibi.\n\n**E-6 (NCO)** — Army: staff sergeant (SSG) · Air Force: technical sergeant (TSgt) · Marine Corps: staff sergeant (SSgt) · Navy: petty officer first class (PO1)\n\n**E-5 (NCO)** — Army: sergeant (SGT) · Air Force: staff sergeant (SSgt) · Marine Corps: sergeant (Sgt) · Navy: petty officer second class (PO2)\n\n**E-4** — Army: corporal (CPL) / specialist (SPC) · Air Force: senior airman (SrA) · Marine Corps: corporal (Cpl) · Navy: petty officer third class (PO3)\n\n**E-3** — Army: private first class (PFC) · Air Force: airman first class (A1C) · Marine Corps: lance corporal (LCpl) · Navy: seaman (SN)\n\n**E-2** — Army: private E-2 (PV2) · Air Force: airman (Amn) · Marine Corps: private first class (PFC) · Navy: seaman apprentice (SA)\n\n**E-1 (no insignia)** — Army: private E-1 (PV1) · Air Force: airman basic (AB) · Marine Corps: private (Pvt) · Navy: seaman recruit (SR)\n\n**Proper address:** an airman basic, an airman, and an airman first class are all addressed as *\"Airman (Jones)\"*; a private first class is addressed as *\"Private (Jones)\"*; a technical sergeant is addressed as *\"Sergeant (Jones)\"*.\n\n**Navy ranks from lowest to highest:** seaman recruit (E-1) → seaman apprentice (E-2) → seaman (E-3) → petty officer 3rd class (E-4) → petty officer 2nd class (E-5) → petty officer 1st class (E-6); ensign (O-1) → lieutenant junior grade (O-2) → lieutenant (O-3) → lieutenant commander (O-4) → commander (O-5) → captain (O-6)."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking For and Reporting Military Identification\n\nTelefon suhbatlarida harbiylar avval unvoni va familiyasini aytadi. Quyidagi namunalarni sherigingiz bilan mashq qiling.\n\n**Dialog 1 (US Air Force)**\n\n**SSgt White:** Good morning, Staff Sergeant White speaking. How may I help you?\n\n**Caller:** I'd like to speak to Major Jones.\n\n**SSgt White:** May I ask who's calling, please?\n\n**Caller:** This is Major King at the Air Force Academy.\n\n**SSgt White:** Please hold, sir. I'll see if he's available.\n\n**Dialog 2 (US Navy)**\n\n**PO3 Robertson:** Good afternoon. This is Petty Officer Robertson in the ship's library. Can I help you?\n\n**Caller:** This is Chief Jones, ship dispensary. I'd like to speak to Petty Officer Richards.\n\n**PO3 Robertson:** Please hold, sir. I'll find out if she's available.\n\n**Dialog 3 (US Army)**\n\n**SGT Woods:** Good evening, Brooks Hospital, Sergeant Woods speaking. May I help you, sir or ma'am?\n\n**Caller:** May I speak to Captain Miller? This is Captain Kane calling from Fort Sam Houston.\n\n**SGT Woods:** I'm sorry, but he's not available at this time, ma'am. Would you like to leave a message?\n\n**Useful phrases:** *I need your full name and rank. My name is Greg Miller, and I'm a lieutenant in the Navy. This is Lieutenant Miller.*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Expressing Equality with *as ... as*\n\n### as + adjective + as\n\nIkki narsa biror xususiyat bo'yicha **teng** bo'lsa *as + sifat + as* ishlatiladi; teng bo'lmasa *not as + sifat + as*.\n\n- A and B have the same weight. → A **is as heavy as** B.\n- C and D don't have the same weight; D is less heavy. → D **isn't as heavy as** C.\n- Lila **is as tall as** Karen (is) / as she (is) / as **her**.\n- Sam **isn't as tall as** Paul (is) / as he (is) / as **him**.\n\nIsm o'rniga *me, you, her, him, us, them* olmoshlarini ishlatish mumkin.\n\n**Examples from the exercises:**\n\n- Soup is less expensive than steak. → Soup **isn't as expensive as** steak.\n- Soup costs the same as salad. → Soup **is as expensive as** salad.\n- Rome has the same temperature as Madrid. → Rome **is as hot as** Madrid.\n- Moscow is less hot than Rome. → Moscow **isn't as hot as** Rome.\n\n### as + adverb + as\n\nHarakatning bajarilish tarzi teng bo'lsa *as + ravish + as* ishlatiladi.\n\n- Luke **gets up as early as** Jim (does) / as **him**.\n- Dan **doesn't get up as early as** Jim and Luke (do) / as **them**.\n- Mark and Jack both throw straight. → Mark **throws as straight as** Jack.\n- Lee works hard, but Fran doesn't. → Fran **doesn't work as hard as** Lee.\n\n**Agree or disagree:** I don't speak English as well as my teacher. Salaries don't rise as quickly as prices. Children don't lie as often as adults."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *just* and *soon*\n\n**just** — yaqinda tugagan ish uchun; o'tgan zamon bilan. Asosiy fe'ldan **oldin**, yordamchi fe'ldan **keyin** keladi.\n\n- I **just** ate dinner an hour ago.\n- I have **just** eaten dinner.\n- Did you **just** eat dinner? / Have you **just** eaten dinner?\n\n**soon** — yaqin kelajakda bo'ladigan ish uchun; kelasi zamon bilan. Odatda gap **oxirida** keladi.\n\n- She will graduate from college **soon**.\n- Will she graduate **soon**?\n\n**Practice dialogs:**\n\n**Carl:** Mom, did the phone **just** ring?\n\n**Mom:** Yes, it's Uncle Ted. He's leaving his house, so he'll be here **soon**.\n\n**Bob:** Hi, Jan. I'm at the airport. My plane **just** arrived a minute ago.\n\n**Jan:** Great! Will you be home **soon**?\n\n**Bob:** Yes, I'll be home soon. It'll take about 30 minutes to get there."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic, Summary, and Paraphrase\n\n**Matnning mavzusini (topic) topish.** Matnni o'qing va mavzusini tanlang: *military personnel / military weapons / military uniforms / the military salute*.\n\nArmed forces enlisted personnel have saluted officers with a hand salute for hundreds of years. Many people believe that soldiers began saluting in Europe. These soldiers used to wear suits made of heavy metal to cover their bodies. When two soldiers met, they would raise their hands to lift the cover from their faces. They would always do this with their right hand because the left hand was holding the horse. The salute showed that a soldier was a friend, it showed the person's face, and most importantly, it removed the soldier's right hand from his weapon. Today military uniforms and weapons are different, but the military salute is still an important part of the armed forces. → The topic is **the military salute**.\n\n### A summary\n\n- gives the **main idea** and the most important information of the text\n- does **not** show your opinion\n- is very **short**\n\n### A paraphrase\n\n- rewrites **all** of the information in your own words\n- is about the **same length** as the original\n- also does **not** show your opinion\n\n**Read and summarize:** *The French Language and Commissioned Ranks*\n\nMany words for the US commissioned ranks come from the French language. All military services use the word **lieutenant** for the most junior officer in rank; it comes from French and means someone who works in place of an officer of higher rank. Another military word from French is **ensign**, which is very similar to the English word *insignia*: a long time ago, in the French Navy, an ensign was the man who carried the ship's sign. **Captain** comes from a French word which means *head* — a captain is the head of a body of men. **Colonel** comes from the military's use of columns, or straight lines, of men; in French the word is *coronel*, and in Italian it is *colonnello*, so in English we put the French sound together with the Italian spelling. There are colonels in the US Army and US Air Force, but there are no colonels in the US Navy, because men could not stand in straight lines on a ship at sea."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: A Review of Plural Nouns\n\nOtlarning ko'plik shakli qoidalari:\n\n1. **Add -s** — rank → ranks, cap → caps, plan → plans, bottle → bottles, idea → ideas, boy → boys\n2. **Add -es** (after -s, -ss, -sh, -ch, -x) — bus → buses, dress → dresses, brush → brushes, inch → inches, box → boxes\n3. **Change -y to -ies** (after a consonant) — family → families, city → cities, party → parties, library → libraries, penny → pennies\n4. **No rule (irregular)** — child → children, airman → airmen, tooth → teeth, foot → feet, shelf → shelves, knife → knives, fish → fish, woman → women\n\n**Find the plural nouns:** Men and women in the US have a hard time trying to work all day and also find time to be good parents. They want to give their boys and girls good educations, safe homes, and many toys. Many US families don't have a lot of children because parents feel there just isn't enough time or money."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        { "en": "insignia", "uz": "unvon nishoni" },
+        { "en": "recruit", "uz": "yangi chaqiriluvchi" },
+        { "en": "promotion", "uz": "unvonda ko'tarilish" },
+        { "en": "colonel", "uz": "polkovnik" },
+        { "en": "ensign", "uz": "michman (Navy O-1)" },
+        { "en": "training", "uz": "tayyorgarlik" },
+        { "en": "personnel", "uz": "shaxsiy tarkib" },
+        { "en": "enlist", "uz": "harbiy xizmatga yozilmoq" }
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short **summary** and then a **paraphrase** of this text: \"The US Coast Guard is the smallest of all of the armed forces. Since it began in 1790, it has been important for the safety of US coasts. Coast Guard personnel help people who fall out of their boats or get stuck on the water during bad weather. They also help keep water animals safe from danger. When ships or boats have large leaks or fail to operate, the Coast Guard is also there to help.\" Avval qisqa konspekt (summary) yozing — faqat asosiy fikr; keyin paraphrase yozing — barcha ma'lumotni o'z so'zlaringiz bilan, matn uzunligini saqlagan holda qayta yozing. Ikkalasida ham o'z fikringizni bildirmang."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Interview your partner and then introduce him or her to the class. Ask: What's your name and rank? What country are you from? What's your branch of service? Where was your last duty station? Where is your present duty station? Where will your next duty station be? Sherigingizdan uning ismi, unvoni, qo'shin turi va xizmat joylari haqida so'rang, so'ng uni sinfga tanishtiring.",
+      "reference": "Good morning. Please tell me your name and rank. — My name is Greg Miller, and I'm a lieutenant in the Navy. My last duty station was in Manila, and right now I'm in General English at DLI. My follow-on training will be at Fort Benning, Georgia. — This is Sergeant Ramos from the Philippines. He's in the army. His last assignment was in Manila. Right now, he's in General English at DLI. His follow-on training is at Fort Benning, Georgia."
+    }
+  ],
+  "vocab": [
+    { "term": "armed forces", "translation": "qurolli kuchlar", "transcription": "/ɑːrmd ˈfɔːrsɪz/", "example": "The US military is made up of several different armed forces." },
+    { "term": "enlist", "translation": "harbiy xizmatga yozilmoq", "transcription": "/ɪnˈlɪst/", "example": "I read the ad this morning. I think I'm going to enlist." },
+    { "term": "opportunity", "translation": "imkoniyat", "transcription": "/ˌɑːpərˈtuːnəti/", "example": "A person who chooses a military career will have many opportunities." },
+    { "term": "promotion", "translation": "unvonda ko'tarilish", "transcription": "/prəˈmoʊʃn/", "example": "My wife is up for a promotion this year." },
+    { "term": "assignment", "translation": "topshiriq; xizmat tayinlovi", "transcription": "/əˈsaɪnmənt/", "example": "Marines get the most exciting assignments." },
+    { "term": "duty", "translation": "vazifa, burch; xizmat", "transcription": "/ˈduːti/", "example": "Interesting assignments, excellent training, and important duties." },
+    { "term": "personnel", "translation": "shaxsiy tarkib, xodimlar", "transcription": "/ˌpɜːrsəˈnel/", "example": "Medical insurance for all personnel and their families." },
+    { "term": "insignia", "translation": "unvon nishoni", "transcription": "/ɪnˈsɪɡniə/", "example": "Military personnel wear insignia on their uniforms." },
+    { "term": "recruit", "translation": "yangi chaqiriluvchi, chaqiriq", "transcription": "/rɪˈkruːt/", "example": "Two hundred and fifty new recruits entered the military today." },
+    { "term": "retirement", "translation": "nafaqaga chiqish, iste'fo", "transcription": "/rɪˈtaɪərmənt/", "example": "He went into retirement two years ago after he served 20 years." },
+    { "term": "rank", "translation": "harbiy unvon", "transcription": "/ræŋk/", "example": "The insignia on a uniform is an identification of rank." },
+    { "term": "grade", "translation": "daraja (harbiy toifa)", "transcription": "/ɡreɪd/", "example": "The military grade allows people to compare ranks between the services." },
+    { "term": "serve", "translation": "xizmat qilmoq", "transcription": "/sɜːrv/", "example": "He went into retirement after he served 20 years." },
+    { "term": "be stationed", "translation": "xizmat joyiga joylashtirilmoq", "transcription": "/biː ˈsteɪʃnd/", "example": "About 10 years ago, he was stationed at Miller Air Force Base." },
+    { "term": "be promoted", "translation": "unvoni oshirilmoq", "transcription": "/biː prəˈmoʊtɪd/", "example": "My dad was promoted to staff sergeant soon after we arrived." },
+    { "term": "training", "translation": "tayyorgarlik, o'quv", "transcription": "/ˈtreɪnɪŋ/", "example": "He went through basic training to become an airman." },
+    { "term": "enlisted", "translation": "safdagi (serjantlar tarkibi)", "transcription": "/ɪnˈlɪstɪd/", "example": "The insignia of enlisted personnel usually has one or more stripes." },
+    { "term": "noncommissioned officer (NCO)", "translation": "kichik komandirlar tarkibi, serjant", "transcription": "/ˌnɑːnkəˈmɪʃnd ˈɔːfɪsər/", "example": "With that rank, he became an NCO." },
+    { "term": "follow-on training (FOT)", "translation": "keyingi (qo'shimcha) tayyorgarlik", "transcription": "/ˈfɑːloʊ ɑːn ˈtreɪnɪŋ/", "example": "They assigned him to a follow-on training base." },
+    { "term": "advanced", "translation": "yuqori darajali, ilg'or", "transcription": "/ədˈvænst/", "example": "He got an advanced degree in computer science." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "What's an O-6 in the US Navy?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "a captain" },
+          { "id": "b", "text": "a colonel" },
+          { "id": "c", "text": "a commander" },
+          { "id": "d", "text": "an ensign" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Boshqa qo'shin turlarida O-6 — colonel, lekin harbiy-dengiz kuchlarida (Navy) bu unvon captain deb ataladi.",
+      "topic_tag": "officer-ranks"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The insignia of enlisted personnel usually has one or more stripes, and the E-1 grade has no insignia.",
+      "payload": { "answer": true },
+      "points": 1,
+      "explanation": "To'g'ri: safdagi xizmatchilar nishonida chiziqlar (stripes) bo'ladi, E-1 darajasida esa nishon umuman yo'q.",
+      "topic_tag": "enlisted-ranks"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the future progressive: John's schedule says 7:00 p.m. — eat dinner with parents.",
+      "payload": {
+        "text_template": "At 7:30 p.m., John will ___ ___ dinner with his parents.",
+        "blanks": [
+          { "id": 1, "accepted": ["be"], "case_sensitive": false },
+          { "id": 2, "accepted": ["eating", "having"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "Future progressive: will + be + fe'l-ing. Kelajakdagi aniq bir paytda davom etayotgan harakat.",
+      "topic_tag": "future-progressive"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each rank with its military pay grade.",
+      "payload": {
+        "pairs": [
+          { "left": "colonel (Army)", "right": "O-6" },
+          { "left": "major", "right": "O-4" },
+          { "left": "ensign", "right": "O-1" },
+          { "left": "staff sergeant (Army)", "right": "E-6" },
+          { "left": "seaman recruit", "right": "E-1" }
+        ]
+      },
+      "points": 1,
+      "explanation": "O — ofitser darajalari, E — safdagi xizmatchilar darajalari. Raqam qancha katta bo'lsa, unvon shuncha yuqori.",
+      "topic_tag": "ranks-and-grades"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a future progressive sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "I" },
+          { "id": "w2", "text": "will" },
+          { "id": "w3", "text": "be" },
+          { "id": "w4", "text": "studying" },
+          { "id": "w5", "text": "at" },
+          { "id": "w6", "text": "the library" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri javob: I will be studying at the library. Tartib: ega + will + be + fe'l-ing.",
+      "topic_tag": "future-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Rome has the same temperature as Madrid. Rome is ___ Madrid.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "as hot as" },
+          { "id": "b", "text": "hotter than" },
+          { "id": "c", "text": "not as hot as" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ikki narsa teng bo'lsa as + sifat + as ishlatiladi: Rome is as hot as Madrid.",
+      "topic_tag": "as-as-equality"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the dialog with just or soon.",
+      "payload": {
+        "text_template": "Carl: Mom, did the phone ___ ring? Mom: Yes, it's Uncle Ted. He's leaving his house, so he'll be here ___.",
+        "blanks": [
+          { "id": 1, "accepted": ["just"], "case_sensitive": false },
+          { "id": 2, "accepted": ["soon"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "just — yaqinda tugagan ish uchun (o'tgan zamon), soon — yaqin kelajakdagi ish uchun (kelasi zamon).",
+      "topic_tag": "just-soon"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which line shows the correct plural forms?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "knives, families, women, boxes" },
+          { "id": "b", "text": "knifes, familys, womans, boxs" },
+          { "id": "c", "text": "knives, familys, womens, boxes" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "-y undoshdan keyin -ies ga aylanadi (family → families), -x dan keyin -es qo'shiladi (box → boxes), knife va woman esa qoidasiz shakllarga ega.",
+      "topic_tag": "plural-nouns"
+    }
+  ]
+}

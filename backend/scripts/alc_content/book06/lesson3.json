@@ -1,0 +1,217 @@
+{
+  "book": 6,
+  "lesson": 3,
+  "title": "Sending Mail",
+  "title_uz": "Pochta jo'natish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Sending Mail — Pochta jo'natish\n\nBu darsda pochta bo'limi va bankda ishlatiladigan so'zlarni, yo'l so'rash va ko'rsatishni, hamda vositali to'ldiruvchi (indirect object) va *also* so'zining qo'llanishini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — pochta: *stamp, envelope, address, package*\n- Grammar — vositali to'ldiruvchi: *Sara mailed Bruce a package.*\n- Vocabulary — bank: *teller, check, identification*\n- Dialog — yo'l so'rash va ko'rsatish\n- Grammar — *also* (ham) so'zining o'rni\n- Listening — asosiy urg'u va kerakli ma'lumotni ilg'ash"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Going to the post office — Pochtaga borish\n\nLetters, postcards, and packages are **mail**. You need to put postage **stamps** on mail. Go to a **post office** to buy stamps.\n\n**Konvertni to'ldirish tartibi:**\n- **Address** — oldingi tomonning o'rtasiga (kimga yuborilyapti).\n- **Return address** — yuqori chap burchakka (kimdan).\n- **Stamp** — yuqori o'ng burchakka.\n\n**Posilkaga manzil yozish:**\n1. Name\n2. Street\n3. City, State, Zip code\n\nTake your package to the post office. The clerk will tell you how much the package costs, and a **mailman** or **letter carrier** will **deliver** it to the right address.\n\nO'zbekcha izoh: *mail* — pochta jo'natmasi umumiy nomi; *to mail* fe'l sifatida «jo'natmoq» degani."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "stamp", "uz": "marka"},
+        {"en": "envelope", "uz": "konvert"},
+        {"en": "address", "uz": "manzil"},
+        {"en": "package", "uz": "posilka"},
+        {"en": "postcard", "uz": "otkritka"},
+        {"en": "letter carrier", "uz": "pochtachi"},
+        {"en": "deliver", "uz": "yetkazib bermoq"},
+        {"en": "mail", "uz": "pochta; jo'natmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Sentences with an indirect object — Vositali to'ldiruvchi\n\nIkki xil tuzilish bir xil ma'noni beradi:\n\n- Sara will send a package **to him**. (to'g'ri to'ldiruvchi + *to/for* + shaxs)\n- Sara will send **him** a package. (shaxs fe'ldan keyin, predlogsiz)\n\n**Misollar:**\n- Bruce mailed a postcard to her. = Bruce mailed her a postcard.\n- Mrs. Swenson sent Bruce some money. = Mrs. Swenson sent some money to Bruce.\n- Sara bought lunch for Bruce. = Sara bought Bruce lunch.\n- Please send me some pictures.\n- I'll get you some coffee.\n\n**Diqqat — noto'g'ri variantlar:**\n- *She gave her mail the clerk.* → She gave her mail **to the clerk**.\n- *Did you mail a postcard your family?* → Did you mail **your family** a postcard?\n\nO'zbekcha izoh: shaxs fe'ldan keyin kelsa, *to/for* predlogi tushib qoladi; agar shaxs oxirida kelsa, predlog shart."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Sara mailed Bruce a package.",
+        "Please send me some pictures.",
+        "A letter carrier brings you your mail.",
+        "She wrote a check and signed it.",
+        "I would like to cash this check."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Going to the bank — Bankka borish\n\nBruce's birthday is next week, and Sara wants to send him a package. She made him some cookies yesterday. She **also** went to a store and **picked out** a CD player for him. She **wrote a check** for $49.62 and **signed** it. She put the CD player and the cookies in a box, and she wrote Bruce's address on it. Today she wants to mail the package at the post office. She'll also go to the bank. It's **near** the post office.\n\n**Bankda — dialog:**\n\nSara went to the bank at noon. There were a lot of people there. It was **crowded**. She stood **in line** for 15 minutes. Then she talked to a **teller**.\n\n**Teller:** How can I help you?\n**Sara:** I'd like to cash this traveler's check, please.\n**Teller:** All right. Can you show me some identification, please?\n**Sara:** Is a driver's license OK?\n**Teller:** Yes, that's fine. Thank you. Can I give you tens?\n**Sara:** Sure.\n**Teller:** Here you are. Ten, 20, 30, 40, and 50.\n**Sara:** Thank you.\n**Teller:** Thank you and have a nice day.\n\n**So'z ma'nolari:**\n- *finish* — end (tugatmoq)\n- *pick out* — choose (tanlamoq)\n- *cash a check* — get money (chekni naqd qilmoq)\n- *crowded* — with many people (gavjum)\n- *identification* — card with a person's picture and name\n- *driver's license* — ID needed to drive a car\n- *teller* — clerk in a bank"
+    },
+    {
+      "type": "text",
+      "md": "## Dialog: Asking for and giving directions — Yo'l so'rash\n\n**Bruce:** I need to go to the post office for a money order. How do I get there?\n**Kelly:** It's on Green Street next to the library. Walk to Andrews Street and turn left. Go to First Street. Turn right. You'll see the post office on your right.\n**Bruce:** Thanks. Do you need anything from the post office?\n**Kelly:** Yes, can you get me a money order?\n**Bruce:** Sure. How much do you need it for?\n**Kelly:** Just $15.00. Here's the money.\n**Bruce:** Do you want me to mail it?\n**Kelly:** Yes, here's an envelope with the name and address. Can you also mail these postcards?\n**Bruce:** No problem.\n\n**Yana ikkita qisqa dialog:**\n\n**Man:** Excuse me. Is the post office near here?\n**Woman:** No, it's downtown. It's on First Street.\n**Man:** Is the bank near the post office?\n**Woman:** Yes, it's between 3rd Street and 4th Street.\n\n**Man:** Excuse me. Where's the bank?\n**Woman:** There's a large bank near the hospital.\n**Man:** Can I walk there from here?\n**Woman:** Yes, you can get there in 10 minutes.\n\n**Foydali iboralar:** *turn left / turn right*, *go to ... Street*, *walk past ...*, *next to*, *between ... and ...*, *across the street from*, *on your right/left*."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask a classmate for directions from the dining hall to the post office, then give directions from the bank to the library. Sinfdoshingizdan yo'l so'rang va o'zingiz ham yo'l ko'rsatib bering.",
+      "reference": "Excuse me. How do I get to the post office? — Walk from this dining hall to Eisenhower Street and turn left. Go to First Street and turn right. You'll see the post office on your right, next to the Base Operations building. — Thank you."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using also — «ham» so'zi\n\n*Also* = *too*. Gapda ikki xil joyda kelishi mumkin:\n\n- She **also** made him some cookies. / She made him some cookies, **also**.\n- She'll **also** go to the bank. / She'll go to the bank, **also**.\n- Kelly is **also** in the Navy. / Kelly is in the Navy, **also**.\n\n**Joylashuv qoidasi:**\n- Oddiy fe'l bilan — fe'ldan **oldin**: *She also made cookies.*\n- BE fe'li bilan — BE dan **keyin**: *Kelly is also in the Navy.*\n- Yordamchi fe'l bo'lsa — undan **keyin**: *She'll also go to the bank.*\n\n**Misollar:**\n- A letter carrier delivers letters. A letter carrier also delivers packages.\n- A driver's license is identification. A military ID card is also identification.\n- I speak English. I also speak Uzbek."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "STAMP", "uz": "marka"},
+        {"en": "ENVELOPE", "uz": "konvert"},
+        {"en": "PACKAGE", "uz": "posilka"},
+        {"en": "TELLER", "uz": "bank kassiri"},
+        {"en": "CROWDED", "uz": "gavjum"},
+        {"en": "DELIVER", "uz": "yetkazib bermoq"},
+        {"en": "ADDRESS", "uz": "manzil"},
+        {"en": "SIGN", "uz": "imzolamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Listening: Primary stress — Asosiy urg'u\n\nHar bir gapda bitta so'z eng kuchli urg'u oladi — bu gapning asosiy ma'nosini tashiydi.\n\nMisol: *He's an **AIR**man.*\n\nQuyidagi gaplarni tinglab, urg'uli so'zni toping:\n1. Where are we?\n2. I'm not late.\n3. This is an old car.\n4. I need some help.\n5. I cashed a traveler's check.\n6. We want to go to the post office.\n7. Ten people are standing in line.\n8. The commissary is always crowded.\n\nO'zbekcha izoh: urg'u odatda yangi yoki eng muhim ma'lumotga tushadi."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write instructions for one of these tasks in 4-6 steps: send a letter / cash a check / mail a package / buy a money order. Example steps for writing a check: Write the date. Write the name of the person you want to pay. Write the amount in dollars and cents. Write the amount in words. Sign your name. Tanlagan vazifangiz uchun bosqichma-bosqich ko'rsatma yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "mail", "translation": "pochta; jo'natmoq", "transcription": "/meɪl/", "example": "Letters, postcards, and packages are mail."},
+    {"term": "stamp", "translation": "marka", "transcription": "/stæmp/", "example": "Put a stamp in the top right corner."},
+    {"term": "envelope", "translation": "konvert", "transcription": "/ˈɛnvəloʊp/", "example": "Put the letter in an envelope."},
+    {"term": "address", "translation": "manzil", "transcription": "/ˈædrɛs/", "example": "Write an address on the envelope."},
+    {"term": "return address", "translation": "qaytarish manzili", "transcription": "/rɪˈtɜːrn ˈædrɛs/", "example": "Write your return address in the top left corner."},
+    {"term": "package", "translation": "posilka", "transcription": "/ˈpækɪdʒ/", "example": "Take your package to the post office."},
+    {"term": "postcard", "translation": "otkritka", "transcription": "/ˈpoʊstkɑːrd/", "example": "I sent a postcard to a friend."},
+    {"term": "letter carrier", "translation": "pochtachi", "transcription": "/ˈlɛtər ˈkæriər/", "example": "A letter carrier brings mail to my door."},
+    {"term": "deliver", "translation": "yetkazib bermoq", "transcription": "/dɪˈlɪvər/", "example": "He will deliver it to the right address."},
+    {"term": "send", "translation": "jo'natmoq (sent)", "transcription": "/sɛnd/", "example": "Sara will send Bruce a package."},
+    {"term": "bank", "translation": "bank", "transcription": "/bæŋk/", "example": "She'll also go to the bank."},
+    {"term": "teller", "translation": "bank kassiri", "transcription": "/ˈtɛlər/", "example": "Then she talked to a teller."},
+    {"term": "check", "translation": "chek", "transcription": "/tʃɛk/", "example": "She wrote a check for $49.62."},
+    {"term": "traveler's check", "translation": "sayohat cheki", "transcription": "/ˈtrævələrz tʃɛk/", "example": "I'd like to cash this traveler's check."},
+    {"term": "money order", "translation": "pul o'tkazmasi", "transcription": "/ˈmʌni ˈɔːrdər/", "example": "Can you get me a money order?"},
+    {"term": "identification", "translation": "shaxsni tasdiqlovchi hujjat", "transcription": "/aɪˌdɛntɪfɪˈkeɪʃən/", "example": "Can you show me some identification?"},
+    {"term": "driver's license", "translation": "haydovchilik guvohnomasi", "transcription": "/ˈdraɪvərz ˈlaɪsəns/", "example": "Is a driver's license OK?"},
+    {"term": "crowded", "translation": "gavjum", "transcription": "/ˈkraʊdɪd/", "example": "The bank was crowded."},
+    {"term": "sign", "translation": "imzolamoq", "transcription": "/saɪn/", "example": "She wrote a check and signed it."},
+    {"term": "also", "translation": "ham, shuningdek", "transcription": "/ˈɔːlsoʊ/", "example": "She'll also go to the bank."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Where do you write the return address on an envelope?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "In the top left corner"},
+          {"id": "b", "text": "In the middle on the front"},
+          {"id": "c", "text": "In the top right corner"},
+          {"id": "d", "text": "On the back of the stamp"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Return address — yuqori chap burchakka; markaga qabul qiluvchi manzili, o'ng yuqoriga marka.",
+      "topic_tag": "post_office"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Rewrite with the indirect object before the direct object.",
+      "payload": {
+        "text_template": "Sara wants to send a letter to Martha. → Sara wants to send ___ a letter.",
+        "blanks": [{"id": 1, "accepted": ["Martha"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Shaxs fe'ldan keyin kelganda to predlogi tushadi: send Martha a letter.",
+      "topic_tag": "indirect_object"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Bruce mailed a postcard to her\" and \"Bruce mailed her a postcard\" mean the same thing.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Ikkala tuzilish bir xil ma'noni beradi, faqat so'z tartibi farq qiladi.",
+      "topic_tag": "indirect_object"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "teller", "right": "clerk in a bank"},
+          {"left": "crowded", "right": "with many people"},
+          {"left": "pick out", "right": "choose"},
+          {"left": "finish", "right": "end"},
+          {"left": "cash a check", "right": "get money"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bank va pochta bilan bog'liq asosiy so'zlar va ularning inglizcha izohlari.",
+      "topic_tag": "bank"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct sentence with also.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Kelly also is in the Navy."},
+          {"id": "b", "text": "Kelly is also in the Navy."},
+          {"id": "c", "text": "Also Kelly is in the Navy."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "BE fe'li bilan also BE dan keyin keladi: Kelly is also in the Navy.",
+      "topic_tag": "also"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the directions in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Walk to Andrews Street"},
+          {"id": "w2", "text": "and turn left."},
+          {"id": "w3", "text": "Go to First Street."},
+          {"id": "w4", "text": "Turn right."},
+          {"id": "w5", "text": "You'll see the post office on your right."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Yo'l ko'rsatish ketma-ketligi: avval qaysi ko'chagacha yurish, keyin burilish, so'ng manzil.",
+      "topic_tag": "directions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the bank steps.",
+      "payload": {
+        "text_template": "Go to the bank. Stand in ___. Talk to a ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["line"], "case_sensitive": false},
+          {"id": 2, "accepted": ["teller"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "stand in line — navbatda turmoq; teller — bank kassiri.",
+      "topic_tag": "bank"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You can buy stamps at a bank.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Markalar pochta bo'limida sotiladi; bankda cheklar naqdlanadi.",
+      "topic_tag": "post_office"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "book": 5,
+  "lesson": 1,
+  "title": "What's wrong?",
+  "title_uz": "Nima bo'ldi?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# What's wrong? — Nima bo'ldi?\n\nBu darsda tana a'zolari nomlarini, kasallik haqida gapirishni (What's wrong? / What's the matter?), *which ... one* savollarini, *or* bog'lovchisini va 1–12 tartib sonlarini o'rganamiz.\n\n**Useful phrases:**\n- **What's the matter?** — Nima bo'ldi?\n- **What's wrong?** — Nima gap, nima bo'ldi?\n- **take medicine** — dori ichmoq"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 2 new vocabulary.mp3",
+      "transcript": "New vocabulary. Nouns: ankle, arm, body, bone, date, ear, elbow, eye, eyebrow, eyelash, eyelid, finger, fingernail, foot, feet, hair, hand, head, heel, knee, leg, limb, lip, medicine, mouth, muscle, nail, neck, nose, order, part, shoulder, skin, throat, thumb, toe, toenail, tongue, trunk, wrist. Verbs: hurt, move, point to, touch. Other words: about, large, last, left, long, next, one, ordinal, right, short, sore, then, which. First — twelfth."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Doctor, I'm sick.\n\nJon kasal bo'lib qoldi va shifokorga boradi. Dialoglarni o'qing.\n\n**Mark:** What's wrong, John? Are you sick?\n**John:** I don't know. My throat is sore.\n**Mark:** Go to the doctor. He can give you some medicine.\n**John:** Okay. Thanks, Mark.\n\n---\n\n**Dr. Smith:** Hi, John. What's the matter?\n**John:** Hi, Dr. Smith. My throat hurts.\n**Dr. Smith:** Oh. I saw a lot of sore throats today. You're not the only one.\n**John:** I know. My friend Tom has a sore throat. He hurt his arm, too.\n**Dr. Smith:** Your throat is very red. You'll need some medicine to help you.\n**John:** How many days must I take the medicine?\n**Dr. Smith:** Take it for two weeks and you'll be well again.\n**John:** Thanks a lot, Doctor."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 3 dialogs.mp3",
+      "transcript": "Mark: What's wrong, John? Are you sick? John: I don't know. My throat is sore. Mark: Go to the doctor. He can give you some medicine. John: Okay. Thanks, Mark. — Dr. Smith: Hi, John. What's the matter? John: Hi, Dr. Smith. My throat hurts. Dr. Smith: Oh. I saw a lot of sore throats today. You're not the only one. John: I know. My friend Tom has a sore throat. He hurt his arm, too. Dr. Smith: Your throat is very red. You'll need some medicine to help you. John: How many days must I take the medicine? Dr. Smith: Take it for two weeks and you'll be well again. John: Thanks a lot, Doctor."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: The body\n\nTana qismlarining inglizcha nomlari bilan tanishing.\n\nThis is the body. Our bodies have a **head**, a **trunk**, and **limbs**. The limbs are the arms and legs. We have two shoulders, two hands, and two feet.\n\n- **Head (bosh):** hair, ears, eyes, eyebrows, eyelashes, eyelids, nose, mouth, lips, tongue, throat, neck\n- **Arm (qo'l):** shoulder, elbow, wrist, hand, fingers, thumb, fingernails\n- **Leg (oyoq):** knee, ankle, heel, foot/feet, toes, toenails\n\nBuyruqlarni bajaring: *Point to your head. Touch your throat. Move your hand.*"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 4 vocabulary.mp3",
+      "transcript": "Parts of the body. This is the body. Our bodies have a head, a trunk, and limbs. The limbs are the arms and legs. We have two shoulders, two hands, and two feet. Head, trunk, left shoulder, left arm, right hand, left leg, foot, feet."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "head", "uz": "bosh"},
+        {"en": "shoulder", "uz": "yelka"},
+        {"en": "knee", "uz": "tizza"},
+        {"en": "ankle", "uz": "to'piq"},
+        {"en": "throat", "uz": "tomoq"},
+        {"en": "elbow", "uz": "tirsak"},
+        {"en": "bone", "uz": "suyak"},
+        {"en": "skin", "uz": "teri"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Skin, muscles, and bones\n\nSkin, muscles, and bones make our bodies. On our bodies, we have **skin**. Under the skin, we have **muscles** and **bones**. Our muscles help move our head, trunk, and limbs. Under the muscles, we have bones. Bones and muscles are inside of our bodies.\n\n*Teri (skin) — tananing tashqarisida, mushak (muscle) va suyaklar (bone) — ichida.*"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress patterns\n\nInglizcha so'zlarda bitta bo'g'in kuchli (urg'uli) talaffuz qilinadi. Tinglang va takrorlang.\n\n- Birinchi bo'g'in urg'uli: **an**kle, **bo**dy, **el**bow, **eye**brow, **fin**ger, **mus**cle, **shoul**der, **toe**nail\n- Ikkinchi bo'g'in urg'uli: a**bout**\n- Uch bo'g'inli, birinchi urg'uli: **fin**gernail, **me**dicine, **or**dinal\n\nGaplarda ham asosiy so'zlar urg'u oladi:\n1. What's **wrong**?\n2. I **hurt** my **fin**gernail.\n3. You **need** some **me**dicine.\n4. What's the **mat**ter?"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 10 pronunciation.mp3",
+      "transcript": "Stress patterns. Listen: about, ankle, body, elbow, eyebrow, finger, fingernail, medicine, muscle, ordinal, shoulder, toenail. Listen and repeat: What's wrong? I hurt my fingernail. You need some medicine. What's the matter? He's at the hospital. She has a sore muscle. Go to the doctor. They went to the dispensary."
+    },
+    {
+      "type": "audio",
+      "file": "ALC B5 L1.mp3",
+      "transcript": "Book 5 Lesson 1 pronunciation review. What's wrong? My throat is sore. I hurt my fingernail. You need some medicine. What's the matter? He's at the hospital. She has a sore muscle. Go to the doctor. Take it for two weeks and you'll be well again."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using which and one\n\n*Which* — «qaysi» degan savol so'zi. *One* esa takrorlanayotgan otning o'rnini bosadi (ko'plikda — *ones*).\n\n- **Which** tie do you want? — I want **that one**.\n- Which leg did you hurt? — I hurt my right **one**.\n- Which uniform did he wear? — He wore the white **one**.\n- Which one do you have? — I have the small **one**.\n- Which do you like? — We like the black **ones**."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 11 grammar exercise 11.mp3",
+      "transcript": "Listen and repeat the sentences. 1. Which leg did you hurt? I hurt my right one. 2. Which uniform did he wear? He wore the white one. 3. Which one do you have? I have the small one. 4. Which do you like? We like the black ones."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using the connector or\n\n*Or* (yoki) ikki variantdan birini tanlashni so'raganda ishlatiladi.\n\n- Do you like the red one **or** the blue one? — I like the blue one.\n- Did you read **or** write the sentence?\n- I need a pen **or** a pencil.\n- Do you like to play soccer **or** basketball? — I like to play soccer."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask and answer questions with *or*. Sherigingizga «yoki» bilan savollar bering va to'liq javob oling: soccer or basketball? sleep late or get up early? take a train or go in a car?",
+      "reference": "A: Do you like to play soccer or basketball? B: I like to play soccer. A: Do you sleep late or get up early? B: I get up early. A: Do you take a train or go in a car? B: I go in a car."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: His shoes are large.\n\n*large — katta, small — kichik, long — uzun, short — kalta/qisqa.*\n\n- Jim is big. His jacket is **large**.\n- Bobby Lee is young. He has a **small** jacket.\n- Martha is a tall woman. Her skirt is **long**.\n- Today Martha has a **short** skirt.\n- That shirt has **short** sleeves. This shirt has **long** sleeves.\n- She has **short** hair. Her sister's hair is **long**."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "ankle", "uz": "to'piq"},
+        {"en": "elbow", "uz": "tirsak"},
+        {"en": "wrist", "uz": "bilak bo'g'imi"},
+        {"en": "muscle", "uz": "mushak"},
+        {"en": "throat", "uz": "tomoq"},
+        {"en": "finger", "uz": "barmoq"},
+        {"en": "shoulder", "uz": "yelka"},
+        {"en": "thumb", "uz": "bosh barmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Ordinal numbers 1st – 12th\n\nTartib sonlar: **first** (1st), **second** (2nd), **third** (3rd), **fourth** (4th), **fifth** (5th), **sixth** (6th), **seventh** (7th), **eighth** (8th), **ninth** (9th), **tenth** (10th), **eleventh** (11th), **twelfth** (12th).\n\n*Twelve Sons* she'rini o'qing:\n\nMr. O'Malley has twelve sons.\nHis **first** son became a doctor. The **second** became one, too.\nThe **third** son is a mechanic. The **fourth** works at the zoo.\nThe **fifth** son works in a bank. The **sixth** son joined the Marines.\nThe **seventh** son is a farmer. He grows rice and beans.\nThe **eighth** son is in the Army. The **ninth** son reports the news.\nThe **tenth** son works in a store. The **eleventh** son is a pilot.\nThe **twelfth** son is a cook.\n\nOylar haqida savol-javob:\n- What is the first month of the year? — January is the first month of the year.\n- Is July the sixth month of the year? — No, July is the seventh month of the year."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 16 vocabulary.mp3",
+      "transcript": "Listen and repeat the ordinal numbers. 1st first, 2nd second, 3rd third, 4th fourth, 5th fifth, 6th sixth, 7th seventh, 8th eighth, 9th ninth, 10th tenth, 11th eleventh, 12th twelfth."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Saying the date — month, day, year\n\nSanani aytishda tartib son ishlatiladi: **January 7th, 2002** — «January seventh, two thousand two».\n\n- A: What's the date?\n- B: It's August 2nd, 2005.\n\nBoshqa misollar: March 4th, 2003 · June 11th, 2008 · September 8th, 2006 · February 3rd, 1999 · October 12th, 2007."
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 18 vocabulary.mp3",
+      "transcript": "Saying the date: month, day, year. Today is January 7th, 2002. What's the date? It's August 2nd, 2005. March 4th, 2003. November 11th, 2008. September 8th, 2006. May 5th, 2002. February 3rd, 1999. October 12th, 2007."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Words to show order\n\nTartibni ko'rsatuvchi so'zlar: **first** (avval), **next** (keyin), **then** (so'ng), **after** (…dan keyin), **last** (oxirida).\n\nMarafon haqidagi gazeta maqolasidan:\n\n**First** was Steve Thomas. He ran twenty-six miles in two hours, two minutes, and thirty seconds. **Next** was Steve's wife, Anne. She was second. **Then** came Hans Anderson. He was third. **After** Hans was Bill Thornton. Matt Biggs was **last**.\n\nErtalabki ishlar tartibi:\n1. **First**, he wakes up.\n2. **Next**, he takes a shower.\n3. **Then**, he shaves.\n4. **Last**, he gets dressed."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Scanning\n\n**Scanning** — matndan kerakli ma'lumotni (nom, sahifa raqami, narx) tez topib olish. Darslik mundarijasidan (Table of Contents) dars nomlari va sahifa raqamlarini tez topish mumkin. Avval savolni o'qing, keyin javobni matndan qidiring — har savolga atigi bir necha soniya vaqt bering.\n\nMisol: *Which page does Lesson 2 begin on? What is the title of Lesson 3?*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "My friend Tom has a sore throat.",
+        "He can give you some medicine.",
+        "You need some medicine to help you.",
+        "January is the first month of the year.",
+        "Our muscles help move our head and limbs."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite the paragraph with capital letters and correct punctuation. Matnni bosh harflar va tinish belgilari bilan to'g'rilab yozing: robert hurt his leg at a soccer game he didnt go to the doctor the next day his leg was very sore he went to bed and took medicine the next day his leg was very sore again then robert went to the doctor his leg is well now"
+    },
+    {
+      "type": "audio",
+      "file": "book 5 page 23 writing.mp3",
+      "transcript": "Robert hurt his leg at a soccer game. He didn't go to the doctor. The next day his leg was very sore. He went to bed and took medicine. The next day his leg was very sore again. Then Robert went to the doctor. His leg is well now."
+    }
+  ],
+  "vocab": [
+    {"term": "body", "translation": "tana", "transcription": "/ˈbɑːdi/", "example": "Our bodies have a head, a trunk, and limbs."},
+    {"term": "head", "translation": "bosh", "transcription": "/hed/", "example": "Point to your head."},
+    {"term": "trunk", "translation": "gavda", "transcription": "/trʌŋk/", "example": "Our muscles help move our head, trunk, and limbs."},
+    {"term": "limb", "translation": "a'zo (qo'l-oyoq)", "transcription": "/lɪm/", "example": "The limbs are the arms and legs."},
+    {"term": "arm", "translation": "qo'l", "transcription": "/ɑːrm/", "example": "He hurt his arm, too."},
+    {"term": "leg", "translation": "oyoq", "transcription": "/leɡ/", "example": "Which leg did you hurt?"},
+    {"term": "shoulder", "translation": "yelka", "transcription": "/ˈʃoʊldər/", "example": "His shoulder hurts."},
+    {"term": "elbow", "translation": "tirsak", "transcription": "/ˈelboʊ/", "example": "He hurt his elbow."},
+    {"term": "wrist", "translation": "bilak bo'g'imi", "transcription": "/rɪst/", "example": "She hurt her wrist."},
+    {"term": "finger", "translation": "barmoq", "transcription": "/ˈfɪŋɡər/", "example": "We have ten fingers."},
+    {"term": "thumb", "translation": "bosh barmoq", "transcription": "/θʌm/", "example": "Her thumb hurts."},
+    {"term": "knee", "translation": "tizza", "transcription": "/niː/", "example": "His knee hurts."},
+    {"term": "ankle", "translation": "to'piq", "transcription": "/ˈæŋkl/", "example": "He hurt his ankle."},
+    {"term": "throat", "translation": "tomoq", "transcription": "/θroʊt/", "example": "My throat is sore."},
+    {"term": "muscle", "translation": "mushak", "transcription": "/ˈmʌsl/", "example": "She has a sore muscle."},
+    {"term": "bone", "translation": "suyak", "transcription": "/boʊn/", "example": "Under the muscles, we have bones."},
+    {"term": "skin", "translation": "teri", "transcription": "/skɪn/", "example": "On our bodies, we have skin."},
+    {"term": "medicine", "translation": "dori", "transcription": "/ˈmedɪsɪn/", "example": "He can give you some medicine."},
+    {"term": "hurt", "translation": "og'rimoq; jarohatlamoq", "transcription": "/hɜːrt/", "example": "My throat hurts."},
+    {"term": "sore", "translation": "og'riyotgan", "transcription": "/sɔːr/", "example": "Tom has a sore throat."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "In the dialog, what is wrong with John?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "His throat is sore."},
+          {"id": "b", "text": "His leg hurts."},
+          {"id": "c", "text": "His ear is sore."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Dialogda John: «My throat is sore» deydi — tomog'i og'riyapti.",
+      "topic_tag": "health"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the body parts with their Uzbek translations.",
+      "payload": {
+        "pairs": [
+          {"left": "ankle", "right": "to'piq"},
+          {"left": "elbow", "right": "tirsak"},
+          {"left": "thumb", "right": "bosh barmoq"},
+          {"left": "knee", "right": "tizza"},
+          {"left": "shoulder", "right": "yelka"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Tana a'zolari: ankle — to'piq, elbow — tirsak, thumb — bosh barmoq, knee — tizza, shoulder — yelka.",
+      "topic_tag": "body"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence from the reading.",
+      "payload": {
+        "text_template": "Under the skin, we have ___ and bones.",
+        "blanks": [
+          {"id": 1, "accepted": ["muscles"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Matn bo'yicha: teri ostida mushaklar (muscles) va suyaklar bor.",
+      "topic_tag": "body"
+    },
+    {
+      "type": "true_false",
+      "prompt": "The limbs are the arms and legs.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: limbs — qo'llar va oyoqlar.",
+      "topic_tag": "body"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which month is the seventh month of the year?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "June"},
+          {"id": "b", "text": "July"},
+          {"id": "c", "text": "August"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "July — yilning yettinchi (seventh) oyi.",
+      "topic_tag": "ordinal-numbers"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Which"},
+          {"id": "w2", "text": "leg"},
+          {"id": "w3", "text": "did"},
+          {"id": "w4", "text": "you"},
+          {"id": "w5", "text": "hurt?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Savol tartibi: Which + ot + did + ega + fe'l — Which leg did you hurt?",
+      "topic_tag": "which-one"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the question.",
+      "payload": {
+        "text_template": "Do you want the red one ___ the blue one?",
+        "blanks": [
+          {"id": 1, "accepted": ["or"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ikki variantdan birini tanlashda *or* (yoki) bog'lovchisi ishlatiladi.",
+      "topic_tag": "connector-or"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "First, he wakes up. ___, he takes a shower.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Next"},
+          {"id": "b", "text": "Last"},
+          {"id": "c", "text": "Which"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Tartib so'zlari: first → next → then → last.",
+      "topic_tag": "sequence-words"
+    }
+  ]
+}

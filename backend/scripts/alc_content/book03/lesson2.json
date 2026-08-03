@@ -1,0 +1,202 @@
+{
+  "book": 3,
+  "lesson": 2,
+  "title": "They Speak English",
+  "title_uz": "Ular inglizcha gapirishadi",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# They Speak English — Ular inglizcha gapirishadi\n\nBu darsda tillar nomlari, *who / what / where / when / how often* savollari, *have/has* va *always / sometimes / never* ravishlarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — DLIELC'da ingliz tilini o'rganish\n- Grammar — *who* bilan savollar, yes/no va ma'lumot savollari\n- Pronunciation — tillar nomlari, urg'u va ohang\n- Vocabulary — sayohat rejalari: *bus, train, plane, taxi*\n- Grammar — *have/has* va *always, sometimes, never*\n- Reading — so'z turkumlari (word skills)"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 2, New vocabulary (1).mp3",
+      "transcript": "Lesson 2, new vocabulary. Nouns: airplane, Arabic, car, Chicago, Chinese, English, French, French fries, hamburger, Italian, Japanese, Korean, language, Los Angeles, New York, plane, Russian, Spanish, taxi, train, truck. Verbs: has, have, hear, know, learn, leave, say, see, speak. Other words: always, how often, never, on, sometimes, when. Useful phrases: take a taxi, have a hamburger for lunch."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Studying English at DLIELC\n\nMatnni o'qing. Mark til maktabida qanday o'qishi haqida.\n\nMark is a student at DLIELC (Defense Language Institute English Language Center). It's a language school. Mark learns English there. He goes to his classroom at 7:15 in the morning. He says, \"Good morning,\" to his teacher, Ms. Miller. He greets the students in his class, too. Ms. Miller has ten students. They always speak English in her classroom. They never speak their own languages there.\n\nMark studies one new lesson every day. A lesson has twenty new words. These are words the students don't know. Ms. Miller teaches the students the new words. She writes every word on the board and says it. Her students see, hear, read, and repeat the words.\n\nAt 2:35 in the afternoon, the students say \"goodbye\" to Ms. Miller. They leave the classroom. Mark goes to his barracks. His friends go to the library. Sometimes they go to the Learning Center to study on computers or to the library to listen to English-language tapes and CDs. They often study until 8 o'clock at night."
+    },
+    {
+      "type": "audio",
+      "file": "page 27, vocabulary.mp3",
+      "transcript": "Studying English at DLIELC. Mark is a student at DLIELC. It's a language school. Mark learns English there. He goes to his classroom at 7:15 in the morning. He says, \"Good morning,\" to his teacher, Ms. Miller. Ms. Miller has ten students. They always speak English in her classroom. They never speak their own languages there. Mark studies one new lesson every day. A lesson has twenty new words. Ms. Miller writes every word on the board and says it. Her students see, hear, read, and repeat the words. At 2:35 in the afternoon, the students say \"goodbye\" to Ms. Miller. They leave the classroom."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "English", "uz": "ingliz tili"},
+        {"en": "Arabic", "uz": "arab tili"},
+        {"en": "Spanish", "uz": "ispan tili"},
+        {"en": "French", "uz": "fransuz tili"},
+        {"en": "Russian", "uz": "rus tili"},
+        {"en": "Chinese", "uz": "xitoy tili"},
+        {"en": "Korean", "uz": "koreys tili"},
+        {"en": "Japanese", "uz": "yapon tili"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with who — Kim? savollari\n\nGapning egasi haqida so'raganda **who** ishlatiladi — fe'l shakli o'zgarmaydi:\n\n- Mark studies every day. → **Who studies** every day?\n- Ms. Miller writes words on the board. → **Who writes** words on the board?\n- The students learn new words. → **Who learns** new words?\n\n**BE fe'li bilan Who is / Who are:**\n- Ms. Miller is Mark's teacher. → **Who is** Mark's teacher?\n- The students are Mark's friends. → **Who are** Mark's friends?"
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Names of languages — Tillar nomlari\n\nTinglang va takrorlang. Urg'uli bo'g'inga e'tibor bering:\n\n- **Birinchi bo'g'in urg'uli:** AR-a-bic, EN-glish, FRENCH, LAN-guage, RUS-sian, SPAN-ish\n- **Ikkinchi bo'g'in urg'uli:** Chi-NESE (chi-NIZ emas: chai-NIZ), I-TAL-ian, Ko-RE-an\n- **Oxirgi bo'g'in urg'uli:** Ja-pa-NESE\n\nDialog:\n**Omar:** What language do you speak?\n**Kim:** Korean and Chinese. How about you?\n**Omar:** I speak Arabic.\n**Kim:** What language does Alfred speak?\n**Omar:** Spanish."
+    },
+    {
+      "type": "audio",
+      "file": "page 31 pronunciation.mp3",
+      "transcript": "Listen and repeat each word: Arabic, Japanese, Russian, language, English, Korean, French, Chinese, Italian, Spanish. Dialog: Omar: What language do you speak? Kim: Korean and Chinese. How about you? Omar: I speak Arabic. Kim: What language does Alfred speak? Omar: Spanish."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Information questions — Ma'lumot savollari\n\n**Yes/No savolni takrorlaymiz:** *do* yoki *does* egadan oldin qo'yiladi, fe'l asosiy shaklda qoladi:\n- Mark goes to the classroom at 7:15. → **Does Mark go** to the classroom at 7:15?\n- The students always speak English. → **Do the students** always **speak** English?\n\n**What / Where / When / How often bilan savollar:**\n- **What** does Mark say? — \"Good morning.\"\n- **What** do Ms. Miller's students study? — A new lesson.\n- **Where** does Mark study English? — At DLIELC.\n- **Where** does Ms. Miller write new words? — On the board.\n- **When** does Mark go to class? — At 7:15 in the morning.\n- **When** do the students leave? — At 2:35 in the afternoon.\n- **How often** does Mark speak French? — He never speaks French in class."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Making travel plans — Sayohat rejalari\n\nTransport turlari: **bus** (avtobus), **train** (poyezd), **plane / airplane** (samolyot), **taxi** (taksi), **car** (mashina), **truck** (yuk mashinasi).\n\n**Janet:** Hello. Do you have a bus to Chicago?\n**Clerk:** Yes, we do.\n**Janet:** When can I take it?\n**Clerk:** It leaves at noon.\n**Janet:** How often does it go?\n**Clerk:** A bus leaves for Chicago every 6 hours.\n\nJadval bo'yicha misollar:\n- Buses to New York leave every 6 hours.\n- Trains to Chicago leave every 8 hours.\n- Planes to Los Angeles leave every 6 hours.\n- Jan **takes a plane** to Los Angeles. We **take a taxi** to the office."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play at a bus station: ask about a bus to Chicago — when it leaves and how often it goes. Avtovokzalda suhbat tuzing — avtobus qachon jo'nashi va qanchalik tez-tez qatnashini so'rang.",
+      "reference": "A: Hello. Do you have a bus to Chicago? B: Yes, we do. A: When can I take it? B: It leaves at noon. A: How often does it go? B: A bus leaves for Chicago every 6 hours."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: have / has\n\n*Have* — «bor, ega bo'lmoq». *I / you / we / they* bilan **have**, *he / she / it* bilan **has**:\n\n- I **have** an apple. We **have** a radio. They **have** books.\n- Ms. Miller **has** ten students. A lesson **has** twenty new words.\n\nDialog (on the train to Dallas):\n**Mark:** Let's have a hamburger and French fries for dinner in Dallas.\n**John:** No, not hamburgers. I want a steak and salad.\n**Steve:** My brother has a restaurant in Dallas. It's a steak house. He has steak and hamburgers.\n**Mark:** Okay, let's eat there."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Stress and intonation — Urg'u va ohang\n\nIboralarda urg'u oxirgi muhim so'zga tushadi. Tinglang va takrorlang:\n\n- in the **MOR**-ning\n- in the after-**NOON**\n- at **NIGHT**\n\nDialogni takrorlang va asosiy urg'uni belgilang:\n**Omar:** What LAN-guage do you speak?\n**Kim:** Ko-RE-an and Chi-NESE. How about YOU?\n**Omar:** I speak AR-a-bic.\n**Kim:** What language does AL-fred speak?\n**Omar:** He speaks SPAN-ish."
+    },
+    {
+      "type": "audio",
+      "file": "page 41, pronunciation.mp3",
+      "transcript": "Stress and intonation patterns. Listen to the phrase and write it under its stress pattern: in the morning. Listen and repeat the dialog. Omar: What language do you speak? Kim: Korean and Chinese. How about you? Omar: I speak Arabic. Kim: What language does Alfred speak? Omar: He speaks Spanish."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: always, sometimes, never\n\nBu ravishlar ish qanchalik tez-tez bajarilishini bildiradi:\n\n- **always** — doim (100%)\n- **sometimes** — ba'zan (50%)\n- **never** — hech qachon (0%)\n\nMisollar:\n- Mark and his classmates **always speak** English in Ms. Miller's class.\n- The students **never speak** their own languages in her class.\n- The students **sometimes speak** their own languages in the dining hall.\n- Mark **is always** in his classroom at 7:15.\n- The students **are never** in the classroom after 4 p.m.\n\nQoida: bu ravishlar oddiy fe'ldan **oldin**, BE fe'lidan esa **keyin** keladi.\n\nSavol: **How often** do the students speak English in class? — They **always** speak English."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "language", "uz": "til"},
+        {"en": "always", "uz": "doim"},
+        {"en": "never", "uz": "hech qachon"},
+        {"en": "sometimes", "uz": "ba'zan"},
+        {"en": "train", "uz": "poyezd"},
+        {"en": "plane", "uz": "samolyot"},
+        {"en": "speak", "uz": "gapirmoq"},
+        {"en": "learn", "uz": "o'rganmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Word skills — So'z turkumlari\n\n**Guruh nomini toping** — bitta so'z qolganlarining umumiy nomi bo'ladi:\n- milk, tea, **drink**, coffee → guruh nomi: *drink*\n- fruit, apple, banana, orange → guruh nomi: *fruit*\n- beef, lamb, chicken, **meat** → guruh nomi: *meat*\n- day, evening, afternoon, morning → guruh nomi: *day*\n\n**Ortiqcha so'zni toping** — bitta so'z guruhga kirmaydi:\n- bus, taxi, **pilot**, train → *pilot* transport emas\n- coffee, **bread**, tea, milk → *bread* ichimlik emas\n- nickel, dime, quarter, **thousand** → *thousand* tanga emas\n\n**Alifbo tartibi:** and, commissary, daughter, homework, never; Arabic, English, Italian, Russian, Spanish."
+    },
+    {
+      "type": "writing",
+      "prompt": "Prepare a study habits questionnaire: write 4 questions with \"How often do you ...?\" and answer them with always, sometimes, or never (example: How often do you do your homework? — I always do my homework.). O'quv odatlari bo'yicha so'rovnoma tuzing — 4 ta savol yozing va ularga always/sometimes/never bilan javob bering."
+    },
+    {
+      "type": "audio",
+      "file": "ee-7, ex A (1).mp3",
+      "transcript": "Enabling Exercise 7, Exercise A. Listen and repeat the questions and answers: Who studies English at DLIELC? What language do you speak? Where does Mark study? When does Mark go to class? How often does Mark speak French? He never speaks French in class."
+    }
+  ],
+  "vocab": [
+    {"term": "language", "translation": "til", "transcription": "/ˈlæŋɡwɪdʒ/", "example": "What language do you speak?"},
+    {"term": "speak", "translation": "gapirmoq", "transcription": "/spiːk/", "example": "They always speak English in her classroom."},
+    {"term": "learn", "translation": "o'rganmoq", "transcription": "/lɜːrn/", "example": "Mark learns English at DLIELC."},
+    {"term": "know", "translation": "bilmoq", "transcription": "/noʊ/", "example": "These are words the students don't know."},
+    {"term": "hear", "translation": "eshitmoq", "transcription": "/hɪr/", "example": "Her students see, hear, read, and repeat the words."},
+    {"term": "see", "translation": "ko'rmoq", "transcription": "/siː/", "example": "The students see the new words on the board."},
+    {"term": "say", "translation": "aytmoq", "transcription": "/seɪ/", "example": "He says \"Good morning\" to his teacher."},
+    {"term": "leave", "translation": "ketmoq, jo'namoq", "transcription": "/liːv/", "example": "The bus leaves at noon."},
+    {"term": "have", "translation": "ega bo'lmoq (bor)", "transcription": "/hæv/", "example": "I have three brothers."},
+    {"term": "has", "translation": "ega (he/she/it uchun)", "transcription": "/hæz/", "example": "Ms. Miller has ten students."},
+    {"term": "always", "translation": "doim", "transcription": "/ˈɔːlweɪz/", "example": "They always speak English in class."},
+    {"term": "sometimes", "translation": "ba'zan", "transcription": "/ˈsʌmtaɪmz/", "example": "Sometimes they go to the Learning Center."},
+    {"term": "never", "translation": "hech qachon", "transcription": "/ˈnɛvər/", "example": "They never speak their own languages there."},
+    {"term": "how often", "translation": "qanchalik tez-tez", "transcription": "/haʊ ˈɔːfən/", "example": "How often does the bus go?"},
+    {"term": "when", "translation": "qachon", "transcription": "/wɛn/", "example": "When does Mark go to class?"},
+    {"term": "train", "translation": "poyezd", "transcription": "/treɪn/", "example": "Trains leave every 8 hours."},
+    {"term": "plane", "translation": "samolyot", "transcription": "/pleɪn/", "example": "Jan takes a plane to Los Angeles."},
+    {"term": "taxi", "translation": "taksi", "transcription": "/ˈtæksi/", "example": "We take a taxi to the office."},
+    {"term": "hamburger", "translation": "gamburger", "transcription": "/ˈhæmbɜːrɡər/", "example": "Let's have a hamburger for lunch."},
+    {"term": "French fries", "translation": "kartoshka fri", "transcription": "/frɛntʃ ˈfraɪz/", "example": "Let's have a hamburger and French fries for dinner."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "___ studies English at DLIELC?",
+      "payload": {"options": [{"id": "a", "text": "Who"}, {"id": "b", "text": "What"}, {"id": "c", "text": "Where"}], "correct_option_ids": ["a"]},
+      "points": 1,
+      "explanation": "Gapning egasi (kim?) haqida so'raganda Who ishlatiladi.",
+      "topic_tag": "who_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Savolni to'ldiring.",
+      "payload": {"text_template": "How often ___ Mark speak French? — He never speaks French.", "blanks": [{"id": 1, "accepted": ["does"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "He/she/it bilan savolda does ishlatiladi: How often does Mark ...?",
+      "topic_tag": "information_questions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mark ___ speaks English in Ms. Miller's class. (100%)",
+      "payload": {"options": [{"id": "a", "text": "never"}, {"id": "b", "text": "sometimes"}, {"id": "c", "text": "always"}], "correct_option_ids": ["c"]},
+      "points": 1,
+      "explanation": "100% — always (doim), 50% — sometimes, 0% — never.",
+      "topic_tag": "frequency_adverbs"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Ms. Miller's students never speak their own languages in her classroom.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri: matnda aytilgan — ular sinfda faqat inglizcha gapirishadi.",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "matching",
+      "prompt": "Tillarni tarjimasi bilan bog'lang.",
+      "payload": {"pairs": [{"left": "English", "right": "ingliz tili"}, {"left": "Arabic", "right": "arab tili"}, {"left": "Spanish", "right": "ispan tili"}, {"left": "Korean", "right": "koreys tili"}]},
+      "points": 1,
+      "explanation": "Tillar nomlari: English — ingliz, Arabic — arab, Spanish — ispan, Korean — koreys tili.",
+      "topic_tag": "languages"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan savol tuzing.",
+      "payload": {"items": [{"id": "w1", "text": "What"}, {"id": "w2", "text": "language"}, {"id": "w3", "text": "do"}, {"id": "w4", "text": "you"}, {"id": "w5", "text": "speak?"}], "correct_order": ["w1", "w2", "w3", "w4", "w5"]},
+      "points": 1,
+      "explanation": "Ma'lumot savoli: What language + do + ega + fe'l — What language do you speak?",
+      "topic_tag": "information_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "have yoki has — to'g'risini yozing.",
+      "payload": {"text_template": "Ms. Miller ___ ten students in her class.", "blanks": [{"id": 1, "accepted": ["has"], "case_sensitive": false}]},
+      "points": 1,
+      "explanation": "He/she/it bilan has ishlatiladi: Ms. Miller has ten students.",
+      "topic_tag": "have_has"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "When ___ the bus leave for Chicago?",
+      "payload": {"options": [{"id": "a", "text": "do"}, {"id": "b", "text": "does"}, {"id": "c", "text": "is"}], "correct_option_ids": ["b"]},
+      "points": 1,
+      "explanation": "The bus — u (it), shuning uchun does: When does the bus leave?",
+      "topic_tag": "information_questions"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "book": 4,
+  "lesson": 3,
+  "title": "Where Are My Clothes?",
+  "title_uz": "Kiyimlarim qayerda?",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Where Are My Clothes? — Kiyimlarim qayerda?\n\nBu darsda kiyim-kechak nomlarini, *put on / take off* kabi ikki so'zli fe'llarni, tinish belgilarini hamda *can*, *must*, *may* modal fe'llarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — ayollar va erkaklar kiyimlari, mos kiyim tanlash\n- Grammar — ikki so'zli fe'llar: *put on*, *take off*, *wake up*, *hang up*\n- Writing & Punctuation — so'zlarni alifbo tartibiga solish, nuqta, savol belgisi, vergul, apostrof\n- Grammar — *can* bilan qobiliyat, savollar; *must* bilan majburiyat; *must not* bilan taqiq\n- Dialogs — *may* va *can* bilan ruxsat so'rash\n- Performance check — Sports BINGO"
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary — Yangi so'zlar\n\n**Kiyimlar (clothes):** *belt, blouse, boots, coat, dress, gloves, hat, jacket, necktie (tie), pants, scarf/scarves, shirt, shoes, skirt, slacks, socks, stockings, suit, sweater, T-shirt*\n\n**Tinish belgilari (punctuation):** *period* (.), *question mark* (?), *comma* (,), *apostrophe* ('), *contraction*, *sentence*, *statement*, *paragraph*, *indent*, *punctuate*\n\n**Fe'llar:** *can / cannot / can't, may, must / must not (mustn't), fall asleep → fell asleep, hang (up) → hung, put on → put on, take off → took off, wake up → woke up, wear → wore*\n\n**Boshqa so'zlar:** *asleep, awake, well*\n\n**Foydali iboralar:** *Wow, you look great. / Great.*\n\n**Yangi grammatik tuzilmalar:**\n- She can swim. / I can't swim very well.\n- He must study. / He must not smoke in class."
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 3, new vocabulary (1).mp3",
+      "transcript": "Lesson 3, new vocabulary. Nouns: apostrophe, belt, blouse, boots, clothes, coat, comma, contraction, dress, gloves, hat, jacket, necktie, pants, paragraph, period, punctuation, question mark, scarf, scarves, sentence, shirt, shoes, skirt, slacks, socks, statement, stockings, suit, sweater, tie, T-shirt. Verbs: can, cannot, can't; fall asleep, fell asleep; hang up, hung up; indent; may; must; must not, mustn't; punctuate; put on; take off, took off; wake up, woke up; wear, wore. Other words: asleep, awake, well."
+    },
+    {
+      "type": "text",
+      "md": "## Finding the right clothes — Mos kiyim tanlash\n\nSally va Susan do'konda kiyim tanlashmoqda. Dialogni o'qing.\n\n**Sally:** You look good today. Your suit is very nice.\n**Susan:** Thank you. I just bought it last week. But now I need new clothes for a dinner party.\n**Sally:** What kind of party is it?\n**Susan:** Oh, it's a business dinner, and I must look good.\n**Sally:** Look at this dress. Do you like it?\n**Susan:** Yes, I do. How much is it?\n**Sally:** Here's the price. It's $99.95.\n**Susan:** Just under a hundred dollars. That's good. Let me put it on.\n**Sally:** Wow, you look great!\n**Susan:** Thank you. This is a good dress for a business dinner, but I don't have the right shoes to wear with the dress.\n**Sally:** Yes, you need the right shoes. You can buy shoes here, too.\n**Susan:** Great. Let's look for shoes now."
+    },
+    {
+      "type": "audio",
+      "file": "page 57, vocabulary.mp3",
+      "transcript": "Sally: You look good today. Your suit is very nice. Susan: Thank you. I just bought it last week. But now I need new clothes for a dinner party. Sally: What kind of party is it? Susan: Oh, it's a business dinner, and I must look good. Sally: Look at this dress. Do you like it? Susan: Yes, I do. How much is it? Sally: Here's the price. It's ninety-nine ninety-five. Susan: Just under a hundred dollars. That's good. Let me put it on. Sally: Wow, you look great. Susan: Thank you. This is a good dress for a business dinner, but I don't have the right shoes to wear with the dress. Sally: Yes, you need the right shoes. You can buy shoes here, too. Susan: Great. Let's look for shoes now."
+    },
+    {
+      "type": "text",
+      "md": "## Clothes — Kiyimlar\n\n**Clothes for her — ayollar kiyimi:**\n- dress — ko'ylak\n- blouse — bluzka\n- skirt — yubka\n- stockings — paypoq (uzun)\n- scarf / scarves — ro'mol, sharf\n- boots — etik\n- hat — shlyapa\n- gloves — qo'lqop\n\n**Clothes for him — erkaklar kiyimi:**\n- shirt / T-shirt — ko'ylak / futbolka\n- pants / slacks — shim\n- tie / necktie — galstuk\n- belt — kamar\n- socks — paypoq\n- shoes — poyabzal\n- jacket / coat — kurtka / palto\n- cap — kepka\n\n**Ko'plik shakllari:** hat → hats, blouse → blouses, dress → dresses, **scarf → scarves**, T-shirt → T-shirts, suit → suits, tie → ties."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "dress", "uz": "ko'ylak"},
+        {"en": "shoes", "uz": "poyabzal"},
+        {"en": "gloves", "uz": "qo'lqop"},
+        {"en": "hat", "uz": "shlyapa"},
+        {"en": "belt", "uz": "kamar"},
+        {"en": "jacket", "uz": "kurtka"},
+        {"en": "socks", "uz": "paypoq"},
+        {"en": "sweater", "uz": "sviter"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Two-word verbs — Ikki so'zli fe'llar\n\n*Put on* (kiymoq) va *take off* (yechmoq) — ikki so'zli fe'llar. Ular birga yoki ajratilgan holda ishlatiladi.\n\n- He's **putting on** his jacket. = He's **putting** his jacket **on**.\n- He's **taking off** his jacket. = He's **taking** his jacket **off**.\n\nZamonlar bo'yicha:\n- He **puts on** his socks. / He **puts** his socks **on**.\n- He's **putting on** his socks now. / He's **putting** his socks **on** now.\n- He **put on** his socks yesterday. / He **put** his socks **on** yesterday.\n- He **took off** his socks yesterday. / He **took** his socks **off** yesterday.\n\nBoshqa ikki so'zli fe'llar: *wake up → woke up* (uyg'onmoq/uyg'otmoq), *get up → got up* (turmoq), *hang up → hung up* (ilib qo'ymoq), *fall asleep → fell asleep* (uxlab qolmoq), *get dressed → got dressed* (kiyinmoq).\n\nMisollar:\n- Mark **woke up** Robert. = Mark **woke** Robert **up**.\n- He **hung up** his clothes. = He **hung** his clothes **up**."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Robert's day — Robertning kuni\n\nMatnni o'qing va fe'llarga e'tibor bering.\n\nYesterday, January 25th, Robert didn't sleep well. He was awake until 1:00 a.m. He fell asleep at 1:30, and he woke up at 6:30. It was very cold. He got up, took a hot shower, and got dressed. He put on his coat. He also put his scarf, cap, and gloves on. It took twenty-five minutes to walk to school.\n\nThe classroom wasn't cold. Robert was too hot. So he took off his scarf, his gloves, and his cap. He put them under his chair. Then he sat down at his desk. But he was still too hot. So he stood up and took his coat off, too. He didn't put the coat under his chair. He hung it on the back of the chair.\n\nRobert was tired after class. He went home and fell asleep. His friend Mark came to his room at 6 p.m. Robert woke up and opened the door. The two friends talked for five minutes. Then they went to a restaurant and had dinner. After dinner, Robert went home. He did his homework and went to bed. It was just 9:05 in the evening."
+    },
+    {
+      "type": "audio",
+      "file": "page 62, Ex D.mp3",
+      "transcript": "Listen and repeat. Slashes mark each thought group. Yesterday, / January twenty-fifth, / Robert didn't sleep well. / He was awake until 1:00 a.m. / He fell asleep at 1:30, / and he woke up at 6:30. / It was very cold. / He got up, / took a hot shower, / and got dressed. / He put on his coat. / It took twenty-five minutes / to walk to school."
+    },
+    {
+      "type": "audio",
+      "file": "page 63, vocabulary.mp3",
+      "transcript": "Listen and repeat the sentences with two-word verbs. He puts on his socks. He puts his socks on. He's putting on his socks now. He's putting his socks on now. He put on his socks yesterday. He put his socks on yesterday. He takes off his socks. He takes his socks off. He's taking off his socks now. He's taking his socks off now. He took off his socks yesterday. He took his socks off yesterday."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Alphabetizing words — Alifbo tartibi\n\nSo'zlarni alifbo tartibida joylashtirishni mashq qiling. Avval birinchi harfga, u bir xil bo'lsa ikkinchi harfga qaraysiz.\n\nNamuna: **lab, lamb, language, last, late**\n\nMashq uchun:\n- library, live, like, lieutenant, listen → *library, lieutenant, like, listen, live*\n- hot, homework, how, hour, hospital → *homework, hospital, hot, hour, how*"
+    },
+    {
+      "type": "text",
+      "md": "## Punctuation — Tinish belgilari\n\nAsosiy tinish belgilari va ularning ishlatilishi:\n\n- **period** (.) — nuqta: *I'm very tired.*\n- **question mark** (?) — so'roq belgisi: *Are you tired?*\n- **comma** (,) — vergul: *John and I are tired, too.*\n- **apostrophe** (') — apostrof (qisqartma va egalik uchun): *Let's eat at Tony's Snack Bar.*\n\n**Qoidalar:**\n1. Darak gap bosh harf bilan boshlanadi va nuqta bilan tugaydi.\n2. So'roq gap ham bosh harf bilan boshlanadi, lekin so'roq belgisi bilan tugaydi.\n3. Xatboshining birinchi qatori chetdan bir oz ichkariga suriladi (**indent**).\n\n**Teacher:** Your punctuation's not right.\n**Student:** What's punctuation? What's wrong?\n**Teacher:** Look here. There are no periods or question marks in your writing.\n**Student:** We don't have those marks in my language.\n**Teacher:** In English, we punctuate our sentences and paragraphs.\n\nTo'g'ri yozish namunalari:\n- robert is wearing a jacket → **Robert is wearing a jacket.**\n- is sue wearing a coat → **Is Sue wearing a coat?**\n- lindas wearing janes coat → **Linda's wearing Jane's coat.**\n- sue and linda arent going → **Sue and Linda aren't going.**"
+    },
+    {
+      "type": "audio",
+      "file": "page 68, punctuation.mp3",
+      "transcript": "Listen and write the sentences you hear. Then listen to the paragraph and punctuate it correctly. Tom gets up at 6:00. He takes a shower and shaves. He puts on his uniform. He goes to the dining hall. He sits down at a table and eats breakfast. Mark sits with Tom. Mark smokes a cigarette. Tom doesn't smoke. Both men walk to class at 7:15."
+    },
+    {
+      "type": "writing",
+      "prompt": "Rewrite these sentences with correct capital letters and punctuation: 1) robert woke up at 6:30 a m  2) is robert wearing boots  3) roberts going outside now. Gaplarni bosh harf va to'g'ri tinish belgilari bilan qayta yozing va har bir belgi nomini ayting.",
+      "reference": "Robert woke up at 6:30 a.m. / Is Robert wearing boots? / Robert's going outside now."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Expressing ability with can — Qobiliyatni ifodalash\n\n*Can* — yordamchi fe'l. Undan keyin fe'lning **asosiy shakli** keladi va u hech qachon o'zgarmaydi.\n\n- Jim, Ken, and Randy **can run** 10 miles.\n- Kelly **can't run** 10 miles.\n- Paul **can swim** well. Peter **can swim** very well, too.\n\nInkor: **cannot = can't**\n- I **cannot** drive a bus. / I **can't** speak French.\n\nJumla tuzish namunasi: *He can play soccer very well. / They can't play tennis.*\n\nTopishmoq namunasi:\n- It can fly. It can swim and walk. It can't speak. What is it? — It's a bird.\n- It can run. It can play ball. It can bark. What is it? — It's a dog."
+    },
+    {
+      "type": "audio",
+      "file": "page 71, pronunciation.mp3",
+      "transcript": "Listen and repeat. Jim, Ken, and Randy can run ten miles. Kelly can't run ten miles. Paul can swim well. Peter can swim very well, too. Can you swim? Yes, I can. Can you speak French? No, I can't."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with can — *Can* bilan savollar\n\n**Yes/No savollar:** *can* egadan oldin qo'yiladi, oxiriga so'roq belgisi (?) qo'yiladi.\n- **Can** Tim play basketball well? — Yes, he can.\n- **Can** he speak English? — No, he cannot.\n- **Can** the teacher cook very good food? — Yes, she can.\n\n**Dialog:**\n**Donald:** Hi, Robert. This is my new friend Jack. He's from France.\n**Robert:** Hello, Jack. Glad to meet you.\n**Donald:** Jack can't speak English very well. Can you speak French?\n**Robert:** No, I can't.\n**Donald:** Well, can you speak Spanish?\n**Robert:** Yes, I can.\n**Donald:** Good. Jack can speak Spanish, too.\n\n**Ma'lumot savollari:** savol so'zi *can* dan oldin keladi.\n- **What sports** can you play? — I can play basketball and baseball.\n- **How many** students can play tennis? — Five students can play tennis.\n- **Who** can play soccer well? — Jim can!\n- **How often** can children swim? — They can swim every day."
+    },
+    {
+      "type": "audio",
+      "file": "page 74, grammar.mp3",
+      "transcript": "Donald: Hi, Robert. This is my new friend Jack. He's from France. Robert: Hello, Jack. Glad to meet you. Donald: Jack can't speak English very well. Can you speak French? Robert: No, I can't. Donald: Well, can you speak Spanish? Robert: Yes, I can. Donald: Good. Jack can speak Spanish, too."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "wear", "uz": "kiyib yurmoq"},
+        {"en": "put on", "uz": "kiymoq"},
+        {"en": "take off", "uz": "yechmoq"},
+        {"en": "wake up", "uz": "uyg'onmoq"},
+        {"en": "fall asleep", "uz": "uxlab qolmoq"},
+        {"en": "hang up", "uz": "ilib qo'ymoq"},
+        {"en": "must", "uz": "kerak, shart"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: must / must not — Majburiyat va taqiq\n\n**Must** — zarurat, majburiyatni bildiradi. Undan keyin fe'lning asosiy shakli keladi.\n- Students **must listen** to the teacher in class.\n- Students **must study** every day. They **must do** their homework every night.\n- Soldiers **must wear** uniforms to class.\n- An enlisted soldier **must salute** an officer.\n- I **must study** for the test.\n\n**Must not (mustn't)** — qat'iy taqiq.\n- You **must not smoke** in the classroom. (= Do not smoke in the classroom.)\n- You **must not eat** or **drink** in the lab.\n- You **mustn't drink** and **drive**.\n\nDiqqat: *must* — «kerak/shart», *must not* — «mumkin emas, taqiqlanadi»."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for permission with may and can — Ruxsat so'rash\n\n*May* — rasmiy so'rovda, *can* — norasmiy so'rovda ishlatiladi.\n\n**Rasmiy:**\n**Young girl:** Oh, Mom! That pear looks so good. May I eat it, please?\n**Mother:** Yes, you may. You may eat just one.\n**Young girl:** Mom, I'm hungry again. May I please have an apple?\n**Mother:** No, you may not. You just had a pear, and we eat dinner in 15 minutes.\n\n**Norasmiy:**\n**Teenager:** Hey, Mom! That pear looks good. Can I eat it?\n**Parent:** Sure, but just eat one.\n**Teenager:** Mom, I'm hungry again. Can I have an apple?\n**Parent:** No, you cannot. You just had a pear, and we eat dinner in 15 minutes.\n\nQisqa dialoglar:\n**Student:** Can I leave early today? — **Teacher:** No, you can't.\n**Student:** It's 12 o'clock. May I please leave the classroom now? — **Teacher:** No, you may not."
+    },
+    {
+      "type": "audio",
+      "file": "page 80, dialogs.mp3",
+      "transcript": "Listen and practice the intonation. Student: Can I leave early today? Teacher: No, you can't. Capt Yates: Can he answer a question? Capt Bates: Yes, he can answer the next question. Mr. Kline: Can they come with us? Sgt Moore: Yes, the men can go to the basketball game. Student: It's 12 o'clock. May I please leave the classroom now? Teacher: No, you may not."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role play: A student asks the teacher for permission to get a drink of water. Use may or can. Sinfda ruxsat so'rash sahnasini o'ynang: rasmiy holatda may, norasmiy holatda can ishlating.",
+      "reference": "Student: Excuse me. May I please get a drink of water? Teacher: Yes, you may. Please come back in two minutes. Student: Thank you."
+    },
+    {
+      "type": "text",
+      "md": "## Performance Check: Sports BINGO\n\nSinfdoshlaringizdan *\"Can you play ___?\"* yoki *\"Do you go ___?\"* deb so'rang. Kim shu sport turini o'ynasa, katakka uning ismini yozing. G'alaba uchun to'rtta ism bir qatorda (tik, ko'ndalang yoki diagonal) bo'lishi kerak.\n\nSport turlari: *bicycling, softball, badminton, golf, volleyball, soccer, baseball, cricket, racquetball, hockey, basketball, table tennis, swimming, in-line skating, tennis, skiing*."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He put on his coat.",
+        "She can swim very well.",
+        "Students must wear name tags.",
+        "May I please have an apple?",
+        "He took off his scarf and gloves.",
+        "You must not smoke in the classroom."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "ee-13, ex a (1).mp3",
+      "transcript": "End-of-lesson exercise A. Listen and complete the exercise reviewing Lesson 3: clothes vocabulary, two-word verbs, punctuation, and the modals can, must, and may."
+    }
+  ],
+  "vocab": [
+    {"term": "clothes", "translation": "kiyim-kechak", "transcription": "/kloʊðz/", "example": "I need new clothes for a dinner party."},
+    {"term": "dress", "translation": "ko'ylak (ayollar)", "transcription": "/dres/", "example": "This is a good dress for a business dinner."},
+    {"term": "blouse", "translation": "bluzka", "transcription": "/blaʊs/", "example": "She is wearing a white blouse."},
+    {"term": "skirt", "translation": "yubka", "transcription": "/skɜːrt/", "example": "Her skirt is black."},
+    {"term": "suit", "translation": "kostyum", "transcription": "/suːt/", "example": "Your suit is very nice."},
+    {"term": "shirt", "translation": "ko'ylak (erkaklar)", "transcription": "/ʃɜːrt/", "example": "He put on a clean shirt."},
+    {"term": "pants", "translation": "shim", "transcription": "/pænts/", "example": "He is wearing brown pants."},
+    {"term": "jacket", "translation": "kurtka, pidjak", "transcription": "/ˈdʒækɪt/", "example": "He's putting on his jacket."},
+    {"term": "coat", "translation": "palto", "transcription": "/koʊt/", "example": "He hung his coat on the back of the chair."},
+    {"term": "shoes", "translation": "poyabzal", "transcription": "/ʃuːz/", "example": "I don't have the right shoes for this dress."},
+    {"term": "boots", "translation": "etik", "transcription": "/buːts/", "example": "Is Robert wearing boots?"},
+    {"term": "socks", "translation": "paypoq", "transcription": "/sɑːks/", "example": "He puts on his socks."},
+    {"term": "gloves", "translation": "qo'lqop", "transcription": "/ɡlʌvz/", "example": "He put his scarf, cap, and gloves on."},
+    {"term": "scarf", "translation": "sharf, ro'mol", "transcription": "/skɑːrf/", "example": "He took off his scarf in the classroom."},
+    {"term": "tie", "translation": "galstuk", "transcription": "/taɪ/", "example": "He wears a tie to work."},
+    {"term": "belt", "translation": "kamar", "transcription": "/belt/", "example": "This belt is too long."},
+    {"term": "wear", "translation": "kiyib yurmoq", "transcription": "/wer/", "example": "What did the students wear yesterday?"},
+    {"term": "wake up", "translation": "uyg'onmoq", "transcription": "/ˌweɪk ˈʌp/", "example": "He woke up at 6:30."},
+    {"term": "must", "translation": "kerak, shart", "transcription": "/mʌst/", "example": "Students must study every day."},
+    {"term": "punctuation", "translation": "tinish belgilari", "transcription": "/ˌpʌŋktʃuˈeɪʃn/", "example": "Your punctuation's not right."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"take off\" iborasining ma'nosini tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "kiymoq"},
+          {"id": "b", "text": "yechmoq"},
+          {"id": "c", "text": "yuvmoq"},
+          {"id": "d", "text": "sotib olmoq"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "take off — yechmoq: He took off his scarf. Uning aksi — put on (kiymoq).",
+      "topic_tag": "two_word_verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "It's cold outside. I'm going to ___ ___ my jacket.",
+        "blanks": [
+          {"id": 1, "accepted": ["put"], "case_sensitive": false},
+          {"id": 2, "accepted": ["on"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Sovuqda kiyim kiyiladi: put on my jacket.",
+      "topic_tag": "two_word_verbs"
+    },
+    {
+      "type": "matching",
+      "prompt": "Kiyim nomlarini tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "gloves", "right": "qo'lqop"},
+          {"left": "boots", "right": "etik"},
+          {"left": "skirt", "right": "yubka"},
+          {"left": "belt", "right": "kamar"},
+          {"left": "tie", "right": "galstuk"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kiyim so'zlari: gloves — qo'lqop, boots — etik, skirt — yubka, belt — kamar, tie — galstuk.",
+      "topic_tag": "clothes_vocabulary"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: \"scarf\" so'zining ko'pligi \"scarves\".",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "-f bilan tugagan ba'zi otlarda f → v va -es qo'shiladi: scarf → scarves.",
+      "topic_tag": "plurals"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Qaysi gap to'g'ri yozilgan?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "is sue wearing a coat."},
+          {"id": "b", "text": "Is Sue wearing a coat?"},
+          {"id": "c", "text": "is Sue wearing a coat?"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "So'roq gap bosh harf bilan boshlanib, so'roq belgisi bilan tugaydi.",
+      "topic_tag": "punctuation"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Modal fe'l bilan to'ldiring: taqiqni ifodalang.",
+      "payload": {
+        "text_template": "You ___ ___ smoke in the classroom.",
+        "blanks": [
+          {"id": 1, "accepted": ["must"], "case_sensitive": false},
+          {"id": 2, "accepted": ["not"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Taqiq must not (mustn't) bilan ifodalanadi.",
+      "topic_tag": "modals_must"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlarni to'g'ri tartibda joylashtirib savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "What"},
+          {"id": "w2", "text": "sports"},
+          {"id": "w3", "text": "can"},
+          {"id": "w4", "text": "you"},
+          {"id": "w5", "text": "play?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "Ma'lumot savolida savol so'zi can dan oldin keladi: What sports can you play?",
+      "topic_tag": "modals_can"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Rasmiy ruxsat so'rash uchun qaysi gap mos?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "May I please leave the classroom now?"},
+          {"id": "b", "text": "I leave the classroom now."},
+          {"id": "c", "text": "I must leave the classroom now."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Rasmiy so'rovda may ishlatiladi: May I ...?, norasmiy holatda Can I ...?",
+      "topic_tag": "permission"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "book": 25,
+  "lesson": 1,
+  "title": "Considering Nuclear Energy",
+  "title_uz": "Yadro energiyasi haqida o'ylab ko'ramiz",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Considering Nuclear Energy\n\nBu darsda yadro energiyasi, atom elektr stansiyasining ishlashi va ekologik xavfsizlik haqida gaplashamiz. Grammatikada bog'lovchilar (`and`, `or`, `but`, `not`), juft (korrelyativ) bog'lovchilar va o'rin ergash gaplari o'rganiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** What happened on Deer Island?, How a nuclear power plant works, After Action Report (Summary va Evaluation), Opposite opinions\n- **Grammar:** Conjunctions *and, or, but, not*; Review of correlative conjunctions; Adverb clauses of place\n- **Dialogs:** Expressing alternatives\n- **Writing:** Taking notes and writing a paragraph\n- **Listening:** Summarizing a briefing\n\n**Grammar structures:**\n\n- Nuclear power is highly beneficial **but** too expensive.\n- **Neither** the aircraft **nor** the pilot was harmed.\n- Cross the river **where** it is shallowest.\n\n**Language function — express alternatives:**\n\n- That's true, but I think there is something else we need to consider."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\nQuyidagi so'zlar butun dars davomida uchraydi. Ularni turkumlar bo'yicha yodlash osonroq bo'ladi.\n\n**Nouns (otlar)**\n\n- agency — agentlik, davlat idorasi\n- emissions — chiqarilayotgan gazlar, emissiya\n- fumes — zaharli gaz, achchiq tutun\n- island — orol\n- plant — zavod, elektr stansiyasi\n- project — loyiha\n- resource — resurs, tabiiy boylik\n- site — hudud, obyekt joylashgan joy\n- surroundings — atrof-muhit\n- technology — texnologiya\n- waste — chiqindi\n\n**Verbs (fe'llar)**\n\n- contaminate — ifloslantirmoq, zaharlamoq\n- coordinate — muvofiqlashtirmoq\n- emit — chiqarmoq, taratmoq\n- endanger — xavf ostiga qo'ymoq\n- exhaust — tugatmoq, holdan toydirmoq\n- expel — tashqariga chiqarib yubormoq\n- invent — ixtiro qilmoq\n- involve — o'z ichiga olmoq, jalb qilmoq\n- manufacture — ishlab chiqarmoq\n- pollute — ifloslantirmoq\n\n**Other (sifat, ravish va iboralar)**\n\n- atomic, nuclear — atom, yadroviy\n- compulsory / optional — majburiy / ixtiyoriy\n- disturbing — tashvishlantiruvchi\n- industrial — sanoatga oid\n- permanent / temporary — doimiy / vaqtinchalik\n- radioactive — radioaktiv\n- respiratory — nafas olishga oid\n- toxic — zaharli\n- above all — eng muhimi\n- if not — aks holda\n- in the same way, similarly — xuddi shunday\n- moreover — bundan tashqari\n- anti- / pro- — qarshi / tarafdor (qo'shimchalar)"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: What happened on Deer Island?\n\nQuyidagi ma'lumotlar kitobdagi uchta grafikdan olingan va 1995-2010 yillarda Deer Island orolidagi holatni ko'rsatadi. Raqamlarni diqqat bilan ko'rib chiqing.\n\n**Tourists to Deer Island** (orolga kelgan turistlar soni)\n\n- 1995 — 17,500\n- 2000 — 1,250\n- 2005 — 1,500\n- 2010 — 2,100\n\n**Bird population** (qushlar soni)\n\n- 1995 — 5,057\n- 2000 — 1,668\n- 2005 — 1,733\n- 2010 — 1,694\n\n**Cases of serious illness in island residents** — uchinchi grafik orol aholisi orasidagi og'ir kasallik holatlari sonini ko'rsatadi.\n\n### Discussion\n\nThese three graphs give information about conditions on Deer Island from 1995 to 2010. Examine the graphs carefully. In your judgement, what might have happened on Deer Island? When? Discuss your answer with a partner."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: How a nuclear power plant works\n\nMatnni o'qing va `resource`, `plant`, `emit`, `emissions`, `waste`, `fumes` so'zlari qanday ishlatilganiga e'tibor bering.\n\nIn the US, electricity for homes and businesses is generated from several sources by power plants. Nearly 70% of the electricity comes from nonrenewable resources such as coal and natural gas; 10% comes from renewable resources such as wind, sunlight, and water; and the remaining 20% comes from nuclear energy.\n\n### Inside the reactor\n\nNuclear energy is heat energy created in a nuclear reactor, where the radioactive element uranium produces heat by means of a chemical reaction. This heat is applied to water to create steam, which turns a turbine. Like most other types of power plants, nuclear power plants use turbines to generate electricity, which is carried to homes and businesses by power lines. After steam exits the turbine, it is cooled in a condenser and circulated back as water into the reactor where the process is repeated.\n\n### The containment building\n\nSince a reactor emits, or sends out, large quantities of dangerous radiation, it is sealed inside a containment building. The containment building is made of steel and concrete and has an airtight exterior. This design is intended to prevent radioactive emissions from escaping into the atmosphere. Because of the extreme heat produced, a nuclear reactor also requires a cooling system to prevent it from overheating. The cooling systems in a nuclear reactor and an automobile function similarly.\n\n### Fumes and waste\n\nUnlike some other power plants, nuclear power plants don't produce harmful fumes, which are gases that often smell terrible and can damage the environment. However, nuclear power plants produce radioactive waste, or material that is no longer usable. This poisonous waste must be carefully handled and stored in order to protect people and the environment.\n\n### Comprehension questions\n\n1. In the US, which resources are used the most to generate electricity?\n2. By what means does uranium produce heat?\n3. Why is a nuclear reactor kept inside a containment building?\n4. Which parts of a nuclear reactor and an automobile function similarly?\n5. What do nuclear power plants produce that can be dangerous to the environment?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "resource", "uz": "tabiiy boylik"},
+        {"en": "plant", "uz": "elektr stansiyasi"},
+        {"en": "emit", "uz": "chiqarmoq, taratmoq"},
+        {"en": "fumes", "uz": "zaharli gazlar"},
+        {"en": "compulsory", "uz": "majburiy"},
+        {"en": "optional", "uz": "ixtiyoriy"},
+        {"en": "contaminate", "uz": "ifloslantirmoq"},
+        {"en": "respiratory", "uz": "nafas olishga oid"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: After Action Report — Summary\n\n**After Action Report (AAR)** — mashq, missiya yoki falokatdan keyin yoziladigan hujjat. Unda nima sodir bo'lgani bayon qilinadi, ishtirokchilarning ishi baholanadi va kelajak uchun tavsiyalar beriladi.\n\nAn After Action Report is a document written after a training exercise, a mission, or a disaster. It summarizes what happened, evaluates how participating groups performed their jobs, and makes recommendations for similar events in the future. An AAR may be the formal documentation of a discussion (called an After Action Review) which is commonly held as soon as possible after any type of event.\n\n### After Action Report: Deer Island Incident, November 1, 1996\n\n**Summary of incident**\n\n1. On August 14, 1996, the Deer Island Atomic Power Plant was the site of a serious industrial accident. The accident involved one of the plant's two reactors. The city of Deerville, population 25,000, was affected. Deerville is located six miles south of the plant. The Deer Island facility is owned and operated by Enerfront Corporation.\n2. At 5 a.m. on August 14, a steam valve on the outside of Reactor Two's containment building malfunctioned and began to leak. This began a series of compulsory emergency shutdowns, but some radioactive steam had already been expelled into the air. A 7 a.m. check of outdoor radiation detectors near the containment building revealed higher than normal levels of radiation.\n3. At 8 a.m., plant managers notified the Deerville police and fire departments and the State Emergency Management Agency. By that time, it was believed that the radioactive steam had contaminated the air blowing towards Deerville.\n4. Personnel from several government departments worked together to take appropriate actions to protect the people in Deerville and on Deer Island. However, the long-term effects of the radioactive contamination are unknown.\n\n### Order of events\n\nQuyidagi voqealarni sodir bo'lish tartibida joylashtiring:\n\n- A steam valve began to leak.\n- Compulsory emergency shutdowns started.\n- Radiation detectors showed higher than normal levels of radiation.\n- Power plant managers notified Deerville police.\n- Actions were taken to protect people in Deerville."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: After Action Report — Evaluation\n\nAARning eng muhim qismi — baholash bo'limi. U uchta qismdan iborat: **Strengths** (kuchli tomonlar), **Weaknesses** (kamchiliklar) va **Recommendations** (tavsiyalar).\n\n### Strengths\n\nThe rapid establishment of an incident command center by the Deerville police was critical to emergency workers' ability to coordinate response activities. Emergency workers were able to communicate easily.\n\nThe city of Deerville's small number of emergency response personnel avoided becoming exhausted from working long hours because State government agencies sent additional police and firefighters the second day.\n\n### Weaknesses\n\nThe failure of plant managers to immediately notify city officials once beginning the emergency shutdown unnecessarily endangered the population of Deerville.\n\nMoreover, the town of Deerville did not have public emergency procedures in place. It took an excessive amount of time for authorities to inform residents of procedures to follow.\n\n### Recommendations\n\nDeerville's public emergency procedures should include evacuating the town. If not, there is an unacceptably high risk of citizens being exposed to radioactive gases. Evacuation should be mandatory, not optional.\n\nAbove all, emergency response training that includes Deerville citizens must be conducted regularly. The State Emergency Management Agency has resources available (such as classes and expert advice) to help cities located near nuclear power plants develop and conduct such training.\n\n### Useful expressions\n\n- **moreover** — bundan tashqari (yangi ma'lumot qo'shadi)\n- **if not** — aks holda\n- **above all** — eng muhimi\n- **similarly / in the same way** — xuddi shunday"
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Expressing alternatives\n\n**Tabletop exercise** — favqulodda vaziyatga tayyorgarlik uchun o'tkaziladigan \"stol ustidagi\" muhokama. Unda idoralar texnika va xodimlarni haqiqatda harakatga keltirmasdan, faqat muqobil yechimlarni muhokama qiladi.\n\nEmergency response exercises are held to test plans, procedures, equipment, facilities, and training. In a tabletop exercise, agencies meet to talk about alternative responses to a specific emergency situation. A tabletop exercise is often held to prepare for a full exercise.\n\n### A tabletop exercise: a wildfire outside of town\n\n**Fire Chief:** Our next emergency response exercise will be a wildfire outside of town. How would we handle this type of fire?\n\n**Police Chief:** I think the best option is to evacuate the city because we have only 10,000 people.\n\n**City Official:** I would rather ask for state assistance in putting out the fire.\n\n**Fire Chief:** Don't you think it might be easier to try to put out the fire ourselves than to ask for outside help? My men and women are the best-trained in the state. I would rather not depend on help. It might take too long.\n\n**Police Chief:** I think evacuation to a military base would be quicker and safer.\n\n**Base Commander:** That's true, but there's another problem. You could send people either to Hodge AFB or to Camp Hector. But neither military base can handle all 10,000 people. Hodge can take only 8,000 people. The other 2,000 people would have to go to Hector.\n\n**City Official:** Okay, it looks like evacuation is our best alternative. Let's get to work on the details.\n\n**Police Chief:** First, we need to check our local map and, depending on where the fire is, decide what evacuation routes we should have people follow.\n\n### Phrases for discussing alternatives\n\n- The best option is __ because __\n- That's true, but __\n- Have you thought about __?\n- In addition to __, we must also __\n- Would you __ instead of __?\n- Would / wouldn't you rather __?\n- Do / Don't you think it might __?\n- Don't you think it's better to __?\n- I'd rather __ because __ / I'd rather not __ because __\n- We could always __\n- Either __ or __ would / will __\n- Neither __ nor __ would / will __"
+    },
+    {
+      "type": "speaking",
+      "prompt": "You are a member of the Greenville City Emergency Response Team during a tabletop exercise. It has been raining for two weeks and the river in your city, Greenville, is rising. The river is threatening to flood the city. How should your team respond to this emergency? What alternatives are available? Use at least five phrases for expressing alternatives (either ... or, neither ... nor, instead of, as well as, The best option is ... because ..., That's true, but ..., I'd rather ... because ...). Yuqoridagi iboralardan foydalanib, kamida 6-8 gapdan iborat muhokama tuzing.",
+      "reference": "The best option is to evacuate the low areas of the city because the river is rising very fast. That's true, but neither the school nor the sports hall can hold all the families. I'd rather ask the state emergency agency for help because we don't have enough trucks. In addition to the evacuation, we must also fill sandbags along the river. We could always move people either to the military base or to the hotels on the hill. Don't you think it's better to warn the citizens tonight instead of waiting until morning?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Conjunctions *and, or, but, not*\n\nBu to'rt bog'lovchi gap ichidagi so'z, so'z birikmasi yoki sodda gaplarni bog'laydi va ular orasidagi munosabatni ko'rsatadi.\n\n- **and** — o'xshash fikrlarni qo'shadi (+)\n- **but** — qarama-qarshi fikrlarni bog'laydi\n- **or** — tanlov beradi\n- **not** — ikkinchi fikrni inkor qiladi\n\n### Opinions on nuclear power\n\n- Nuclear power is unnecessary **and** risky.\n- Nuclear power is highly beneficial **but** too expensive.\n- Power plants must follow strict safety regulations **or** close.\n- Power plants, **not** the government, are responsible for nuclear power disasters.\n\n### Parallel structure\n\nBog'lovchining ikki tomonidagi so'zlar bir xil so'z turkumida bo'lishi shart (parallel bo'lishi kerak).\n\n1. Do you recommend the beef **or** the fish at the new restaurant? — *noun + noun*\n2. We've been warned the storm will be huge **and** dangerous. — *adjective + adjective*\n3. I said I liked to hike, **not** camp, in the mountains. — *verb + verb*\n4. Katherine completes her assignments slowly **but** thoroughly. — *adverb + adverb*\n5. Our car ran out of gas, **and** we ran out of money to buy more. — *clause + clause*\n\n### Practice\n\n1. The surgery was long ____ difficult.\n2. Ray's a manager, ____ an inspector.\n3. I'm not sure if these pants are dark blue ____ black.\n4. The coffee smells delicious, ____ it tastes awful."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "NUCLEAR", "uz": "yadroviy"},
+        {"en": "WASTE", "uz": "chiqindi"},
+        {"en": "ISLAND", "uz": "orol"},
+        {"en": "TOXIC", "uz": "zaharli"},
+        {"en": "AGENCY", "uz": "agentlik"},
+        {"en": "POLLUTE", "uz": "ifloslantirmoq"},
+        {"en": "PERMANENT", "uz": "doimiy"},
+        {"en": "INVENT", "uz": "ixtiro qilmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Review of correlative conjunctions\n\nJuft bog'lovchilar (correlative conjunctions) doim juft holda keladi va bir xil turkumdagi (parallel) qismlarni bog'laydi.\n\n- **both ... and** — qo'shish (+), *addition*\n- **not only ... but also** — qo'shish (+), *addition*\n- **neither ... nor** — tanlov yo'q (X), *no choices*\n- **either ... or** — ikkitadan bittasi, *1 choice of 2*\n\n### Examples from the lesson text\n\n- The Deer Island Atomic Power Plant is a threat to **both** the environment **and** the people of Deer Island.\n- **Not only** fishermen, **but also** local craftsmen have been affected.\n- In 1996, an accident happened that **neither** Enerfront **nor** Deerville leaders had expected.\n- **Either** we look for other ways to produce electricity, **or** we exhaust our nonrenewable resources completely.\n\n### More examples\n\n1. Either the rifle's firing pin **or** cartridge is defective.\n2. Neither the aircraft **nor** the pilot was harmed in the crash.\n3. Modern farm machines enable farmers to work both fast **and** effectively.\n4. Employers want workers who are not only skilled **but also** experienced.\n5. I could neither see **nor** hear well from our seats at the theater.\n\n### Combine the sentences\n\n- Jack lost his wallet. He also lost his car keys. → Jack lost **both** his wallet **and** his car keys.\n- Capt West's assignment could be temporary. It could be permanent. → Capt West's assignment could be **either** temporary **or** permanent.\n- The waiter at the restaurant was not polite. He was not prompt. → The waiter at the restaurant was **neither** polite **nor** prompt."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Opposite opinions\n\nDeer Island atom stansiyasi haqida ikki qarama-qarshi fikr. O'qiyotganda juft bog'lovchilarga (*both ... and*, *not only ... but also*, *either ... or*, *neither ... nor*) e'tibor bering.\n\n### ANTI-NUCLEAR POWER\n\n**1.** Deer Island Atomic Power Plant is a threat to both the environment and the people of Deer Island. Enerfront isn't telling the citizens of Deerville if the plant and its surroundings are still contaminated with unsafe levels of radiation.\n\n**2.** The once successful fishing industry on Deer Island has become almost nonexistent. To this day, people are hesitant about eating fish caught near the plant. Not only fishermen, but also local craftsmen have been affected. Local craftsmen used to make a good living by manufacturing wood furniture which they sold to tourists. Now tourists don't visit as much because they fear contamination. In the years since the accident, the occurrence of respiratory diseases and other breathing illnesses connected to radiation exposure in local citizens has shown a disturbing increase.\n\n**3.** Enerfront isn't telling the public if it plans to keep tons of nuclear waste at the Deer Island site forever. The citizens of Deerville don't want toxic waste in their backyard. Because a foolproof way to store radioactive waste hasn't been invented yet, Enerfront can't guarantee that this material won't leak into the soil and pollute our environment again.\n\n### PRO-NUCLEAR POWER\n\n**1.** The Enerfront Corporation believes in providing high-paying, stable jobs for the region so that Deerville families can live the American Dream. In the same way, Enerfront believes in supporting the community. Currently, Enerfront is working on a project with the Deerville City Government to build more parks and playgrounds for the children of Deerville.\n\n**2.** In 1996, an accident happened that neither Enerfront nor Deerville leaders had expected. Advances in safety technology and training have made it unlikely that the 1996 accident could ever occur again. Our country as well as Deerville need the Deer Island Atomic Power Plant. Either we look for other ways to produce electricity, or we exhaust our nonrenewable resources completely and continue to worsen the greenhouse effect.\n\n**3.** Finally, Enerfront doesn't plan to keep a permanent storage area for nuclear waste at the Deer Island plant. Some industrial materials remaining from the power generation process are in secure temporary storage now, but Enerfront plans to move the materials to another location as soon as such a site becomes available.\n\n### Who said it — *anti* or *pro*?\n\n1. The 1996 accident surprised both city and company leaders.\n2. Currently, there is no invention that can store nuclear waste perfectly safely.\n3. A second accident is improbable due to new technology and training.\n4. Fishing and furniture manufacturing are important occupations on Deer Island.\n5. Radioactive waste might pollute the environment of Deer Island again.\n6. Enerfront has a temporary storage area for radioactive waste at the plant."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Adverb clauses of place\n\nO'rin ergash gapi **where, wherever, anywhere, everywhere** so'zlari yordamida bosh gapga bog'lanadi. U bosh gapdan keyin ham, oldin ham kelishi mumkin. Faqat *anywhere* va *everywhere* dan keyin *that* qo'shilishi mumkin.\n\n### Two kinds of people\n\n**1.** This person will travel **anywhere** he can find a job. He often says, \"I'll go **wherever** the road leads.\" **Everywhere that** he looks, this person sees great opportunities for adventure. He is not afraid to try new things.\n\n**2.** This person doesn't enjoy traveling. Occasionally he has to travel **where** his company sends him. **Anywhere** he goes on a business trip, he tries to find restaurants and hotels that are familiar to him.\n\n### Match the clauses\n\n1. Cross the river — **where** it is shallowest.\n2. You can purchase these earrings — **wherever** quality jewelry is sold.\n3. Put your hands up in the air — **where** I can see them.\n4. In this city, there is heavy traffic — **everywhere that** you drive.\n5. Wherever famous people go — photographers take their pictures.\n6. Anywhere college students gather — there is often a political discussion.\n\n### Unscramble\n\n1. Put the milk in the refrigerator wherever there's space.\n2. Our neighbors have been friendly everywhere we've lived.\n3. Wherever I go, my little brother usually follows me.\n4. You may sit anywhere you like.\n5. Oranges only grow where the temperature is mild.\n6. Military members must take their ID with them everywhere they go."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "A power plant generates electricity.",
+        "Uranium is a radioactive element.",
+        "Wind and water are natural resources.",
+        "Evacuation should be mandatory, not optional.",
+        "Cross the river where it is shallowest.",
+        "Neither the aircraft nor the pilot was harmed."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Taking notes and writing a paragraph. Follow three steps: (I) Pick one of the topics — *A special trip I took*, *A big decision I made*, or *Environmental concerns in my country* — and write notes answering What? When? Where? Who? Why? How? (II) Write a main idea sentence and organize your notes into a short outline (I, II, III). (III) Write one paragraph from your outline and use at least four connecting words from this lesson: and, or, but, not, not only ... but also, both ... and, either ... or, neither ... nor, where, wherever, anywhere (that), everywhere (that). Avval qisqa qaydlar yozing, keyin asosiy fikr gapini tuzing va nihoyat 8-10 gapdan iborat bitta xatboshi yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "nuclear", "translation": "yadroviy, atom energiyasiga oid", "transcription": "/ˈnuːkliər/", "example": "Twenty percent of the electricity in the US comes from nuclear energy."},
+    {"term": "radioactive", "translation": "radioaktiv", "transcription": "/ˌreɪdioʊˈæktɪv/", "example": "Uranium is a radioactive element."},
+    {"term": "contaminate", "translation": "ifloslantirmoq, zaharlamoq", "transcription": "/kənˈtæmɪneɪt/", "example": "Improper preparation can contaminate food, causing people to get sick after eating."},
+    {"term": "pollute", "translation": "ifloslantirmoq", "transcription": "/pəˈluːt/", "example": "If you throw trash out the car window, you pollute the environment."},
+    {"term": "waste", "translation": "chiqindi", "transcription": "/weɪst/", "example": "Nuclear power plants produce radioactive waste, or material that is no longer usable."},
+    {"term": "fumes", "translation": "zaharli gaz, achchiq tutun", "transcription": "/fjuːmz/", "example": "The exhaust fumes from the traffic can make anyone feel ill."},
+    {"term": "emissions", "translation": "chiqarilayotgan gazlar, emissiya", "transcription": "/ɪˈmɪʃənz/", "example": "This design is intended to prevent radioactive emissions from escaping into the atmosphere."},
+    {"term": "emit", "translation": "chiqarmoq, taratmoq", "transcription": "/ɪˈmɪt/", "example": "A nuclear reactor emits radiation."},
+    {"term": "resource", "translation": "resurs, tabiiy boylik", "transcription": "/ˈriːsɔːrs/", "example": "Wind and water are natural resources."},
+    {"term": "plant", "translation": "zavod, elektr stansiyasi", "transcription": "/plænt/", "example": "A power plant generates electricity."},
+    {"term": "agency", "translation": "agentlik, davlat idorasi", "transcription": "/ˈeɪdʒənsi/", "example": "Is there a government agency that can help me find a job?"},
+    {"term": "compulsory", "translation": "majburiy", "transcription": "/kəmˈpʌlsəri/", "example": "We're required to attend the briefings. They're compulsory."},
+    {"term": "optional", "translation": "ixtiyoriy", "transcription": "/ˈɑːpʃənl/", "example": "Evacuation should be mandatory, not optional."},
+    {"term": "permanent", "translation": "doimiy", "transcription": "/ˈpɜːrmənənt/", "example": "Enerfront doesn't plan to keep a permanent storage area for nuclear waste."},
+    {"term": "temporary", "translation": "vaqtinchalik", "transcription": "/ˈtempəreri/", "example": "Some industrial materials are in secure temporary storage now."},
+    {"term": "toxic", "translation": "zaharli", "transcription": "/ˈtɑːksɪk/", "example": "The citizens of Deerville don't want toxic waste in their backyard."},
+    {"term": "endanger", "translation": "xavf ostiga qo'ymoq", "transcription": "/ɪnˈdeɪndʒər/", "example": "The failure of plant managers to notify city officials endangered the population of Deerville."},
+    {"term": "coordinate", "translation": "muvofiqlashtirmoq", "transcription": "/koʊˈɔːrdɪneɪt/", "example": "Emergency workers were able to coordinate response activities."},
+    {"term": "invent", "translation": "ixtiro qilmoq", "transcription": "/ɪnˈvent/", "example": "Dr. Bell was the first person to use the telephone; in fact, he invented it."},
+    {"term": "respiratory", "translation": "nafas olishga oid", "transcription": "/ˈresprətɔːri/", "example": "Sam is having difficulty breathing because he has a respiratory infection."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the text, what percentage of electricity in the US comes from nuclear energy?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "about 10%"},
+          {"id": "b", "text": "about 20%"},
+          {"id": "c", "text": "about 70%"},
+          {"id": "d", "text": "about 100%"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Matnda: 70% qayta tiklanmaydigan resurslardan (ko'mir, tabiiy gaz), 10% qayta tiklanadigan resurslardan, qolgan 20% esa yadro energiyasidan olinadi.",
+      "topic_tag": "nuclear-energy"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Unlike some other power plants, nuclear power plants do not produce harmful fumes.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Matnda aytilishicha, atom stansiyalari zararli gazlar (fumes) chiqarmaydi, lekin radioaktiv chiqindi (waste) hosil qiladi.",
+      "topic_tag": "nuclear-energy"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the correlative conjunction: the pilot and the aircraft were both safe.",
+      "payload": {
+        "text_template": "Neither the aircraft ___ the pilot was harmed in the crash.",
+        "blanks": [{"id": 1, "accepted": ["nor"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "`neither` doim `nor` bilan juft keladi va ikkala fikrni ham inkor qiladi (tanlov yo'q — X).",
+      "topic_tag": "correlative-conjunctions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct conjunction: \"The coffee smells delicious, ___ it tastes awful.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "and"},
+          {"id": "b", "text": "or"},
+          {"id": "c", "text": "but"},
+          {"id": "d", "text": "not"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Ikki fikr bir-biriga qarama-qarshi (yoqimli hid — yomon ta'm), shuning uchun `but` ishlatiladi.",
+      "topic_tag": "conjunctions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the recommendation from the After Action Report.",
+      "payload": {
+        "text_template": "Evacuation should be mandatory, ___ ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["not"], "case_sensitive": false},
+          {"id": 2, "accepted": ["optional"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`not` ikkinchi fikrni inkor qiladi: evakuatsiya majburiy bo'lishi kerak, ixtiyoriy emas. `optional` — ixtiyoriy.",
+      "topic_tag": "aar"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each vocabulary word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "compulsory", "right": "majburiy"},
+          {"left": "temporary", "right": "vaqtinchalik"},
+          {"left": "resource", "right": "tabiiy boylik"},
+          {"left": "endanger", "right": "xavf ostiga qo'ymoq"},
+          {"left": "agency", "right": "agentlik, davlat idorasi"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlarning barchasi darsning Preview bo'limidagi yangi lug'atdan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make an adverb clause of place.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Cross"},
+          {"id": "w2", "text": "the river"},
+          {"id": "w3", "text": "where"},
+          {"id": "w4", "text": "it"},
+          {"id": "w5", "text": "is"},
+          {"id": "w6", "text": "shallowest"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "O'rin ergash gapi bosh gapdan keyin keladi: bosh gap (Cross the river) + o'rin so'zi (where) + ega + kesim.",
+      "topic_tag": "place-clauses"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In an After Action Report, the evaluation section describes strengths, weaknesses, and recommendations.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Deer Island AAR ning baholash qismi aynan Strengths, Weaknesses va Recommendations bo'limlariga bo'lingan.",
+      "topic_tag": "aar"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "book": 11,
+  "lesson": 1,
+  "title": "Medical Appointments",
+  "title_uz": "Shifokorga yozilish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Medical Appointments\n\nBu darsda shifokorga telefon orqali yozilish, o'zingizni qanday his qilayotganingizni aytish va *present perfect* zamonidan foydalanishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- make a **medical appointment** on the telephone\n- describe **aches**, **pains**, and **symptoms**\n- use the present perfect: **have been** and **have had**\n- ask questions with **How long ... ?**\n- use the present perfect progressive: **have been + verb-ing**\n- follow written instructions about **lines** and **dots**\n\n**Useful phrases:**\n\n- I'd like to make an appointment.\n- I'd like an appointment with Dr. Smith.\n- I need to see a doctor. It's an emergency.\n- Yes, I can come in at 4 o'clock.\n- No, I can't make it this afternoon."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: I'd like to make an appointment\n\nMr. Thomas shifokor qabuliga yozilish uchun qo'ng'iroq qilmoqda. Registrator (*receptionist*) bilan suhbatni o'qing.\n\n**Receptionist:** Dr. Davis' office.\n**Mr. Thomas:** Good morning. I'd like to make an appointment.\n**Receptionist:** Are you a regular patient here?\n**Mr. Thomas:** No, I'm a new patient.\n**Receptionist:** Is this an emergency?\n**Mr. Thomas:** No, I just need to see a doctor.\n**Receptionist:** Okay. Can you come in sometime on Wednesday?\n**Mr. Thomas:** Wednesday? No, I'm sorry, I can't make it then.\n**Receptionist:** How about Thursday at 10:00?\n**Mr. Thomas:** Yes, I can get there at 10:00.\n**Receptionist:** May I have your name and phone number, please?\n**Mr. Thomas:** Don Thomas, 555-1234.\n**Receptionist:** Okay, Mr. Thomas. We'll see you on Thursday at 10:00.\n**Mr. Thomas:** Thank you.\n\n*Esda tuting:* **make it** = belgilangan vaqtda yetib bora olmoq, **get there** = o'sha yerga yetib bormoq."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "appointment", "uz": "qabulga yozilish, uchrashuv vaqti"},
+        {"en": "patient", "uz": "bemor"},
+        {"en": "nurse", "uz": "hamshira"},
+        {"en": "emergency", "uz": "shoshilinch holat"},
+        {"en": "checkup", "uz": "tekshiruv"},
+        {"en": "fever", "uz": "isitma"},
+        {"en": "cough", "uz": "yo'tal"},
+        {"en": "symptom", "uz": "alomat, belgi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Four kinds of medical appointments\n\nAmerikada shifokor qabulining to'rt xil turi bor. Matnni o'qing va farqini tushuning.\n\nThere are four different kinds of medical appointments that people usually need to make. A **receptionist** at a doctor's office will answer the phone and talk to the patient to find the best time for the appointment.\n\n**Regular appointments.** When patients call to see the doctor because they are sick, they usually need an appointment that is about 20 minutes long. The doctor will ask them questions about how they feel or which parts of their body hurt. He'll ask about their **problems** and **symptoms**; for example, he may ask about fever, or **temperature**, headache, and stomachache.\n\n**Checkups.** After the first appointment, patients sometimes need to make a second appointment for a **checkup**. In this appointment, the doctor just checks that the patient is well again after the first problems end.\n\n**Annual physicals.** A patient may also call to make an appointment for an **annual physical**. Patients have an **examination** like this one time a year. The exam takes more time than a regular appointment. The receptionist schedules two hours for the physical because the doctor has to check all parts of the body and do many tests.\n\n**Emergencies.** Patients sometimes need to see a doctor immediately because they are very sick, or they were in an accident. Often, emergency patients go immediately out of the doctor's office to the hospital. For very bad emergencies, the patient should call 911, and not the doctor's office."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Can you come in at 2 p.m. today?\n\nUch xil holat uchun uchta qisqa suhbat. Har birida bemor boshqa sababga ko'ra qo'ng'iroq qilmoqda.\n\n### 1. Making a regular appointment\n\n**Receptionist:** Dr. Davis' office.\n**Patient:** This is Jan Lewis. I have a fever. I'd like an appointment to see Dr. Davis sometime today.\n**Receptionist:** How about at 2 o'clock, Ms. Lewis?\n**Patient:** Yes, I can get there by 2:00.\n**Receptionist:** We'll see you then.\n**Patient:** Thank you very much.\n\n### 2. Making an appointment for an annual physical\n\n**Receptionist:** Dr. Davis' office.\n**Patient:** Good morning. This is Alexander Curtis. I'd like to make an appointment with Dr. Davis for an annual exam.\n**Receptionist:** Good morning, Mr. Curtis. The doctor only does physicals on Mondays. March 5th, at 8 a.m., is the first appointment that I can give you.\n**Patient:** Thank you. That's fine.\n**Receptionist:** We'll see you then, Mr. Curtis. Please don't eat anything after 8 p.m. the night before the exam.\n\n### 3. Finding a new doctor\n\n**Receptionist:** Dr. Davis' office.\n**Patient:** Good morning. This is Maxine Fry. I'd like to make an appointment with the doctor. I'm not sick. I'm new in town, and I'm looking for a doctor for my family.\n**Receptionist:** Can you make it into our office on Thursday, March 5th, at 10:00?\n**Patient:** Yes, that's fine. I can come in then.\n**Receptionist:** May I have your name again and a phone number?\n**Patient:** Maxine Fry, 555-4321.\n**Receptionist:** Thank you. We'll see you Thursday at 10:00, Ms. Fry."
+    },
+    {
+      "type": "text",
+      "md": "## Reading skill: Choosing the meaning of a word from context clues\n\nNotanish so'z ma'nosini gapdagi boshqa so'zlar (*context clues*) yordamida topish mumkin. Gap qancha uzun bo'lsa, ma'noni topish shuncha oson.\n\n**Example:**\n\n1. *Stop at the intersection.* — Hali aniq emas.\n2. *Stop at the traffic light at the intersection.* — Endi ko'chaga aloqador ekani ma'lum.\n3. *Stop at the traffic light at the intersection of Martin and Pine Streets.* — Aniq: **an intersection is where two streets cross**.\n\n**Practice:**\n\n- *I received a publication in the mail today, and I read five good stories in it.* → A publication is a **magazine**.\n- *John's temperature is okay, but he can't eat because he has indigestion.* → Indigestion is a **stomachache**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The present perfect — have been / have had\n\n*Present perfect* o'tmishda boshlanib, hozirgacha davom etayotgan holatni bildiradi: **have/has + been/had**.\n\n**Jim:** Hi, Dan. I'm sorry I'm late. How long **have** you **been** here?\n**Dan:** I**'ve been** here for only ten minutes. Are you ready for our trip to Florida?\n**Jim:** Yes, I've been ready since yesterday. But this morning I realized I need to take my car to the garage.\n**Dan:** Really? You **haven't had** that car for very long.\n**Jim:** No, I haven't. I've had it for just four months, but the car isn't new, you know.\n**Jim:** How long **have** you **had** your car?\n**Dan:** I've had it **since** 2003, but I never bought any new tires for it.\n\n**Form:**\n\n- I / We / You / They + **have (not) been / had** — *We have been here for ten minutes.*\n- He / She / It + **has (not) been / had** — *He has had the car since 2003.*\n\n**Past vs. present perfect:**\n\n- PAST — ish o'tmishda boshlanib, o'tmishda tugagan: *Jim bought his car in May.*\n- PRESENT PERFECT — ish o'tmishda boshlanib, hozir ham davom etmoqda: *Jim has had his car for four months.*\n\n**for** yoki **since**?\n\n- **for** + davomiylik (period of time): *for six months, for two hours, for 45 minutes*\n- **since** + boshlanish nuqtasi (point in time): *since October, since 1999, since Wednesday, since yesterday*\n\n**Contractions:** I have → I've, He has → He's, They have → They've, have not → haven't, has not → hasn't."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Questions with the present perfect and How long\n\nSavol tuzganda **have/has** gap boshiga chiqadi.\n\n- They **have been** to the US before. → **Have** they **been** to the US before?\n- *Yes, I have. Yes, I've been in England for a long time.*\n- *No, it hasn't. No, it hasn't been sunny since this morning.*\n\n*Diqqat:* qisqa javobda **have** oxirgi so'z bo'lsa, qisqartirilmaydi — *Yes, I have.* (emas *Yes, I've.*)\n\n**Asking about time using How long:**\n\n**John:** Hi, Pam. How long have you been back?\n**Pam:** We've been back in the US for only a week.\n**John:** How long were you in Paris?\n**Pam:** We were there for two months. We saw a lot of things.\n**John:** I'd like to go there sometime, too. How long is the flight to Paris?\n**Pam:** It's about eight hours from Texas to Paris. We enjoyed Paris, and we're going again next year.\n**John:** How long will you be there next time?\n**Pam:** We'll be there about three months.\n\n**More examples:**\n\n- How long has Sergeant Jones been in the Air Force? — He has been in the Air Force since 1990.\n- How long has Henry been in Houston? — He has been in Houston for a week."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "I would like to make an appointment.",
+        "Are you a regular patient here?",
+        "How long have you been here?",
+        "She has had a fever since Monday.",
+        "They have been shopping for three hours.",
+        "I need to see a doctor."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Describing aches and pains\n\nOg'riqni ikki xil aytish mumkin: **I have a ...ache** yoki **My ... aches**.\n\n- I have a **headache**. / My head aches.\n- I have an **earache**. / My ear aches.\n- I have a **backache**. / My back aches.\n- I have a **stomachache**. / My stomach aches.\n- I have a **chest pain**. / My chest hurts.\n- I have a **sore throat**. / My throat is sore.\n\n**At the doctor's office:**\n\n**Nurse:** You can go in, Mr. Thomas. The doctor's waiting for you.\n**Dr. Davis:** Come in, Mr. Thomas. I see you have a backache. What happened?\n**Mr. Thomas:** I don't exercise much anymore, but I still play soccer on Saturdays. I think I hurt my back at last week's game.\n**Dr. Davis:** Do you have any other aches? Chest pain? Headache? Other problems?\n**Mr. Thomas:** I had a bad headache for the first two days, but I don't have it any longer. Now, I only have an ache in my back.\n**Dr. Davis:** Let me see. Yes, I think you hurt your back in the soccer game. Maybe you're a little out of shape. Try to rest for a few days. Your back will be okay. I'll give you some medicine for the pain. Take it three times a day with food.\n**Mr. Thomas:** Thank you, doctor.\n\n**Word meanings:** come in = go in; anymore = any longer; still = until now; pain = ache; chest = top front of body; problem = something wrong."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Describing symptoms\n\nHamshira bemorning bo'yi (*height*), vazni (*weight*), harorati (*temperature*) va alomatlarini yozib oladi.\n\n**Nurse:** Ms. Lewis, the height on your chart is five feet and five inches. Is your weight still 135 pounds?\n**Jan Lewis:** Yes, it is.\n**Nurse:** You told me you caught a cold. Tell me about your symptoms, Ms. Lewis.\n**Jan Lewis:** I'm coughing and sneezing.\n**Nurse:** Sneezing and a cough. Any fever?\n**Jan Lewis:** Yes, I'm running a temperature. My head and face feel hot.\n**Nurse:** Let's check your temperature with a thermometer. Do you have any other symptoms, like a headache, earache, or stomachache?\n**Jan Lewis:** My head was aching, but it doesn't ache any longer. My stomach and ears are okay.\n**Nurse:** Is your nose running?\n**Jan Lewis:** Yes, it's runny all the time.\n**Nurse:** Well, you have a temperature. It's 101 degrees. Please relax. The doctor will be in to see you in a few minutes.\n\n**Useful word pairs:** come **in** · a **runny** nose · a bad **cough** · aches and **pains** · **make** it · **run** a temperature · **annual** physical · **see** a doctor · **get** there."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Present perfect progressive — have been + verb-ing\n\nO'tmishda boshlanib, hozirgacha *davom etayotgan harakat* uchun **have/has been + verb-ing** ishlatiladi.\n\n- I / We / You / They + **have (not) been** + verb-ing\n- He / She / It + **has (not) been** + verb-ing\n\n**Examples:**\n\n1. They have been shopping for three hours.\n2. We have been studying English for ten weeks.\n3. You have been watching TV since three o'clock.\n4. I haven't been working on my homework for more than 45 minutes.\n5. He has been trying to repair my car since Monday.\n6. It hasn't been snowing for very long.\n\n**Explaining a situation:**\n\n**Woman:** Jack, you're so dirty! What have you been doing?\n**Jack:** I've been cleaning my garage since early this morning. I finished five minutes ago.\n\n- She's tired because she hasn't been sleeping enough **all week**.\n- He's dirty because he's been cleaning the garage **all morning**.\n\n**Questions:** He's hungry again. → **Has he been eating enough?** · What has he been eating? · How long has he been waiting? — He's been waiting for an hour."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "fever", "uz": "isitma"},
+        {"en": "cough", "uz": "yo'tal"},
+        {"en": "patient", "uz": "bemor"},
+        {"en": "nurse", "uz": "hamshira"},
+        {"en": "backache", "uz": "bel og'rig'i"},
+        {"en": "symptom", "uz": "alomat"},
+        {"en": "checkup", "uz": "tekshiruv"},
+        {"en": "runny", "uz": "oqayotgan (burun)"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Following written instructions\n\nChiziq va nuqtalar haqidagi yo'riqnomani o'qib, aytilganini chizasiz. Yangi so'zlar: **horizontal line** (gorizontal chiziq), **vertical line** (vertikal chiziq), **parallel lines** (parallel chiziqlar), **perpendicular lines** (perpendikulyar chiziqlar), **a dot** (nuqta), **a one-inch line** (bir dyuymli chiziq), **the middle** (o'rta), **connect** (birlashtirmoq).\n\n1. Draw a square. Put a dot in the middle.\n2. Draw three horizontal lines that are parallel.\n3. Draw three dots. They should not be in a straight line. Connect the dots with lines.\n4. Draw a horizontal line. At the end of it, draw a vertical line going up. The lines are perpendicular to one another.\n5. Draw a one-inch line. Mark the middle of the line with a dot.\n6. Draw a one-inch line near the bottom of the box. At each end of the line, draw a one-inch perpendicular line going up. Then, connect the tops of these two lines with a line that is parallel to the first line."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "headache", "uz": "bosh og'rig'i"},
+        {"en": "stomachache", "uz": "qorin og'rig'i"},
+        {"en": "earache", "uz": "quloq og'rig'i"},
+        {"en": "sore throat", "uz": "tomoq og'rig'i"},
+        {"en": "temperature", "uz": "harorat"},
+        {"en": "sneeze", "uz": "aksirmoq"},
+        {"en": "emergency", "uz": "shoshilinch holat"},
+        {"en": "annual physical", "uz": "yillik tibbiy ko'rik"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play a phone call with a partner. One of you is the receptionist at Dr. Davis' office; the other is the patient. Choose one situation: (1) you are sick with sneezing and a cough and you are a new patient, (2) you need a checkup after a visit three weeks ago, (3) you want an annual physical. Sherigingiz bilan telefon suhbatini o'ynang: registrator ismni, telefon raqamini va muammoni so'raydi, bemor esa unga mos vaqtni tanlaydi.",
+      "reference": "Receptionist: Dr. Davis' office. May I help you? — Patient: Good morning. I'd like to make an appointment. I've been sneezing and coughing since Monday. — Receptionist: Are you a regular patient here? — Patient: No, I'm a new patient. — Receptionist: Can you come in at 3 o'clock today? — Patient: Yes, I can get there at 3:00. — Receptionist: May I have your name and phone number, please? — Patient: Jane Taylor, 555-9876. — Receptionist: We'll see you at 3:00, Ms. Taylor."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short patient chart for yourself or a friend (5-6 lines): name, date, weight, height, temperature, and symptoms. Then write three sentences with the present perfect, for example: \"I have had a sore throat since Monday.\" Bemor kartasini to'ldiring va present perfect bilan uchta gap yozing (for/since ni to'g'ri ishlating)."
+    }
+  ],
+  "vocab": [
+    {"term": "appointment", "translation": "qabulga yozilish, belgilangan uchrashuv", "transcription": "/əˈpɔɪntmənt/", "example": "I'd like to make an appointment."},
+    {"term": "patient", "translation": "bemor", "transcription": "/ˈpeɪʃənt/", "example": "No, I'm a new patient."},
+    {"term": "nurse", "translation": "hamshira", "transcription": "/nɜːrs/", "example": "The nurse checked her height and weight."},
+    {"term": "emergency", "translation": "shoshilinch holat", "transcription": "/ɪˈmɜːrdʒənsi/", "example": "I need to see a doctor. It's an emergency."},
+    {"term": "checkup", "translation": "tekshiruv, nazorat ko'rigi", "transcription": "/ˈtʃekʌp/", "example": "Patients sometimes need a second appointment for a checkup."},
+    {"term": "examination", "translation": "tibbiy ko'rik", "transcription": "/ɪɡˌzæmɪˈneɪʃən/", "example": "Patients have an examination like this one time a year."},
+    {"term": "annual", "translation": "yillik", "transcription": "/ˈænjuəl/", "example": "He made an appointment for an annual physical."},
+    {"term": "symptom", "translation": "alomat, kasallik belgisi", "transcription": "/ˈsɪmptəm/", "example": "Tell me about your symptoms."},
+    {"term": "fever", "translation": "isitma", "transcription": "/ˈfiːvər/", "example": "This is Jan Lewis. I have a fever."},
+    {"term": "temperature", "translation": "harorat", "transcription": "/ˈtemprətʃər/", "example": "I'm running a temperature."},
+    {"term": "cough", "translation": "yo'tal; yo'talmoq", "transcription": "/kɔːf/", "example": "I'm coughing and sneezing."},
+    {"term": "sneeze", "translation": "aksirmoq", "transcription": "/sniːz/", "example": "When Sara spilled some pepper, she began sneezing."},
+    {"term": "ache", "translation": "og'riq; og'rimoq", "transcription": "/eɪk/", "example": "My head aches."},
+    {"term": "headache", "translation": "bosh og'rig'i", "transcription": "/ˈhedeɪk/", "example": "I had a bad headache for the first two days."},
+    {"term": "backache", "translation": "bel og'rig'i", "transcription": "/ˈbækeɪk/", "example": "I see you have a backache."},
+    {"term": "stomachache", "translation": "qorin og'rig'i", "transcription": "/ˈstʌməkeɪk/", "example": "No, I just have a very bad stomachache."},
+    {"term": "chest", "translation": "ko'krak qafasi", "transcription": "/tʃest/", "example": "I have a pain in my chest."},
+    {"term": "runny", "translation": "oqayotgan (burun haqida)", "transcription": "/ˈrʌni/", "example": "My nose is runny all the time."},
+    {"term": "since", "translation": "-dan beri", "transcription": "/sɪns/", "example": "He has been in the Air Force since 1990."},
+    {"term": "connect", "translation": "birlashtirmoq, ulamoq", "transcription": "/kəˈnekt/", "example": "Connect the dots with lines."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "You call the doctor's office. What do you say first?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I'd like to make an appointment."},
+          {"id": "b", "text": "How long have you been here?"},
+          {"id": "c", "text": "Please don't eat after 8 p.m."},
+          {"id": "d", "text": "Are you a regular patient?"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bemor qo'ng'iroq qilib, \"I'd like to make an appointment\" (qabulga yozilmoqchiman) deb boshlaydi. Qolgan gaplarni registrator aytadi.",
+      "topic_tag": "appointments"
+    },
+    {
+      "type": "true_false",
+      "prompt": "An annual physical examination happens two times a year.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "\"Annual\" — yillik degani, ya'ni yiliga bir marta o'tkaziladi.",
+      "topic_tag": "appointments"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with for or since.",
+      "payload": {
+        "text_template": "Dan has had his car ___ 2003, and Jim has had his car ___ four months.",
+        "blanks": [
+          {"id": 1, "accepted": ["since"], "case_sensitive": false},
+          {"id": 2, "accepted": ["for"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Since\" boshlanish nuqtasi bilan (2003), \"for\" esa davomiylik bilan (four months) ishlatiladi.",
+      "topic_tag": "present-perfect"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "anymore", "right": "any longer"},
+          {"left": "to ache", "right": "to hurt"},
+          {"left": "emergency", "right": "a very bad accident, for example"},
+          {"left": "to get there", "right": "to arrive"},
+          {"left": "cold", "right": "a cough, fever, and sneezing"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsdagi Vocabulary Review bo'limidan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "How"},
+          {"id": "w2", "text": "long"},
+          {"id": "w3", "text": "have"},
+          {"id": "w4", "text": "you"},
+          {"id": "w5", "text": "been"},
+          {"id": "w6", "text": "here?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "\"How long\" savolida yordamchi fe'l (have) egadan oldin keladi: How long have you been here?",
+      "topic_tag": "how-long"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "\"John's temperature is okay, but he can't eat because he has indigestion.\" From the context clues, indigestion is ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a stomachache"},
+          {"id": "b", "text": "a sore muscle"},
+          {"id": "c", "text": "a fever"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Gapda harorat normal, lekin ovqat yeya olmaydi deyilgan — demak, gap qorin og'rig'i haqida.",
+      "topic_tag": "context-clues"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the present perfect progressive.",
+      "payload": {
+        "text_template": "Jack is dirty because he ___ been cleaning his garage all morning.",
+        "blanks": [{"id": 1, "accepted": ["has", "'s"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "He/She/It bilan \"has been + verb-ing\" ishlatiladi: he has been cleaning.",
+      "topic_tag": "present-perfect-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The nurse asks: \"Do you have any other symptoms?\" Which answer is NOT a symptom?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I have a sore throat."},
+          {"id": "b", "text": "My nose is runny."},
+          {"id": "c", "text": "I'd like an appointment on Thursday."},
+          {"id": "d", "text": "I'm running a temperature."}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Payshanba kuniga yozilish istagi — alomat emas, balki qabul vaqti haqidagi gap.",
+      "topic_tag": "symptoms"
+    }
+  ]
+}

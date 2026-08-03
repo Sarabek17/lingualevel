@@ -1,0 +1,490 @@
+{
+  "book": 20,
+  "lesson": 3,
+  "title": "Automotive systems: Part I",
+  "title_uz": "Avtomobil tizimlari: 1-qism",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Automotive systems: Part I\n\nBu darsda avtomobilning asosiy tizimlari bilan tanishamiz: o't oldirish, yoqilg'i,\nichki yonuv va uzatma tizimlari. Grammatikada \"boshqa birov bajarishi kerak bo'lgan ish\"\nkonstruksiyasini (*I'd like the work to be finished*), *-ive / -tive* qo'shimchali\nsifatlarni va ko'chirma gapni (past → past perfect) o'rganamiz.\n\nWelcome to the Basic Automotive Course. In this part of the course, you will learn about\nthe following automotive systems:\n\n1. The ignition system\n2. The fuel system\n3. The internal combustion engine\n4. The transmission system\n\nEach unit includes learning objectives, a presentation with diagrams, practice exercises,\nand discussion questions. There will be a review test at the end of the lesson."
+    },
+    {
+      "type": "text",
+      "md": "## The ignition system\n\n**Learning objectives:**\n\n- Name the main components of an electrical ignition system.\n- Describe the purpose of each part of the ignition system.\n- Explain how the different components of the ignition system work together.\n\nThe ignition system is one of the systems that helps start the engine of an automobile.\nWhen the key is inserted in the **ignition switch** and turned to the run position, an\nelectrical circuit is closed and the **battery** sends current to the **ignition coil**.\nThis current from the battery is not strong enough to start the engine by itself, so the\ncoil increases the power of the current. From there, this increased power travels to the\n**distributor**. The distributor's job is to send the power to each of the **spark plugs**\nin the correct order. When a spark plug receives the power, it creates a **spark** inside\nof the **cylinder** of the engine. This spark causes the gasoline-air mixture, which is\nprovided by the fuel system, to **ignite**, or start to burn, inside of the cylinder.\n\n### Check yourself\n\n1. What is the purpose of the ignition system?\n2. What are the five main components of an ignition system?\n3. When does the battery send current to the coil?\n4. What is the purpose of the distributor?\n5. What does the spark plug do?\n\n### The correct order of events\n\n1. The ignition switch is turned to the run position.\n2. The circuit is closed, and the battery sends current to the coil.\n3. The coil makes the power stronger.\n4. The distributor sends the power to the spark plug.\n5. The spark plug ignites the fuel-air mixture."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "spark plug",
+          "uz": "svecha (uchqun sham)"
+        },
+        {
+          "en": "battery",
+          "uz": "akkumulyator"
+        },
+        {
+          "en": "cylinder",
+          "uz": "silindr"
+        },
+        {
+          "en": "piston",
+          "uz": "porshen"
+        },
+        {
+          "en": "fuel",
+          "uz": "yoqilg'i"
+        },
+        {
+          "en": "filter",
+          "uz": "filtr; filtrlamoq"
+        },
+        {
+          "en": "exhaust",
+          "uz": "chiqindi gaz"
+        },
+        {
+          "en": "gear",
+          "uz": "tishli g'ildirak, tezlik"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I'd like new locks (to be) installed.\n\nBu konstruksiya **boshqa birov** bajarishi kerak bo'lgan ishni bildiradi:\n*expect / (would) like / need / want* + **object** + **(to be) + past participle**.\n\n**Handyman:** Good morning, ma'am. We talked yesterday on the phone about fixing some\nthings for you.\n**Mrs. Vance:** Yes, hello. Please come in.\n**Handyman:** What work do you want done?\n**Mrs. Vance:** First, I'd like new locks **to be installed** in two doors. Next, I need\ncurtain rods **to be hung** in the living room. I don't like having such large windows\nwithout any curtains. Then, I want the leaky faucet in the upstairs bathroom **replaced**\nwith a new one.\n**Handyman:** No problem, ma'am. Anything else?\n**Mrs. Vance:** No, but I expect the work **to be completed** promptly, as we discussed\nyesterday.\n\n### Pattern: verb + object + (to be) + past participle\n\n- I **would like** new locks **to be installed**.\n- I **need** curtain rods **to be hung**.\n- I **want** the faucet **replaced**.\n- I **expect** the work **to be completed** promptly.\n\nMore examples:\n\n- The teacher wants the assignment **to be turned in** by Friday.\n- Eva needs her dress **to be sewn** before the big dance.\n- Are you expecting the pizza **to be delivered** in 30 minutes?\n- The General likes his vehicle **to be kept** in perfect condition.\n\nEslatma: **would like** — muloyim iltimos uchun; **like** — muntazam xizmat haqida\ngapirganda ishlatiladi."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The senator hopes to be elected president.\n\nBu yerda ish **gap egasining o'ziga** qilinadi:\n*hope / want / expect / ask / wish / demand / prefer / hate / need* + **to be + past\nparticiple**.\n\nNews headlines:\n\n- The junior senator from Illinois hopes **to be elected** president.\n- Citizens want **to be guaranteed** that they won't lose their savings.\n- Victims of the disaster were demanding **to be rescued**.\n- Election officials expect **to be hit** with many questions in the next few weeks.\n\nInspection findings and recommendations:\n\n1. Employees have asked **to be given** more family days.\n2. Employees who are eligible for a promotion wish **to be notified** immediately of job\n   opportunities.\n3. Employees should expect **to be briefed** about the new sick leave policy by the end of\n   next week.\n\nSurvey results:\n\n- Most men prefer **to be left** alone while watching football on TV.\n- Some women don't like **to be given** flowers on Valentine's Day.\n- Many men hate **to be bothered** while reading a newspaper or magazine.\n\nPractice: *Would you hate **to be assigned** to a boss who is younger than you?* —\n*Yes, I would. I think it would be hard to get along with him.*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Our professors want our reports to be typed.",
+        "The General likes his vehicle to be kept clean.",
+        "The bank teller needs the check to be signed.",
+        "The senator hopes to be elected president.",
+        "Employees have asked to be given more family days.",
+        "I expect the work to be completed promptly."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## The fuel system\n\n**Learning objectives:**\n\n- Name the main components of a fuel system.\n- Describe the purpose of each component of the fuel system.\n- Explain how the different components of the fuel system work together.\n\nThe purpose of the fuel system is to **supply** fuel to the engine. The fuel system starts\nwith the **fuel tank**, which is where gasoline or diesel is kept. When the driver\n**accelerates** by pressing the gas **pedal**, the **fuel pump** moves the fuel from the\ntank through the **fuel lines**. The fuel is then pumped through a **filter**. The fuel\nfilter is very important because it cleans the fuel by removing or filtering out any dirt\nor other material before it reaches the engine.\n\nIn the past, fuel was delivered to the engine by use of carburetors. Now, most standard\nautomobile engines use **fuel injectors**. Fuel injectors are electronically controlled\n**valves** which open to send fuel into the cylinder head, where it is ignited by the spark\nfrom the spark plug and begins to burn.\n\n## The internal combustion engine\n\n**Learning objectives:**\n\n- Explain where combustion takes place.\n- Explain the purpose of combustion in an automobile engine.\n- Describe how the different systems in an automobile work together to create combustion.\n\nThe main **function** of an automobile engine is to supply the power required to move the\nvehicle. The engine creates this power by burning fuel. This burning **process** is called\n**combustion**. Because this type of burning takes place inside of the engine, it is called\n**internal** combustion.\n\nAn internal combustion engine works in the following way:\n\n1. A valve opens, and the fuel injector sends fuel and air into the cylinder.\n2. The piston moves up, which creates **pressure** inside of the cylinder.\n3. This pressure, combined with the spark from the spark plug, causes the fuel-air mixture\n   to ignite, and the piston is pushed back down again.\n4. As the piston moves back up, a valve is opened to remove the **exhaust**, the burned\n   gases created by combustion. Once the exhaust is **eliminated**, the process is repeated.\n\nEach piston in the engine is connected to the **crankshaft**, and as the pistons move up\nand down, the crankshaft also moves. The crankshaft takes the energy produced by the\npistons and sends it to the transmission system."
+    },
+    {
+      "type": "text",
+      "md": "## Adding *-ive / -tive* to make adjectives\n\nFe'l yoki otga **-ive / -tive** qo'shimchasi qo'shilib sifat yasaladi. Ma'nosi:\n\"shu xususiyatga ega bo'lgan\".\n\n**+ -ive**\n\n- to protect → **protective**\n- a secret → **secretive**\n- to select → **selective**\n\n**+ -tive**\n\n- to produce → **productive**\n\n**Words ending in -e drop the -e**\n\n- defense → **defensive**\n- to create → **creative**\n\n**Irregular spelling changes**\n\n- to destroy → **destructive**\n- to persuade → **persuasive**\n- to talk → **talkative**\n- to support → **supportive**\n- to prevent → **preventive**\n- to communicate → **communicative**\n- to collect → **collective**\n- to attract → **attractive**\n\nMisollar:\n\n- The university selects only the best students. It's very **selective**.\n- The enemy attacked, so we took a **defensive** position.\n- The Springfield factory produces more cars than any other factory. It's the most\n  **productive** factory in the country.\n- The hurricane destroyed most of the homes in the city. It was a very **destructive** storm.\n- All of the workers should wear **protective** gloves when working with dangerous chemicals.\n- All automobiles need **preventive** maintenance."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "piston",
+          "uz": "porshen"
+        },
+        {
+          "en": "cylinder",
+          "uz": "silindr"
+        },
+        {
+          "en": "clutch",
+          "uz": "mufta (stsepleniye)"
+        },
+        {
+          "en": "ignition",
+          "uz": "o't oldirish"
+        },
+        {
+          "en": "exhaust",
+          "uz": "chiqindi gaz"
+        },
+        {
+          "en": "valve",
+          "uz": "klapan"
+        },
+        {
+          "en": "filter",
+          "uz": "filtr"
+        },
+        {
+          "en": "pressure",
+          "uz": "bosim"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## The transmission system\n\n**Learning objectives:**\n\n- Describe the purpose of the transmission system.\n- Explain the difference between manual and automatic transmission systems.\n- Explain the relationship between combustion and the transmission system.\n\nThe transmission system is one of the most important systems in an automobile because it\nuses the power which is generated by the engine to move the vehicle.\n\nWe have learned that the crankshaft is moved by the pistons in the engine. The crankshaft\nis also connected to a set of **gears** in the transmission. Gears are different sized\nwheels which move together. When the crankshaft moves, the gears also move and these gears\n**transmit**, or pass on, this movement to the **drive shaft** of the vehicle. The drive\nshaft then moves the wheels of the vehicle.\n\nThere are basically two kinds of transmission systems: **manual** and **automatic**. Both\nof these systems include a **clutch**.\n\nIn the manual transmission system, which is also called a **standard** system, the driver\ncontrols the clutch with a **clutch pedal**. This pedal is located inside of the car to the\nleft of the gas and brake pedals. When the driver steps on the clutch pedal, the clutch\ndisconnects the engine from the transmission. The driver does this when he wants to start\nor stop the engine or change gears. The driver **shifts** gears by moving the gear shift\nlever. When the driver **releases** the clutch pedal, the engine is connected to the\ntransmission again, and the car starts to move.\n\nHowever, an automatic transmission system has no clutch pedal. Instead, the transmission\nshifts by itself, using a complicated system of gears.\n\n### True or false?\n\n1. The transmission system moves the crankshaft. — **False.** The crankshaft moves the gears.\n2. The gears in the transmission system are connected to the drive shaft. — **True.**\n3. An automatic transmission system is also called a standard system. — **False.** The\n   *manual* system is called standard.\n4. Internal combustion happens outside of the cylinder head. — **False.** It happens inside.\n5. The burning of fuel in the engine is called combustion. — **True.**\n6. Fuel injectors send fuel into the fuel pump. — **False.** They send fuel into the cylinder."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reported speech — past to past perfect\n\nKo'chirma gapdagi **simple past** o'zlashtirma gapda **past perfect** ga aylanadi.\nOlmoshlar ham mos ravishda o'zgaradi.\n\n*Racing News*, by Greg Andersen:\n\nLast week I interviewed stock car driver Andy Parrish. First, I asked him **if he had\ndecided** to become a driver because his father had been one. He answered yes and **said\nthat his father had taught** him to race when he was a teenager. When I asked him **how\nhe'd finished** in his very first professional race, **he said that he'd ended up** in 14th\nplace. He didn't let this finish stop him, however. In his second professional race, he\nfinished first and realized that he had found the right career.\n\n### Patterns\n\n**Statement**\n\n- Direct: \"I **ended up** in 14th place.\"\n- Reported: He said / told me (that) he **had ended up** in 14th place.\n\n**Yes / no question**\n\n- Direct: \"**Did** you **decide** to become a driver?\"\n- Reported: I asked (him) **if / whether** he **had decided** to become a driver.\n\n**Information question**\n\n- Direct: \"**How did** you **finish** in your first race?\"\n- Reported: I asked (him) **how** he **had finished** in his first race.\n\nMore examples:\n\n- \"Did you receive my letter?\" → Kassie asked **whether I'd received** her letter.\n- \"Who found your wallet?\" → Will asked me **who had found** my wallet.\n- \"Where did you decide to go?\" → Tom asked **where I had decided** to go.\n- \"Susie bought some ice cream.\" → Vicky said that **Susie had bought** some ice cream.\n- \"My boss fired me.\" → Sam said **his boss had fired him**."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Handling problems\n\nKundalik muammolarni hal qilish — do'kon yoki xizmat ko'rsatish joyida shikoyat qilish va\nyechim so'rash.\n\n**Clerk:** Good afternoon, sir. Welcome to Andy's Car Rental. What can I help you with today?\n**Customer:** Good afternoon. I'd like to rent a car.\n\n*The next day...*\n\n**Customer:** Excuse me. I rented a car here yesterday, and the air conditioning doesn't\nwork. Can I get another car today?\n**Clerk:** I'm very sorry, sir. Let me see what I can do.\n\nFoydali iboralar:\n\n- **Good morning. How can I help you?**\n- **I bought this suit yesterday, and it doesn't fit. Can I exchange it?**\n- **I'm very sorry. Let me see what I can do.**\n- **I'd like this to be repaired as soon as possible.**\n\n### Vocabulary review\n\n- An education **provides** an opportunity to start a career.\n- You should **filter** this water because it looks dirty.\n- Gears **transmit** power to help move the vehicle.\n- This wire has an important **function** in the engine.\n- Most bicycles have two **pedals**.\n- We need a good **system** to organize these documents."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Role-play *Handling problems* with a partner, then present your dialog to the class.\nChoose one situation:\n\n1. You rented a car and the air conditioning doesn't work. Ask for another car.\n2. You bought a suit yesterday and it doesn't fit. Ask to exchange it.\n3. Your car is making a strange noise. Explain the problem to a mechanic and say what you\n   want done to it (use *I'd like ... to be ... / I need ... to be ...*).\n\nSherigingiz bilan muammoni muloyim tarzda tushuntirish va yechim so'rashni mashq qiling.",
+      "reference": "**Customer:** Excuse me. I rented this car yesterday, and the air conditioning doesn't\nwork. Can I get another car today?\n**Clerk:** I'm very sorry, sir. Let me see what I can do.\n**Customer:** I'd also like the oil to be checked before I leave.\n**Clerk:** Of course. Our mechanic will look it over right now. Do you need the tires\nchecked as well?\n**Customer:** Yes, please. I expect the work to be completed before noon, because I have to\ndrive to the airport.\n**Clerk:** No problem. We'll have everything ready for you."
+    },
+    {
+      "type": "writing",
+      "prompt": "**Taking notes.** Read the text below and complete a time line with the most important\nevents. Then write a short summary (5-6 sentences) of the person's life.\n\n*Admiral Grace Murray Hopper* was the first woman to achieve the rank of admiral in the US\nNavy. She is also famous for developing the first computers used in the military. She was\nborn in New York City in 1906. As a child she was extremely interested in machines and was\nalways taking things apart to learn about them. She received a PhD in mathematics from Yale\nUniversity in 1934 and became a professor in the same year. In 1943, she made the decision\nto serve her country by joining the Navy at the age of 37. Through hard work, she received a\ncommission as a lieutenant in 1944. Her first military assignment was to program a computer\nwhich could predict how to aim naval guns in different weather conditions. She completed\nthis work successfully in 1946. In the same year, she left the military to continue her\ncareer as a civilian computer scientist. However, in 1966, the Navy needed her special\ncomputer knowledge, so she was recalled into active service. She was promoted to rear\nadmiral in 1985 and retired from the military in 1986 at the age of 80.\n\nMatndagi yillarni (1906, 1934, 1943, 1944, 1946, 1966, 1985, 1986) va har biriga tegishli\nvoqeani yozing, keyin shu qaydlar asosida qisqa xulosa tuzing."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "ignition",
+      "translation": "o't oldirish (tizimi)",
+      "transcription": "/ɪɡˈnɪʃn/",
+      "example": "The ignition system helps start the engine of an automobile."
+    },
+    {
+      "term": "spark plug",
+      "translation": "svecha, uchqun sham",
+      "transcription": "/ˈspɑːrk plʌɡ/",
+      "example": "The spark plug creates a spark inside of the cylinder."
+    },
+    {
+      "term": "coil",
+      "translation": "g'altak (o't oldirish g'altagi)",
+      "transcription": "/kɔɪl/",
+      "example": "The coil increases the power of the current."
+    },
+    {
+      "term": "distributor",
+      "translation": "taqsimlagich",
+      "transcription": "/dɪˈstrɪbjətər/",
+      "example": "The distributor sends the power to each of the spark plugs."
+    },
+    {
+      "term": "cylinder",
+      "translation": "silindr",
+      "transcription": "/ˈsɪlɪndər/",
+      "example": "Internal combustion takes place inside the cylinder."
+    },
+    {
+      "term": "piston",
+      "translation": "porshen",
+      "transcription": "/ˈpɪstən/",
+      "example": "The piston moves up and creates pressure in the cylinder."
+    },
+    {
+      "term": "combustion",
+      "translation": "yonish",
+      "transcription": "/kəmˈbʌstʃən/",
+      "example": "The burning of fuel in the engine is called combustion."
+    },
+    {
+      "term": "pressure",
+      "translation": "bosim",
+      "transcription": "/ˈpreʃər/",
+      "example": "The pressure forces the piston to move."
+    },
+    {
+      "term": "exhaust",
+      "translation": "chiqindi gaz",
+      "transcription": "/ɪɡˈzɔːst/",
+      "example": "A valve is opened to remove the exhaust."
+    },
+    {
+      "term": "eliminate",
+      "translation": "yo'q qilmoq, chiqarib tashlamoq",
+      "transcription": "/ɪˈlɪmɪneɪt/",
+      "example": "Once the exhaust is eliminated, the process is repeated."
+    },
+    {
+      "term": "filter",
+      "translation": "filtr; filtrlamoq",
+      "transcription": "/ˈfɪltər/",
+      "example": "The fuel filter cleans the fuel before it reaches the engine."
+    },
+    {
+      "term": "fuel injector",
+      "translation": "yoqilg'i purkagich",
+      "transcription": "/ˈfjuːəl ɪnˈdʒektər/",
+      "example": "Fuel injectors send fuel into the cylinder."
+    },
+    {
+      "term": "valve",
+      "translation": "klapan",
+      "transcription": "/vælv/",
+      "example": "A valve opens and lets fuel and air into the cylinder."
+    },
+    {
+      "term": "accelerate",
+      "translation": "tezlashtirmoq, gaz bermoq",
+      "transcription": "/əkˈseləreɪt/",
+      "example": "When the driver accelerates, the car moves faster."
+    },
+    {
+      "term": "supply",
+      "translation": "ta'minlamoq; ta'minot",
+      "transcription": "/səˈplaɪ/",
+      "example": "The purpose of the fuel system is to supply fuel to the engine."
+    },
+    {
+      "term": "transmission",
+      "translation": "uzatma qutisi",
+      "transcription": "/trænzˈmɪʃn/",
+      "example": "The transmission system uses the power generated by the engine."
+    },
+    {
+      "term": "clutch",
+      "translation": "mufta (stsepleniye)",
+      "transcription": "/klʌtʃ/",
+      "example": "The clutch disconnects the engine from the transmission."
+    },
+    {
+      "term": "gear",
+      "translation": "tishli g'ildirak, tezlik",
+      "transcription": "/ɡɪr/",
+      "example": "The driver shifts gears by moving the gear shift lever."
+    },
+    {
+      "term": "manual",
+      "translation": "qo'lda boshqariladigan (mexanik)",
+      "transcription": "/ˈmænjuəl/",
+      "example": "A manual transmission is also called a standard system."
+    },
+    {
+      "term": "release",
+      "translation": "qo'yib yubormoq, bo'shatmoq",
+      "transcription": "/rɪˈliːs/",
+      "example": "When the driver releases the clutch pedal, the car starts to move."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Where does internal combustion take place?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "in the distributor"
+          },
+          {
+            "id": "b",
+            "text": "inside the cylinder"
+          },
+          {
+            "id": "c",
+            "text": "in the exhaust valve"
+          },
+          {
+            "id": "d",
+            "text": "next to the clutch"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Yonish dvigatelning ichida, aynan silindr ichida sodir bo'ladi — shuning uchun 'internal' deyiladi.",
+      "topic_tag": "combustion"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What is the purpose of the fuel filter?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It pumps the fuel."
+          },
+          {
+            "id": "b",
+            "text": "It creates a spark."
+          },
+          {
+            "id": "c",
+            "text": "It releases the clutch."
+          },
+          {
+            "id": "d",
+            "text": "It cleans the fuel."
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "Filtr yoqilg'idagi chang va boshqa moddalarni ajratib, uni tozalaydi.",
+      "topic_tag": "fuel-system"
+    },
+    {
+      "type": "true_false",
+      "prompt": "An automatic transmission system is also called a standard system.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Standard (standart) deb mexanik, ya'ni manual uzatma tizimi ataladi; avtomatda mufta pedali yo'q.",
+      "topic_tag": "transmission"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with 'to be' + the past participle of 'turn in'.",
+      "payload": {
+        "text_template": "The teacher wants the assignment ___ ___ turned in by Friday.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "to"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "be"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "want + object + to be + V3 — ish boshqa birov tomonidan bajarilishi kerakligini bildiradi.",
+      "topic_tag": "want-to-be-done"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each part of the car with what it does.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "the battery",
+            "right": "sends current to the coil"
+          },
+          {
+            "left": "the coil",
+            "right": "increases the power of the current"
+          },
+          {
+            "left": "the distributor",
+            "right": "sends the power to each spark plug in order"
+          },
+          {
+            "left": "the spark plug",
+            "right": "creates a spark inside the cylinder"
+          },
+          {
+            "left": "the fuel filter",
+            "right": "removes dirt from the fuel"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "O't oldirish tizimidagi har bir qismning vazifasi darsdagi matnda tushuntirilgan.",
+      "topic_tag": "ignition-system"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Our professors"
+          },
+          {
+            "id": "w2",
+            "text": "want"
+          },
+          {
+            "id": "w3",
+            "text": "our"
+          },
+          {
+            "id": "w4",
+            "text": "reports"
+          },
+          {
+            "id": "w5",
+            "text": "to"
+          },
+          {
+            "id": "w6",
+            "text": "be"
+          },
+          {
+            "id": "w7",
+            "text": "typed"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7"
+        ]
+      },
+      "points": 1,
+      "explanation": "Tartib: ega + want + to'ldiruvchi + to be + V3.",
+      "topic_tag": "want-to-be-done"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The Springfield factory produces more cars than any other factory. It's the most ___ factory in the country.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "produce"
+          },
+          {
+            "id": "b",
+            "text": "productive"
+          },
+          {
+            "id": "c",
+            "text": "production"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "Fe'lga -tive qo'shimchasi qo'shilib sifat yasaladi: to produce → productive (unumdor).",
+      "topic_tag": "ive-adjectives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Report the driver's words. Andy said: \"I ended up in 14th place.\"",
+      "payload": {
+        "text_template": "Andy said that he ___ ended up in 14th place.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "had",
+              "'d"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Ko'chirma gapdagi simple past o'zlashtirma gapda past perfect ga aylanadi: ended → had ended.",
+      "topic_tag": "reported-speech"
+    }
+  ]
+}

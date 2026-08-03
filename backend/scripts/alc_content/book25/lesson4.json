@@ -1,0 +1,239 @@
+{
+  "book": 25,
+  "lesson": 4,
+  "title": "Dealing with digits",
+  "title_uz": "Raqamlar bilan ishlash",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Dealing with digits\n\nBu dars matematika va raqamlar mavzusiga bag'ishlangan: kundalik hayotdagi hisob-kitoblar, matematik boshqotirmalar va so'zli masalalar. Grammatikada **always + present progressive**, **It + his-tuyg'u fe'li + that** qurilmasi va fe'llardan **-al** qo'shimchasi bilan ot yasash o'rganiladi.\n\n**Darsda nimalar bor:**\n\n- **Vocabulary:** Guess the missing digit, Everyday mathematics, Math puzzles, Word problems to read and solve\n- **Grammar:** Always + present progressive, It surprises me that ..., Verbs + *-al* to make nouns\n- **Dialogs:** Expressing approval and disapproval\n- **Reading:** Reading faster for better comprehension\n\n**Grammar structures:**\n\n- Mark **is always smiling**.\n- **It amazes me that** you passed your test.\n- What's the **arrival** time of your flight?\n\n**Language function — express approval and disapproval:**\n\n- That's a great idea!\n- I can't approve your request."
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary\n\n**Nouns (otlar)**\n\n- algebra — algebra\n- angle — burchak\n- approval — ruxsat, ma'qullash\n- digit — raqam (0-9)\n- dimension — o'lcham\n- formula — formula\n- impression — taassurot\n- individual — shaxs, alohida odam\n- principal — maktab direktori\n- value — qiymat\n\n**Verbs (fe'llar)**\n\n- amaze — hayratda qoldirmoq\n- approve / approve of — ruxsat bermoq / ma'qullamoq\n- calculate, compute — hisoblamoq, hisoblab chiqmoq\n- cheer up — kayfiyatini ko'tarmoq\n- get / got / gotten across — fikrni tushuntira olmoq\n- irritate — asabini buzmoq\n- mess up — chalkashtirib yubormoq, xato qilmoq\n- recognize — tan olmoq, anglamoq\n\n**Other (sifat, ravish va iboralar)**\n\n- amazed / amazing — hayratlangan / hayratlanarli\n- irritated / irritating — asabi buzilgan / asabbuzar\n- curious — qiziquvchan\n- diagonal — diagonal\n- evident, obvious — ko'rinib turgan, ravshan\n- fundamental — asosiy, tub\n- valuable — qimmatbaho\n- worth — qiymatiga ega, arziydigan\n- be fed up with — to'yib ketmoq\n- despite the fact that / in spite of the fact that — ... ga qaramay\n- in spite of it all — hammasiga qaramay\n- once and for all — bir yo'la, butunlay\n- **-al** — fe'ldan ot yasovchi qo'shimcha"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Guess the missing digit\n\nQuyidagi matematik fokusni bajaring va o'qituvchingiz qanday qilib topganini muhokama qiling.\n\n1. Write a number with four **digits** in Row A. *(Example: 3264)*\n2. Change the order of the digits in Row A. Write the new number in Row B. *(Example: 2463)*\n3. Subtract the smaller number from the larger number. Write the answer in Row C. *(3264 − 2463 = 801)*\n4. Cross out one digit in Row C (not zero). Write the remaining digits in Row D. *(801 → 01)*\n\nThen tell your teacher the digits you wrote in Row D. Discuss how your teacher might have guessed the digit you crossed out.\n\n**So'z boyligi:** *digit* — raqam (0 dan 9 gacha bo'lgan belgi), *calculation* — hisob-kitob."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Everyday mathematics\n\nMatnni o'qing va `irritate`, `recognize`, `obvious`, `fundamental`, `amaze`, `cheer up` so'zlariga e'tibor bering.\n\nHave you ever gotten **irritated** while trying to solve a math problem? Many of us have **been fed up with** this situation and wonder why we need to bother with math at all. We may not **recognize** the influence math has on our daily lives **despite the fact that** we regularly solve math problems both at home and on the job.\n\nWithout math, you couldn't do simple, routine tasks like making change for a dollar, cooking a meal for a group of 10, or **calculating** your monthly budget. How else could you figure out the sales tax on a purchase, know how much money you have to spend after you pay your bills, or measure the ingredients for a recipe? Just look around and it becomes increasingly **obvious** how math permits us to manage our day more efficiently.\n\nIn addition to simplifying daily tasks, math is also a **fundamental** tool in many career fields, particularly in science, medicine, and information technology. Firstly, scientists have **amazed** us with advances that might not have been possible if it weren't for mathematics. For example, people wouldn't have traveled to the moon, built the international space station, or predicted weather patterns years in advance without the help of complicated math **formulas**. Secondly, lifesaving medicines might never have been developed by chemists and biochemists if they hadn't known how to use math. Thirdly, we wouldn't have the **amazing** benefits of the internet if computer programmers hadn't used complex math data to design it.\n\nYou know, if it weren't for the amazing advances in modern mathematics, we wouldn't have the ability to **cheer up** a friend halfway around the world with the simple click of the mouse that sends off our e-mail message. That capability, thanks to mathematics, is something we simply take for granted nowadays.\n\n### According to the text, math is ...\n\n1. something that can be used in daily life. — **yes**\n2. essential for many occupations. — **yes**\n3. becoming less important for a successful career. — **no**\n4. still one of students' favorite subjects in school. — **no** *(matnda bu haqda aytilmagan)*\n\n### Practice sentences\n\n1. The constant noise in my office **irritates** me.\n2. Do you know how to **calculate** the new tax rate?\n3. Jon showed us some **amazing** photos of his trip to California.\n4. It was **obvious** by the look on his face that he didn't understand.\n5. Most of us **recognize** the importance of learning a new language.\n6. They had the barbecue **despite the fact that** it was raining."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "digit", "uz": "raqam"},
+        {"en": "value", "uz": "qiymat"},
+        {"en": "calculate", "uz": "hisoblamoq"},
+        {"en": "formula", "uz": "formula"},
+        {"en": "angle", "uz": "burchak"},
+        {"en": "principal", "uz": "maktab direktori"},
+        {"en": "approve", "uz": "ma'qullamoq"},
+        {"en": "irritate", "uz": "asabini buzmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Always + present progressive\n\n**always + hozirgi davomli zamon** takrorlanadigan harakat haqida gapirish uchun ishlatiladi va shu bilan birga so'zlovchining unga bo'lgan **munosabatini** (ijobiy, salbiy yoki neytral) bildiradi.\n\n**Struktura:** subject + BE (is / am / are) + **always** + verb**-ing** + other words\n\n- Airman Jones **is always working** long hours.\n- Mark **is always smiling**.\n\n### What does the speaker feel?\n\n1. The cook **is always preparing** such delicious food. *(ijobiy)*\n2. The teacher thought, \"I'**m always grading** papers. I'm tired.\" *(salbiy)*\n3. Photographers **are always taking** such beautiful photos. *(ijobiy)*\n4. The singer **is always practicing** before a concert. *(neytral)*\n5. Dentists **are always telling** people to brush their teeth regularly. *(neytral)*\n6. The pharmacist **is always reorganizing** the medicines. *(neytral)*\n\n### Rewrite the sentences\n\n1. Mark smiles all the time. → Mark **is always smiling**.\n2. Sgt Lee and Sgt Moore drink three pots of coffee at work every day. → They **are always drinking** coffee at work.\n3. Children watch too much TV these days. → Children **are always watching** TV these days.\n4. My classmates talk so loudly in class that I can't hear the teacher. → My classmates **are always talking** loudly in class.\n5. According to my spouse, I complain about everything. → According to my spouse, I'**m always complaining**.\n\n### Talk about professions\n\nQuyidagi kasblar haqida ijobiy, salbiy yoki neytral fikr bildiring: *lawyer, writer, mail carrier, garbage collector, scientist, architect, accountant, mechanic, actor, musician, baker, pilot, banker, principal, coach, commander, doctor, engineer, web designer.*\n\n- Lawyers **are always keeping** track of changes in the law.\n- Lawyers **are always arguing** with other lawyers.\n- The lawyer I hired **is always working** hard on my case."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Math puzzles\n\n### Math fact: algebra\n\nYou might be **curious** to know who first developed the use of math. Al-Khwarizmi, an Arab mathematician, is the **individual** who is known for developing **algebra**. However, it still needs to be settled **once and for all** which culture was the first to utilize general math in everyday life.\n\n### Picture this\n\n1. Draw a shape that has four 90° **angles**.\n2. Draw a **diagonal** line from the bottom left corner to the top right corner. What shapes do you see?\n\n### Guess how many\n\nHow many triangles are **evident** in the shape? Look carefully — some triangles are made of smaller ones.\n\n### Math fact: 0\n\nHow can something be nothing? This question about zero has been considered by mathematicians for centuries, and there are many ideas about this subject. **In spite of it all**, the true meaning of zero is something people still can't agree on.\n\n### Math fact: zero / 0\n\nDo you know the difference between the number zero and the digit 0? The number zero means that something has no **value**. The digit 0 is a written symbol used to show that there is nothing in a certain position of a number. If we didn't have 0, you wouldn't know the difference between 12 and 120.\n\n### A number puzzle\n\nIn this game, every row and column must include a number 1-4, in any order, in each of the four 2x2 squares. You may have the **impression** that it's difficult, but go ahead and give it a try! It's OK if you **mess up** a few times.\n\n### Practice\n\n1. Your feet must be at a 45° **angle** when standing at attention.\n2. Many scientific fields use **algebra** as the mathematical language.\n3. LtCol Bern needs to finally decide **once and for all** if he should stay in the military or retire this year.\n4. Les took the clock apart because he was **curious** to see how it worked.\n5. Ms. Holbrook has had a lot of difficulties in her life. **In spite of it all**, she has a good attitude.\n6. It is the responsibility of each **individual** to show respect to other people."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: It surprises me that traveling can be so tiring.\n\nHis-tuyg'uni bildirish uchun **It + his-tuyg'u fe'li + (shaxs) + that ergash gap** qurilmasi ishlatiladi.\n\n**Struktura:** It + verb of emotion + person + (that) + clause\n\n- **It pleased him** (that) he finally arrived at his destination.\n- **It angers Ali** (that) he had to change planes four times.\n- **It amazes me that** you passed your test.\n\n### Verbs of emotion\n\namaze · anger · annoy · bore · bother · concern · disappoint · disturb · excite · frighten · frustrate · hurt · interest · irritate · please · sadden · scare · shock · surprise · upset · worry\n\n### Ms. Kroft, a math teacher\n\nMs. Kroft is a math teacher at a public high school in Ohio. She has been a teacher for sixteen years. When she began teaching, it **annoyed** her that she had to take attendance on paper. Six years later, it **pleased** her that the school purchased classroom computers. It has **amazed** Ms. Kroft that computers can help her so much on the job. However, it **frustrates** her that there is always something new to learn with computers. Sometimes it **worries** Ms. Kroft that she'll be unable to keep up with technology. Her students, on the other hand, have no problems with computers. It **surprises** Ms. Kroft that they adjust to new technology so easily.\n\n*(Bu mashqda bir nechta fe'l to'g'ri bo'lishi mumkin — javoblar turlicha bo'ladi.)*\n\n### Write your own sentences\n\n1. Lt Farb is a good husband, but he forgot his wife's birthday. → **It disappointed his wife that he forgot her birthday.**\n2. Sgt Kimble heard his new assignment is in Germany. He studied German in college. → **It excites Sgt Kimble that his new assignment is in Germany.**\n3. Gina read the newspaper and saw that her friend Bobby was arrested for stealing. → **It shocked Gina that Bobby was arrested.**\n4. Anne wanted to go to the movies to relax, but the tickets had already sold out. → **It upset Anne that the tickets had sold out.**\n\n### More examples\n\n- **It surprised me** that my boss promoted me.\n- **It concerns me** that there is so much pollution."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "individual", "uz": "shaxs, alohida odam"},
+        {"en": "dimension", "uz": "o'lcham"},
+        {"en": "impression", "uz": "taassurot"},
+        {"en": "curious", "uz": "qiziquvchan"},
+        {"en": "obvious", "uz": "ravshan, ko'rinib turgan"},
+        {"en": "cheer up", "uz": "kayfiyatini ko'tarmoq"},
+        {"en": "mess up", "uz": "chalkashtirib yubormoq"},
+        {"en": "worth", "uz": "qiymatiga ega"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Word problems to read and solve\n\nQuyidagi so'zli masalalarni sherigingiz bilan yeching. Har masalada darsning yangi so'zlari ishlatilgan.\n\n**1.** Larry asked his supervisor for **approval** to buy some new office equipment. His boss **approved** Larry's request, but he said Larry could spend only $5,000. At first, Larry felt **irritated** because he didn't think it was enough money, but luckily he found a good sale at an office supply store. The printers cost $200, computers $1,000, and monitors $800. What can Larry buy if he spends all of the money?\n\n**2.** Ellen would like to buy a new couch for her living room **in spite of the fact that** it's tiny. She checked the **dimensions** of the room and found it is nine feet long and eight feet wide, but the door is only three feet wide. The couch she wants is 84 inches long and 36 inches wide (12 inches = 1 foot). Will it fit through the door? If so, will it fit in the room?\n\n**3.** Fifty percent of the students that attend Highland High School are failing their algebra class. The **principal** needs to hire some qualified teachers who can **get** the content of the course **across** to the students so that they understand. There are currently 13 math teachers. If there are 25 classes in total that need to be taught, how many more teachers does the principal need to hire?\n\n**4.** Bob works at the airport. To pass the time during his breaks, he likes to **compute** the departure and arrival times of the planes. Yesterday, a plane landed every five minutes. How many planes arrived in one hour?\n\n**5.** Pam has 11 rugs that she has collected on her travels. She knows they are very **valuable**, but she doesn't know exactly how much they are **worth**. She paid only $500 in total for them 10 years ago but she was **amazed** to find out that the rugs are worth 20 times that amount. What is the total value of the rugs now?\n\n### Match the sentence parts\n\n1. Before Ron can sell his old car, — he has to find out how much it's worth.\n2. Valuable pieces of jewelry — can be sold for a lot of money.\n3. You might need approval — to leave the base for the weekend.\n4. If you want to get your point across, — you'll need good arguments to support it.\n5. Use the following formula: C = 3.14 × diameter — to compute the circumference of a circle.\n6. Kate was able to set up her new computer — in spite of the fact that there were no written instructions."
+    },
+    {
+      "type": "text",
+      "md": "## Skills: *-ed* and *-ing* adjectives\n\n- **-ed** bilan tugagan sifat odamning **his-tuyg'usini** tasvirlaydi: *I am surprised.*\n- **-ing** bilan tugagan sifat esa shu tuyg'uni **keltirib chiqaruvchi** narsa yoki odamni tasvirlaydi: *The result is surprising.*\n\n### Practice\n\n1. I'm always **surprised** when I get the best score in the class on my exams. I never study, so my test results are always **surprising**.\n2. Lily visited Chicago last year and was **amazed** to see the tallest building in the US: Willis Tower. Taking the elevator to the top floor was an **amazing** experience.\n3. Mr. Dano isn't **interested** in attending parties with large crowds. He would rather see a play or visit an **interesting** museum.\n4. Local government officials have a lot of **convincing** ideas about how to lower tax rates. However, many citizens are still not **convinced** the ideas will work.\n5. My friend has an **irritating** habit of calling me when I'm in the middle of doing something important. I shouldn't feel so **irritated**, though, since he's my best friend.\n\n### Vocabulary check\n\n- What noun means *one person*? → **individual**\n- What word means that something is *worth a lot*? → **valuable**\n- What is another word for *measurements*? → **dimensions**\n- Who is the head of a public school? → **principal**\n- What is another way of saying *calculate*? → **compute**\n- What verb means *to make someone happier*? → **cheer up**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Verbs + *-al* to make nouns\n\nAyrim fe'llarga **-al** qo'shimchasini qo'shib ot yasash mumkin.\n\n- approve → **approval**\n- arrive → **arrival**\n- deny → **denial**\n- disapprove → **disapproval**\n- dismiss → **dismissal**\n- refuse → **refusal**\n- remove → **removal**\n- withdraw → **withdrawal**\n- rent → **rental**\n\n### Verb or noun?\n\n1. *When does the plane* **arrive**? — *The scheduled* **arrival** *is at 1215.*\n2. *Did you get your boss's prior* **approval**? — *Yes, he* **approved** *of this decision weeks ago.*\n3. *Will classes be* **dismissed** *at the regular time?* — *No, there will be an early* **dismissal** *at 11:30.*\n4. *Why did Jack* **refuse** *the job offer?* — *His* **refusal** *was due to the lack of benefits.*\n5. *Did you call the tree* **removal** *service?* — *Yes, they're coming to* **remove** *several trees today.*\n6. *Do you fear your parents'* **disapproval**? — *Yes, I hate it when they* **disapprove** *of anything I do.*\n7. *Did the suspect* **deny** *the charges?* — *Yes. He made a public* **denial** *of all charges.*\n8. *Can I make a cash* **withdrawal** *at this store?* — *No, you can only* **withdraw** *money at the bank.*\n\n### Common phrases\n\n- **withdrawal:** cash withdrawal · an ATM withdrawal · to make a withdrawal\n- **removal:** waste removal · to arrange for the removal · immediate removal\n- **approval:** prior approval · to receive / require approval · without someone's approval\n- **disapproval:** public disapproval · a look of disapproval · to show disapproval\n- **dismissal:** early / late dismissal · dismissal of an employee · the reason for the dismissal\n- **denial:** public denial · to make a / no denial · an official denial\n- **arrival:** arrival in San Antonio · arrival of the bus · arrival of the package\n- **rental:** rental agreement · home rental · rental property"
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Expressing approval and disapproval\n\nBiror fikrni to'g'ri deb hisoblasak — **approval**, noto'g'ri deb hisoblasak — **disapproval** iboralarini ishlatamiz. *Approve / disapprove* fe'llarining ikkinchi ma'nosi — ruxsat berish yoki rad etish.\n\n**Approval (A)**\n\n- I like that idea.\n- Sounds great to me.\n- That's really good.\n- I wish I had thought of that.\n\n**Disapproval (D)**\n\n- It concerns me that you ...\n- I don't think it's going to work.\n- Are you sure that's a good idea?\n- You're always taking too many risks.\n\n### Carl is moving to Paris\n\n**Carl:** Well, guys, guess what? I've decided to quit my job and move to Paris.\n\n**Tim:** What?! **Are you sure that's a good idea?**\n\n**Carl:** Don't worry. I've thought about everything. I have a place to live and a job waiting for me there.\n\n**Sara:** How exciting! **I like that idea.**\n\n**Tim:** But, Carl, **it concerns me that** you don't know the language.\n\n**Carl:** Oh, that's okay. I'm a quick learner.\n\n**Sara:** Wow ... moving to Paris. **I wish I had thought of that.**\n\n**Carl:** Yes, it's always been a wish of mine to live in France.\n\n**Tim:** Well, Carl, **I don't think it's going to work**, but I hope everything works out for you."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "It amazes me that you passed your test.",
+        "Airman Jones is always working long hours.",
+        "There are six digits in that number.",
+        "Lawyers are always arguing with other lawyers.",
+        "It surprised me that my boss promoted me.",
+        "It concerns me that there is so much pollution."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Read the situations below and decide if you approve or disapprove. Role-play each one with a partner using the phrases from the lesson. (1) Your friend has decided to marry someone after meeting the person for the first time a week ago. (2) You are in charge of a group of soldiers; one of your soldiers requests sick leave — refuse or permit his request. (3) Your neighbor continues to leave garbage on your front yard. (4) The local government has decided to tear down a beautiful historic building in order to construct a new school. (5) You are the boss of a growing company and one of your managers suggests hiring more employees. Har vaziyatda kamida ikkita approval yoki disapproval iborasini ishlating va sababini tushuntiring.",
+      "reference": "A: I've decided to marry Daniel. We met last week. B: Are you sure that's a good idea? It concerns me that you don't really know him yet. A: Sergeant, I'd like to request sick leave. B: I approve your request. Sounds reasonable to me — go and see the doctor today. A: They're going to tear down the old theater and build a school. B: I don't think it's going to work. The building is part of our history; besides, there is empty land outside the city. A: I suggest we hire ten more employees. B: I like that idea. I wish I had thought of that."
+    },
+    {
+      "type": "writing",
+      "prompt": "Use the vocabulary phrases in brackets to write what you might say in each situation, then expand two of them into a short paragraph. (1) You've called the phone company every day for a week, but your phone still doesn't work correctly. *(be fed up with)* (2) Your cousin gives you tickets to a baseball game every year, but you really don't like baseball. *(once and for all)* (3) Your friend broke his leg and wants you to drive his car with a standard transmission, which you can't drive. *(mess up)* (4) You went to the beach on vacation; the weather was terrible, but everyone had fun. *(in spite of the fact that)* (5) Your friend misses his family, so you find a restaurant that serves his favorite food. *(cheer up)* Har gapda berilgan iborani aynan ishlating va yozganingizni sherigingizga o'qib bering."
+    }
+  ],
+  "vocab": [
+    {"term": "digit", "translation": "raqam (0-9)", "transcription": "/ˈdɪdʒɪt/", "example": "There are six digits in the number 420,530."},
+    {"term": "value", "translation": "qiymat", "transcription": "/ˈvæljuː/", "example": "The actual value of the antique is much higher than what we paid."},
+    {"term": "valuable", "translation": "qimmatbaho", "transcription": "/ˈvæljuəbl/", "example": "Valuable pieces of jewelry can be sold for a lot of money."},
+    {"term": "worth", "translation": "qiymatiga ega, arziydigan", "transcription": "/wɜːrθ/", "example": "Before Ron can sell his old car, he has to find out how much it's worth."},
+    {"term": "dimension", "translation": "o'lcham", "transcription": "/dɪˈmenʃn/", "example": "She checked the dimensions of the room and found it is nine feet long."},
+    {"term": "formula", "translation": "formula", "transcription": "/ˈfɔːrmjələ/", "example": "I have to memorize a lot of formulas for my physics test tomorrow."},
+    {"term": "algebra", "translation": "algebra", "transcription": "/ˈældʒɪbrə/", "example": "Many scientific fields use algebra as the mathematical language."},
+    {"term": "angle", "translation": "burchak", "transcription": "/ˈæŋɡl/", "example": "Your feet must be at a 45 degree angle when standing at attention."},
+    {"term": "individual", "translation": "shaxs, alohida odam", "transcription": "/ˌɪndɪˈvɪdʒuəl/", "example": "It is the responsibility of each individual to show respect to other people."},
+    {"term": "principal", "translation": "maktab direktori", "transcription": "/ˈprɪnsəpl/", "example": "The principal needs to hire some qualified teachers."},
+    {"term": "impression", "translation": "taassurot", "transcription": "/ɪmˈpreʃn/", "example": "What's your impression of our new teacher?"},
+    {"term": "approval", "translation": "ruxsat, ma'qullash", "transcription": "/əˈpruːvl/", "example": "You might need approval to leave the base for the weekend."},
+    {"term": "approve", "translation": "ma'qullamoq, ruxsat bermoq", "transcription": "/əˈpruːv/", "example": "His boss approved Larry's request, but he said Larry could spend only $5,000."},
+    {"term": "calculate", "translation": "hisoblamoq", "transcription": "/ˈkælkjuleɪt/", "example": "Do you know how to calculate the new tax rate?"},
+    {"term": "compute", "translation": "hisoblab chiqmoq", "transcription": "/kəmˈpjuːt/", "example": "He likes to compute the departure and arrival times of the planes."},
+    {"term": "amaze", "translation": "hayratda qoldirmoq", "transcription": "/əˈmeɪz/", "example": "Scientists have amazed us with advances that might not have been possible without mathematics."},
+    {"term": "irritate", "translation": "asabini buzmoq", "transcription": "/ˈɪrɪteɪt/", "example": "The constant noise in my office irritates me."},
+    {"term": "recognize", "translation": "tan olmoq, anglamoq", "transcription": "/ˈrekəɡnaɪz/", "example": "Most of us recognize the importance of learning a new language."},
+    {"term": "cheer up", "translation": "kayfiyatini ko'tarmoq", "transcription": "/ˌtʃɪr ˈʌp/", "example": "Cheer up! You'll make a better score on the next test."},
+    {"term": "fundamental", "translation": "asosiy, tub", "transcription": "/ˌfʌndəˈmentl/", "example": "Math is also a fundamental tool in many career fields."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "According to the text \"Everyday mathematics\", which statement is true?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Math is becoming less important for a successful career."},
+          {"id": "b", "text": "Math is a fundamental tool in science, medicine, and information technology."},
+          {"id": "c", "text": "Only scientists need to use math in daily life."},
+          {"id": "d", "text": "Computer programmers designed the internet without using math."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Matnda aytilishicha, matematika kundalik ishlarni osonlashtiribgina qolmay, fan, tibbiyot va axborot texnologiyalarida ham asosiy (fundamental) vosita hisoblanadi.",
+      "topic_tag": "everyday-math"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with always + present progressive.",
+      "payload": {
+        "text_template": "Mark smiles all the time. → Mark is ___ ___ .",
+        "blanks": [
+          {"id": 1, "accepted": ["always"], "case_sensitive": false},
+          {"id": 2, "accepted": ["smiling"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Struktura: ega + BE + always + fe'l-ing. Bu qurilma takrorlanadigan harakatni va unga bo'lgan munosabatni bildiradi.",
+      "topic_tag": "always-progressive"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Adjectives ending in -ed describe how a person feels, and adjectives ending in -ing describe the thing that causes the feeling.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Masalan: *I am surprised* (men hayronman) — *the result is surprising* (natija hayratlanarli).",
+      "topic_tag": "ed-ing-adjectives"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct noun form: \"The scheduled ___ of the plane is at 1215.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "arrive"},
+          {"id": "b", "text": "arrival"},
+          {"id": "c", "text": "arriving"},
+          {"id": "d", "text": "arrivement"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "`arrive` fe'liga `-al` qo'shimchasi qo'shilib `arrival` oti yasaladi: approve → approval, deny → denial, withdraw → withdrawal.",
+      "topic_tag": "suffix-al"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Are you sure that's a good idea?\" is a phrase that expresses approval.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Bu ibora shubha va norozilikni (disapproval) bildiradi. Approval iboralari: *I like that idea*, *Sounds great to me*, *That's really good*.",
+      "topic_tag": "approval"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "digit", "right": "raqam"},
+          {"left": "dimension", "right": "o'lcham"},
+          {"left": "principal", "right": "maktab direktori"},
+          {"left": "curious", "right": "qiziquvchan"},
+          {"left": "cheer up", "right": "kayfiyatini ko'tarmoq"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning Preview bo'limidagi yangi lug'atdan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a sentence with It + a verb of emotion + that.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "It"},
+          {"id": "w2", "text": "amazes"},
+          {"id": "w3", "text": "me"},
+          {"id": "w4", "text": "that"},
+          {"id": "w5", "text": "you passed"},
+          {"id": "w6", "text": "your test."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Struktura: It + his-tuyg'u fe'li + shaxs + (that) + ergash gap.",
+      "topic_tag": "it-emotion-clause"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentences with words from the lesson.",
+      "payload": {
+        "text_template": "The constant noise in my office ___ me. It was ___ by the look on his face that he didn't understand.",
+        "blanks": [
+          {"id": 1, "accepted": ["irritates", "irritated"], "case_sensitive": false},
+          {"id": 2, "accepted": ["obvious", "evident"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`irritate` — asabini buzmoq; `obvious` (yoki `evident`) — ravshan, ko'rinib turgan.",
+      "topic_tag": "vocabulary"
+    }
+  ]
+}

@@ -16,12 +16,12 @@ test('kurslar CEFR darajasi bo‘yicha guruhlanadi (A1/A2/C2)', async ({ page })
   // matni pill va kurs muqovasida ham bor — birinchisini tekshiramiz)
   await expect(page.getByText('A1', { exact: true }).first()).toBeVisible();
   await expect(page.getByText('A2', { exact: true }).first()).toBeVisible();
-  await expect(page.getByText('C2', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('B1', { exact: true }).first()).toBeVisible();
 
-  // Har darajadagi kurs o'z bo'limida
-  await expect(page.getByText('Beginner English (Demo)')).toBeVisible();
-  await expect(page.getByText('Elementary Drills')).toBeVisible();
-  await expect(page.getByText('Advanced Military English')).toBeVisible();
+  // ALC kurslari har biri o'z daraja bo'limida
+  await expect(page.getByText(/ALC A1 - Boshlang/)).toBeVisible();
+  await expect(page.getByText(/ALC A2 - Elementary/)).toBeVisible();
+  await expect(page.getByText(/ALC B1 - Intermediate/)).toBeVisible();
 });
 
 test('admin analitikada diagrammalar (recharts) chiziladi', async ({ page }) => {

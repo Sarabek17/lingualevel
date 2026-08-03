@@ -1,0 +1,509 @@
+{
+  "book": 29,
+  "lesson": 4,
+  "title": "He's Traveling to Chicago by Train",
+  "title_uz": "U Chikagoga poyezdda ketmoqda",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# He's Traveling to Chicago by Train\n\nBu darsning asosiy vazifasi (function): **biror ish qanday bajarilganini** so'rash va aytish —\n*manner* (tarz), *means* (vosita) va *instrument* (asbob) jihatidan.\n\nGrammatikada:\n- **-ly qo'shimchasi** bilan ravish yasash: *slow -> slowly*\n- **by** va **with** predloglari: *by train*, *with a hammer*\n- **past modals**: *could have*, *may have*, *should have*, *must have*\n\nLug'at mavzulari: tibbiyot (umurtqa, buyrak, skelet) va kompyuter (monitor, disk, tarmoq)."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A terrible backache\n\nAleksandr shifokorga bel og'rig'i bilan keldi. Yangi so'zlarga e'tibor ber: *punch*, *spine*,\n*kidney*, *monitor*, *diseased*, *bring about*, *by hand*, *strip*, *frame*, *perspire*, *slam*,\n*backbone*, *intense*.\n\n**Alexander:** Hi, Dr. Smith. It's nice to see you again. You seem to be very busy today.\n\n**Dr. Smith:** It's good to see you too, Alex. Yes, we've been very busy. I just treated a young man\nwho'd been involved in a fight. Someone **punched** him in the eye, and he needed stitches.\n\n**Alexander:** That's too bad. Will he be okay?\n\n**Dr. Smith:** Sure, he'll be fine, but what about you? What seems to be the problem today?\n\n**Alexander:** Well, Doctor, I have a terrible backache. There's pain up and down the length of my\n**spine**.\n\n**Dr. Smith:** Is there a lot of pain?\n\n**Alexander:** Yes, sir, it's very **intense**.\n\n**Dr. Smith:** Back pain could be a sign of a **kidney** infection. As you know, your kidneys help to\nmaintain the proper balance of water in your system. Have you ever had kidney problems before?\n\n**Alexander:** Not that I know of. One of my aunts had **diseased** kidneys. She spent a lot of time in\nthe hospital where she was hooked up to **monitors** that checked her progress. Unfortunately, she\npassed away last year.\n\n**Dr. Smith:** Do you remember doing anything to **bring about** this pain? Have you had any accidents?\n\n**Alexander:** There's only one thing I can think of. You see, I'm a carpenter, and instead of using\npower tools, I do most of my work **by hand**. Two days ago I was using my handsaw to cut a thick piece\nof wood into narrow **strips** so that I could make picture **frames**. It was a hot day, and I was\n**perspiring**. My saw handle became a little wet because of the perspiration. The saw slipped from my\nhands, and when it did, I jumped back to keep the saw from hitting my feet. Somehow, my feet went out\nfrom under me, and before I could react, my body **slammed** into the ground. That's when I first felt\npain in my **backbone**.\n\n**Dr. Smith:** Mmm, I see. So your pain is probably not caused by an infection. That's good news. Just\nrelax now and let me take a look at your back.\n\n*stitches* = jarohat chetlarini birlashtiruvchi choklar"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Back at Dr. Smith's office\n\nYangi so'zlar: *curvature*, *reveal*, *skeleton*, *core*, *content*, *auxiliary*.\n\n**Dr. Smith:** Alexander, has any doctor ever told you that your backbone is not straight?\n\n**Alexander:** Yes, sir. I've been told that it's a little curved. Is that a problem?\n\n**Dr. Smith:** For many people it is a problem, but your **curvature** is not severe enough to cause\nany real difficulty. You have a little bit of swelling, but I can't see or feel any serious damage.\nLet's **monitor**, or check, your progress for a few days. If not, I'd like to take some X-rays to\n**reveal** any damage to your spine that can't be seen directly.\n\n**Alexander:** So I don't need any treatment now?\n\n**Dr. Smith:** No, not today, but before you go, let me give you some advice. Remember that your\nbackbone supports the primary bones of your **skeleton**. Think of it, and the muscles which surround\nit, as the **core**, or center, of almost all movements. When you hurt your back, you will have\ndifficulty sitting, standing, and walking. Even minor back injuries can take several weeks to heal.\nI'd suggest that you relax for several days.\n\n**Alexander:** Oh, by the way, a friend suggested that I buy some backache pills. Are they any good?\n\n**Dr. Smith:** No, I'm sorry to say that the pill bottle alone is more valuable than its **contents**.\nThe pills inside are really just made of sugar. They won't help you at all. The only thing you need is\nrest — no **auxiliary** measures are necessary right now.\n\n**Alexander:** Then I'd better save my money. Thanks for your help, Dr. Smith.\n\n### Fill in the blanks\n1. Bones all over the body are connected to create the **skeleton**.\n2. That line is just like a semicircle; its **curvature** is very pronounced.\n3. I have a secret which I cannot **reveal**.\n4. **Auxiliary** workers were needed to complete the huge project.\n5. Healthy **kidneys** maintain the proper balance of water in the system.\n6. The children shouted for joy when they saw the **contents** of the box.\n7. Understanding is the **core** of effective communication.\n8. Almost every movement we make involves the **spine**.\n9. The doctor **monitors** each patient closely.\n10. He spent the afternoon washing his car **by hand**."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "spine",
+          "uz": "umurtqa pog'onasi"
+        },
+        {
+          "en": "backbone",
+          "uz": "umurtqa suyagi"
+        },
+        {
+          "en": "skeleton",
+          "uz": "skelet, suyak tizimi"
+        },
+        {
+          "en": "kidney",
+          "uz": "buyrak"
+        },
+        {
+          "en": "curvature",
+          "uz": "egrilik, qiyshiqlik"
+        },
+        {
+          "en": "core",
+          "uz": "markaz, o'zak"
+        },
+        {
+          "en": "monitor",
+          "uz": "kuzatmoq; monitor"
+        },
+        {
+          "en": "reveal",
+          "uz": "oshkor qilmoq, ko'rsatmoq"
+        },
+        {
+          "en": "intense",
+          "uz": "kuchli, shiddatli"
+        },
+        {
+          "en": "diseased",
+          "uz": "kasallangan"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A computer advertisement\n\nKompyuter reklamasini o'qi. Yangi so'zlar: *content*, *auxiliary*, *accessory*, *network*, *disk*,\n*file*, *graph*, *terminal*, *punch*, *prove*, *blank*.\n\n**How you can own your own IPN computer**\n\nWe know that you've seen many unbelievable computer advertisements. But you can believe this: the\n**content** of this advertisement is absolutely true!\n\nThe new IPN computer is incredibly easy to use. The package includes the central processing unit along\nwith **auxiliary** units such as the keyboard and the **monitor**. Additional **accessories** are also\navailable. Special accessories will enable your IPN to \"talk\" with a whole **network** of computers.\n**Disks** can be inserted into the IPN to help you with a variety of tasks.\n\nNow you can put all your important papers in order quickly — **file** them all within minutes! You can\ndraw pictures and create your own charts and **graphs**. Your children will have a **terminal**, or\nwork station, at which to do homework and play educational computer games.\n\nThe new IPN computer will improve the quality of your life — all you have to do is try one to\n**prove** that everything we've said is true. Write your name in the blank and bring the coupon in to\nget 10% off a new IPN. Keep the coupon; we'll **punch** it every time a purchase is made.\n\n### Multiple choice\n1. I keep my monthly bills in alphabetical order. Every month I **file** them.\n2. Joe sat down at the **terminal** to work on his computer.\n3. Computers have a variety of **accessories** such as printers and disk drives.\n4. He had to read the article twice to understand its **content**.\n5. A dinner plate is an example of a **disk**.\n6. To show the increase in computer sales over ten years, you might use a **graph**.\n7. You must present identification to **prove** that you are in the military.\n8. While the instructor is away, Sgt Jones will **monitor** the class.\n9. If the main generator stops working, use the **auxiliary** generator."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Forming adverbs with -ly\n\nKo'p ravishlar sifatga **-ly** qo'shib yasaladi va ish-harakat **qanday** bajarilganini bildiradi.\nUlar *How?* savoliga javob beradi va odatda gap oxirida turadi.\n\n- slow -> **slowly**: He drives **slowly** at night.\n- careful -> **carefully**: They walked across the bridge **carefully**.\n\n### Sentences\n1. The students answered all the questions **satisfactorily**.\n2. Because of the sleet and ice, Jane had to drive **cautiously**.\n3. Mrs. Jones disciplined her children **calmly**.\n4. He always answers his correspondence **promptly**.\n5. The athlete was injured **severely** during the soccer game.\n6. Tom said he was able to complete all the math problems **easily**.\n7. The teacher told him he had answered all the problems **accurately**.\n8. After several attempts, they landed the airplane **safely**.\n\n### Change the adjective to an adverb\n- How did Clyde answer the math problems? (correct) -> *He answered them correctly.*\n- How did the soldiers enter the danger zone? (careful) -> *They entered it carefully.*\n- How did the painter apply the paint? (smooth) -> *He applied it smoothly.*\n- How did the troops move across the field? (rapid) -> *They moved rapidly.*\n- How does that machine operate? (automatic) -> *It operates automatically.*\n- How did the instructor explain the grammar? (thorough) -> *He explained it thoroughly.*\n\n### Completion\n1. The storm began **suddenly**.\n2. The computer grades all the tests **automatically**.\n3. Mr. Smith is 95 years old. He walks very **slowly**.\n4. All the information was filed **correctly / properly**.\n5. Even though the man wasn't very nice, she answered him **politely**.\n6. She was dressed **properly** for the cold.\n7. That building was constructed very **quickly**.\n8. Laura speaks Russian **perfectly**.\n9. David checked every single part of the car **thoroughly**."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "perspire",
+          "uz": "terlamoq"
+        },
+        {
+          "en": "punch",
+          "uz": "musht tushirmoq; teshmoq"
+        },
+        {
+          "en": "slam",
+          "uz": "qattiq urilmoq, taraqlatib yopmoq"
+        },
+        {
+          "en": "prove",
+          "uz": "isbotlamoq"
+        },
+        {
+          "en": "bring about",
+          "uz": "keltirib chiqarmoq"
+        },
+        {
+          "en": "auxiliary",
+          "uz": "yordamchi, qo'shimcha"
+        },
+        {
+          "en": "content",
+          "uz": "mazmun; ichidagi narsa"
+        },
+        {
+          "en": "terminal",
+          "uz": "terminal, ish o'rni"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The prepositions by and with\n\n**By** va **with** biror ish **qanday** bajarilganini ko'rsatadi.\n\n### BY — transport va aloqa vositasi\nby car, by train, by plane, by land, by sea, by air, by telephone, by mail\n\nBoshqa iboralar: **by hand**, **by mistake**, **by accident**, **by check**\n\n**By** gerund bilan ham kelib, vositani bildiradi:\n- He entered the house **by breaking** the window.\n- She learned the word **by looking** it up in the dictionary.\n\n### WITH — asbob yoki tana a'zosi\n- He drove the nail **with a hammer**.\n- Frank dug a hole **with his shovel**.\n- She hit the table **with her knee**.\n\n**Without** — asbobsiz:\n- The carpenter couldn't drive the nail into the wood **without a hammer**.\n\n### Examples from the book\n1. Mary keeps in touch with her overseas friends **by mail**.\n2. Because of the terrain, it's much easier to travel **by car** in that part of the country.\n3. Mrs. Burns mixed the cake ingredients **by hand** since she didn't have an electric mixer.\n4. The technician X-rayed the patient's kidneys **by mistake**.\n5. Mr. Stevens paid his rent **by check**.\n6. The student acquired his ECL score **by studying** every night.\n7. The athletes avoided illness **by eating** well, **by exercising**, and **by getting** enough sleep.\n8. The mechanic replaced the tire on the wheel **with a wrench**.\n9. The nurse monitored the patient's progress **with a complex machine**.\n10. Bill accidentally touched the live wire **with his finger**."
+    },
+    {
+      "type": "text",
+      "md": "## Function: How did you do that?\n\n*How ...?* savoliga uch xil javob berish mumkin:\n\n1. **Manner (tarz)** — ravish bilan:\n   *How does she correct the students' homework?* — She corrects it **carefully**.\n2. **Means (vosita)** — *by* bilan:\n   *How did you contact him?* — I contacted him **by phone**.\n   *How did he finally reach his brother?* — He reached him **by mailing letters every day**.\n3. **Instrument (asbob)** — *with* bilan:\n   *How can we eat this ice cream?* — We can eat it **with a spoon**.\n\n### Dialogs\n**Ann:** How did you get here?\n**Jim:** I got here by bus.\n\n**Matt:** How does she speak Spanish?\n**Bill:** She speaks it fluently.\n\n**Chris:** How can I cut this piece of wood?\n**Steve:** You can cut it with a saw.\n\n**Jim:** How did John hurt his back?\n**Ann:** He hurt his back by falling on a rock.\n\n**Bill:** How did she protect herself from the rain?\n**Matt:** She protected herself from the rain with an umbrella.\n\n### Match the questions and responses\n- How should I drive on the highway? -> *carefully*\n- How will you get to your next duty station? -> *by plane*\n- How did you eat the soup? -> *with a spoon*\n- How can we hold these two pieces of metal together? -> *with a rivet*\n- How did you fix your broken coffee cup? -> *with glue*\n- How do employers determine the value of their employees? -> *by evaluating them regularly*\n- How do doctors check the functioning of the kidneys? -> *with monitors*\n- How can a store manager be sure of the number of goods in his store? -> *by taking inventory*"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "He is traveling to Chicago by train.",
+        "The mechanic replaced the tire with a wrench.",
+        "She protected herself from the rain with an umbrella.",
+        "Marvin keeps in shape by running every day.",
+        "The doctor monitors each patient closely.",
+        "He spent the afternoon washing his car by hand."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past modals\n\nO'tgan zamon modallari fe'lning **III shakli** (past participle) bilan ishlatiladi.\n\n### could have — imkoniyat bor edi, lekin bajarilmadi\n- While in California, I **could have visited** San Francisco, but I didn't.\n- He **could have studied** more for his test today, but he didn't.\n\n### could have / may have / might have — o'tmishdagi ehtimol\n- He **could have felt** sick. (Ehtimol, u kasal bo'lgandir.)\n- He **may have gotten** confused.\n- He **might have arrived** late.\n- Inkor: He **may not have studied**. / He **might not have studied**.\n\n### should have / ought to have — noto'g'ri ish qilingan, maslahat\n- The team had a very good game. You **should have been** there.\n- John is very sleepy today. He **ought to have gone** to sleep earlier.\n- The policeman gave him a ticket. He **shouldn't have driven** so fast.\n\n### must have — o'tmish haqidagi mantiqiy xulosa\n- I haven't seen our neighbors for a while. They **must have gone** on vacation.\n- His headlights were on all night. He **must not have turned** them off.\n\n### Practice\n1. Paul didn't pass his book quiz. -> *He should have studied more.*\n2. The boys tasted the pie but didn't ask for another piece. -> *They must not have liked it.*\n3. I can't find the report Tony typed. -> *He might have put it in the file.*\n4. Jack worked on his car for two hours and still couldn't repair it.\n   -> *He should have taken it to a mechanic.*\n5. Neal was in the hospital for a month. -> *He must have been seriously ill.*\n6. I've written to Martha several times, and all the letters have been returned.\n   -> *She must have moved.*"
+    },
+    {
+      "type": "text",
+      "md": "## Speaking Skill: Consonant changes in related word pairs\n\nSo'zga qo'shimcha qo'shilganda undosh tovush o'zgaradi, ba'zan urg'u ham ko'chadi.\nQuyidagi dialoglarni o'qing va o'zgarishga e'tibor bering.\n\n**A:** You should try to prevent making such costly mistakes.\n**B:** I must be doing something wrong. The prevention measures I take never seem to work.\n\n**A:** The officials making the final decision will signal you when they are ready to move.\n**B:** In other words, I shouldn't take action until I get a sign from them.\n\n**A:** Sir, by what date do I need to revise these letters?\n**B:** The revisions are due in three days.\n\n**A:** Do you remember where Broadway and Main intersect?\n**B:** That's the intersection where the accident took place, isn't it?\n\n**A:** We need to put some grease on the terminals so they won't corrode.\n**B:** Yes, I know. Last time, corrosion was a big problem.\n\n**A:** Did you hear that the president of the company is going to resign?\n**B:** Yes, he's going to submit his resignation anytime.\n\n**A:** If this thing ever explodes, the results will be disastrous.\n**B:** An explosion of that size will certainly cause great damage.\n\n**A:** If the planes continue on the same course, they're certain to collide.\n**B:** Contact the control tower immediately and alert them about the possible collision."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The United Nations\n\n**Reading technique:** avval sarlavha, birinchi va oxirgi xatboshi, qolgan xatboshilarning birinchi\ngapi va oxiridagi savollarni ko'zdan kechir. Keyin matnni o'qib, savollarga javob ber.\n\nEstablished soon after the end of World War II, the United Nations, or UN, is composed of over 150\nnations. The primary objectives of the UN are the maintenance of world peace and security, and the\nadvancement of basic human rights. The UN also encourages fairness and cooperation among all nations\nso that international economic, social, cultural, and human rights problems can be solved.\n\nThe organization's plan to accomplish these goals is described in its Charter, the document which\nstates the rules by which it is governed. Under the Charter, six major organs, or divisions, were\ncreated: the General Assembly, the Security Council, the Secretariat, the Economic and Social Council,\nthe International Court of Justice, and the Trusteeship Council.\n\nThe General Assembly occupies a primary position in the UN because of three major factors. First, it\nmay discuss and make recommendations on any question relating to any of the other organs of the UN.\nNext, the General Assembly has a supervisory role in the UN. In addition, the Assembly has financial\npower because it controls the budget of the UN.\n\nThe Security Council has the responsibility of maintaining international peace and security. This\ndivision can investigate international disagreements and send observers to problem areas. If the\ncouncil feels that a nation is guilty of an act of war or other threat to the peace, it may require\nmembers of the UN to place various sanctions against that country. The Charter states that punishment\nbe gradual, beginning with economic and diplomatic punishment. If those actions fail, military force\ncan be recommended.\n\nSince its beginning, the UN has experienced both success and failure. Nevertheless, membership in the\nUN gives some nations their only place to be heard by the world community. The UN remains today an\nimportant element of hope in solving some of the world's problems.\n\n**Questions:**\n1. What are the primary objectives of the United Nations?\n2. Where are the rules for governing the UN found?\n3. What are the responsibilities of the Security Council?\n4. What happens if the Security Council fails to act on matters of peace and security?\n5. In what way does the General Assembly exercise financial power in the UN?"
+    },
+    {
+      "type": "writing",
+      "prompt": "Write 6-8 sentences explaining how you do three everyday things: how you get to work or school, how you keep in touch with your family, and how you repair or clean something at home. Use 'by + noun', 'by + verb-ing', 'with + instrument' and at least two -ly adverbs. Bu topshiriqda kundalik ishlarni QANDAY bajarishingizni yozasan: by, with va -ly ravishlarini albatta ishlat."
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, ask and answer 'How ...?' questions about these topics: shine your shoes, get here, take tests, iron your uniform, cut paper, take notes, weld two pieces together. Every answer must contain 'by', 'with', or an -ly adverb. Sherigingiz bilan 'How ...?' savollarini bering; har bir javobda by, with yoki -ly ravishi bo'lsin.",
+      "reference": "A: How can we weld these pieces together? B: We can weld them with a torch. A: How do you follow directions? B: I follow directions very carefully. A: How did you get here? B: I got here by bus. A: How do you take notes? B: I take them quickly, and I review them by rewriting them at night."
+    },
+    {
+      "type": "text",
+      "md": "## Enrichment: Troublesome English and idioms\n\n### Collective nouns\nJamlovchi otlar (*committee*, *team*, *family*) birlik ham, ko'plik ham bo'lishi mumkin — bu guruhni\nyaxlit deb qaraymizmi yoki alohida a'zolar deb qaraymizmi, shunga bog'liq. Muhimi: bir gap ichida\nikkalasini aralashtirmaslik kerak.\n\n- Correct: The committee **has** a tremendous job before **it**.\n- Correct: The committee **have** a tremendous job before **them**.\n- Incorrect: The committee **has** a tremendous job before **them**.\n\n- Correct: If the team **wins** this game, **it** will advance to the state competition.\n- Correct: If the team **win** this game, **they** will advance to the state competition.\n- Incorrect: If the team **wins** this game, **they** will advance to the state competition.\n\n### Idiom: put one's foot down\nMa'nosi — qat'iy turib olmoq, biror narsani talab qilmoq yoki rad etmoq.\n\n1. Don't accept that kind of behavior from the children. **Put your foot down.**\n2. I have agreed to take on many extra assignments in the past, but this time I'm **putting my foot down**.\n3. The captain **put his foot down** and insisted that the men clean their rooms."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "spine",
+      "translation": "umurtqa pog'onasi",
+      "transcription": "/spaɪn/",
+      "example": "There's pain up and down the length of my spine."
+    },
+    {
+      "term": "backbone",
+      "translation": "umurtqa suyagi",
+      "transcription": "/ˈbækboʊn/",
+      "example": "Your backbone supports the primary bones of your skeleton."
+    },
+    {
+      "term": "skeleton",
+      "translation": "skelet, suyak tizimi",
+      "transcription": "/ˈskelɪtn/",
+      "example": "Bones all over the body are connected to create the skeleton."
+    },
+    {
+      "term": "kidney",
+      "translation": "buyrak",
+      "transcription": "/ˈkɪdni/",
+      "example": "Healthy kidneys maintain the proper balance of water in the system."
+    },
+    {
+      "term": "curvature",
+      "translation": "egrilik, qiyshiqlik",
+      "transcription": "/ˈkɜːrvətʃər/",
+      "example": "Your curvature is not severe enough to cause any real difficulty."
+    },
+    {
+      "term": "core",
+      "translation": "markaz, o'zak, asos",
+      "transcription": "/kɔːr/",
+      "example": "Understanding is the core of effective communication."
+    },
+    {
+      "term": "monitor",
+      "translation": "kuzatmoq, nazorat qilmoq; monitor",
+      "transcription": "/ˈmɑːnɪtər/",
+      "example": "The doctor monitors each patient closely."
+    },
+    {
+      "term": "reveal",
+      "translation": "oshkor qilmoq, ko'rsatib bermoq",
+      "transcription": "/rɪˈviːl/",
+      "example": "X-rays would reveal any damage to your spine."
+    },
+    {
+      "term": "prove",
+      "translation": "isbotlamoq",
+      "transcription": "/pruːv/",
+      "example": "You must present identification to prove that you are in the military."
+    },
+    {
+      "term": "perspire",
+      "translation": "terlamoq",
+      "transcription": "/pərˈspaɪər/",
+      "example": "It was a hot day, and I was perspiring."
+    },
+    {
+      "term": "punch",
+      "translation": "musht tushirmoq; teshik ochmoq",
+      "transcription": "/pʌntʃ/",
+      "example": "Someone punched him in the eye, and he needed stitches."
+    },
+    {
+      "term": "slam",
+      "translation": "qattiq urilmoq; taraqlatib yopmoq",
+      "transcription": "/slæm/",
+      "example": "Don't slam the door. You might wake the baby."
+    },
+    {
+      "term": "bring about",
+      "translation": "keltirib chiqarmoq, sabab bo'lmoq",
+      "transcription": "/brɪŋ əˈbaʊt/",
+      "example": "Do you remember doing anything to bring about this pain?"
+    },
+    {
+      "term": "intense",
+      "translation": "kuchli, shiddatli",
+      "transcription": "/ɪnˈtens/",
+      "example": "Yes, sir, the pain is very intense."
+    },
+    {
+      "term": "diseased",
+      "translation": "kasallangan",
+      "transcription": "/dɪˈziːzd/",
+      "example": "One of my aunts had diseased kidneys."
+    },
+    {
+      "term": "auxiliary",
+      "translation": "yordamchi, qo'shimcha",
+      "transcription": "/ɔːɡˈzɪliəri/",
+      "example": "If the main generator stops working, use the auxiliary generator."
+    },
+    {
+      "term": "content",
+      "translation": "mazmun; ichidagi narsa",
+      "transcription": "/ˈkɑːntent/",
+      "example": "He had to read the article twice to understand its content."
+    },
+    {
+      "term": "terminal",
+      "translation": "terminal, ish o'rni",
+      "transcription": "/ˈtɜːrmɪnl/",
+      "example": "Joe sat down at the terminal to work on his computer."
+    },
+    {
+      "term": "network",
+      "translation": "tarmoq",
+      "transcription": "/ˈnetwɜːrk/",
+      "example": "Special accessories will enable your computer to talk with a whole network of computers."
+    },
+    {
+      "term": "by hand",
+      "translation": "qo'lda, qo'l kuchi bilan",
+      "transcription": "/baɪ hænd/",
+      "example": "Instead of using power tools, I do most of my work by hand."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "He lost weight ___ dieting.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "with"
+          },
+          {
+            "id": "b",
+            "text": "about"
+          },
+          {
+            "id": "c",
+            "text": "by"
+          },
+          {
+            "id": "d",
+            "text": "for"
+          }
+        ],
+        "correct_option_ids": [
+          "c"
+        ]
+      },
+      "points": 1,
+      "explanation": "Vositani (means) ko'rsatish uchun gerund oldidan 'by' ishlatiladi: by dieting, by studying.",
+      "topic_tag": "by-with"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Mary's car ran out of gas. She ___ filled it before that.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "must have"
+          },
+          {
+            "id": "b",
+            "text": "might have"
+          },
+          {
+            "id": "c",
+            "text": "will have"
+          },
+          {
+            "id": "d",
+            "text": "should have"
+          }
+        ],
+        "correct_option_ids": [
+          "d"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Should have + III shakl' — qilish kerak edi, lekin qilinmadi (maslahat/afsus).",
+      "topic_tag": "past-modals"
+    },
+    {
+      "type": "true_false",
+      "prompt": "'With' is used when an instrument or a part of the body is mentioned: 'He drove the nail with a hammer.'",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "To'g'ri. Asbob yoki tana a'zosi bilan 'with' ishlatiladi; transport vositasi bilan esa 'by'.",
+      "topic_tag": "by-with"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with 'by', 'with' or 'without'.",
+      "payload": {
+        "text_template": "The carpenter attached the wood to the wall ___ nails, and we finally reached him ___ telegram.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "with"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "by"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Asbob uchun 'with' (with nails), aloqa vositasi uchun 'by' (by telegram).",
+      "topic_tag": "by-with"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Change the adjective in brackets into an adverb.",
+      "payload": {
+        "text_template": "Laura speaks Russian without any errors at all. She speaks Russian ___ (perfect).",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "perfectly"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Sifatga -ly qo'shib ravish yasaladi: perfect -> perfectly.",
+      "topic_tag": "ly-adverbs"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "kidney",
+            "right": "buyrak"
+          },
+          {
+            "left": "skeleton",
+            "right": "skelet"
+          },
+          {
+            "left": "perspire",
+            "right": "terlamoq"
+          },
+          {
+            "left": "reveal",
+            "right": "oshkor qilmoq"
+          },
+          {
+            "left": "auxiliary",
+            "right": "yordamchi"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu so'zlar darsning tibbiy va texnik lug'at bo'limlaridan olingan.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "He"
+          },
+          {
+            "id": "w2",
+            "text": "is"
+          },
+          {
+            "id": "w3",
+            "text": "traveling"
+          },
+          {
+            "id": "w4",
+            "text": "to"
+          },
+          {
+            "id": "w5",
+            "text": "Chicago"
+          },
+          {
+            "id": "w6",
+            "text": "by"
+          },
+          {
+            "id": "w7",
+            "text": "train"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7"
+        ]
+      },
+      "points": 1,
+      "explanation": "Transport vositasi 'by + noun' shaklida gap oxirida keladi: by train, by car, by plane.",
+      "topic_tag": "by-with"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Don't ___ the door. You might wake the baby.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "take in"
+          },
+          {
+            "id": "b",
+            "text": "slam"
+          },
+          {
+            "id": "c",
+            "text": "exhibit"
+          },
+          {
+            "id": "d",
+            "text": "bring about"
+          }
+        ],
+        "correct_option_ids": [
+          "b"
+        ]
+      },
+      "points": 1,
+      "explanation": "'Slam' — eshikni taraqlatib yopmoq yoki qattiq urilmoq degani.",
+      "topic_tag": "vocabulary"
+    }
+  ]
+}

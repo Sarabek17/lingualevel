@@ -1,0 +1,283 @@
+{
+  "book": 4,
+  "lesson": 2,
+  "title": "He's in the Army Now",
+  "title_uz": "U endi armiyada",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# He's in the Army Now — U endi armiyada\n\nBu darsda harbiy xizmatchilar, unvonlar va nishonlar, harbiy vaqt (24 soatlik) hamda noqoidali fe'llarning o'tgan zamonini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Vocabulary — harbiy xizmatchilar, AQSh Harbiy-havo kuchlari ofitser unvonlari\n- Pronunciation — qoidali o'tgan zamon talaffuzini takrorlash\n- Grammar — noqoidali fe'llar o'tgan zamoni; ular bilan savol tuzish\n- Vocabulary — tanaffus, harbiy vaqt (24 soatlik), xizmatga kelish\n- Reading — Eisenhower haqida matn; bir xil so'zlarni topish\n- Performance check — hayotingiz vaqt chizig'ini (timeline) tuzish"
+    },
+    {
+      "type": "text",
+      "md": "## New vocabulary — Yangi so'zlar\n\n**Otlar (nouns):** *break, cap, cigarette, ID card, identification, insignia, military, name tag, pack, post, rank, stripe, uniform*\n\n**Unvonlar (ranks):** *general (Gen), colonel (Col), lieutenant colonel (Lt Col), major (Maj), captain (Capt), first lieutenant (1st Lt), second lieutenant (2nd Lt), sergeant (Sgt)*\n\n**Fe'llar (verbs):** *become → became, begin → began, bring → brought, report, salute, smoke*\n\n**Boshqa so'zlar:** *false, gold, naval, silver, true, with*\n\n**Yangi iboralar:**\n- It's 2210 hours.\n- take a break — tanaffus qilmoq\n- on time — o'z vaqtida\n- Really? — Rostdanmi?\n\n**Noqoidali fe'llar (present → past):**\n- begin → began, bring → brought, buy → bought, choose → chose, come → came\n- do → did, drink → drank, drive → drove, eat → ate, fly → flew\n- get up → got up, go → went, have → had, hear → heard, know → knew\n- leave → left, put → put, read → read, say → said, see → saw\n- sit → sat, sleep → slept, speak → spoke, stand → stood, swim → swam\n- take → took, write → wrote"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 2, new vocabulary (2).mp3",
+      "transcript": "Lesson 2, new vocabulary. Nouns: break, cap, captain, cigarette, colonel, first lieutenant, general, ID card, identification, insignia, lieutenant, lieutenant colonel, major, military, name tag, pack, post, rank, second lieutenant, sergeant, stripe, uniform. Verbs: become, became; begin, began; bring, brought; report; salute; smoke. Other words: false, gold, naval, silver, true, with."
+    },
+    {
+      "type": "text",
+      "md": "## Military personnel — Harbiy xizmatchilar\n\nHarbiy xizmatchilar qayerda ishlaydi?\n\n- A **soldier** works on an Army **post**. (askar — armiya postida)\n- A **sailor** works on a **naval base**. (dengizchi — dengiz bazasida)\n- An **airman** works on an Air Force **base**. (uchuvchi-askar — harbiy-havo bazasida)\n\n### A soldier getting ready for duty — Askar xizmatga tayyorlanmoqda\n\nJo Ann Travis is in the Army. She lives on an Army post. Every morning she gets up and takes a shower. She checks her uniform and her cap. Then she puts on her uniform. Jo Ann's rank is sergeant, so her uniform has stripes. Her name tag is on her uniform. She puts her cap on her head and her identification card in her pocket. Sgt Travis leaves her house at 8 a.m."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "uniform", "uz": "harbiy kiyim"},
+        {"en": "rank", "uz": "unvon"},
+        {"en": "cap", "uz": "bosh kiyim"},
+        {"en": "stripe", "uz": "pogon chizig'i"},
+        {"en": "name tag", "uz": "ism yorlig'i"},
+        {"en": "post", "uz": "harbiy post"},
+        {"en": "break", "uz": "tanaffus"},
+        {"en": "pack", "uz": "pachka"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## US Air Force officer ranks — Ofitser unvonlari va nishonlari\n\nQuyida unvonlar past darajadan yuqoriga tartibda, qisqartmasi, maosh darajasi va nishon rangi bilan berilgan:\n\n1. **Second Lieutenant** (2nd Lt) — O-1 — Gold (oltin rang)\n2. **First Lieutenant** (1st Lt) — O-2 — Silver (kumush rang)\n3. **Captain** (Capt) — O-3 — Silver\n4. **Major** (Maj) — O-4 — Gold\n5. **Lieutenant Colonel** (Lt Col) — O-5 — Silver\n6. **Colonel** (Col) — O-6 — Silver\n7. **General** (Gen) — O-7 — Silver\n\nIsm bilan qisqartma ishlatiladi: *This is Ken Jones. He's a major. → This is Maj Jones.*"
+    },
+    {
+      "type": "audio",
+      "file": "page 33, vocabulary.mp3",
+      "transcript": "US Air Force officer ranks and insignia. Second lieutenant, O-1, gold. First lieutenant, O-2, silver. Captain, O-3, silver. Major, O-4, gold. Lieutenant colonel, O-5, silver. Colonel, O-6, silver. General, O-7, silver."
+    },
+    {
+      "type": "text",
+      "md": "## In the office — Idorada\n\nOfitserlar o'rtasidagi rasmiy suhbatni o'qing. Erkakka *sir*, ayolga *ma'am* deb murojaat qilinadi.\n\n*In the colonel's office...*\n**Col Jones:** Come in!\n**Maj Lee:** Good morning, sir.\n**Col Jones:** Good morning, Major. Please tell Lt Dale to come see me at 1000 hours.\n**Maj Lee:** Yes, sir. Is that all, sir?\n**Col Jones:** That's all for now, Major.\n\n*In the major's office...*\n**Maj Lee:** Lieutenant, Col Jones wants to see you at 1000 hours.\n**Lt Dale:** Yes, ma'am. Do you know why?\n**Maj Lee:** He didn't say, Lieutenant. Just go.\n**Lt Dale:** Yes, ma'am. Thank you."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation: Saying the regular past tense — Takrorlash\n\nQoidali o'tgan zamon qo'shimchasi *-ed* uch xil o'qilishini eslang: **/d/**, **/t/**, **/ɪd/**.\n\n- count → counted (/ɪd/), repeat → repeated (/ɪd/), want → wanted (/ɪd/)\n- check → checked (/t/), watch → watched (/t/), cook → cooked (/t/)\n- clean → cleaned (/d/), learn → learned (/d/), call → called (/d/)\n\nDiqqat: /ɪd/ tovushi qo'shimcha bo'g'in qo'shadi: *want* (1 bo'g'in) → *wanted* (2 bo'g'in)."
+    },
+    {
+      "type": "audio",
+      "file": "page 37, pronunciation.mp3",
+      "transcript": "Saying the regular past tense. Listen and repeat: counted, checked, cleaned, watched, repeated, learned, cooked, wanted. The past tense sounds are /d/, /t/, and /id/."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Irregular past tense verbs — Noqoidali fe'llar\n\nNoqoidali fe'llar *-ed* olmaydi — ularning maxsus o'tgan zamon shakli bor. Bu shakl ham barcha shaxslar uchun bir xil.\n\nJo Ann **drives** her car to work every day. → She **drove** to work yesterday. It **took** 30 minutes. She **got** to work at 8:30 a.m. and **left** at 5 p.m.\n\nEng muhim noqoidali fe'llar:\n- begin → **began**, bring → **brought**, buy → **bought**, choose → **chose**\n- come → **came**, do → **did**, drink → **drank**, drive → **drove**, eat → **ate**\n- fly → **flew**, get up → **got up**, go → **went**, have → **had**, hear → **heard**\n- know → **knew**, leave → **left**, put → **put**, read → **read**, say → **said**\n- see → **saw**, sit → **sat**, sleep → **slept**, speak → **spoke**, stand → **stood**\n- swim → **swam**, take → **took**, write → **wrote**\n\nMisollar:\n- Peter **swam** after class yesterday.\n- He **ate** fish, rice, and salad for dinner. He **drank** water.\n- He **began** his homework at 8 p.m. He **knew** all the answers.\n- He **went** to bed at 10:30 p.m. and **slept** until 6 a.m."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Dwight D. Eisenhower — AQSh prezidenti\n\nMatnni o'qing va o'tgan zamon fe'llariga e'tibor bering.\n\nDwight D. Eisenhower was the 34th president of the United States from 1952–1960. He was also a military officer. He was born in 1890 in Denison, Texas. People called him Ike.\n\nEisenhower's military career began in 1911. He chose to go to the US Military Academy at West Point, and he went there four years. He graduated in 1915 as a second lieutenant. Then he worked at many different Army posts. In 1920, Eisenhower became a major. He was in Panama from 1922 to 1924. In 1926, he graduated from the Command and General Staff School in Fort Leavenworth, Kansas. And he graduated from the Army War College in 1928. In 1936, Eisenhower was Chief of Staff in the Philippines, and he became a lieutenant colonel there. In 1941, before World War II, he became a general. He was a five-star general in 1946, and he left the military in May, 1952.\n\nEisenhower became the 34th President of the United States in 1952 and served until 1960. After serving as president, he also wrote two books. He was married to Mamie Eisenhower, and they had one son. Dwight Eisenhower served his country all his life, and he served it well."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Past tense questions with irregular verbs\n\nNoqoidali fe'llar bilan ham savol **did** yordamida tuziladi, fe'l esa asosiy shaklga qaytadi.\n\n**Yes/No savollar:**\n- He wrote two books. → **Did** he **write** two books? — Yes, he did.\n- **Did** Eisenhower's military career begin in 1911? — Yes, it did.\n- **Did** he go to West Point for four years? — Yes, he did.\n\n**Ma'lumot savollari (wh-):** savol so'zi *did* dan oldin qo'yiladi.\n- **Where** did Eisenhower choose to study?\n- **What** did Eisenhower do at West Point?\n- **How many** sons did Eisenhower have?\n- **When** did Eisenhower become president?\n- **Who** wrote two books? (*who* ega bo'lsa, *did* ishlatilmaydi)"
+    },
+    {
+      "type": "text",
+      "md": "## Reading practice — Sgt Travis kuni\n\nMatnni o'qing va o'tgan zamon fe'llarini toping (ikki xatboshida 22 ta o'tgan zamon fe'li bor).\n\nSergeant Travis didn't have a notebook. She waited until 10 a.m. Then she went to the BX. She bought the notebook. She thanked the sales person and went outside.\n\nIt was cold outside, and she was very hungry. She looked for a restaurant. She asked two soldiers. They pointed to a snack bar and said the food there was good. She went into the snack bar and sat down. She wanted breakfast. She ordered toast, eggs, and coffee. The coffee was very good. She ate her breakfast and left. She walked to her room and began to study."
+    },
+    {
+      "type": "audio",
+      "file": "page 44, grammar.mp3",
+      "transcript": "Sergeant Travis didn't have a notebook. She waited until 10 a.m. Then she went to the BX. She bought the notebook. She thanked the sales person and went outside. It was cold outside, and she was very hungry. She looked for a restaurant. She asked two soldiers. They pointed to a snack bar and said the food there was good. She went into the snack bar and sat down. She wanted breakfast. She ordered toast, eggs, and coffee. The coffee was very good. She ate her breakfast and left. She walked to her room and began to study."
+    },
+    {
+      "type": "text",
+      "md": "## Two soldiers taking a break — Tanaffusdagi ikki askar\n\nDialogni o'qing. *Take a break* — «tanaffus qilmoq».\n\n**Sgt Travis:** It's 1500. Let's take a break. Do you want to go to the snack bar with me?\n**Sgt Hicks:** No, thanks. I'm not hungry. I want to smoke. Oh, no! I didn't bring my cigarettes.\n**Sgt Travis:** They have cigarettes at the snack bar. Do you want a pack?\n**Sgt Hicks:** Yes, bring me a pack of Barlmoros, please.\n**Sgt Travis:** Okay. Say, when did you begin to smoke?\n**Sgt Hicks:** Just last month.\n**Sgt Travis:** Really? Well, I can get those cigarettes for you."
+    },
+    {
+      "type": "audio",
+      "file": "page 46, vocabulary.mp3",
+      "transcript": "Sgt Travis: It's 1500. Let's take a break. Do you want to go to the snack bar with me? Sgt Hicks: No, thanks. I'm not hungry. I want to smoke. Oh, no! I didn't bring my cigarettes. Sgt Travis: They have cigarettes at the snack bar. Do you want a pack? Sgt Hicks: Yes, bring me a pack, please. Sgt Travis: Okay. Say, when did you begin to smoke? Sgt Hicks: Just last month. Sgt Travis: Really? Well, I can get those cigarettes for you."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "sergeant", "uz": "serjant"},
+        {"en": "colonel", "uz": "polkovnik"},
+        {"en": "general", "uz": "general"},
+        {"en": "uniform", "uz": "harbiy kiyim"},
+        {"en": "salute", "uz": "chest berish"},
+        {"en": "insignia", "uz": "nishon"},
+        {"en": "military", "uz": "harbiy"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Military time: The 24-hour clock — Harbiy vaqt\n\nHarbiylar 24 soatlik vaqtdan foydalanadi. *a.m./p.m.* ishlatilmaydi.\n\n- 1 a.m. = **0100** — oh-one hundred hours\n- 6 a.m. = **0600** — oh-six hundred hours\n- 8 a.m. = **0800** — oh-eight hundred hours\n- 10 a.m. = **1000** — ten hundred hours\n- NOON (tush) = **1200** — twelve hundred hours\n- 1 p.m. = **1300** — thirteen hundred hours\n- 3 p.m. = **1500** — fifteen hundred hours\n- 6 p.m. = **1800** — eighteen hundred hours\n- 9 p.m. = **2100** — twenty-one hundred hours\n- 11 p.m. = **2300** — twenty-three hundred hours\n- Midnight (yarim tun) = **2400** — twenty-four hundred hours\n\nSoat va daqiqa birga aytiladi:\n- 1:52 p.m. = 13:52 — *thirteen fifty-two*\n- 10:30 p.m. = 22:30 — *twenty-two thirty*"
+    },
+    {
+      "type": "audio",
+      "file": "page 48, vocabulary.mp3",
+      "transcript": "Military time, the 24-hour clock. 1 a.m., oh-one hundred hours. 2 a.m., oh-two hundred hours. 6 a.m., oh-six hundred hours. 8 a.m., oh-eight hundred hours. 10 a.m., ten hundred hours. Noon, twelve hundred hours. 1 p.m., thirteen hundred hours. 3 p.m., fifteen hundred hours. 6 p.m., eighteen hundred hours. 9 p.m., twenty-one hundred hours. 11 p.m., twenty-three hundred hours. Midnight, twenty-four hundred hours. To say hours and minutes: 13:52, thirteen fifty-two; 22:30, twenty-two thirty."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask and answer questions about your day using military time. Harbiy vaqtdan foydalanib, kuningiz haqida savol-javob qiling: What time did you get up? What time did you eat breakfast?",
+      "reference": "A: What time did you get up? B: I got up at 0600. A: What time did you eat breakfast? B: I ate breakfast at 0700. A: What time did class start? B: It started at 0730."
+    },
+    {
+      "type": "text",
+      "md": "## Reporting for military training — Xizmatga kelish\n\nSgt Travis was not in class last week, but this week she is. Her class is for military training. It starts at 0730 and ends at 1630 from Monday to Friday. It's Monday morning, and she reports for duty on time. She sees her instructor and says: *\"Good morning, Sir. I'm Sgt Travis.\"*\n\nSgt Travis doesn't salute the instructor in class. The other students also don't salute. Her instructor says: *\"Good morning, Sergeant, and welcome. I'm Mr. King. Please sit down.\"*\n\nSgt Travis sits down. There are two new books on her desk. She opens them and looks at her new books.\n\n(*duty* = work — xizmat, vazifa; *report for duty* — xizmatga yetib kelmoq)"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary review: Classifying words — So'zlarni turkumlash\n\nSo'zlarni to'rt turkumga ajrating: **sports**, **military**, **time**, **money**.\n\n- **Sports:** soccer, basketball, baseball, tennis, football, game\n- **Military:** uniform, general, base, colonel, salute, 0100 hours\n- **Time:** second, month, year, hour, minute, day\n- **Money:** dollar, quarter, dime, nickel, penny, cents\n\nKitobda yana **scanning** mashqi bor: qatordagi bir xil so'zlarni tez topish (masalan, *brought — bought, brought, bring, brought, bough*)."
+    },
+    {
+      "type": "writing",
+      "prompt": "Performance check: Make a timeline of your life. Write 5-6 important events with years, using the past tense (was born, began, graduated, became...). Hayotingizning vaqt chizig'ini tuzing: 5-6 muhim voqeani yillari bilan o'tgan zamonda yozing."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "She drove to work yesterday.",
+        "He wrote two books.",
+        "She bought the notebook.",
+        "When did you begin to smoke?",
+        "She ate her breakfast and left.",
+        "He became a general in 1941."
+      ]
+    },
+    {
+      "type": "audio",
+      "file": "ee-7, ex a (2).mp3",
+      "transcript": "End-of-lesson exercise A. Listen and complete the exercise reviewing Lesson 2: irregular past tense verbs, military ranks, and military time."
+    }
+  ],
+  "vocab": [
+    {"term": "military", "translation": "harbiy", "transcription": "/ˈmɪləteri/", "example": "Her class is for military training."},
+    {"term": "post", "translation": "harbiy post", "transcription": "/poʊst/", "example": "A soldier works on an Army post."},
+    {"term": "rank", "translation": "unvon", "transcription": "/ræŋk/", "example": "Jo Ann's rank is sergeant."},
+    {"term": "uniform", "translation": "harbiy kiyim", "transcription": "/ˈjuːnɪfɔːrm/", "example": "She puts on her uniform every morning."},
+    {"term": "cap", "translation": "bosh kiyim, furajka", "transcription": "/kæp/", "example": "She puts her cap on her head."},
+    {"term": "name tag", "translation": "ism yorlig'i", "transcription": "/ˈneɪm tæɡ/", "example": "Her name tag is on her uniform."},
+    {"term": "ID card", "translation": "guvohnoma", "transcription": "/ˌaɪ ˈdiː kɑːrd/", "example": "She puts her ID card in her pocket."},
+    {"term": "insignia", "translation": "nishon, belgi", "transcription": "/ɪnˈsɪɡniə/", "example": "Officers wear rank insignia on their uniforms."},
+    {"term": "stripe", "translation": "pogon chizig'i", "transcription": "/straɪp/", "example": "Her uniform has stripes."},
+    {"term": "sergeant", "translation": "serjant", "transcription": "/ˈsɑːrdʒənt/", "example": "Sgt Travis reports for duty on time."},
+    {"term": "lieutenant", "translation": "leytenant", "transcription": "/luːˈtenənt/", "example": "He graduated as a second lieutenant."},
+    {"term": "captain", "translation": "kapitan", "transcription": "/ˈkæptɪn/", "example": "Linda Barnes is a captain."},
+    {"term": "major", "translation": "mayor", "transcription": "/ˈmeɪdʒər/", "example": "In 1920, Eisenhower became a major."},
+    {"term": "colonel", "translation": "polkovnik", "transcription": "/ˈkɜːrnl/", "example": "Col Jones wants to see you at 1000 hours."},
+    {"term": "general", "translation": "general", "transcription": "/ˈdʒenərəl/", "example": "He became a general in 1941."},
+    {"term": "salute", "translation": "chest bermoq", "transcription": "/səˈluːt/", "example": "Students don't salute the instructor in class."},
+    {"term": "break", "translation": "tanaffus", "transcription": "/breɪk/", "example": "It's 1500. Let's take a break."},
+    {"term": "report", "translation": "yetib kelmoq, hisobot bermoq", "transcription": "/rɪˈpɔːrt/", "example": "She reports for duty on time."},
+    {"term": "bring", "translation": "olib kelmoq", "transcription": "/brɪŋ/", "example": "I didn't bring my cigarettes."},
+    {"term": "become", "translation": "bo'lmoq, aylanmoq", "transcription": "/bɪˈkʌm/", "example": "Eisenhower became president in 1952."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"go\" fe'lining o'tgan zamon shaklini tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "goed"},
+          {"id": "b", "text": "went"},
+          {"id": "c", "text": "gone"},
+          {"id": "d", "text": "goes"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "go — noqoidali fe'l: go → went.",
+      "topic_tag": "irregular_past"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni fe'lning o'tgan zamon shakli bilan to'ldiring.",
+      "payload": {
+        "text_template": "Eisenhower's military career ___ in 1911. (begin)",
+        "blanks": [
+          {"id": 1, "accepted": ["began"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "begin — noqoidali fe'l: begin → began.",
+      "topic_tag": "irregular_past"
+    },
+    {
+      "type": "matching",
+      "prompt": "Unvon qisqartmasini to'liq nomi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "Sgt", "right": "sergeant"},
+          {"left": "Capt", "right": "captain"},
+          {"left": "Col", "right": "colonel"},
+          {"left": "Maj", "right": "major"},
+          {"left": "Gen", "right": "general"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Harbiy unvon qisqartmalari: Sgt — sergeant, Capt — captain, Col — colonel, Maj — major, Gen — general.",
+      "topic_tag": "military_ranks"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Harbiy vaqtda 3 p.m. qanday yoziladi?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "0300"},
+          {"id": "b", "text": "1300"},
+          {"id": "c", "text": "1500"},
+          {"id": "d", "text": "1800"}
+        ],
+        "correct_option_ids": ["c"]
+      },
+      "points": 1,
+      "explanation": "Tushdan keyingi soatlarga 12 qo'shiladi: 3 p.m. = 1500 (fifteen hundred hours).",
+      "topic_tag": "military_time"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: A sailor works on a naval base.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Dengizchi (sailor) dengiz bazasida (naval base) xizmat qiladi.",
+      "topic_tag": "military_vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlarni to'g'ri tartibda joylashtirib savol tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "When"},
+          {"id": "w2", "text": "did"},
+          {"id": "w3", "text": "you"},
+          {"id": "w4", "text": "begin"},
+          {"id": "w5", "text": "to"},
+          {"id": "w6", "text": "smoke?"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Ma'lumot savoli: savol so'zi + did + ega + fe'l — When did you begin to smoke?",
+      "topic_tag": "past_questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni fe'lning o'tgan zamon shakli bilan to'ldiring.",
+      "payload": {
+        "text_template": "She ___ her breakfast and left. (eat)",
+        "blanks": [
+          {"id": 1, "accepted": ["ate"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "eat — noqoidali fe'l: eat → ate.",
+      "topic_tag": "irregular_past"
+    },
+    {
+      "type": "true_false",
+      "prompt": "To'g'ri yoki noto'g'ri: Eisenhower had three sons.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Matnga ko'ra Eisenhowerning bitta o'g'li bor edi (they had one son).",
+      "topic_tag": "reading_comprehension"
+    }
+  ]
+}

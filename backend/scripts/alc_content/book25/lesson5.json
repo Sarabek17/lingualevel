@@ -1,0 +1,234 @@
+{
+  "book": 25,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 25\n\nBu takroriy dars 1-4 darslarning butun grammatikasi va lug'atini bir joyga jamlaydi. Har bo'limni bajarib chiqing va qaysi mavzuni yana takrorlash kerakligini belgilab qo'ying.\n\n**Nimalarni takrorlaymiz:**\n\n- **Lesson 1:** *and, or, but, not*; korrelyativ bog'lovchilar; o'rin ergash gaplari; yadro energiyasi lug'ati\n- **Lesson 2:** vaqt ravishlari (*already, anymore, still, yet*); artikllar; qo'shimcha ma'lumot bog'lovchilari; kema va suvosti kemasi lug'ati\n- **Lesson 3:** predlog *of*; *so, yet, nor*; *BE about to*; stomatologiya lug'ati\n- **Lesson 4:** *always* + hozirgi davomli zamon; *It + his-tuyg'u fe'li + that*; *-al* qo'shimchasi; matematika lug'ati"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Articles — *a / an / the / 0*\n\nQuyidagi so'z birikmalarini uch guruhga ajrating: **a/an**, **the** va **artiklsiz (0)**.\n\n*pollution · the man · an accident · music · water · the pollution · university · a man · an honor · part · the accident · honor · a part · the water · the music · a university*\n\n### Qoidalarni eslang\n\n- **a / an** — birlikdagi sanaladigan ot, matnda birinchi marta uchraganda, umumiy ma'noda\n- **the** — aniq bir narsa; matnda ikkinchi marta uchraganda; yagona narsalar; *-s* bilan tugaydigan mamlakat nomlari\n- **0** — umumiy ma'nodagi sanalmaydigan va ko'plikdagi otlar; ko'p atoqli otlar\n\nDiqqat: tovushga qarang, harfga emas — *an honor* (h o'qilmaydi), lekin *a university* (u = /juː/)."
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: Conjunctions *so, yet, nor*\n\nBo'sh joylarni *so*, *yet* yoki *nor* bilan to'ldiring.\n\n### Rio de Janeiro\n\nRio de Janeiro isn't the capital of Brazil, **nor** is it the largest city of the country, **yet** it is one of the most famous cities in South America. Rio is a beautiful city offering many tourist attractions. It's located on the coast, **so** going to the beach is a popular activity among *cariocas* (the people of Rio). The most famous beach is called Copacabana, **yet** all beaches near Rio are beautiful and sometimes crowded. People who visit Rio go to the beach but also take the time to climb the famous Sugarloaf Mountain. If neither the beach **nor** Sugarloaf Mountain seems interesting, the Botanical Gardens are another great attraction. The climate in Rio is mild year round, **so** you'll only need to pack for spring weather.\n\n**Eslatma:** *nor* dan keyin so'z tartibi so'roq gapdagidek bo'ladi (*nor **is it** the largest city*)."
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: *BE about to* and *always* + present progressive\n\n### BE about to — savol va javob\n\nSherigingiz bilan navbatma-navbat so'rang va javob bering:\n\n1. When you are about to give a speech or a briefing, how do you usually feel?\n2. What should you do if your boss asks you to stay late when you are about to go home?\n3. Were you ever about to enter a military base when you realized you didn't have your ID card? What did you do?\n4. What would you do if you were about to pay for dinner at a restaurant, but you couldn't find your wallet?\n\n### always + present progressive — fikr bildirish\n\n- Ms. Morgan is a great teacher. She **is always encouraging** us. She **is always explaining** things clearly, and class is always interesting.\n- Being a student is difficult. I**'m always doing** homework or taking tests. I**'m always worrying** about my grades.\n- The teacher **is always giving** us too much work.\n\nO'zingiz haqingizda yoki tanishlaringiz haqida shu qurilma bilan uchta gap tuzing — bittasi ijobiy, bittasi salbiy, bittasi neytral bo'lsin."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "COMPULSORY", "uz": "majburiy"},
+        {"en": "SUBMARINE", "uz": "suvosti kemasi"},
+        {"en": "ANESTHETIC", "uz": "og'riqsizlantiruvchi dori"},
+        {"en": "WITHDRAWAL", "uz": "pul yechib olish"},
+        {"en": "RESPIRATORY", "uz": "nafas olishga oid"},
+        {"en": "CLEARANCE", "uz": "ruxsatnoma"},
+        {"en": "DIMENSION", "uz": "o'lcham"},
+        {"en": "TEMPORARY", "uz": "vaqtinchalik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Conjunctions *and, or, but, not*\n\nQuyidagi dialogdagi bo'sh joylarni *and*, *or*, *but* yoki *not* bilan to'ldiring.\n\n**Kumar:** Could you please give me some advice? I'm not sure what to do after high school.\n\n**Counselor:** It's clear by your records that you're a good athlete, **but** your grades are unsatisfactory.\n\n**Kumar:** I know. I really like different types of physical activity, **not** studying boring subjects in school. The only subjects I really like are history **and** government.\n\n**Counselor:** Well, if you want to go to college next year, you must do well in all of your classes, **not** just two of them.\n\n**Kumar:** I planned to go to college, **but** now I'm thinking about joining the military instead. What do you think?\n\n**Counselor:** Joining the military is a good idea. Which branch are you considering?\n\n**Kumar:** I'm interested in joining the army **or** navy. Weren't you in the army?\n\n**Counselor:** Yes I was. I went in for four years right after high school. Then, I went to college. You could do that too, **or** you could stay in the military for a 20-year career. Because of my service, I gained self-confidence, made many friends, **and** received money for college. It's something to think about.\n\n**Kumar:** Thank you for the advice. I will let you know what I decide."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Correlative conjunctions\n\nTo'g'ri juft bog'lovchini tanlang: **both ... and · not only ... but also · either ... or · neither ... nor**\n\n### The Army and the Navy\n\nThe army and the navy are much alike. For example, **both** the army **and** the navy are responsible for protecting the country. In times of war and peace, **not only** the army **but also** the navy has the duty to defend the nation.\n\nOne major difference between these two military branches is where they perform their duties. The army operates on land and the navy operates at sea. A small military operation that is in one location, **either** on land **or** sea, will determine which branch is required.\n\nSometimes these branches perform other duties as well, such as assisting people after a natural disaster. Although **neither** the army **nor** the navy is primarily responsible for taking food and medical supplies to other people and nations, they often contribute.\n\n**Eslatma:** *not only ... but also* va *neither ... nor* da fe'l o'ziga eng yaqin egaga moslashadi: *neither the army nor the navy **is** ...*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: *It +* emotion verb *+ that*, the preposition *of*, and *-al* nouns\n\n### It + verb of emotion + that\n\nFe'llar: *anger · annoy · amaze · bore · bother · concern · disappoint · disturb · excite · frighten · frustrate · hurt · interest · irritate · please · sadden · scare · shock · surprise · upset · worry*\n\n**Example situation:** Judy is always late for class.\n\n- **It surprises me that** Judy is always late for class.\n- **It angers the teacher that** Judy is always late.\n- **It worries Judy that** she is always late.\n- **It irritates Judy's mother that** she is always late.\n- **Does it upset her friends that** Judy is always late?\n- **It annoys Sarah that** Judy is always late for class.\n\n### The preposition *of*\n\nBo'sh joylarni to'ldiring: *the top of your desk · the dancers of the ballet company · two teaspoons of sugar · the state of Idaho · a hat made of cardboard · most of the newspaper*\n\n1. Did you see that strange man wearing **a hat made of cardboard**?\n2. I'll take **two teaspoons of sugar** in my coffee, thank you.\n3. Were **the dancers of the ballet company** nervous before their first show?\n4. It's only 10 a.m. and I've already read **most of the newspaper**.\n5. Did you know that **the state of Idaho** is famous for its potatoes?\n6. Please clean up **the top of your desk** before going home today.\n\n### Verbs + *-al* = nouns\n\n*approve → approval · dismiss → dismissal · remove → removal · rent → rental · arrive → arrival*\n\n- **removal:** garbage removal · tree removal · snow removal\n- **rental:** rental agreement · home rental · rental property\n- **approval:** complete approval · parents' approval · commander's approval\n- **dismissal:** dismissal from work · dismissal from school · dismissal of the soldiers\n- **arrival:** arrival in San Antonio · arrival of the bus · arrival of the package\n\n### Connectives of addition\n\nQo'shimcha ma'lumot berishda: *also · besides · furthermore · in addition · moreover*\n\n- **A:** What can you tell me about the Boxing Federation?\n- **B:** It was established in 1949; **moreover**, it has more than 2000 members."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "NUCLEAR", "uz": "yadroviy"},
+        {"en": "VESSEL", "uz": "kema"},
+        {"en": "CAVITY", "uz": "tish kovagi"},
+        {"en": "DIGIT", "uz": "raqam"},
+        {"en": "EXTRACT", "uz": "sug'urib olmoq"},
+        {"en": "ABANDON", "uz": "tashlab ketmoq"},
+        {"en": "APPROVAL", "uz": "ruxsat"},
+        {"en": "TORPEDO", "uz": "torpeda"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 7: Vocabulary from Lessons 1-4\n\nEng yaxshi javobni tanlang.\n\n1. My grandfather worked at the **plant** for years until he retired. *(resource / plant / clearance)*\n2. Breathing in toxic fumes can cause **respiratory** illnesses. *(respiratory / atomic / compulsory)*\n3. A captain should be the last to **abandon** his ship. *(capture / sail / abandon)*\n4. A vessel that usually travels underwater is called a **submarine**. *(submarine / sonar / hull)*\n5. Tom hasn't had any **cavities** since he began going to the dentist regularly. *(nerves / needles / cavities)*\n6. Mary's dentist told her that he will have to **extract** one of her teeth. *(delay / extract / endure)*\n7. It **irritates** me when someone is late. *(approves / irritates / recognizes)*\n8. The **value** of my parents' house has doubled in the past 11 years. *(value / dimension / digit)*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 8: Time adverbs — *already, yet, still, anymore*\n\nMatnni o'qing va har bir tadbirni to'g'ri ustunga joylashtiring: **already done · not started yet · still happening · not happening anymore**.\n\n### Everett City Events\n\nAn updated calendar of events for Everett City is now available. The following information is provided in case you are interested in participating in any of these events.\n\n- The last collection of unwanted household items will be next Wednesday, May 11. Call the Community Center for more information.\n- The Downtown Theater is planning a \"Concert in the Park\" at Lake Road Park. Four concerts will be held every Friday evening in June. Call Roger Till at 555-3701 for concert times and names of bands that will be appearing.\n- You still have time to register for the \"Fix up your house\" classes that started last week. Lynn Steward can give you additional information on these classes. Call her at 555-8796.\n- Everett Public Library has announced that they no longer offer dance classes on Tuesday evenings. However, the dance instructor, Mary Lou, starts a cooking class in July. Call her at 555-9090 for further information.\n- Thanks to everyone who contributed to the food drive. It was a big success! About 5,000 food items were collected last week.\n\n### Answers\n\n- **already done:** the food drive *(It has already finished.)*\n- **not started yet:** the \"Concert in the Park\" series, the cooking class, the last collection of household items *(They haven't started yet.)*\n- **still happening:** the \"Fix up your house\" classes *(They are still going on.)*\n- **not happening anymore:** the dance classes at the public library *(They aren't offered anymore.)*"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "resource", "uz": "tabiiy boylik"},
+        {"en": "crew", "uz": "ekipaj"},
+        {"en": "clearance", "uz": "maxfiylikka ruxsatnoma"},
+        {"en": "withstand", "uz": "bardosh bermoq"},
+        {"en": "vicinity", "uz": "atrof, yaqin hudud"},
+        {"en": "recognize", "uz": "tan olmoq"},
+        {"en": "fundamental", "uz": "asosiy"},
+        {"en": "temporary", "uz": "vaqtinchalik"}
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Choose one of the four Book 25 topics — nuclear energy in your country, life on a ship or submarine, a visit to a dentist, or the role of mathematics in daily life — and write two paragraphs (10-14 sentences in total). You must use at least one example of each of the following: a correlative conjunction (both ... and / not only ... but also / either ... or / neither ... nor), a conjunction so, yet or nor, a connective of addition (also, besides, furthermore, in addition, moreover), a time adverb (already, anymore, still, yet), and the structure It + a verb of emotion + that. Yozib bo'lgach, o'zingiz tekshirib chiqing: har bir talab qilingan qurilma matnda bormi?"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Approval or disapproval — role-play with a partner. One of you announces a decision from the list, the other expresses approval or disapproval and explains why. Decisions: you have decided to send your children to a private school rather than a public one; to sell your house and live in an apartment; to retire from the military; to start a tourism business; to quit your job and travel around the world; to take an adventure vacation and climb Mt. Everest; to stop eating meat; to go back to college to change careers; to move your family to the countryside. Har javobda kamida bitta approval/disapproval iborasi va bitta qo'shimcha ma'lumot bog'lovchisi bo'lsin.",
+      "reference": "A: I've decided to retire from the military this year. B: I like that idea. You have already served for more than twenty years; moreover, your family will be happy to see you at home. A: I've decided to quit my job and travel around the world. B: Are you sure that's a good idea? It concerns me that you don't have savings yet. Besides, you'd have to sell either your car or your apartment. A: I've decided to move my family to the countryside. B: Sounds great to me. The air there is cleaner, and neither the noise nor the traffic will bother you anymore."
+    }
+  ],
+  "vocab": [
+    {"term": "plant", "translation": "zavod, elektr stansiyasi", "transcription": "/plænt/", "example": "My grandfather worked at the plant for years until he retired."},
+    {"term": "resource", "translation": "resurs, tabiiy boylik", "transcription": "/ˈriːsɔːrs/", "example": "Wind and water are natural resources."},
+    {"term": "compulsory", "translation": "majburiy", "transcription": "/kəmˈpʌlsəri/", "example": "We're required to attend the briefings. They're compulsory."},
+    {"term": "temporary", "translation": "vaqtinchalik", "transcription": "/ˈtempəreri/", "example": "Capt West's assignment could be either temporary or permanent."},
+    {"term": "respiratory", "translation": "nafas olishga oid", "transcription": "/ˈresprətɔːri/", "example": "Breathing in toxic fumes can cause respiratory illnesses."},
+    {"term": "vessel", "translation": "kema", "transcription": "/ˈvesl/", "example": "A vessel that usually travels underwater is called a submarine."},
+    {"term": "crew", "translation": "ekipaj", "transcription": "/kruː/", "example": "The submarine's captain ordered his crew to abandon the vessel."},
+    {"term": "abandon", "translation": "tashlab ketmoq", "transcription": "/əˈbændən/", "example": "A captain should be the last to abandon his ship."},
+    {"term": "clearance", "translation": "maxfiylikka ruxsatnoma", "transcription": "/ˈklɪrəns/", "example": "Military members usually have either a secret or top secret clearance."},
+    {"term": "fleet", "translation": "flot", "transcription": "/fliːt/", "example": "A group of ships or other vehicles is called a fleet."},
+    {"term": "cavity", "translation": "tish kovagi, kariyes", "transcription": "/ˈkævəti/", "example": "Tom hasn't had any cavities since he began going to the dentist regularly."},
+    {"term": "extract", "translation": "sug'urib olmoq", "transcription": "/ɪkˈstrækt/", "example": "Mary's dentist told her that he will have to extract one of her teeth."},
+    {"term": "endure", "translation": "chidamoq, bardosh bermoq", "transcription": "/ɪnˈdʊr/", "example": "The trainees had to endure extreme temperatures during PT."},
+    {"term": "delay", "translation": "kechiktirmoq", "transcription": "/dɪˈleɪ/", "example": "Because of the rain, we should delay the picnic until the weather is better."},
+    {"term": "withstand", "translation": "bardosh bermoq", "transcription": "/wɪðˈstænd/", "example": "Pilots must withstand excessive pressure at high altitudes."},
+    {"term": "irritate", "translation": "asabini buzmoq", "transcription": "/ˈɪrɪteɪt/", "example": "It irritates me when someone is late."},
+    {"term": "value", "translation": "qiymat", "transcription": "/ˈvæljuː/", "example": "The value of my parents' house has doubled in the past 11 years."},
+    {"term": "approve", "translation": "ma'qullamoq, ruxsat bermoq", "transcription": "/əˈpruːv/", "example": "The chief approved the request for leave."},
+    {"term": "recognize", "translation": "tan olmoq, anglamoq", "transcription": "/ˈrekəɡnaɪz/", "example": "Most of us recognize the importance of learning a new language."},
+    {"term": "fundamental", "translation": "asosiy, tub", "transcription": "/ˌfʌndəˈmentl/", "example": "Math is a fundamental tool in many career fields."}
+  ],
+  "questions": [
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentences about Rio de Janeiro with so, yet, or nor.",
+      "payload": {
+        "text_template": "Rio isn't the capital of Brazil, ___ is it the largest city, ___ it is one of the most famous cities in South America.",
+        "blanks": [
+          {"id": 1, "accepted": ["nor"], "case_sensitive": false},
+          {"id": 2, "accepted": ["yet"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`nor` qo'shimcha inkorni bildiradi (undan keyin so'z tartibi o'zgaradi), `yet` esa kutilmagan, qarama-qarshi holatni ko'rsatadi.",
+      "topic_tag": "conjunctions"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the correct correlative conjunction: \"___ the army ___ the navy is primarily responsible for taking food and medical supplies to other nations, but they often contribute.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Both ... and"},
+          {"id": "b", "text": "Neither ... nor"},
+          {"id": "c", "text": "Either ... or"},
+          {"id": "d", "text": "Not only ... but also"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Gapda ikkala tomon ham inkor qilinadi, shuning uchun `neither ... nor` kerak. Fe'l eng yaqin egaga moslashadi: *neither the army nor the navy **is** ...*",
+      "topic_tag": "correlative-conjunctions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "We use \"anymore\" at the end of a negative sentence to talk about something that used to happen but has stopped.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. `anymore` inkor gap oxirida keladi: *The library doesn't offer dance classes anymore.*",
+      "topic_tag": "time-adverbs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the best answer: \"Breathing in toxic fumes can cause ___ illnesses.\"",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "respiratory"},
+          {"id": "b", "text": "atomic"},
+          {"id": "c", "text": "compulsory"},
+          {"id": "d", "text": "diagonal"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "`respiratory` — nafas olish tizimiga oid. Zaharli gazlar aynan nafas yo'llari kasalliklarini keltirib chiqaradi.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the noun form of the verbs in brackets (add -al).",
+      "payload": {
+        "text_template": "The scheduled ___ (arrive) is at 1215, but we still need the commander's ___ (approve).",
+        "blanks": [
+          {"id": 1, "accepted": ["arrival"], "case_sensitive": false},
+          {"id": 2, "accepted": ["approval"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "`-al` qo'shimchasi fe'ldan ot yasaydi: arrive → arrival, approve → approval, dismiss → dismissal, withdraw → withdrawal.",
+      "topic_tag": "suffix-al"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word from Book 25 with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "compulsory", "right": "majburiy"},
+          {"left": "vessel", "right": "kema"},
+          {"left": "cavity", "right": "tish kovagi"},
+          {"left": "digit", "right": "raqam"},
+          {"left": "withstand", "right": "bardosh bermoq"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Har bir so'z Book 25 ning bitta darsidan olingan: 1-dars, 2-dars, 3-dars va 4-dars lug'ati.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a correct sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "It"},
+          {"id": "w2", "text": "concerns"},
+          {"id": "w3", "text": "me"},
+          {"id": "w4", "text": "that"},
+          {"id": "w5", "text": "there is"},
+          {"id": "w6", "text": "so much"},
+          {"id": "w7", "text": "pollution."}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Struktura: It + his-tuyg'u fe'li + shaxs + that + ergash gap.",
+      "topic_tag": "it-emotion-clause"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the sentence \"I've never been to an island on vacation\", the article \"an\" is correct because *island* begins with a vowel sound.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Artikl tanlashda harf emas, tovush hal qiladi: *an island*, *an hour*, lekin *a university*, *a unit*.",
+      "topic_tag": "articles"
+    }
+  ]
+}

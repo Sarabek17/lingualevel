@@ -1,0 +1,228 @@
+{
+  "book": 14,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review — Book 14\n\nBu nazorat darsida 1-4 darslardagi barcha lug'at va grammatikani takrorlaymiz: harbiy unvonlar, ferma va rancho so'zlari, tug'ilgan kun va sayohat lug'ati, kelasi zamon davom shakli, *as ... as*, gerundiy, modal fe'llar va o'zlashtirma gap.\n\nIn this review you will practice:\n\n- **vocabulary** from Lessons 1–4: the military, farms and ranches, birthdays, and travel\n- **future progressive**: *The recruits will be exercising from 0500 to 0700 tomorrow.*\n- **when / where** clauses and **conditionals** true in the present\n- **just / soon**, **as ... as**, and **adverbs of degree**\n- **better / worse / the best / the worst**\n- **gerunds** after prepositions and as subjects\n- **must / must not / don't have to** and **ought to**\n- **reported speech** with modals, and polite **requests**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary Review: Choose the Meaning\n\nQuyidagi gaplardagi ostiga chizilgan so'zlarning ma'nosini tanlang.\n\n1. I'm **on the phone** now. I'm talking to Cindy. → *using the phone*\n2. The flight to England was very **rough**. → *uncomfortable*\n3. The cows are **grazing** on the hill. → *eating plants and grass*\n4. Do you have a **couple** of dollars? → *two*\n5. Give **all** of the money to the children. → *100%*\n6. A lot of young people join the **service** after graduation. → *army, navy, and air force*\n7. I'm an **E-5** in the US Army. → *a sergeant*\n8. The train **fares** are expensive this year. → *prices*\n9. He's an **officer** in the US Navy. → *a commander*\n\n**Choose the best word:**\n\n- People build **bridges** to cross rivers.\n- Ted **promised** his mother that he'd call her every weekend.\n- Captain Smith received a **promotion to** major.\n- The **blossoms** on apple trees are usually pink and white.\n- The general will be **touring** the base tomorrow.\n- There are twenty **candles** on her cake.\n- The **insignia** for a general is made up of one or more stars.\n- Schools in the US need to see a birth **certificate** for each new student.\n- Mr. Cole has over 500 sheep on his **ranch**.\n- Monica didn't know about the party for her. It was a **surprise**.\n- I can't **afford** to buy a car. I don't have enough money."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        { "en": "insignia", "uz": "unvon nishoni" },
+        { "en": "promotion", "uz": "unvonda ko'tarilish" },
+        { "en": "harvest", "uz": "hosil yig'moq" },
+        { "en": "blossom", "uz": "mevali daraxt guli" },
+        { "en": "candle", "uz": "sham" },
+        { "en": "surprise", "uz": "kutilmagan hodisa" },
+        { "en": "passenger", "uz": "yo'lovchi" },
+        { "en": "abroad", "uz": "chet elga" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Military Ranks Review\n\n**US Navy officer ranks from the lowest to the highest:**\n\n1. ensign — **O-1**\n2. lieutenant junior grade — **O-2**\n3. lieutenant — **O-3**\n4. lieutenant commander — **O-4**\n5. commander — **O-5**\n6. captain — **O-6**\n\nEsda tuting: **O** — ofitserlar, **E** — safdagi xizmatchilar darajasi. Navy'dagi *captain* boshqa qo'shin turlaridagi *colonel* bilan bir darajada (O-6), *lieutenant* esa O-3 (ya'ni army'dagi *captain*).\n\n**Enlisted grades:** E-1 (private / airman basic / seaman recruit) dan E-6 (staff sergeant / technical sergeant / petty officer first class) gacha. E-4 dan boshlab ba'zilari **NCO** (noncommissioned officer) hisoblanadi."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar Review 1: Future Progressive and *when / where* Clauses\n\n### Future progressive: will + BE + verb-ing\n\n1. The recruits **will be exercising** from 0500 to 0700 tomorrow.\n2. Where **will** Al **be staying** when he's in Paris next week?\n3. Mark **won't be studying** English next year.\n4. SGT Woods **will be moving** to Houston next month.\n5. At 6 o'clock tonight, the students **will be going** to the library.\n6. In which restaurant **will** you **be eating** lunch today?\n\n### when / where clauses\n\n- Three o'clock is the time **when** I go to the gym.\n- A farm is a place **where** farmers raise crops and animals.\n- Winter is the season **when** it snows in my country.\n- We went to a town **where** my grandparents were born.\n- January 1st is the day **when** the new year begins.\n\n### Conditionals true in the present\n\n- If you're going to work in France, **learn French**.\n- If we're eating at that restaurant tonight, **we must have a reservation**.\n- If you haven't studied yet, **you won't pass the test**.\n- Sandy will lose weight **if she's exercising every day**.\n- Go take a shower **if you haven't taken one yet**.\n- You'll need more money if **you're going** by plane.\n- The children may watch TV if they'**ve finished** their dinner."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        { "en": "recruit", "uz": "yangi chaqiriluvchi" },
+        { "en": "cattle", "uz": "qoramol" },
+        { "en": "valley", "uz": "vodiy" },
+        { "en": "present", "uz": "sovg'a" },
+        { "en": "refreshment", "uz": "yengil taom va ichimlik" },
+        { "en": "tourist", "uz": "sayyoh" },
+        { "en": "promise", "uz": "va'da" },
+        { "en": "silo", "uz": "don saqlash minorasi" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar Review 2: *just / soon*, *must*, and Reported Speech\n\n### just and soon\n\n1. I **just** wrote Wendy a letter and mailed it.\n2. Lt Wells **just** graduated from Officers School last week.\n3. We need to leave **soon**, or we'll be late for the party.\n4. I'm not hungry because I **just** ate lunch.\n5. Dinner will be ready in ten minutes. We'll be eating **soon**.\n6. The BX **just** closed five minutes ago.\n\n### must / must not for deductions\n\n1. I see four candles on Jenny's cake. She **must** be four years old.\n2. Everyone's looking for an umbrella. It **must** be raining outside.\n3. Jim doesn't want to drink anything. He **must not** be thirsty.\n4. John isn't answering his phone. He **must not** be at home.\n5. Ray takes the bus to work. He **must not** have a car.\n6. Vicky isn't in class today. She **must** be sick.\n\n### Reported speech with modals\n\n- Mary: \"I'll go to the library with Jim tonight.\" → Mary told me that she **would** go to the library with Jim tonight.\n- Sam: \"I have to plant the crops this month.\" → Sam said that he **had to** plant the crops that month.\n- Sgt Wilson: \"The recruits don't have to run any longer.\" → Sgt Wilson said that the recruits **didn't have to** run any longer.\n- Mother: \"Children, you must not run in the house.\" → She told her children that they **must not** run in the house.\n- Carl: \"I'm going to the bank after work.\" → He said that he **was going** to the bank after work."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar Review 3: *as ... as*, Adverbs, Gerunds, and Modals\n\n### as + adjective/adverb + as\n\n1. John is 45 years old and I'm the same age. → I **am as old as** John.\n2. George works hard all the time; Ned works hard sometimes. → Ned **doesn't work as hard as** George.\n3. Yesterday it was 82°F in Miami and in Phoenix. → Yesterday Miami **was as hot as** Phoenix.\n4. Soup costs $4.50 and salad costs $5.00. → **Is** soup **as expensive as** salad? *No, it isn't.*\n\n### Adverbs of degree\n\n- Those new shoes look expensive. — Oh, no. In fact, they were **rather cheap**.\n- Were the children unhappy about the rainy weather? — Yes, they were **really unhappy** because they couldn't play outdoors.\n- Was the test difficult? — Yes, it was **extremely difficult**.\n\n### better / worse / the best / the worst\n\n1. Pvt Seal writes **better than** Pvt Lance.\n2. Bill can't throw. He throws the ball **worse than** Bob does.\n3. Stan sings **the best** of all the professional singers I know.\n4. Sue and I cook badly, but Ellen cooks **the worst** of all.\n5. Jane: 90; Jack: 96; Diane: 80. → Jack spells **the best** of the three students.\n\n### Gerunds\n\n1. I look forward to **walking** to school every morning.\n2. Ann was nervous about **taking** the test, but she passed.\n3. Everybody believes in **having** fun at a party.\n4. **Riding** a bike can be fun and exciting.\n5. Is **exercising** good for your health?\n\n### must / must not / don't have to\n\n1. We can sleep late on Saturday. We **don't have to** get up early.\n2. His computer's operating well. He **doesn't have to** buy a new one.\n3. You **must not** go out in the rain without a coat or umbrella.\n4. The bus arrives in five minutes. We **must** catch it now.\n5. Vehicle operators **must** carry a license when they drive."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        { "en": "enlist", "uz": "harbiy xizmatga yozilmoq" },
+        { "en": "graze", "uz": "o'tlamoq" },
+        { "en": "afford", "uz": "sotib olishga qurbi yetmoq" },
+        { "en": "cancel", "uz": "bekor qilmoq" },
+        { "en": "ought to", "uz": "...ishi kerak (maslahat)" },
+        { "en": "look forward to", "uz": "intiqlik bilan kutmoq" },
+        { "en": "by chance", "uz": "tasodifan" },
+        { "en": "take turns", "uz": "navbatma-navbat qilmoq" }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Giving Advice and Making Requests\n\n### Match the problem with the best advice (*ought to*)\n\n- It's very cold this morning. → **You ought to wear a coat.**\n- This is my second car accident. → **You ought to be more careful.**\n- The movie starts in 15 minutes. → **We ought to go now.**\n- My doctor is never in his office. → **You ought to change doctors.**\n- Ann's new computer isn't working. → **She ought to exchange it.**\n- His sister left him three messages. → **He ought to call her back.**\n- I don't understand this math. → **You ought to ask the teacher for help.**\n- Is Sam going with us to the BX? → **You ought to call him and find out.**\n\n### Requests: could, would, can, will\n\n1. I'm cold. Jane, **could / would / will** you close the window, please?\n2. Mark needs help with his homework. **Could / Would** you help him, please?\n3. Donna, **can / could** you help me move this sofa?\n4. The phone's ringing. Mike, **will / could** you answer it, please?\n\n**Answers:** *Yes, I can. / Yes, I will. / Sure. / I'm sorry, I can't.*"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work in pairs and take turns. (1) Describe a farm or country scene to your partner while he or she draws it — use words like *mountain lake, tall silo, dark forest, dirt road, grazing cattle, clear reflection, terribly cold, rather sunny*. (2) Then make and answer polite requests: \"Could you drive me to the party?\" — \"I'm sorry, I can't. I'm not going to the party.\" / \"I'm going. I can take you.\" Manzarani ta'riflaganda daraja ravishlarini va sifatlarni ishlating; iltimoslarga muloyim javob bering.",
+      "reference": "Look at the picture. There's a wide valley with green hills all around. On the left there's a big red barn and a tall silo beside it. A dirt road goes past a small white farmhouse. Cattle are grazing near a mountain lake, and you can see a clear reflection of the trees in the water. The sky is rather cloudy, and it looks terribly cold. — Could you drive me to the party? — I'm sorry, I can't. I'm not going to the party. — Would you help me move this sofa? — Yes, I will."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write a short paragraph (6–8 sentences) about **your own military or study career and your plans**. Use at least one sentence of each kind: future progressive (*Next year I'll be studying ...*), a *when* or *where* clause (*My city is a place where ...*), *as ... as* (*I don't speak English as well as ...*), a gerund (*I look forward to ...*), and reported speech (*My teacher said that we had to ...*). Har bir grammatik qurilmadan kamida bir marta foydalaning va yozganingizni sherigingizga o'qib bering.",
+      "reference": "My name is Aziz, and I'm a sergeant in the army. I joined the service four years ago, and last year I was promoted to sergeant. Next month I'll be studying at a follow-on training base near the capital. My hometown is a place where the mountains are extremely beautiful in the summer. I don't speak English as well as my teacher yet, but I practice every day. I look forward to working with foreign officers after my training. My commander said that we would be traveling abroad next year, and that we had to finish our English course first."
+    }
+  ],
+  "vocab": [
+    { "term": "insignia", "translation": "unvon nishoni", "transcription": "/ɪnˈsɪɡniə/", "example": "The insignia for a general is made up of one or more stars." },
+    { "term": "promotion", "translation": "unvonda ko'tarilish", "transcription": "/prəˈmoʊʃn/", "example": "Captain Smith received a promotion to major." },
+    { "term": "enlist", "translation": "harbiy xizmatga yozilmoq", "transcription": "/ɪnˈlɪst/", "example": "A lot of young people enlist in the service after graduation." },
+    { "term": "service", "translation": "harbiy xizmat (qo'shin turi)", "transcription": "/ˈsɜːrvɪs/", "example": "The service includes the army, the navy, and the air force." },
+    { "term": "graze", "translation": "o'tlamoq", "transcription": "/ɡreɪz/", "example": "The cows are grazing on the hill." },
+    { "term": "ranch", "translation": "rancho, chorvachilik xo'jaligi", "transcription": "/ræntʃ/", "example": "Mr. Cole has over 500 sheep on his ranch." },
+    { "term": "blossom", "translation": "mevali daraxt guli", "transcription": "/ˈblɑːsəm/", "example": "The blossoms on apple trees are usually pink and white." },
+    { "term": "bridge", "translation": "ko'prik", "transcription": "/brɪdʒ/", "example": "People build bridges to cross rivers." },
+    { "term": "candle", "translation": "sham", "transcription": "/ˈkændl/", "example": "There are twenty candles on her cake." },
+    { "term": "certificate", "translation": "guvohnoma", "transcription": "/sərˈtɪfɪkət/", "example": "Schools in the US need to see a birth certificate for each new student." },
+    { "term": "surprise", "translation": "kutilmagan hodisa", "transcription": "/sərˈpraɪz/", "example": "Monica didn't know about the party for her. It was a surprise." },
+    { "term": "afford", "translation": "sotib olishga qurbi yetmoq", "transcription": "/əˈfɔːrd/", "example": "I can't afford to buy a car. I don't have enough money." },
+    { "term": "fare", "translation": "yo'lkira, chipta narxi", "transcription": "/fer/", "example": "The train fares are expensive this year." },
+    { "term": "rough", "translation": "notekis, noqulay", "transcription": "/rʌf/", "example": "The flight to England was very rough." },
+    { "term": "tour", "translation": "sayr qilmoq; ekskursiya", "transcription": "/tʊr/", "example": "The general will be touring the base tomorrow." },
+    { "term": "ought to", "translation": "...ishi kerak (maslahat)", "transcription": "/ˈɔːt tuː/", "example": "It's very cold this morning. You ought to wear a coat." }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "\"I'm an E-5 in the US Army.\" What is this person's rank?",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "a sergeant" },
+          { "id": "b", "text": "a private" },
+          { "id": "c", "text": "a colonel" },
+          { "id": "d", "text": "an ensign" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "AQSH quruqlikdagi qo'shinlarida E-5 darajasi sergeant (serjant) unvoniga to'g'ri keladi. E-1 esa private.",
+      "topic_tag": "military-ranks"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with just or soon.",
+      "payload": {
+        "text_template": "I'm not hungry because I ___ ate lunch. We need to leave ___, or we'll be late for the party.",
+        "blanks": [
+          { "id": 1, "accepted": ["just"], "case_sensitive": false },
+          { "id": 2, "accepted": ["soon"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "just — yaqinda tugagan ish (o'tgan zamon), soon — yaqin kelajakdagi ish (kelasi zamon).",
+      "topic_tag": "just-soon"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each situation with the best advice.",
+      "payload": {
+        "pairs": [
+          { "left": "It's very cold this morning.", "right": "You ought to wear a coat." },
+          { "left": "This is my second car accident.", "right": "You ought to be more careful." },
+          { "left": "My doctor is never in his office.", "right": "You ought to change doctors." },
+          { "left": "I don't understand this math.", "right": "You ought to ask the teacher for help." },
+          { "left": "The movie starts in 15 minutes.", "right": "We ought to go now." }
+        ]
+      },
+      "points": 1,
+      "explanation": "Ought to — maslahat berish uchun ishlatiladi va undan keyin fe'l asosiy shaklda keladi.",
+      "topic_tag": "ought-to"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the US Navy, an ensign (O-1) has a higher rank than a commander (O-5).",
+      "payload": { "answer": false },
+      "points": 1,
+      "explanation": "Noto'g'ri: raqam qancha katta bo'lsa, unvon shuncha yuqori. Commander (O-5) ensign (O-1) dan ancha yuqori.",
+      "topic_tag": "military-ranks"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to make a future progressive sentence.",
+      "payload": {
+        "items": [
+          { "id": "w1", "text": "The recruits" },
+          { "id": "w2", "text": "will" },
+          { "id": "w3", "text": "be" },
+          { "id": "w4", "text": "exercising" },
+          { "id": "w5", "text": "tomorrow" },
+          { "id": "w6", "text": "morning" }
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri javob: The recruits will be exercising tomorrow morning. Tuzilishi: ega + will + be + fe'l-ing.",
+      "topic_tag": "future-progressive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The sergeant said that we ___ smoke in the barracks.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "must not" },
+          { "id": "b", "text": "wouldn't" },
+          { "id": "c", "text": "had to" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Taqiqni bildiruvchi must not o'zlashtirma gapda ham o'zgarmaydi.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Yesterday it was 82°F in Miami. In Phoenix, it was the same. Complete the sentence.",
+      "payload": {
+        "text_template": "Yesterday Miami was ___ hot ___ Phoenix.",
+        "blanks": [
+          { "id": 1, "accepted": ["as"], "case_sensitive": false },
+          { "id": 2, "accepted": ["as"], "case_sensitive": false }
+        ]
+      },
+      "points": 1,
+      "explanation": "Tenglikni bildirish uchun as + sifat + as qurilmasi ishlatiladi: as hot as.",
+      "topic_tag": "as-as-equality"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "___ a bike can be fun and exciting.",
+      "payload": {
+        "options": [
+          { "id": "a", "text": "Riding" },
+          { "id": "b", "text": "Ride" },
+          { "id": "c", "text": "Rode" }
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Gapning egasi vazifasida gerundiy (fe'l + -ing) keladi: Riding a bike can be fun.",
+      "topic_tag": "gerunds"
+    }
+  ]
+}

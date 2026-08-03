@@ -1,0 +1,232 @@
+{
+  "book": 13,
+  "lesson": 1,
+  "title": "We're Sure We'll Win",
+  "title_uz": "Biz g'alaba qozonishimizga aminmiz",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# We're Sure We'll Win\n\nBu darsda sport haqida gaplashamiz: o'yin, hisob, gol, g'alaba va mag'lubiyat. Shuningdek, biror narsaga ishonch (*certainty*) va ishonchsizlik (*uncertainty*) qanday ifodalanishini o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about **sports**, teams, players, goals, and scores\n- express **certainty** and **uncertainty**: *I'm sure*, *I'm not certain*\n- use **so** and **not** instead of a THAT-clause: *I think so. I hope not.*\n- use **adjective + that-clause**: *We're positive (that) we'll win.*\n- use **superlative adverbs**: *Matt runs the fastest of all.*\n- **predict** what a text is about from its **title**"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A look at today's sports page\n\nQuyida gazetaning sport sahifasidan olingan maqola. O'qing va sportga oid so'zlarga e'tibor bering.\n\n### FLAGWELL FIRE WINS! Ricky Jones scores final goal\n\nRicky Jones scored his team's winning **goal** again, and Flagwell fans saw their favorite team **win** last night's soccer game with a **score** of 2 to 1.\n\nWithout a **doubt**, Jones is a soccer **player** with a great career ahead of him. Hundreds of fans came to see Jones and the hometown team, the Flagwell Fire, play the Jackson Jets. The fans were **certainly** happy with the game they saw.\n\nJones received a well-placed pass from teammate Tim Smith in the last minute of play. He **kicked** it high over the goalie into the right corner of the goal to score the winning **point**. It was a great finish to an exciting game between two very strong teams. Flagwell's **stadium** was full, and the home crowd was clearly pleased with their team's winning season.\n\nThe last time the two teams met, the Fire **lost** to the Jets. That's why Fire fans were **quite** nervous about last night's **match**. Our reporter talked to Coach Travis after the game. \"Our players **practiced** hard and were prepared to play excellent soccer. I think they did a great job,\" the **coach** said. \"I don't believe that we'll lose any more games this year. We played well and **beat** the Jackson Jets tonight. They've always been a hard team to beat.\"\n\nLooking ahead to next week, the Flagwell Fire meets the Texas Stars on Saturday at the Flagwell stadium. Last night, the Stars **tied** with the Lakeside Storm 1 to 1.\n\n**Our readers' opinions — Flagwell fans' favorite sports:**\n\n1. soccer\n2. basketball\n3. baseball\n4. football"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "coach", "uz": "murabbiy"},
+        {"en": "player", "uz": "o'yinchi"},
+        {"en": "score", "uz": "hisob"},
+        {"en": "goal", "uz": "gol, darvoza"},
+        {"en": "field", "uz": "maydon"},
+        {"en": "stadium", "uz": "stadion"},
+        {"en": "match", "uz": "o'yin, musobaqa"},
+        {"en": "practice", "uz": "mashg'ulot"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: An interview after a basketball game\n\nTelevideniye muxbiri Max Ellis o'yindan keyin basketbolchi Hank Carter va murabbiy Brad Sims bilan suhbatlashmoqda.\n\n**Max:** Hank, that was quite a game you just played!\n**Hank:** It's nice of you to say that, Max, but we really need to thank my teammates and Coach Sims. I believe everyone on our team has worked very hard this season.\n**Coach Sims:** There's no doubt in my mind that this team is the best group of players I have ever coached. In my opinion, we won this game because we've got a great team. Hank just joined our team this year, and he's a wonderful player. But every one of the players comes to practice every day ready to work hard. Remember, basketball is a team sport. We can win when every player does his best. I was positive that this team could win tonight's game, and they did a great job.\n**Max:** Hank, let's talk about tonight's game. With only ten seconds left to play, the score was tied 101 to 101. The fans were calling, \"Get the ball! Get the ball!\" You jumped up in the air to catch the ball, raced down the court towards the basket, and threw it in. That goal scored three points, and your team won. I imagine you felt wonderful.\n**Hank:** Yes, as a matter of fact, I felt really good, Max. That was the farthest I have ever thrown the ball to make a basket. I truly doubted the ball could go in, but it did. Our team made 104 points, the most points we've ever scored in a game!\n**Max:** Again, it was a great game, Hank, and thanks to both you and Coach Sims for taking time to talk to us this evening."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Homonyms — one word, several meanings\n\n*Homonyms* — bir xil aytiladigan va ko'pincha bir xil yoziladigan, lekin ma'nolari har xil bo'lgan so'zlar. **tie** so'zining bir nechta ma'nosi bor:\n\n- John took off his jacket and loosened the knot of his **tie**. (bo'yinbog')\n- The man put on his shoes and started to **tie** his shoelaces. (bog'lamoq)\n- The dog always ran away, so the man **tied** it up with a rope.\n- There was a **tie** in the men's high jump. Two men each jumped 1.7 meters. (durang)\n\n**field**\n\n1. an area of land in the country where people keep animals or grow food: *The farmer was working in the field.*\n2. an area of ground marked for a game or sport: *The teams took the field and the game began.*\n3. a subject or area of study or work: *Patrick wants to study math because it is a field that is interesting to him.*\n\n**goal**\n\n1. the marked area at the end of a field that a player must send the ball through: *The soccer player kicked the ball into the goal.*\n2. the point a player scores: *Andy Denson scored two goals for Team USA.*\n3. something a person plans or hopes to do: *My goal is to speak Spanish well.*\n\n**match**\n\n1. a small piece of wood used to start a fire: *I need a match to start the fire.*\n2. a game between two people or two teams: *Dan Peters won his match with Rob Green.*\n3. two things that look good together: *Her scarf matches her gloves beautifully.*\n\n**point**\n\n1. what players score in a game: *Sam Miller scored 16 points in last night's game.*\n2. to hold out a finger to make another person look at something: *She pointed to the window and said, \"Look, a storm is coming.\"*"
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "win", "uz": "g'alaba qozonmoq"},
+        {"en": "lose", "uz": "yutqazmoq"},
+        {"en": "beat", "uz": "yengmoq (raqibni)"},
+        {"en": "tie", "uz": "durang qilmoq"},
+        {"en": "throw", "uz": "uloqtirmoq"},
+        {"en": "kick", "uz": "tepmoq"},
+        {"en": "doubt", "uz": "shubhalanmoq"},
+        {"en": "suppose", "uz": "taxmin qilmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *so* and *not* instead of a THAT-clause\n\nJavobda butun THAT-gapni takrorlamaslik uchun **so** ishlatiladi. U *believe, guess, hope, imagine, suppose, think* fe'llaridan keyin keladi.\n\n**A:** I haven't seen Sam today. Did he come to work?\n**B:** I believe **so**. (= I believe that he came to work.)\n\nBoshqa misollar:\n\n- Does Bill have a sister? — I think **so**.\n- The garden looks so dry. Is it going to rain today? — I hope **so**.\n- I just saw the mail truck. Did the mail come? — I imagine **so**.\n- It's after 8 a.m. Has John left for work? — I suppose **so**.\n- Do you think it's going to rain today? — I think **so**. It's very cloudy outside.\n\n**Inkor javoblar ikki xil bo'ladi:**\n\n- I don't think **so**. / I don't believe **so**. / I don't imagine **so**. / I don't suppose **so**.\n- I hope **not**. / I guess **not**. / I suppose **not**.\n\n*I suppose not* — *I don't suppose so* ga qaraganda ko'proq ishlatiladi.\n\n- Do you think that the book quiz will be hard? — I hope **not**.\n- Will your son go to California again this summer? — I don't believe **so**.\n- Max has been sick. Will he play in tonight's match? — I guess **not**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using adjective + THAT-clause\n\n**sure**, **certain**, **positive** sifatlaridan keyin *(that)* bilan boshlanadigan to'liq gap keladi. Og'zaki nutqda *that* ko'pincha tushirib qoldiriladi.\n\n- We're **sure (that)** we won't fail this course.\n- Are you **certain (that)** it's going to rain tonight?\n- I'm not **positive (that)** you can smoke here.\n- Is Julie **certain (that)** she passed the test yesterday?\n- The police are **sure (that)** the young man caused the terrible accident.\n- Jane is **sure (that)** she'll win the tennis match.\n\nIkki gapni bittaga birlashtiring:\n\n- I can finish my work on time. I'm positive. → **I'm positive (that) I can finish my work on time.**\n- Lt York had an accident. The captain isn't sure. → **The captain isn't sure (that) Lt York had an accident.**\n- The customer wanted a refund. The manager was certain. → **The manager was certain (that) the customer wanted a refund.**"
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Expressing certainty and uncertainty\n\nSteve va Mark kelajakdagi ish haqida gaplashmoqda. Ishonch va ishonchsizlikni bildiruvchi iboralarga e'tibor bering.\n\n**Steve:** Hi, Mark. I haven't seen you in a long time. I wasn't certain that you were still here at the university. Are you finishing your studies this spring?\n**Mark:** Yes, I'm graduating this year for sure. My father says I need to find a job soon. Business is my field of study, but I'm uncertain about the kind of job I'd like to have. What about you?\n**Steve:** I'm looking for work, too. I may decide to work for one of my uncles. It would be a very interesting job, but I'm not really positive that I want to work for a relative.\n**Mark:** What do you mean?\n**Steve:** Well, this is what I am sure of. I know that I want to work for a business that will help me get ahead in my career. I don't believe that money is the most important thing in a job. I'd like to work with nice people, and I won't mind working long hours if the work is interesting.\n**Mark:** Then what are you not sure of?\n**Steve:** Well, I doubt that I'd like to be tied to the clock. I'm uncertain about how far I'd like to drive to work. The furthest I will drive is 25 miles each way.\n**Mark:** Steve, you should really think hard about the job your uncle's offering you. I'd surely like to have it.\n\n**Ishonch:** I'm certain that ..., for sure, without a doubt, this is what I am sure of, I'd surely like ...\n\n**Ishonchsizlik:** I wasn't certain that ..., I'm uncertain about ..., I'm not really positive that ..., I doubt that ..."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "coach", "uz": "murabbiy"},
+        {"en": "player", "uz": "o'yinchi"},
+        {"en": "stadium", "uz": "stadion"},
+        {"en": "practice", "uz": "mashg'ulot"},
+        {"en": "doubt", "uz": "shubha"},
+        {"en": "certain", "uz": "aniq, ishonchli"},
+        {"en": "positive", "uz": "qat'iy ishongan"},
+        {"en": "throw", "uz": "uloqtirmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using superlative adverbs\n\nRavishning qiyosiy (comparative) va orttirma (superlative) darajasi:\n\n- Jim runs **fast**. Rick runs **faster than** Jim. Matt runs **the fastest** (of all).\n\n**Yasalishi:**\n\n- Qisqa ravishlarga *-er / -est* qo'shiladi: straight → straighter than → the straightest. Xuddi shunday: fast, slow, high, low, soon, hard, near.\n- Oxiri jim *-e* bilan tugasa, *-e* tushadi: late → later than → the latest.\n- Oxiri *-y* bo'lsa, *y* → *i*: early → earlier than → the earliest.\n- *far* ikki xil shaklga ega: farther / further than → the farthest / the furthest.\n\n**Misollar:**\n\n- Paul studies harder than Ann. Pete studies **the hardest**.\n- Lt Long traveled farther than Lt Kane. Lt Lee traveled **the farthest**.\n- Ted is walking slower than Gary. Ben is walking **the slowest** of all.\n- Mr. Watt left the meeting earlier than Mr. Mills, but Mr. Peters left **the earliest** of all.\n- Sam ran **the fastest** of all the boys in the race.\n\n**Savol-javob:** Who jumped the lowest in the high jump? — Tom jumped the lowest."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Predicting a text's content from its title\n\nSarlavha (*title*) — matn haqidagi birinchi ma'lumot. Yaxshi o'quvchi o'qishdan oldin matnda nima bo'lishini taxmin qiladi.\n\n**THE TITLE ...**\n\n- is the first thing we see or hear about an article, a book, a movie, or a song.\n- can be a sentence, a phrase, or a single word.\n- has special punctuation: capitalize the first word, the last word, and all major words; don't capitalize small words like *a, an, the, and, or, but, to, from, in, on*; don't end with a period, but you may end with a question or an exclamation mark.\n\n*foods americans like to eat* → **Foods Americans Like to Eat**\n\n**Practice.** *Dangerous Sports in the USA* nomli matnda nima bo'lishi mumkin?\n\n- why some sports are dangerous — ha\n- the number of people who get hurt each year — ha\n- the number of players on a team — yo'q\n\n*City Baseball Team Loses First Game* nomli matn qaysi savollarga javob berishi mumkin?\n\n- What was the score at the end of the game?\n- How many games has the team lost?\n\n**The topic** — paragrafning mavzusi. U bir so'z yoki so'z birikmasi bilan ifodalanadi, masalan: *Safe swimming*, *A coach's advice*, *Free time for children*."
+    },
+    {
+      "type": "writing",
+      "prompt": "Change the subject from *we* to *she* and rewrite this paragraph. Change the pronouns and the verbs, too: \"We often sing in the music program at the university. We think it's entertaining, and we enjoy it very much. Many of our friends also believe that it is good because the program's selection offers a wide variety of music. We're glad our friends invited us to go with them.\" Paragrafni qayta yozing: *we* o'rniga *she* qo'ying va olmoshlar bilan fe'llarni ham mos ravishda o'zgartiring."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask and answer these questions with a partner. Use *think*, *believe*, *imagine*, *suppose* with **so** or **not**, and use *sure / certain / positive* to show how sure you are: Do you think that everyone should learn how to swim? Will it rain tomorrow? Is soccer more exciting than tennis? Sherigingiz bilan savol-javob qiling; javobingizda ishonch yoki ishonchsizlikni bildiruvchi iboralarni ishlating.",
+      "reference": "Do you think that everyone should learn how to swim? — Yes, I do. I'd like each school to give swimming lessons. In fact, I strongly believe that children have to be able to swim by the time they're eight years old. Will it rain tomorrow? — I don't think so, but I'm not really sure. Is soccer more exciting than tennis? — I suppose so. I'm certain that soccer is the most popular sport in my country."
+    }
+  ],
+  "vocab": [
+    {"term": "coach", "translation": "murabbiy; murabbiylik qilmoq", "transcription": "/koʊtʃ/", "example": "Coach Sims said this team is the best group of players he has ever coached."},
+    {"term": "player", "translation": "o'yinchi", "transcription": "/ˈpleɪər/", "example": "Jones is a soccer player with a great career ahead of him."},
+    {"term": "score", "translation": "hisob; ochko to'plamoq", "transcription": "/skɔːr/", "example": "The final score was 2 to 1."},
+    {"term": "goal", "translation": "gol, darvoza; maqsad", "transcription": "/ɡoʊl/", "example": "My goal is to speak Spanish well."},
+    {"term": "match", "translation": "o'yin, musobaqa; gugurt; mos kelmoq", "transcription": "/mætʃ/", "example": "Fire fans were quite nervous about last night's match."},
+    {"term": "field", "translation": "maydon; soha", "transcription": "/fiːld/", "example": "Business is my field of study."},
+    {"term": "stadium", "translation": "stadion", "transcription": "/ˈsteɪdiəm/", "example": "Flagwell's stadium was full."},
+    {"term": "point", "translation": "ochko; ko'rsatmoq", "transcription": "/pɔɪnt/", "example": "That goal scored three points, and your team won."},
+    {"term": "practice", "translation": "mashg'ulot; mashq qilmoq", "transcription": "/ˈpræktɪs/", "example": "Every player comes to practice every day ready to work hard."},
+    {"term": "beat", "translation": "yengmoq (raqibni)", "transcription": "/biːt/", "example": "We played well and beat the Jackson Jets tonight."},
+    {"term": "win", "translation": "g'alaba qozonmoq", "transcription": "/wɪn/", "example": "We can win when every player does his best."},
+    {"term": "lose", "translation": "yutqazmoq; yo'qotmoq", "transcription": "/luːz/", "example": "I don't believe that we'll lose any more games this year."},
+    {"term": "tie", "translation": "durang; bo'yinbog'; bog'lamoq", "transcription": "/taɪ/", "example": "The Stars tied with the Lakeside Storm 1 to 1."},
+    {"term": "throw", "translation": "uloqtirmoq", "transcription": "/θroʊ/", "example": "That was the farthest I have ever thrown the ball."},
+    {"term": "kick", "translation": "tepmoq", "transcription": "/kɪk/", "example": "He kicked the ball high over the goalie."},
+    {"term": "doubt", "translation": "shubha; shubhalanmoq", "transcription": "/daʊt/", "example": "Without a doubt, Jones is a great player."},
+    {"term": "suppose", "translation": "taxmin qilmoq", "transcription": "/səˈpoʊz/", "example": "I suppose so, but I'm not really sure."},
+    {"term": "imagine", "translation": "tasavvur qilmoq", "transcription": "/ɪˈmædʒɪn/", "example": "I imagine you felt wonderful."},
+    {"term": "certain", "translation": "aniq, ishonchli", "transcription": "/ˈsɜːrtn/", "example": "Are you certain it's going to rain tonight?"},
+    {"term": "positive", "translation": "qat'iy ishongan", "transcription": "/ˈpɑːzətɪv/", "example": "I was positive that this team could win tonight's game."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "A: Do you think it's going to rain today? B: ...",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I think so. It's very cloudy outside."},
+          {"id": "b", "text": "I think it. It's very cloudy outside."},
+          {"id": "c", "text": "I think that. It's very cloudy outside."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "THAT-gapni takrorlamaslik uchun think, believe, hope kabi fe'llardan keyin \"so\" ishlatiladi.",
+      "topic_tag": "so-not"
+    },
+    {
+      "type": "true_false",
+      "prompt": "In the interview, Hank Carter is the coach of the basketball team.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Hank Carter — o'yinchi, murabbiy esa Brad Sims.",
+      "topic_tag": "sports"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with the superlative adverb of *fast*.",
+      "payload": {
+        "text_template": "Sam ran the ___ of all the boys in the race.",
+        "blanks": [{"id": 1, "accepted": ["fastest"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Orttirma daraja: fast → the fastest (of all).",
+      "topic_tag": "superlative-adverbs"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each item with its meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "a coach", "right": "a person who teaches a team how to play a sport"},
+          {"left": "a team", "right": "a group of people who play together on one side in a game"},
+          {"left": "a goal", "right": "a point a player scores in a game or match"},
+          {"left": "a player", "right": "a person who does a sport like soccer or football"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Sport bilan bog'liq asosiy so'zlar: coach — murabbiy, team — jamoa, goal — gol, player — o'yinchi.",
+      "topic_tag": "sports"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "We're"},
+          {"id": "w2", "text": "positive"},
+          {"id": "w3", "text": "that"},
+          {"id": "w4", "text": "we'll"},
+          {"id": "w5", "text": "win"},
+          {"id": "w6", "text": "the"},
+          {"id": "w7", "text": "game"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "sure/certain/positive sifatidan keyin (that) bilan to'liq gap keladi: We're positive (that) we'll win the game.",
+      "topic_tag": "adjective-that-clause"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Will your son go to California again this summer? Answer with *believe* in the negative.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "I believe not so."},
+          {"id": "b", "text": "I don't believe so."},
+          {"id": "c", "text": "I don't believe not."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "believe, think, imagine, suppose fe'llari bilan inkor: I don't believe so. (hope va guess bilan esa: I hope not.)",
+      "topic_tag": "so-not"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with one word from the lesson.",
+      "payload": {
+        "text_template": "There was a ___ in the men's high jump. Two men each jumped 1.7 meters.",
+        "blanks": [{"id": 1, "accepted": ["tie"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "\"tie\" bu yerda durang ma'nosida — ikkalasi ham bir xil natija ko'rsatdi.",
+      "topic_tag": "homonyms"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Clark's new job is in the field of international business. What does *field* mean here?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "a subject or area of study or work"},
+          {"id": "b", "text": "an area of ground marked for a game or sport"},
+          {"id": "c", "text": "an area of land where people grow food"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Bu gapda \"field\" — ish yoki bilim sohasi degan ma'noni bildiradi.",
+      "topic_tag": "homonyms"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "book": 1,
+  "lesson": 2,
+  "title": "Bob's a barber.",
+  "title_uz": "Bob — sartarosh",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Bob's a barber. — Bob — sartarosh\n\nBu darsda *his/her* (uning), inkor buyruqlar (*don't*), H–P harflari, 21–100 va 1000 raqamlari, otlarning ko'pligi, *these/those*, kasb nomlari hamda *am/is/are* fe'llarini o'rganasiz.\n\n**Darsda nimalar bor:**\n- Introductions — *What's his name? What's her name?*\n- Grammar — *don't* bilan inkor buyruqlar, *his/her*, birlik-ko'plik, *these/those*, *I am / you are / Bob is*\n- Alphabet — H–P harflari\n- Numbers — 21 dan 100 gacha va 1,000\n- Vocabulary — yana sinf jihozlari va kasblar\n- Pronunciation — bo'g'inlar va tovushlar"
+    },
+    {
+      "type": "audio",
+      "file": "Lesson 2, New vocabulary.mp3",
+      "transcript": "Lesson 2, new vocabulary. Nouns: barber, cook, doctor, mechanic, pilot, radio, recorder, student, tape, teacher, television. Verbs: am, are, don't, spell. Other words: and, her, his, I, I'm, these, those, you, you're. Numbers: twenty-one to one hundred, one thousand."
+    },
+    {
+      "type": "text",
+      "md": "## What's his name? — Uning ismi nima?\n\n*His* — erkak kishi haqida «uning», *her* — ayol kishi haqida «uning». Dialoglarni o'qing va takrorlang.\n\n**Bill:** Hello, my name is Bill. What's your name?\n**Bob:** My name is Bob. Bob Smith. Pleased to meet you.\n\n**Bob:** What's his name?\n**Bill:** His name is Ted Williams.\n\n**Bob:** What's her name?\n**Bill:** Her name is Cecilia Cage.\n**Bob:** Repeat her name, please.\n**Bill:** It's Cecilia Cage.\n**Bob:** Spell it, please.\n**Bill:** C-e-c-i-l-i-a C-a-g-e.\n**Bob:** Thanks."
+    },
+    {
+      "type": "audio",
+      "file": "page 25 , introductions.mp3",
+      "transcript": "Bill: Hello, my name is Bill. What's your name? Bob: My name is Bob. Bob Smith. Pleased to meet you. Bob: What's his name? Bill: His name is Ted Williams. Bob: What's her name? Bill: Her name is Cecilia Cage. Bob: Repeat her name, please. Bill: It's Cecilia Cage. Bob: Spell it, please. Bill: C-e-c-i-l-i-a C-a-g-e. Bob: Thanks."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Ask about people in your class: What's his name? What's her name? Then spell the names. Sinfdoshlaringizning ismlarini so'rang va harflab ayting.",
+      "reference": "What's his name? — His name's Abe. Please spell Abe. — That's A-b-e. What's her name? — Her name's Alice."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Don't — Inkor buyruqlar\n\nBiror ishni QILMASLIKNI aytish uchun buyruq oldiga *don't* qo'yiladi.\n\n- Write the word \"pencil.\" **Don't** write the word \"pen.\"\n- Circle the letter. **Don't** circle the number.\n- Please listen. **Don't** repeat, and **don't** write.\n- **Don't** close the window. Please open it."
+    },
+    {
+      "type": "audio",
+      "file": "page 27, grammar.mp3",
+      "transcript": "Read and repeat the sentences. Write the word pencil. Don't write the word pen. Circle the letter. Don't circle the number. Please listen. Don't repeat, and don't write. Don't close the window. Please open it."
+    },
+    {
+      "type": "text",
+      "md": "## The Alphabet: H–P harflari\n\nEndi alifboning keyingi qismini o'rganamiz.\n\n**Kichik harflar:** h i j k l m n o p\n**Bosh harflar:** H I J K L M N O P\n\nSo'zlarni harflab aytish (spelling) mashqi:\n- *name* — n-a-m-e\n- *open* — o-p-e-n\n- *pencil* — p-e-n-c-i-l\n- *book* — b-o-o-k\n- *page* — p-a-g-e\n- *map* — m-a-p"
+    },
+    {
+      "type": "audio",
+      "file": "page 28, Alphabet.mp3",
+      "transcript": "The letters H to P. Small letters: h, i, j, k, l, m, n, o, p. Capital letters: H, I, J, K, L, M, N, O, P."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: his / her — Uning\n\n*His* — erkaklar uchun «uning», *her* — ayollar uchun «uning».\n\n- This is **his** chair. (Bobning stuli)\n- This is **her** chair. (Maryning stuli)\n- What's his name? — His name is Bob.\n- What's her name? — Her name's Mary.\n- Is this Bob's pen? — Yes, it's his pen.\n\nEndi to'rtta egalik so'zini bilasiz: *my, your, his, her*."
+    },
+    {
+      "type": "audio",
+      "file": "page 30, grammar.mp3",
+      "transcript": "Possessive adjectives his and her. This is his chair. This is her chair. John, is this your chair? Yes, this is my chair. Is this Bob's pen? Yes, it's his pen. What's this? It's my notebook. What's that? That's her book."
+    },
+    {
+      "type": "text",
+      "md": "## Numbers 21–100 va 1,000\n\n- 21 twenty-one, 22 twenty-two, 23 twenty-three, ... 29 twenty-nine\n- 30 thirty, 40 forty, 50 fifty, 60 sixty\n- 70 seventy, 80 eighty, 90 ninety\n- 100 (a/one) hundred, 1,000 (a/one) thousand\n\nQo'shish gaplari: 23 + 26 = 49 — *Twenty-three and twenty-six equals forty-nine.*\n\nTelefon raqamlari raqamma-raqam o'qiladi: 821-5049 — *eight two one, five zero four nine.*"
+    },
+    {
+      "type": "audio",
+      "file": "page 32, numbers.mp3",
+      "transcript": "The numbers 21 to 100 and 1,000. Twenty-one, twenty-two, twenty-three, twenty-four, twenty-five, twenty-six, twenty-seven, twenty-eight, twenty-nine, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred, one thousand."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: More classroom words — Yana sinf jihozlari\n\nTexnika nomlarini o'rganamiz:\n\n- This is a television (TV).\n- This is a radio.\n- This is a cassette tape.\n- This is a tape recorder.\n- This is a CD player.\n- These are CDs (compact discs).\n- This is a VCR (videocassette recorder)."
+    },
+    {
+      "type": "audio",
+      "file": "page 34, Vocabulary.mp3",
+      "transcript": "More classroom words. This is a television, a TV. This is a radio. This is a cassette tape. This is a tape recorder. This is a CD player. These are CDs, compact discs. This is a VCR, a videocassette recorder."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {"en": "television", "uz": "televizor"},
+        {"en": "radio", "uz": "radio"},
+        {"en": "tape", "uz": "kasseta lentasi"},
+        {"en": "recorder", "uz": "magnitofon"},
+        {"en": "student", "uz": "talaba"},
+        {"en": "teacher", "uz": "o'qituvchi"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Singular and plural — Birlik va ko'plik\n\nKo'plik yasash uchun ot oxiriga **-s** qo'shiladi.\n\n- book → books\n- door → doors\n- picture → pictures\n- name → names\n- lab → labs\n- 1 computer → 8 computers\n\nMisol: *a book* → *(2) two books*; *one pencil* → *(5) five pencils*."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: these / those — Bular / Anavilar\n\n*These* — yaqindagi narsalar (ko'plik), *those* — uzoqdagi narsalar (ko'plik).\n\n- These are books. (yaqin)\n- Those are classrooms. (uzoq)\n- This is a radio. → These are radios.\n- That is a tape recorder. → Those are tape recorders.\n\nSavollar:\n- What are these? — These are notebooks.\n- What are those? — Those are my books."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Jobs — Kasblar\n\nKasb nomlarini takrorlang:\n\n- a doctor — shifokor\n- a barber — sartarosh\n- a pilot — uchuvchi\n- a student — talaba\n- a cook — oshpaz\n- a mechanic — mexanik\n- a teacher — o'qituvchi"
+    },
+    {
+      "type": "audio",
+      "file": "page 39, vocabulary.mp3",
+      "transcript": "Jobs, professions, occupations. Repeat these words: a doctor, a barber, a pilot, a student, a cook, a mechanic, a teacher."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {"en": "doctor", "uz": "shifokor"},
+        {"en": "barber", "uz": "sartarosh"},
+        {"en": "pilot", "uz": "uchuvchi"},
+        {"en": "cook", "uz": "oshpaz"},
+        {"en": "mechanic", "uz": "mexanik"},
+        {"en": "teacher", "uz": "o'qituvchi"},
+        {"en": "student", "uz": "talaba"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: I am / You are / Bob is\n\n*Am/is/are* — «bo'lmoq» fe'lining hozirgi zamon shakllari.\n\n- I **am** a mechanic. → I'm a mechanic.\n- You **are** a student. → You're a student.\n- Major Hall **is** a teacher. → Major Hall's a teacher.\n\nKasb haqida savollar:\n- What's your job? — I'm a pilot.\n- What are you? — I'm a mechanic.\n- What's Betty? — Betty's a doctor.\n- What is Tom? — Tom's a student."
+    },
+    {
+      "type": "text",
+      "md": "## Pronunciation — Bo'g'inlar va tovushlar\n\nBo'g'inlarni sanang: *cook* — 1, *tape* — 1, *barber* — 2, *pilot* — 2, *doctor* — 2, *mechanic* — 3, *radio* — 3, *recorder* — 3.\n\n**/æ/ va /ɛ/** tovushlarini farqlang: *bat/bet, mash/mesh, mass/mess, bad/bed, tan/ten, batter/better*.\n\n**/k/ va /g/** tovushlarini farqlang: *tack/tag, back/bag, lack/lag, came/game, class/glass*."
+    },
+    {
+      "type": "audio",
+      "file": "page 42, pronunciation.mp3",
+      "transcript": "Counting syllables and practicing sounds. Cook — one syllable. Barber — two syllables. Mechanic — three syllables. Listen and repeat these words with the sounds: bat, bet; mash, mesh; mass, mess; bad, bed; tan, ten. Tack, tag; back, bag; lack, lag; came, game; class, glass."
+    },
+    {
+      "type": "writing",
+      "prompt": "Look at the words and write sentences. Masalan: I / barber → I'm a barber. Yozing: 1) Stan / student; 2) I / cook; 3) What / Jane / ?; 4) Donna / doctor."
+    },
+    {
+      "type": "audio",
+      "file": "EE-7,Ex A.mp3",
+      "transcript": "Evaluation Exercises — Lesson 2, Exercise A. Tinglang va eshitgan so'z hamda gaplaringiz bo'yicha mashqni bajaring."
+    }
+  ],
+  "vocab": [
+    {"term": "barber", "translation": "sartarosh", "transcription": "/ˈbɑːrbər/", "example": "Bob's a barber."},
+    {"term": "cook", "translation": "oshpaz", "transcription": "/kʊk/", "example": "I'm a cook."},
+    {"term": "doctor", "translation": "shifokor", "transcription": "/ˈdɑːktər/", "example": "Mr. Smith is a doctor."},
+    {"term": "mechanic", "translation": "mexanik, usta", "transcription": "/məˈkænɪk/", "example": "You're a mechanic."},
+    {"term": "pilot", "translation": "uchuvchi", "transcription": "/ˈpaɪlət/", "example": "Captain Sims is a pilot."},
+    {"term": "student", "translation": "talaba, o'quvchi", "transcription": "/ˈstuːdənt/", "example": "You're a student."},
+    {"term": "teacher", "translation": "o'qituvchi", "transcription": "/ˈtiːtʃər/", "example": "Major Hall is a teacher."},
+    {"term": "radio", "translation": "radio", "transcription": "/ˈreɪdioʊ/", "example": "This is a radio."},
+    {"term": "television", "translation": "televizor", "transcription": "/ˈtɛləvɪʒən/", "example": "This is a television."},
+    {"term": "tape", "translation": "kasseta lentasi", "transcription": "/teɪp/", "example": "This is a cassette tape."},
+    {"term": "recorder", "translation": "magnitofon, yozib oluvchi qurilma", "transcription": "/rɪˈkɔːrdər/", "example": "This is a tape recorder."},
+    {"term": "spell", "translation": "harflab aytmoq", "transcription": "/spɛl/", "example": "Spell it, please."},
+    {"term": "his", "translation": "uning (erkak kishiniki)", "transcription": "/hɪz/", "example": "His name is Bob."},
+    {"term": "her", "translation": "uning (ayol kishiniki)", "transcription": "/hɜːr/", "example": "Her name's Mary."},
+    {"term": "hundred", "translation": "yuz (100)", "transcription": "/ˈhʌndrəd/", "example": "100 — one hundred."},
+    {"term": "thousand", "translation": "ming (1000)", "transcription": "/ˈθaʊzənd/", "example": "1,000 — one thousand."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Bob — erkak kishi. Bo'sh joy uchun to'g'ri so'zni tanlang: What's ___ name?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "his"},
+          {"id": "b", "text": "her"},
+          {"id": "c", "text": "my"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Erkak kishi haqida «his» (uning) ishlatiladi.",
+      "topic_tag": "possessives"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring.",
+      "payload": {
+        "text_template": "Susan is a doctor. ___ name is Susan.",
+        "blanks": [
+          {"id": 1, "accepted": ["Her", "her"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Susan — ayol kishi, shuning uchun «her» ishlatiladi.",
+      "topic_tag": "possessives"
+    },
+    {
+      "type": "matching",
+      "prompt": "Kasb nomlarini tarjimasi bilan moslang.",
+      "payload": {
+        "pairs": [
+          {"left": "doctor", "right": "shifokor"},
+          {"left": "cook", "right": "oshpaz"},
+          {"left": "pilot", "right": "uchuvchi"},
+          {"left": "barber", "right": "sartarosh"},
+          {"left": "teacher", "right": "o'qituvchi"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Kasblar: doctor — shifokor, cook — oshpaz, pilot — uchuvchi, barber — sartarosh, teacher — o'qituvchi.",
+      "topic_tag": "jobs"
+    },
+    {
+      "type": "ordering",
+      "prompt": "So'zlardan to'g'ri gap tuzing.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Her"},
+          {"id": "w2", "text": "name"},
+          {"id": "w3", "text": "is"},
+          {"id": "w4", "text": "Mary"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4"]
+      },
+      "points": 1,
+      "explanation": "To'g'ri gap: «Her name is Mary» — uning ismi Mary.",
+      "topic_tag": "possessives"
+    },
+    {
+      "type": "true_false",
+      "prompt": "*Thirteen* (13) va *thirty* (30) — bir xil son.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Thirteen — 13, thirty — 30. Ular har xil sonlar.",
+      "topic_tag": "numbers"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What are these? — ___ are pencils.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "These"},
+          {"id": "b", "text": "This"},
+          {"id": "c", "text": "That"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ko'plikdagi yaqin narsalar uchun «these» ishlatiladi.",
+      "topic_tag": "these_those"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Bo'sh joyni to'ldiring (am/is/are).",
+      "payload": {
+        "text_template": "I ___ a student. You are a teacher.",
+        "blanks": [
+          {"id": 1, "accepted": ["am"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "«I» bilan doim «am» ishlatiladi: I am = I'm.",
+      "topic_tag": "verb_be"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "To'g'ri gapni tanlang.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Bill's a mechanic."},
+          {"id": "b", "text": "Bill are a mechanic."},
+          {"id": "c", "text": "Bill am a mechanic."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Ism bilan «is» ishlatiladi: Bill is = Bill's.",
+      "topic_tag": "verb_be"
+    }
+  ]
+}

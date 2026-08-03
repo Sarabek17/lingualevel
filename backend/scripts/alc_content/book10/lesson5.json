@@ -1,0 +1,236 @@
+{
+  "book": 10,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review: Lessons 1-4\n\nBu takrorlash darsi. 10-kitobning birinchi to'rt darsidagi lug'at va grammatikani bir joyga jamlaymiz.\n\nIn this review you will practice:\n\n- vocabulary: **vending machines, shopping, a flat tire, family and occupations**\n- **how + to-infinitive** and **BE supposed to**\n- **adjective + to-infinitive** and **verb + gerund**\n- time clauses with *before, after, when, while, until*\n- the **present tense for future time**\n- **polite requests** and **reported speech**\n- ***it*** as the subject and **BE able to**\n- reading skills: **topic, main idea, summary, title**"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Key vocabulary and opposites\n\nTo'rt darsdagi eng muhim so'zlarni va ularning zid ma'nolarini takrorlaymiz.\n\n**Opposites:**\n\n- adult - baby\n- remove - replace\n- loosen - tighten\n- quick - slow\n- receive - give\n- alone - together\n- upstairs - downstairs\n- lower - raise\n- hurry - slow down\n- parent - child\n- before - after\n- keep - give\n\n**Words in context:**\n\n- Kate put money in the **vending machine**. She wanted a hot drink.\n- Jan went to a **department store**. She bought a new coat.\n- Bill changed a **flat tire**. He used a **wrench**.\n- Sgt White talked to the colonel. He had to write a newspaper **article**.\n\n**Combining sentences with *with* or *for*:**\n\n- Jan went to a department store **for** a new coat.\n- Bill changed a flat tire **with** a wrench.\n- Kate put money in the vending machine **for** a hot drink."
+    },
+    {
+      "type": "game",
+      "game_type": "word_scramble",
+      "pairs": [
+        {"en": "machine", "uz": "mashina, uskuna"},
+        {"en": "selection", "uz": "tanlov"},
+        {"en": "escalator", "uz": "eskalator"},
+        {"en": "neighbor", "uz": "qo'shni"},
+        {"en": "wrench", "uz": "gayka kaliti"},
+        {"en": "trunk", "uz": "bagaj"},
+        {"en": "relative", "uz": "qarindosh"},
+        {"en": "occupation", "uz": "kasb"},
+        {"en": "famous", "uz": "mashhur"},
+        {"en": "polite", "uz": "odobli"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: how + to-infinitive, BE supposed to, gerunds\n\nUch grammatik mavzuni bir joyda solishtiramiz.\n\n**how + to-infinitive** (qanday qilishni):\n\n- I can't remember **how to speak** French.\n- Sally, could you tell me **how to say** this word?\n- Does anyone here know **how to call** long distance?\n- Where did you learn **how to make** tomato soup?\n- Mr. Smith taught Hal **how to speak** Spanish.\n\n**BE supposed to** (kerak / mumkin emas):\n\n- Candy bars **are supposed to taste** good.\n- Businesses **are supposed to make** money.\n- You **are supposed to buckle** your seat belt in your car.\n- Mark's flight **is supposed to take off** at noon today.\n\n**verb + gerund** (begin, enjoy, finish, like, mind, start, stop):\n\n- Janet **began playing** piano when she was 12.\n- Billy **enjoys going** to movies.\n- Does Brian **like singing**?\n- When will the train **start moving**?\n- Sally's brother doesn't **mind watching** his nieces.\n- James does not **enjoy taking** tests.\n\n**adjective + to-infinitive** (afraid, glad, happy, pleased, ready, sorry, upset):\n\n- I have a new car. I am happy. -> I'm **happy to have** a new car.\n- Ann lives alone. She isn't afraid. -> She isn't **afraid to live** alone.\n- We lost our money. We were sorry. -> We were **sorry to lose** our money.\n- Margie lost her keys. She was upset. -> She was **upset to lose** her keys."
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Time clauses and the present tense for future\n\n**Time clauses** - *before, after, when, while, until*:\n\n- Mary brushed her teeth **after** she ate breakfast.\n- The students were studying **when** the teacher came in.\n- David doesn't eat **until** he goes home.\n- Meg listens to the radio **while** she cooks dinner.\n- Dottie will learn French **before** she goes to Paris.\n- Bob watched TV **while** Jane did her homework.\n\n**Present tense for future time** - jadval bo'yicha rejalar:\n\n- Jack will go to work at noon today. -> Jack **goes** to work at noon today.\n- The train won't leave until 3:00 a.m. -> The train **doesn't leave** until 3:00 a.m.\n- The movie will end in ten minutes. -> The movie **ends** in ten minutes.\n- What time will the game start? -> What time **does** the game **start**?\n- When will the Smiths arrive? -> When **do** the Smiths **arrive**?"
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "be supposed to", "uz": "kerak, shart"},
+        {"en": "be able to", "uz": "qo'lidan kelmoq"},
+        {"en": "mind", "uz": "e'tiroz bildirmoq"},
+        {"en": "receive", "uz": "olmoq"},
+        {"en": "hand out", "uz": "tarqatmoq"},
+        {"en": "out of order", "uz": "buzuq"},
+        {"en": "in a hurry", "uz": "shoshilinch"},
+        {"en": "get married", "uz": "turmush qurmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Polite requests and reported speech\n\n**Could, would, can, will** bilan iltimos qilish:\n\n**Bob:** Tim, **would** you mind closing the door, please?\n**Tim:** No, I don't mind.\n\n**Jan:** Would you help me with this?\n**Bill:** Yes, I **will** help you, Jan.\n\n**Jay:** Would you buy me some milk at the store?\n**Sue:** Sorry, I **can't**. I don't have any money.\n\n**Tom:** **Could** you give me a ride home, Ray?\n**Ray:** Of course I will, Tom.\n\n**Sam:** **Can** you loan me some money for lunch?\n**Todd:** Sure, Sam. I can lend you $5.00.\n\n**Reported speech:**\n\n- \"Answer the question.\" -> She **said to answer** the question.\n- \"Don't be late.\" -> He **said not to be** late.\n- \"Can you move your desk?\" -> He **asked me to move** my desk.\n- \"Would you take a message?\" -> She **asked me to take** a message."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: *it* as the subject, BE able to, and small talk\n\n**Completing dialogs with *it*:**\n\n**Bob:** What time is it?\n**Alice:** **It's** one o'clock.\n**Bob:** We have to hurry. We have to check in before 6 o'clock.\n**Alice:** Well, **how far** is it to Dallas?\n**Bob:** **It's** about 300 miles. **It takes** about five hours to get there.\n\n**Patsy:** Is Pat's new business far from his home?\n**Tom:** No, **it's** not very far. **It's** about five miles from his home. It only takes him about ten or fifteen minutes to get there.\n\n**BE able to - asking questions:**\n\nJanet went to a shopping center. She didn't have much time, but she was able to do a lot. At the clothing store, she was able to find a blouse for her new skirt. Then she went to the discount store. There she was able to get pens and pencils for her daughter. In the department store, she was able to buy some towels and finish her shopping.\n\n- What was Janet able to do in a short time? - She was able to find a lot.\n- What was she able to find at the clothing store? - She was able to find a blouse.\n- Where was she able to get pens and pencils? - At the discount store.\n\n**Small talk:**\n\n**Tom:** Hi, Bob. How are you?\n**Bob:** Fine, Tom. It's good to see you.\n**Tom:** Good to see you, too. How's the family?\n**Bob:** Oh, they're fine, thank you. And yours?\n**Tom:** Everyone's okay but little Jane. She has a sore throat.\n**Bob:** Well, I hope she gets better soon.\n\n**Jack:** The weather is really nice today.\n**Jill:** Yes, it is. I don't enjoy working inside on a beautiful day.\n**Jack:** Where do you work?\n**Jill:** I work in a bank. I'm a teller."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "dispense", "uz": "berib chiqarmoq"},
+        {"en": "supper", "uz": "kechki ovqat"},
+        {"en": "tighten", "uz": "mahkamlamoq"},
+        {"en": "nephew", "uz": "jiyan o'g'il"},
+        {"en": "certainly", "uz": "albatta"},
+        {"en": "variety", "uz": "xilma-xillik"},
+        {"en": "pleasant", "uz": "yoqimli"},
+        {"en": "collect", "uz": "to'plamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 6: Reading skills - topic, main idea, summary, and title\n\nMatnni o'qing va uning eng yaxshi qisqacha mazmunini toping.\n\n**Before a trip**\n\nThere are things that you should do before you go on vacation. Check your car. Fill it with gas. Take some common tools with you. Always have a jack, a wrench, and a spare tire. Don't forget your driver's license and extra change. Drive carefully and fasten your seat belt. Do these things, and you'll have a good, safe trip.\n\n- **Best summary:** there are things you should do before a vacation to have a safe trip. Check your car, have the right tools with you, and drive carefully.\n\n**Dilley's Department Store**\n\nOne store at the Big Tree Mall sells everything. It's called Dilley's Department Store. You can buy clothes, furniture, books and many other things there. It's my favorite store because you don't have to go from one store to another for different things. You can get it all from Dilley's. Dilley's is very popular with lots of people.\n\n- **Best title:** Dilley's Department Store.\n\n**Rhode Island**\n\nRhode Island is the smallest state in the country, but over 900,000 people live there. Most of these people live and work in the cities. Rhode Island is near the Atlantic and has good weather. The temperature in July is usually about 69 degrees. Because temperatures in some of the other states near the Atlantic are very high in the summer, many people go to Rhode Island for their summer vacations.\n\n- **Best title:** Rhode Island.\n\n**Outlining a paragraph - occupations**\n\nRobert is thinking about the occupation he would like to have. He could be a salesman. Salesmen get to meet new people every day and help them, too. Robert could also be a dentist. Dentists have interesting work. They usually own their business, and make a lot of money, too. Robert is also thinking about being a writer. Writers work alone, and they work when they want to. Many writers are famous, too, after they write their books.\n\n- **A. Salesman:** 1. meets new people every day; 2. helps people.\n- **B. Dentist:** 1. interesting work; 2. usually owns the business; 3. makes a lot of money.\n- **C. Writer:** 1. works alone; 2. works when he wants to; 3. might be famous."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with two other students and role-play three introductions. (1) Introduce a friend to your mother. (2) Introduce Mr. Gregg from City Bank to Mr. Whitt. (3) Introduce your new neighbor Mary Stevens to a friend. Use: Let me introduce ... / Have you met ... ? / I want you to meet ... . Answer with: How do you do? / It's nice to meet you. / I'm glad to meet you. Har bir tanishtirishda uchala rol ham gapirsin.",
+      "reference": "A: Mother, let me introduce my friend Pam Dyer. Mother, this is Pam. B: It's nice to meet you, Pam. C: It's nice to meet you, too, ma'am. A: Mr. Whitt, have you met Mr. Gregg? He works at City Bank. B: No, I haven't. How do you do, Mr. Gregg? C: How do you do, sir? It's a pleasure to meet you."
+    },
+    {
+      "type": "writing",
+      "prompt": "Put these instructions in the correct order and write them as one short paragraph: Then, make your selection. / First, put the money in the slot. / How do you use this machine? / Lastly, lift the door. / Push the button. / Next, wait until the snack drops. Ko'rsatmalarni to'g'ri tartibda joylashtirib, bog'lovchi so'zlar (first, next, then, lastly) bilan bitta paragraf qilib yozing. So'ng shu uslubda o'zingiz bilgan boshqa bir ishning ko'rsatmasini 5-6 gapda yozing."
+    }
+  ],
+  "vocab": [
+    {"term": "vending machine", "translation": "savdo avtomati", "transcription": "/ˈvendɪŋ məˈʃiːn/", "example": "Kate put money in the vending machine."},
+    {"term": "selection", "translation": "tanlov", "transcription": "/sɪˈlekʃən/", "example": "Then, make your selection."},
+    {"term": "out of order", "translation": "buzuq, ishlamayapti", "transcription": "/aʊt əv ˈɔːrdər/", "example": "Don't push the machine. It is out of order."},
+    {"term": "be supposed to", "translation": "kerak, shart", "transcription": "/bi səˈpoʊzd tuː/", "example": "Candy bars are supposed to taste good."},
+    {"term": "mall", "translation": "savdo markazi", "transcription": "/mɔːl/", "example": "Janet went to a shopping mall."},
+    {"term": "department store", "translation": "univermag", "transcription": "/dɪˈpɑːrtmənt stɔːr/", "example": "Jan went to a department store for a new coat."},
+    {"term": "upstairs", "translation": "yuqori qavatda", "transcription": "/ˌʌpˈsterz/", "example": "I go upstairs with the escalator."},
+    {"term": "downstairs", "translation": "pastki qavatda", "transcription": "/ˌdaʊnˈsterz/", "example": "Then I go back downstairs on foot."},
+    {"term": "introduce", "translation": "tanishtirmoq", "transcription": "/ˌɪntrəˈduːs/", "example": "Let me introduce Don Flint."},
+    {"term": "polite", "translation": "odobli", "transcription": "/pəˈlaɪt/", "example": "Would you ... ? is a polite way to ask."},
+    {"term": "flat tire", "translation": "pufakka tushgan g'ildirak", "transcription": "/flæt ˈtaɪər/", "example": "Bill changed a flat tire with a wrench."},
+    {"term": "wrench", "translation": "gayka kaliti", "transcription": "/rentʃ/", "example": "Always have a jack, a wrench, and a spare tire."},
+    {"term": "spare tire", "translation": "zaxira g'ildirak", "transcription": "/sper ˈtaɪər/", "example": "Take a spare tire with you on a trip."},
+    {"term": "hurry", "translation": "shoshilmoq", "transcription": "/ˈhɜːri/", "example": "We have to hurry. We have to check in before six."},
+    {"term": "certainly", "translation": "albatta", "transcription": "/ˈsɜːrtənli/", "example": "Certainly. I'll be glad to."},
+    {"term": "relative", "translation": "qarindosh", "transcription": "/ˈrelətɪv/", "example": "Americans enjoy being with all of their relatives."},
+    {"term": "occupation", "translation": "kasb", "transcription": "/ˌɑːkjuˈpeɪʃən/", "example": "Robert is thinking about the occupation he would like to have."},
+    {"term": "famous", "translation": "mashhur", "transcription": "/ˈfeɪməs/", "example": "Many writers are famous after they write their books."},
+    {"term": "be able to", "translation": "qo'lidan kelmoq", "transcription": "/bi ˈeɪbəl tuː/", "example": "She was able to finish her shopping."},
+    {"term": "pleasant", "translation": "yoqimli", "transcription": "/ˈplezənt/", "example": "The weather is very pleasant right now."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Bill didn't remember how ___ this machine.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "to operate"},
+          {"id": "b", "text": "operated"},
+          {"id": "c", "text": "operating"},
+          {"id": "d", "text": "will operate"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "\"How\" dan keyin to-infinitive keladi: how to operate.",
+      "topic_tag": "how-to-infinitive"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Everyone began ___ when the music started.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "dancing"},
+          {"id": "b", "text": "dance"},
+          {"id": "c", "text": "danced"},
+          {"id": "d", "text": "did dance"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Begin, enjoy, finish, like, mind, start, stop fe'llaridan keyin gerund (-ing) keladi.",
+      "topic_tag": "gerunds"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete with the correct form.",
+      "payload": {
+        "text_template": "Are you ready ___ go home? Bob's supposed ___ arrive at noon.",
+        "blanks": [
+          {"id": 1, "accepted": ["to"], "case_sensitive": false},
+          {"id": 2, "accepted": ["to"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Ready va supposed dan keyin doim \"to\" + fe'l keladi: ready to go, supposed to arrive.",
+      "topic_tag": "to-infinitive"
+    },
+    {
+      "type": "true_false",
+      "prompt": "\"Would you close the door?\" is more polite than \"Close the door.\"",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Would, could, can, will bilan tuzilgan iltimoslar oddiy buyruqdan odobliroq.",
+      "topic_tag": "polite-requests"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "adult", "right": "baby"},
+          {"left": "loosen", "right": "tighten"},
+          {"left": "receive", "right": "give"},
+          {"left": "upstairs", "right": "downstairs"},
+          {"left": "hurry", "right": "slow down"}
+        ]
+      },
+      "points": 1,
+      "explanation": "1-4 darslardagi zid ma'noli so'zlar juftliklari.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in order to report the request: \"Can you move your desk?\"",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "He"},
+          {"id": "w2", "text": "asked"},
+          {"id": "w3", "text": "me"},
+          {"id": "w4", "text": "to"},
+          {"id": "w5", "text": "move"},
+          {"id": "w6", "text": "my"},
+          {"id": "w7", "text": "desk"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"]
+      },
+      "points": 1,
+      "explanation": "Iltimos ko'chirilganda: asked + me + to + fe'l, hamda \"your\" -> \"my\" ga o'zgaradi.",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Combine the sentences with a time word: before, after, when, while, or until.",
+      "payload": {
+        "text_template": "Meg listens to the radio ___ she cooks dinner. David doesn't eat ___ he goes home.",
+        "blanks": [
+          {"id": 1, "accepted": ["while", "when"], "case_sensitive": false},
+          {"id": 2, "accepted": ["until"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bir vaqtda sodir bo'ladigan ish uchun \"while\", \"...gunga qadar\" uchun \"until\" ishlatiladi.",
+      "topic_tag": "time-clauses"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "The students were able ___ the test quickly.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "to finish"},
+          {"id": "b", "text": "finishing"},
+          {"id": "c", "text": "finished"},
+          {"id": "d", "text": "finish"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "BE able to dan keyin fe'lning boshlang'ich shakli keladi: were able to finish.",
+      "topic_tag": "be-able-to"
+    }
+  ]
+}

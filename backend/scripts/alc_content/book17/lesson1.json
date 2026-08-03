@@ -1,0 +1,519 @@
+{
+  "book": 17,
+  "lesson": 1,
+  "title": "Friends",
+  "title_uz": "Do'stlar",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Friends\n\nBu darsda do'stlar haqida gaplashamiz: odamning tashqi ko'rinishi (*appearance*) va fe'l-atvori (*personality*) qanday tasvirlanishini o'rganamiz. Shuningdek, kuzatuv (*observation*) va baho (*judgment*) berish, majhul nisbat hamda \"son + ot\" birikmalari bilan tanishamiz.\n\nIn this lesson you will learn to:\n\n- describe **appearance**: *beard, mustache, glasses, bald, curly, wavy, blonde, brunette, redhead, elderly*\n- describe **personality**, **character**, **traits**, and **qualities**: *honest, generous, reliable, lazy, selfish*\n- use **like** after linking verbs: *It smells like someone is cooking. It sounds like music.*\n- use **seem / appear + to be**: *She seems to be a very good teacher. The dog appears to be dangerous.*\n- use the **passive voice**: *This book was written in 1905.*\n- use **number + noun** modifiers: *Joe has a three-car garage.*\n- make **observations** and **judgments** about people and objects"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Buddies — Bill and Jeff\n\nQuyidagi maqola *Favorite Friends* jurnalidan olingan. Uch kishi o'zining eng yaqin do'stini tasvirlab bergan. O'qing va tashqi ko'rinish hamda fe'l-atvorni bildiruvchi so'zlarga e'tibor bering.\n\nWhat makes a best friend? Best friends know they can **depend on** each other during good times and bad times. Best friends often **share** many of the same interests. Sometimes they even begin to look alike. We asked three people to describe their best friend's **appearance** and **personality**.\n\n> \"When the **character** of a man is not clear to you, look at his friends.\" — Japanese proverb\n\n### Bill talks about Jeff\n\n\"Jeff and I have been great friends since we were young and in the Navy together, and over the years we've changed a lot. The thing that's changed the most is probably our appearances. We often laugh and say that we're becoming **elderly**, but we're really only in our mid-fifties.\n\nSo, let me tell you about Jeff. He's always been tall and thin. He used to have **blond** hair, and now it's **gray**. We both have **beards**. His beard is grayer than mine, but he **denies** it. A lot of people say Jeff is **handsome**, but I don't think he's as handsome as I am.\n\nSeriously, Jeff has many **qualities** that I've always liked. In addition to his great personality, he's **hardworking**. At work, he seldom takes breaks. At home, he's always busy working on a project or fixing his car. He's also **dependable**. I can always ask him for help when I need it, and he does what he promises to do. I feel lucky to have a friend I can depend on.\"\n\n**Tushunish savollari:**\n\n1. How has Jeff's appearance changed? — He used to have blond hair, but now it's gray.\n2. Which qualities does Bill like in Jeff? — He's dependable and hardworking.\n3. Why does Bill say Jeff is hardworking? — Because he usually stays busy with projects.\n4. Jeff *denies* that his beard is grayer. This means he doesn't think it's true."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Best friends — Liz and Molly\n\nLiz o'z dugonasi Molli haqida gapiradi. Bu yerda **character** (ichki dunyo) va **qualities** (fazilatlar) so'zlariga alohida e'tibor bering.\n\n\"My best friend Molly and I are almost opposites in physical appearance, but we are very similar in our personalities. Molly is an **attractive brunette** with **wavy** brown hair and brown eyes. I'm a **blonde** with blue eyes and very light skin. I used to be a **redhead**, but I changed my hair color a few years ago.\n\nI think that it's Molly's **character** that makes her special. Her thoughts, beliefs, and the way she acts towards others show her good character.\n\nMolly has some wonderful **qualities**. For example, she's very **reliable**. If she says that she'll do something, she does it. I can always **rely on** her. She's not **stingy** either. In fact, Molly's quite **generous**. She shares everything with other people and doesn't mind if they borrow her things. She's intelligent, too. She thinks fast, learns quickly, and usually figures out solutions to problems by herself. I can **trust** Molly because she's very **honest**, never tells others my secrets, and always tells the truth. I'm lucky to have her friendship.\"\n\n**Ta'riflar bo'yicha so'zni toping:**\n\n- If you're a woman with dark brown hair, you're a **brunette**.\n- If you always tell the truth, you're **honest**.\n- If you're a good-looking man, you're **handsome**.\n- If you're very old, we say you're **elderly**.\n- If you don't like to share or give to others, you're **stingy**.\n- If your hair isn't straight, it can be curly or **wavy**.\n- If you're a woman with yellow hair, you're a **blonde**.\n- If you always do what you say you will do, you are **reliable**."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {
+          "en": "beard",
+          "uz": "soqol"
+        },
+        {
+          "en": "mustache",
+          "uz": "mo'ylov"
+        },
+        {
+          "en": "bald",
+          "uz": "kal, sochsiz"
+        },
+        {
+          "en": "curly",
+          "uz": "jingalak"
+        },
+        {
+          "en": "wavy",
+          "uz": "to'lqinsimon (soch)"
+        },
+        {
+          "en": "elderly",
+          "uz": "keksa, yoshi ulug'"
+        },
+        {
+          "en": "handsome",
+          "uz": "kelishgan (erkak)"
+        },
+        {
+          "en": "attractive",
+          "uz": "jozibali, chiroyli"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: \"Old\" friends — Greg and Andy\n\nGreg do'sti Endi haqida gapiradi: avval tashqi ko'rinish (*physical characteristics*), keyin fe'l-atvor xislatlari (*personality traits*).\n\n\"First I'll describe my friend Andy's physical **characteristics**. Andy's a tall man with brown eyes and a **mustache**. He also wears **glasses**. He used to have **curly** hair, but it's disappeared over the years and now he's **bald**. I'm a little older than him, but I still have some hair.\n\nNow let me talk about Andy's personality **traits**. He's extremely **neat**. He wants things to be in their proper place. I'm different because I'm pretty **messy**.\n\nAndy's also very **honest**. He always tells the truth. He's **friendly**, so people feel comfortable around him. In fact, I've never seen him be **unfriendly** to anyone. If he's in the middle of doing something, he'll stop and help you. He's also **responsible**. He knows what he's supposed to do, and he does his job without complaining. One more thing is that he's **unselfish**. He thinks about and takes care of other people before himself. Andy's a great friend to have.\"\n\n**Synonyms** (bir xil yoki deyarli bir xil ma'noli so'zlar):\n\n- pretty = **attractive**\n- rely on = **depend on**\n- characteristics = **qualities**, **traits**\n- awful = terrible\n\n**Ikki guruhga ajrating:**\n\n- APPEARANCE: bald, curly, gray, redhead, wavy\n- PERSONALITY: dependable, generous, honest, messy, neat, reliable, responsible"
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Antonyms and personality traits\n\n*Antonyms* — qarama-qarshi ma'noli so'zlar. Har bir tavsifni o'qing va mos sifatni tanlang.\n\n**dishonest ↔ honest**\nNed often lies about things. When someone asks for his opinion, he doesn't tell them what he really believes. → Ned is **dishonest**.\n\n**lazy ↔ hardworking**\nLenny likes to relax too much and doesn't like to work. When work has to be done, he lets others do it. → Lenny is **lazy**.\n\n**irresponsible ↔ responsible**\nCarl never forgets about his responsibilities and duties. He always takes care of them. You can depend on him. → He's **responsible**.\n\n**selfish ↔ unselfish**\nSam always thinks about himself first. He seldom thinks about others. He thinks that he's the most important person in the world. → Sam is **selfish**.\n\n**stingy ↔ generous**\nTom and Sue never offer to pay the bill when they go out with friends, but they don't mind letting others pay. They don't like buying gifts for people either. → They're **stingy**.\n\n**mean ↔ nice**\nKate frequently hurts other people's feelings with her unfriendly words. She even seems to enjoy doing it. → Kate is **mean**.\n\n**Kim qanaqa?**\n\n- Tina kicks and hits other children. She's **mean**.\n- Dan served himself first to get the best food. He was **selfish**.\n- Jill lied to Amy when she said she was broke. She was **dishonest**.\n- Al lets his son ride in the car without a seat belt. He's **irresponsible**.\n- Ben relaxed while others were working hard. He was **lazy**.\n- Sue arrives on time and does her work well. She's **reliable**."
+    },
+    {
+      "type": "game",
+      "game_type": "flip_memory",
+      "pairs": [
+        {
+          "en": "honest",
+          "uz": "halol, rostgo'y"
+        },
+        {
+          "en": "generous",
+          "uz": "saxiy"
+        },
+        {
+          "en": "stingy",
+          "uz": "xasis"
+        },
+        {
+          "en": "reliable",
+          "uz": "ishonchli"
+        },
+        {
+          "en": "hardworking",
+          "uz": "mehnatkash"
+        },
+        {
+          "en": "lazy",
+          "uz": "dangasa"
+        },
+        {
+          "en": "selfish",
+          "uz": "xudbin"
+        },
+        {
+          "en": "trust",
+          "uz": "ishonch; ishonmoq"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: What do these look like to you?\n\n**like** so'zi bog'lovchi fe'llardan (*linking verbs*) keyin ikki narsani solishtirish uchun ishlatiladi. **like** dan keyin faqat sifatning o'zi kelmaydi — ot yoki butun gap keladi.\n\n- It **looks like** a leaf.\n- It **tastes like** chocolate ice cream.\n- It **sounds like** a doorbell.\n- It **feels like** soft cotton.\n- It **smells like** the coffee is burning.\n- It **seems like** his idea will work.\n\n**Mashq — mos bog'lovchi fe'lni qo'ying:**\n\n1. This song **sounds** like something I heard last year at a wedding.\n2. My new shirts **feel** like silk to me because they're so soft.\n3. To me, this chocolate ice cream **tastes** like it has a little coffee in it.\n4. Does this candle **smell** like flowers to you?\n5. Do you think it **looks** like it will rain?\n\n**Yana misollar:**\n\n- Brad had a black eye when I saw him. He looked **like he'd been in a fight**.\n- Jenna's skin is so soft. It feels **like a baby's skin**.\n- What's all the noise next door? It sounds **like they're having a party**.\n- Sally's really late! It seems **like she isn't going to come**.\n- The air was very heavy and humid. It felt **like it was going to rain**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: He appears to be a businessman\n\n**seem** va **appear** fe'llaridan keyin **to be** qo'shib, biror narsa haqida taxmin qilamiz. **like** dan keyin gap yoki ot keladi, **to be** dan keyin esa sifat yoki ot keladi.\n\n- He **appears to be** worried.\n- He **seems to be** in a hurry.\n- He **appears to be** a businessman.\n- He **seems to be** running to his plane.\n\n**Savol-javob:**\n\n- What appears to be the problem with the tour bus? — It has a flat tire.\n- Did Roger seem to be too busy to help us? — Yes, his desk was covered with papers.\n- Did Jan seem to be sick yesterday? — Yes, she looked like she was running a temperature.\n- Does Alex appear to be angry? — Not to me. He looks like he's quite calm.\n- Did Mark appear to be tired yesterday? — I think so. He fell asleep during the meeting.\n\n**Taxmin qiling:**\n\n- Max is sitting with his arms crossed. He isn't looking at or talking to anyone. → Max **seems / appears to be** upset. He **doesn't seem to be** happy.\n- The girls keep talking and looking around during the concert. → They **don't seem to be** interested in the music.\n- Natalie was yelling at her friend. → She **appeared to be** very angry.\n\n**like yoki to be?**\n\n1. Melanie looks **like** she's upset.\n2. It didn't taste **like** my mother's food.\n3. What was that noise? It sounded **like** a bird, but I'm not sure.\n4. You don't seem **to be** well today.\n5. You appear **to be** losing weight. Are you on a diet?\n6. Our new instructor seems **to be** a nice person."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: The Same but Different\n\nBu matnni o'qing va sherigingizga og'zaki qisqacha mazmunini (*oral summary*) aytib bering.\n\nMost brothers and sisters look a little bit alike. Perhaps they share the same nose shape or eye color, or they are both tall. But some brothers and sisters share much more than just their appearance. These are twins. Twins are two children who are born to one mother only a few minutes apart.\n\n### 1. Different\n\nOne type of twins is called **fraternal twins**. Fraternal twins can be one boy and one girl, two boys, or two girls. In appearance, these twins look as different from each other as brothers and sisters who were born in different years. One may be a blonde and the other a brunette. Their personalities and behaviors are usually different, also. One might be messy and the other neat. People outside the twins' family seldom know by observation that two children are twins. Fraternal twins are often close friends because they share the same experiences at the same age, unlike most brothers and sisters. They usually remain friends even when they are adults.\n\n### 2. The Same\n\nThe other type of twins is called **identical twins**. Identical twins are always either both girls or both boys because they are the same person in two \"copies.\" Their appearances are almost the same, and it is often difficult for their own family to know which twin is which. Some identical twins are \"mirror images\" of each other. For example, if one writes with his right hand, the other might write with his left hand. When they are children, these twins are almost always best friends, and they may speak a special language with each other that no one else understands. Identical twins often share personality traits, preferences, and health problems. As identical twins get older, they might begin to look less alike, but they usually remain close friends who have many things in common."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {
+          "en": "beard",
+          "uz": "soqol"
+        },
+        {
+          "en": "elderly",
+          "uz": "keksa"
+        },
+        {
+          "en": "honest",
+          "uz": "halol"
+        },
+        {
+          "en": "generous",
+          "uz": "saxiy"
+        },
+        {
+          "en": "reliable",
+          "uz": "ishonchli"
+        },
+        {
+          "en": "bald",
+          "uz": "kal"
+        },
+        {
+          "en": "curly",
+          "uz": "jingalak"
+        },
+        {
+          "en": "trait",
+          "uz": "xislat"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Man's best friend\n\nBu matnda it va inson o'rtasidagi do'stlik haqida o'qiysiz. Yangi so'zlar: **trust**, **rely on**, **clever**, **observation**, **judgment**, **demand**, **demanding**.\n\n> \"A dog owns nothing, but is seldom dissatisfied.\" — Irish proverb\n\nFriendship requires **trust** because friends must be able to **rely on** one another. This is true whether the friendship is between two people or between a person and an animal. Some people may not agree that a dog can be a friend, but others believe that dogs are man's best friend. Besides being pets, dogs can be helpers in both military and civilian life. They are often trained to find drugs and bombs; to guard, find, or save people; and to perform duties that help people.\n\n**Guide dogs** help people who cannot see. **Service dogs** do things for people who can't move easily; for example, they ring doorbells, open doors, and push buttons. Both types of dog must have good **characters** and be very **clever**, or smart. They have to be able to make quick decisions about distance, noise, and traffic. They must obey all of their owners' commands. Not all dogs can be guide or service dogs, and the training to become one isn't easy.\n\nA dog trainer makes **observations** during the start of a dog's training. He watches the dog's behavior and performance. Then he makes a **judgment** (an opinion) about the dog's ability to become a good guide or service dog. At the end of a year, the trainer decides if the dog should continue training or not. If instruction continues, the dog starts to train with its future owner. This education is **demanding** because it requires much time and energy. But it's necessary because in the future, the owner will **demand** a lot from the dog. The dog must be able to meet all of these demands.\n\nThese guide dogs and service dogs are more than just furry friends to the people who need them. The two have quite an important relationship, one which requires trust from the owner and loyalty from the dog.\n\n**True or false?**\n\n1. Everyone agrees that dogs are man's best friend. — **False**\n2. Dogs are used to find drugs, bombs, and people. — **True**\n3. Guide and service dogs should not be too clever. — **False**\n4. With the proper training, all dogs can become guide or service dogs. — **False**\n5. The training which these special dogs receive is difficult. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: The Mona Lisa was painted by ...\n\n**Passive voice** (majhul nisbat) — ish-harakat kim tomonidan bajarilgani muhim bo'lmaganda yoki noma'lum bo'lganda ishlatiladi. Tuzilishi: **was / were + past participle (+ by AGENT)**.\n\n*AGENT* — ish-harakatni bajaruvchi shaxs yoki narsa; u gapda umuman qatnashmasligi ham mumkin.\n\n**History quiz — javoblari bilan:**\n\n1. The rules of baseball **were written** in **1845**.\n2. The Mona Lisa **was painted** by **Leonardo Da Vinci**.\n3. The first soccer World Cup **was won** by **Uruguay** in 1930.\n4. Photographs **were** first **taken** in **France**.\n5. The **telephone was invented** in 1875.\n6. The first piano **was built** in **Italy** in 1720.\n7. **E = mc²** was discovered by Albert Einstein.\n8. Paper **was** first **used** in **Egypt**.\n\n**Active (A) yoki Passive (P)?**\n\n- The book *War and Peace* **was written** by Tolstoy. — P\n- Hans Von Ohain **made** the first jet engine. — A\n- The first Thanksgiving **was celebrated** in 1621. — P\n- Tomatoes **were** first **grown** in South America. — P\n- Newspapers **were not printed** until the 1400s. — P\n- **Was** Julius Caesar **killed** by Brutus? — P\n\n**Bo'sh joyni to'ldiring (was / were + past participle):**\n\n1. The dinner reservations **were made** sometime last week.\n2. My new bike **was taken** from my garage last night.\n3. Wedding invitations **were not sent** to everyone.\n4. The prices of new cars **were reduced** by the car dealer.\n5. When **was** Machu Picchu **built**? — It **was built** high in the Andes Mountains by the Incan people."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Making observations and judgments\n\n**OBSERVATIONS** — o'zingiz ko'rgan yoki eshitgan narsalar; ular fakt bo'ladi va deyarli hamma rozi bo'ladi.\n**JUDGMENTS** — fikr, mulohaza; ular sizning his-tuyg'ularingiz bo'lib, hamma ham rozi bo'lmaydi.\n\n**Kate haqida:**\n\n- Kate's a redhead who just graduated from college. — *observation*\n- She seems to enjoy doing dangerous things. — *judgment*\n- She's gotten a good job and bought her first car. — *observation*\n- I like Kate, but I think that she often drives too fast. — *judgment*\n\n**Gas prices haqida:**\n\n- The price of gas has increased 25% in the last two years. — *observation*\n- I think it's terrible that other nations have even higher prices. — *judgment*\n- I hate paying for gas now. — *judgment*\n- I spend more on gas than on fun activities. — *observation*\n\n**Namunaviy suhbat:**\n\n**Ann:** Look at that man over there. He's wearing a Class A uniform and he's carrying a briefcase.\n**Ben:** Yes, and he seems to be in a hurry. He appears to be a very serious person.\n**Ann:** That's your judgment. My observation is only that he's walking fast!"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Number + noun — a two-week vacation\n\nSon va ot birga qo'shilib, boshqa otni aniqlaydi. Bunday birikmada **ot doim birlikda** bo'ladi va so'zlar **defis** bilan yoziladi: *two weeks* → **a two-week vacation**.\n\n**Brian:** Hi, Jim. What are your plans for this summer?\n**Jim:** Hi, Brian. I'm going on a **two-week vacation** with my wife.\n**Brian:** What are you going to do?\n**Jim:** First, Allison and I have a **three-day cruise** to Los Angeles. When we get there, we'll visit our son and his wife and their **five-month-old baby** for a few days. We'll be staying at a great **four-star hotel** on the beach. It has its own theater, and we have **third-row seats** to watch the opening of a popular new play.\n**Brian:** That all sounds like fun. Do you think you'll meet any famous people at the opening?\n**Jim:** Probably not, but we're also going on a **six-hour shopping and sightseeing tour** of famous Hollywood locations. We'll finish our vacation with a **three-day fishing trip** and then come home on a **two-day train ride**.\n**Brian:** Mmm, that sounds a lot better than my **one-week vacation**. I'll be spending it at home, fixing the roof of my **two-story house**.\n\n**Mashq:**\n\n1. We get two breaks of 15 minutes each. → We get two **15-minute** breaks.\n2. The machine needs three men to operate it. → It requires a **three-man** team.\n3. We need 10 kilos of potatoes. → Please buy two **10-kilo** bags.\n4. Ann's report has 50 pages. → She wrote a **50-page** report.\n5. This course lasts six and a half weeks. → It's a **six-and-a-half-week** course.\n\n**Yana birikmalar:** a 350-degree oven, two 11-man teams, a six-month overseas assignment, four eight-ounce cans of tomato sauce, a 30-second TV commercial."
+    },
+    {
+      "type": "writing",
+      "prompt": "Read the paragraph \"Online Dangers\" and complete a visual map outline of it: find the topic, underline the main idea sentence, then write three supporting details with examples for each. \"There are several possible problems to consider when you are using the Internet. One of these is having your private information stolen and used by others. A second Internet danger is associating with dishonest people who intend to hurt or take advantage of you. A third Internet problem is spending too much time online, which can cause a reduction in face-to-face contact with family and friends and health problems with your eyes and wrists.\" Matnni sxema (visual map) shaklida yozing: asosiy fikr, uchta yordamchi detal va har biriga misollar. Keyin xuddi shu tarzda o'z eng yaqin do'stingiz haqida 6-8 gaplik paragraf yozing: uning appearance, character va qualities haqida."
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Choose one characteristic — RELIABLE, HONEST, DEPENDABLE, GENEROUS, HARDWORKING — and talk about someone who has it. Then look at a photo of a person and make two observations and two judgments about him or her. Use *seem to be*, *appear to be*, and *look like*. Sherigingiz bilan gaplashing: avval faktni ayting (observation), keyin o'z fikringizni ayting (judgment).",
+      "reference": "My friend Andy is very reliable. If he says that he'll do something, he does it. I can always depend on him. Now look at this photo. Observations: He's an elderly man with a gray beard and glasses. He's wearing a uniform, and he's carrying a heavy bag. Judgments: He seems to be tired, and he appears to be in a hurry. In my opinion, he looks like a hardworking and honest person."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "appearance",
+      "translation": "tashqi ko'rinish",
+      "transcription": "/əˈpɪrəns/",
+      "example": "We asked three people to describe their best friend's appearance."
+    },
+    {
+      "term": "personality",
+      "translation": "fe'l-atvor, shaxsiyat",
+      "transcription": "/ˌpɜːrsəˈnæləti/",
+      "example": "In addition to his great personality, he's hardworking."
+    },
+    {
+      "term": "character",
+      "translation": "xarakter, insoniy qiyofa",
+      "transcription": "/ˈkærəktər/",
+      "example": "It's Molly's character that makes her special."
+    },
+    {
+      "term": "trait",
+      "translation": "xislat, xususiyat",
+      "transcription": "/treɪt/",
+      "example": "Now let me talk about Andy's personality traits."
+    },
+    {
+      "term": "beard",
+      "translation": "soqol",
+      "transcription": "/bɪrd/",
+      "example": "We both have beards, but his beard is grayer than mine."
+    },
+    {
+      "term": "mustache",
+      "translation": "mo'ylov",
+      "transcription": "/ˈmʌstæʃ/",
+      "example": "Andy's a tall man with brown eyes and a mustache."
+    },
+    {
+      "term": "bald",
+      "translation": "kal, sochsiz",
+      "transcription": "/bɔːld/",
+      "example": "His hair has disappeared over the years and now he's bald."
+    },
+    {
+      "term": "curly",
+      "translation": "jingalak",
+      "transcription": "/ˈkɜːrli/",
+      "example": "He used to have curly hair."
+    },
+    {
+      "term": "wavy",
+      "translation": "to'lqinsimon (soch)",
+      "transcription": "/ˈweɪvi/",
+      "example": "Molly is a brunette with wavy brown hair."
+    },
+    {
+      "term": "elderly",
+      "translation": "keksa, yoshi ulug'",
+      "transcription": "/ˈeldərli/",
+      "example": "We say that we're becoming elderly, but we're only in our mid-fifties."
+    },
+    {
+      "term": "attractive",
+      "translation": "jozibali, chiroyli",
+      "transcription": "/əˈtræktɪv/",
+      "example": "Molly is an attractive brunette with brown eyes."
+    },
+    {
+      "term": "handsome",
+      "translation": "kelishgan (erkak haqida)",
+      "transcription": "/ˈhænsəm/",
+      "example": "A lot of people say Jeff is handsome."
+    },
+    {
+      "term": "honest",
+      "translation": "halol, rostgo'y",
+      "transcription": "/ˈɑːnɪst/",
+      "example": "I can trust Molly because she's very honest."
+    },
+    {
+      "term": "generous",
+      "translation": "saxiy",
+      "transcription": "/ˈdʒenərəs/",
+      "example": "Molly's quite generous — she shares everything with other people."
+    },
+    {
+      "term": "stingy",
+      "translation": "xasis",
+      "transcription": "/ˈstɪndʒi/",
+      "example": "If you don't like to share or give to others, you're stingy."
+    },
+    {
+      "term": "reliable",
+      "translation": "ishonchli",
+      "transcription": "/rɪˈlaɪəbl/",
+      "example": "She's very reliable: if she says that she'll do something, she does it."
+    },
+    {
+      "term": "hardworking",
+      "translation": "mehnatkash",
+      "transcription": "/ˌhɑːrdˈwɜːrkɪŋ/",
+      "example": "He's hardworking; at work he seldom takes breaks."
+    },
+    {
+      "term": "lazy",
+      "translation": "dangasa",
+      "transcription": "/ˈleɪzi/",
+      "example": "Lenny likes to relax too much and doesn't like to work. Lenny is lazy."
+    },
+    {
+      "term": "selfish",
+      "translation": "xudbin",
+      "transcription": "/ˈselfɪʃ/",
+      "example": "Sam always thinks about himself first. Sam is selfish."
+    },
+    {
+      "term": "trust",
+      "translation": "ishonch; ishonmoq",
+      "transcription": "/trʌst/",
+      "example": "Friendship requires trust because friends must be able to rely on one another."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "How has Jeff's appearance changed over the years?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "He used to have blond hair, but now it's gray."
+          },
+          {
+            "id": "b",
+            "text": "He used to be lazy, but now he's hardworking."
+          },
+          {
+            "id": "c",
+            "text": "He used to be tall, but now he's short."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Bill aytadi: Jeff avval sariq (blond) sochli edi, hozir sochi oqargan (gray). Qolgan variantlar tashqi ko'rinishga oid emas.",
+      "topic_tag": "appearance"
+    },
+    {
+      "type": "true_false",
+      "prompt": "According to the text \"Man's best friend,\" every dog can become a guide dog or a service dog if it gets the proper training.",
+      "payload": {
+        "answer": false
+      },
+      "points": 1,
+      "explanation": "Matnda aniq yozilgan: \"Not all dogs can be guide or service dogs, and the training to become one isn't easy.\"",
+      "topic_tag": "reading"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Fill in the blank with the correct word for a woman with dark brown hair.",
+      "payload": {
+        "text_template": "If you're a woman with dark brown hair, you're a ___.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "brunette"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "brunette — to'q jigarrang sochli ayol; blonde — sariq sochli; redhead — qizil sochli.",
+      "topic_tag": "appearance"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each person with the adjective that describes him or her.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "Tina kicks and hits other children.",
+            "right": "mean"
+          },
+          {
+            "left": "Jill lied to Amy when she said she was broke.",
+            "right": "dishonest"
+          },
+          {
+            "left": "Ben relaxed while others were working hard.",
+            "right": "lazy"
+          },
+          {
+            "left": "Sue arrives on time and does her work well.",
+            "right": "reliable"
+          },
+          {
+            "left": "Dan served himself first to get the best food.",
+            "right": "selfish"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "mean — yomon niyatli; dishonest — yolg'onchi; lazy — dangasa; reliable — ishonchli; selfish — xudbin.",
+      "topic_tag": "personality"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Unscramble the sentence.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Diana"
+          },
+          {
+            "id": "w2",
+            "text": "seems"
+          },
+          {
+            "id": "w3",
+            "text": "to"
+          },
+          {
+            "id": "w4",
+            "text": "be"
+          },
+          {
+            "id": "w5",
+            "text": "a"
+          },
+          {
+            "id": "w6",
+            "text": "friendly"
+          },
+          {
+            "id": "w7",
+            "text": "girl"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7"
+        ]
+      },
+      "points": 1,
+      "explanation": "seem / appear fe'llaridan keyin taxmin bildirish uchun \"to be\" ishlatiladi: Diana seems to be a friendly girl.",
+      "topic_tag": "seem-appear"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Sally keeps looking out the window. It looks ___ she's bored.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "like"
+          },
+          {
+            "id": "b",
+            "text": "to be"
+          },
+          {
+            "id": "c",
+            "text": "as"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "To'liq gap (she's bored) kelganda bog'lovchi fe'ldan keyin \"like\" ishlatiladi; \"to be\" dan keyin esa sifat yoki ot keladi.",
+      "topic_tag": "like-linking-verbs"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the passive sentence about the History Quiz.",
+      "payload": {
+        "text_template": "The Mona Lisa ___ ___ by Leonardo Da Vinci.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "was"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "painted"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Majhul nisbat o'tgan zamonda: was/were + past participle. paint → painted.",
+      "topic_tag": "passive-voice"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "We get two breaks of 15 minutes each. We get two ___ breaks.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "15-minute"
+          },
+          {
+            "id": "b",
+            "text": "15-minutes"
+          },
+          {
+            "id": "c",
+            "text": "15 minutes'"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "\"Son + ot\" birikmasida ot doim birlikda bo'ladi va defis qo'yiladi: a two-week vacation, a 15-minute break.",
+      "topic_tag": "number-noun"
+    }
+  ]
+}

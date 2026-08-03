@@ -1,0 +1,497 @@
+{
+  "book": 17,
+  "lesson": 3,
+  "title": "International Support",
+  "title_uz": "Xalqaro yordam",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# International Support\n\nBu darsda xalqaro hamkorlik, davlat ramzlari va harbiy odob-axloq (*customs and courtesies*) haqida o'qiymiz. Grammatikada esa savol-quyruqlar (*tag questions*), zidlov bog'lovchilari va qisqartirilgan savol gaplar bilan tanishamiz.\n\nIn this lesson you will learn to:\n\n- talk about **nations**, **governments**, and **officials**: *international, national, official, occasion*\n- ask for and give information about **military customs and courtesies**\n- name **senior NCO** and **warrant officer** ranks\n- use **tag questions**: *He's a good teacher, isn't he?*\n- show contrast with **although**, **though**, and **even though**: *Even though I can't eat sweet things, I made a cake for my sister.*\n- shorten **embedded questions** to **to-infinitive phrases**: *I don't know which bus to take.*\n\n**Language function — misol:**\n\n- What does a civilian do when the flag passes? — He places his hand over his heart.\n- What do soldiers do when the national anthem is played? — They stand at attention and salute."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A NATO press briefing\n\nQuyida NATO matbuot kotibi o'rinbosari Jeyms Pirasning matbuot anjumanidagi nutqi berilgan. O'qing va yangi so'zlarga (*official, occasion, gathering, precede, confirm*) e'tibor bering.\n\n\"Good afternoon, ladies and gentlemen of the press. I'm pleased to see all of you here today. Let's get started with today's briefing.\n\nLet me begin with the schedule of the NATO Secretary General. As you know, his **position** requires him to travel frequently. Next week, he'll meet with **officials** from the European Union in Brussels. After that, he'll be traveling to the new country of Freelandia.\n\nEven though Freelandia is not in NATO at the moment, this visit will be a very special **occasion**. It will be the first **formal** meeting between NATO and the **government** of Freelandia. The Secretary General will brief the Freelandian president and other government officials on future military training. We hope that this new **nation** can join NATO in the near future.\n\nBefore the Secretary General leaves for Freelandia, officials from NATO countries will **gather** for an **international** luncheon on Wednesday. This **informal gathering** will be at the Brussels Continental Restaurant at noon. It will be **preceded** by a meeting of the Office of Security earlier in the day. That meeting takes place at NATO headquarters. Although the Secretary General will **participate** in the meeting, he will be unable to attend the luncheon.\n\nThe **commander** of the Allied Joint Force Command in Italy may also be attending the NATO meeting, but there has been no official statement yet. We expect that an **announcement** tomorrow will **confirm** this information.\"\n\n**So'z ma'nolari:**\n\n- Another word for *country* is a **nation**.\n- A president is an important **official**.\n- *International* means **of more than one nation**.\n- When people **gather**, they get together.\n- A birthday is a special **occasion**.\n- To **precede** means to come first.\n- If something is **confirmed**, you know it's certain or true.\n- The party is **informal**, so you don't need a tie."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Supporting a new nation\n\nMatbuot anjumanining savol-javob qismi. Jurnalistlar NATO yangi davlatga qanday yordam berishini so'rashadi.\n\n**Piras:** Okay, first question please. Yes?\n**Miller:** Thank you. Josh Miller, *New Daily International*. I'd like to know what NATO and the Secretary General plan to do in Freelandia.\n**Piras:** Thank you, Josh. The most important job there is to **support** the government of Freelandia. We'll do this by offering help with everything from repairing roads and buildings to training the military.\n**Miller:** What exactly is NATO's interest in helping Freelandia?\n**Piras:** NATO believes very strongly that a nation has the right to make its own laws and to **govern** itself. We want to help make this possible. We take this **position** with all nations, not just Freelandia.\n**Miller:** Can NATO help with Freelandia's **debt**?\n**Piras:** It's true that Freelandia owes a large amount of money to other countries. We are planning to work with Freelandian officials to reduce this debt.\n**Polin:** Good morning. Tina Polin, *World Times Week*. Mr. Piras, how will NATO help Freelandia with its new military force?\n**Piras:** NATO will send international military instructors who will organize and **participate in** training programs for Freelandia's new armed forces.\n**Polin:** Exactly what kind of training will NATO give?\n**Piras:** The training will include many subjects. In any military, it is **mandatory** for the soldiers to learn **discipline** first because they must learn to quickly obey commands and commanders, orders and officers, rules and regulations. So the training will start with discipline. We'll then offer more advanced military training. Good performance during advanced training will **indicate** when the soldiers are ready to begin **protecting** their country.\n**Polin:** What happens if they aren't ready?\n**Piras:** Well, though the new armed forces may soon feel ready, their training will continue until they're made into a strong and **disciplined** force.\n\n**So'z birikmalari:** govern a country · participate in sports · support your family · discipline a soldier · confirm information · pay a debt · take a position · make an announcement · celebrate an occasion · meet an official."
+    },
+    {
+      "type": "game",
+      "game_type": "quiz_rush",
+      "pairs": [
+        {
+          "en": "nation",
+          "uz": "millat, davlat"
+        },
+        {
+          "en": "government",
+          "uz": "hukumat"
+        },
+        {
+          "en": "official",
+          "uz": "mansabdor shaxs; rasmiy"
+        },
+        {
+          "en": "commander",
+          "uz": "qo'mondon"
+        },
+        {
+          "en": "occasion",
+          "uz": "tadbir, alohida kun"
+        },
+        {
+          "en": "announcement",
+          "uz": "e'lon, xabar"
+        },
+        {
+          "en": "debt",
+          "uz": "qarz"
+        },
+        {
+          "en": "position",
+          "uz": "lavozim; nuqtai nazar"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: We're studying tag questions, aren't we?\n\n**Tag question** (savol-quyruq) — gapning oxiriga qo'shiladigan qisqa savol. U tasdiqni so'rash yoki suhbatdoshning fikrini bilish uchun ishlatiladi.\n\n**Tom:** You're going to watch the Air Force game tonight, **aren't you**?\n**Kyle:** Yes, I am. It starts at 7:30, **doesn't it**?\n**Tom:** No, I think it starts at 7:00. Our guys haven't lost yet this year, **have they**?\n**Kyle:** No, they haven't. But they're playing Army tonight, and Army hasn't lost yet either.\n**Tom:** I guess this game won't be an easy win for Air Force then, **will it**?\n**Kyle:** No, it won't, but that means it should be a good game.\n\n**Asosiy qoida:**\n\n- Tasdiq gapdan keyin **inkor** quyruq keladi: *You're going to watch the game, aren't you?*\n- Inkor gapdan keyin **tasdiq** quyruq keladi: *This game won't be an easy win, will it?*\n- *none, never, nothing, no* kabi inkor so'zli gaplardan keyin ham **tasdiq** quyruq keladi: *Al never came, did he? Nothing is missing, is it?*\n\n**Qaysi fe'l quyruqqa tushadi:**\n\n1. Gapda BE fe'li bo'lsa, quyruqda ham **BE** bo'ladi: *You aren't ready to leave yet, are you?*\n2. Modal fe'l bo'lsa, quyruqda ham **modal**: *I should get a hair cut, shouldn't I?*\n3. Perfect zamon bo'lsa, quyruqda **HAVE**: *She hasn't been to Paris, has she?*\n4. Gapda *I am* bo'lsa, quyruq **aren't I**: *I'm supposed to get there early tomorrow, aren't I?*\n5. Boshqa fe'llar bo'lsa, quyruqda **DO**: *Bob and Katie have three children, don't they?*"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Tag questions — subjects and intonation\n\nQuyruqdagi ega har doim **olmosh** bo'ladi. E'tibor bering:\n\n- *these / those* → **they**: Those are funny movies, **aren't they**?\n- shaxs ismi → **he or she**: Mr. Sanders is here today, **isn't he**?\n- *there* → **there**: There aren't enough chairs for everyone, **are there**?\n- *this / that* → **it**: This coat isn't big enough, **is it**?\n- *nobody / no one* → **they**: Nobody saw Marsha, **did they**?\n\n**Mashq — quyruqni yozing:**\n\n1. Today isn't Friday, **is it**?\n2. Soldiers can't wear their hats indoors, **can they**?\n3. The Smiths have a beautiful house, **don't they**?\n4. That storm last night made a lot of noise, **didn't it**?\n5. There are ten students in your class, **aren't there**?\n6. You've never been to Paris, **have you**?\n\n**Intonatsiya:** javobga ishonchingiz komil bo'lsa — ohang **pasayadi** (falling); ishonchingiz komil bo'lmasa — ohang **ko'tariladi** (rising).\n\n**Jane:** It's cold in this office, isn't it?\n**Sara:** Yes, it is. I'm freezing. It was pretty cold outside this morning, wasn't it?\n**Jane:** Yes, it was. The weather report said that it would be nicer this weekend.\n**Sara:** I hope so. You're not going to Houston again this weekend, are you?\n**Jane:** No, I'm not. I'm just going to relax at home. But you'll be traveling somewhere next week, won't you?\n**Sara:** Yes, I will. We've got a big meeting in Dallas.\n\n**Javoblarga e'tibor bering:** Christmas isn't on December 26th, is it? — *No, it isn't.* · I need to stop at red traffic lights, don't I? — *Yes, you do.* · Children can learn two languages, can't they? — *Yes, they can.*"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {
+          "en": "confirm",
+          "uz": "tasdiqlamoq"
+        },
+        {
+          "en": "precede",
+          "uz": "oldin kelmoq"
+        },
+        {
+          "en": "participate",
+          "uz": "qatnashmoq"
+        },
+        {
+          "en": "indicate",
+          "uz": "ko'rsatmoq, bildirmoq"
+        },
+        {
+          "en": "mandatory",
+          "uz": "majburiy"
+        },
+        {
+          "en": "discipline",
+          "uz": "intizom"
+        },
+        {
+          "en": "anthem",
+          "uz": "madhiya"
+        },
+        {
+          "en": "symbol",
+          "uz": "ramz"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Senior NCOs and warrant officers\n\nHar bir paragrafni o'qing, so'ng sherigingizga uning qisqacha mazmunini og'zaki aytib bering (*oral summary*).\n\n### 1. The Top Three\n\n**Senior NCOs**, or senior noncommissioned officers, are the three highest enlisted pay grades — **E-7, E-8, and E-9** — in the US armed forces. To be promoted to E-7, NCOs must have at least 13 years of experience, training, and education. The names of the ranks are different in each military service, but all senior NCOs have similar jobs. Senior NCOs are responsible for training and supervising enlisted personnel; taking care of unit equipment, barracks, and work areas; and advising the chain of command about enlisted matters and problems. Commissioned officers rely on senior NCOs, who are known as the \"backbone of the military,\" to perform many important duties.\n\n### 2. Between NCO and Officer\n\n**Warrant officer** is a rank in all the US armed services except the Air Force. The warrant officer grades, **W-1 to W-5**, are subordinate to commissioned officers, but above NCOs. When other service members talk to warrant officers, they usually call them *Mr.* or *Ms.* followed by their last name. Warrant officers receive the same respect and courtesy as other commissioned officers. All warrant officers except Army pilots must spend several years in the enlisted ranks before they can become warrants. Unlike commissioned officers, warrant officers stay in the same job field, gaining more and more experience and education until they become highly advanced managers, instructors, advisors, and technical specialists."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Senior NCO and warrant officer ranks\n\nBir xil daraja (*pay grade*) har bir qo'shin turida boshqacha nomlanadi. Quyidagi ro'yxatni yod oling.\n\n**E-9**\n\n- Army: **sergeant major** (SGM)\n- Air Force: **chief master sergeant** (CMSgt)\n- Marine Corps: **sergeant major** (SgtMaj)\n- Navy: **master chief petty officer** (MCPO)\n\n**E-8**\n\n- Army: **master sergeant** (MSG)\n- Air Force: **senior master sergeant** (SMSgt)\n- Marine Corps: **master sergeant** (MSgt)\n- Navy: **senior chief petty officer** (SCPO)\n\n**E-7**\n\n- Army: **sergeant first class** (SFC)\n- Air Force: **master sergeant** (MSgt)\n- Marine Corps: **gunnery sergeant** (GySgt)\n- Navy: **chief petty officer** (CPO)\n\n**Warrant officers (W-1 – W-5)**\n\n- W-5: chief warrant officer 5 — Army **CW5**, Marine Corps and Navy **CWO-5**\n- W-4: chief warrant officer 4 — Army **CW4**, Marine Corps and Navy **CWO-4**\n- W-3: chief warrant officer 3 — Army **CW3**, Marine Corps and Navy **CWO-3**\n- W-2: chief warrant officer 2 — Army **CW2**, Marine Corps and Navy **CWO-2**\n- W-1: warrant officer 1 — Army **WO1**, Marine Corps **WO-1**; the Navy has none at this grade\n\nDiqqat: **first sergeant** — unit ichidagi alohida vazifa; u askarlarning har qanday muammosi bilan shug'ullanadi, eng yangi askardan tortib qo'mondongacha hamma bilan gaplashadi va nishonida olmos (*diamond*) bo'ladi. Uni \"top\" yoki \"first shirt\" deb chaqirishadi."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Saluting the flag\n\nBayroq — millatning ramzi. Bu matnda amerikaliklarning bayroqqa hurmat ko'rsatish odatlari tasvirlangan.\n\nThe US **flag** is a **symbol** of the **nation** and everything that Americans believe in. US flags are **flown** outside schools, office buildings, on military bases, and often outside homes. Americans observe many customs and courtesies to show their respect for the flag. In the military, this respect is shown by **saluting**.\n\nWhen the US flag passes during a **parade**, all members of the military who are in uniform must salute. They come to attention and begin to salute when the flag is six steps away. The salute is then held until the flag is six steps past. The US flag always has the **position** of honor in parades. It **precedes** other flags like state or military flags, or it is carried to the right of them. When flags of different nations are **displayed** or carried together, international law requires the flags to be the same size and flown at the same height. Also, each flag must be displayed on its own flag pole.\n\nThe flag should also be saluted when the US **anthem** is sung or played. This national song is usually played on special **occasions**; for example, **official** promotion or retirement ceremonies or sports games. When the music of the national anthem begins, military members who are in uniform come to attention, face the flag, and salute. Civilians or service members not in uniform show respect for the flag in a different way: they place their right hand over their **heart**. If a civilian is wearing a hat, the hat is removed and held in the right hand over the heart.\n\nAnother important occasion when the flag is saluted is during **retreat**. This is a daily ceremony that is performed on military installations at the end of the official duty day. *Retreat* is also the name of the bugle call that begins the ceremony. The call signals that everyone should stop what they are doing, face the flag, and come to attention. When it ends, the national anthem, *The Star-Spangled Banner*, or another bugle call, *To the Colors*, begins. All military members salute until the anthem or call is finished. At the same time, the flag is lowered and folded into a triangle.\n\n**True or false?**\n\n1. An example of a national symbol is a flag. — **True**\n2. Retreat indicates the beginning of the duty day. — **False** (it is at the end of the duty day)\n3. In an American parade, the US flag should come after other flags. — **False** (it precedes them)\n4. Civilians should put their right hand over their heart when they hear the national anthem. — **True**"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Showing contrast — although, though, even though\n\n**although**, **though** va **even though** — \"garchi, bo'lsa ham\" ma'nosini beruvchi zidlov bog'lovchilari. Ular ma'lumot beruvchi gapga (*information clause*) qo'shiladi, ikkinchi gap esa \"kutilmagan fakt\" bo'ladi.\n\n- **Although / Though / Even though** the sign says *No Parking*, Dave parked next to it.\n- Gaplarning o'rnini almashtirsa ham bo'ladi, u holda vergul qo'yilmaydi: *Dave parked next to the sign even though it says No Parking.*\n\n**because yoki although/though? — to'g'risini tanlang:**\n\n1. **Though** the sun is shining, I feel very cold.\n2. **Because** the sun is shining, I'm enjoying the weather.\n3. Justin stopped for gas **because** the gas tank was empty.\n4. **Although** the gas tank was almost empty, Justin didn't stop to fill up.\n5. Amn Parker didn't go to the doctor **even though** he had a high fever.\n6. **Because** Amn Parker had a high fever, he went to the doctor.\n7. **Even though** I used to enjoy cooking, I don't anymore.\n\n**Gaplarni to'ldiring:**\n\n- Mr. Jeffries isn't very happy **even though he's the richest man in town**.\n- **Though my new job doesn't pay very well**, I really like it.\n- Jim went swimming in the lake **although it was snowing**.\n- **Although Dora said she'd never speak to me again**, she called me today.\n- **Even though I'm already full**, I'll have another slice of your delicious cake.\n- The soldiers aren't tired **although they didn't get any sleep last night**."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Shorten embedded questions to infinitive phrases\n\n*should*, *could* yoki *can* bilan kelgan ichki savol gaplarni (*embedded questions*) **to-infinitive** ibora bilan qisqartirish mumkin. Ma'no o'zgarmaydi, gap qisqaroq bo'ladi.\n\n- I don't know where I should report. → I can show you **where to report**.\n- I don't know what I should do. → **what to do**\n- when we can leave → **when to leave**\n- how I could fix it → **how to fix it**\n- who/whom we could ask → **who/whom to ask**\n- which bus I can take → **which bus to take**\n- whose plan we should follow → **whose plan to follow**\n\nBoshqa so'roq so'zlarni ham ishlatish mumkin (*where, how much, how many*), lekin **why** bilan to-infinitive ibora **tuzilmaydi**.\n\n**Qayta yozing:**\n\n1. She was wondering which job offer she should accept. → She was wondering **which job offer to accept**.\n2. Do you know how we can fix this leak? → Do you know **how to fix this leak**?\n3. I wonder where I can find good food in this town. → I wonder **where to find good food** in this town.\n4. Does he have any idea what he could do to get promoted? → Does he have any idea **what to do** to get promoted?\n5. We don't know how much food we should bring to the get-together. → We don't know **how much food to bring**.\n\n**To'g'ri variantni tanlang:**\n\n- I don't know how much coffee **I should make**.\n- Gary forgot which person **he should call**.\n- Do you know how **to fix** this appliance?\n- Can you tell me who **to speak** to about this problem?"
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "The flag is a symbol of the nation.",
+        "He's a good teacher, isn't he?",
+        "I don't know which bus to take.",
+        "Civilians place their hand over their heart.",
+        "Even though he was sick, he went to work.",
+        "Officials from six nations attended the meeting."
+      ]
+    },
+    {
+      "type": "writing",
+      "prompt": "Read the paragraph \"A Special NCO\" and outline it with a visual map: circle the topic, underline the main idea sentence, and write three supporting details with examples. \"The first sergeant is one of the most important NCOs in the US military. First, he must be able to help enlisted personnel with any problem they have, including medical emergencies and family problems. Another reason is that he talks to everybody from the newest soldier to the unit commander. Finally, the first sergeant has a special insignia and name that show his special position: he wears a diamond on his insignia, and he is called 'top' or 'first shirt.'\" Matnning asosiy fikri, uchta yordamchi detali va misollarini sxema shaklida yozing. Keyin matnni o'z so'zlaringiz bilan qayta yozing (paraphrase) — 4-6 gap."
+    },
+    {
+      "type": "speaking",
+      "prompt": "In pairs, ask and answer questions about American flag customs and about your own country. Use tag questions in at least three of your questions. Questions: What does a civilian do when the flag passes? What do soldiers do when the national anthem is played? In your country, is there a day that honors the flag? Do people fly the flag at home? Are there any symbols on the flag, and what do they mean? Sherigingiz bilan bayroq odatlari haqida savol-javob qiling; kamida uchta savolda tag question ishlating.",
+      "reference": "A: What does a civilian do when the flag passes in a parade? — B: He takes off his hat and places his right hand over his heart. A: And soldiers in uniform salute, don't they? — B: Yes, they do. They come to attention when the flag is six steps away, and they hold the salute until it is six steps past. A: In my country there's a day that honors the flag, and people fly the flag at home too. There are symbols on our flag: the stars and the moon are symbols of peace. Retreat is performed at the end of the duty day, isn't it? — B: Yes, it is."
+    }
+  ],
+  "vocab": [
+    {
+      "term": "nation",
+      "translation": "millat, davlat",
+      "transcription": "/ˈneɪʃn/",
+      "example": "We hope that this new nation can join NATO in the near future."
+    },
+    {
+      "term": "international",
+      "translation": "xalqaro",
+      "transcription": "/ˌɪntərˈnæʃnəl/",
+      "example": "Officials from NATO countries will gather for an international luncheon."
+    },
+    {
+      "term": "government",
+      "translation": "hukumat",
+      "transcription": "/ˈɡʌvərnmənt/",
+      "example": "It will be the first formal meeting between NATO and the government of Freelandia."
+    },
+    {
+      "term": "official",
+      "translation": "mansabdor shaxs; rasmiy",
+      "transcription": "/əˈfɪʃl/",
+      "example": "He'll meet with officials from the European Union in Brussels."
+    },
+    {
+      "term": "commander",
+      "translation": "qo'mondon",
+      "transcription": "/kəˈmændər/",
+      "example": "Col White is the commander of the base."
+    },
+    {
+      "term": "occasion",
+      "translation": "tadbir, alohida payt",
+      "transcription": "/əˈkeɪʒn/",
+      "example": "This visit will be a very special occasion."
+    },
+    {
+      "term": "gather",
+      "translation": "to'planmoq, yig'ilmoq",
+      "transcription": "/ˈɡæðər/",
+      "example": "Officials from NATO countries will gather for a luncheon on Wednesday."
+    },
+    {
+      "term": "announcement",
+      "translation": "e'lon, xabar",
+      "transcription": "/əˈnaʊnsmənt/",
+      "example": "We expect that an announcement tomorrow will confirm this information."
+    },
+    {
+      "term": "confirm",
+      "translation": "tasdiqlamoq",
+      "transcription": "/kənˈfɜːrm/",
+      "example": "If something is confirmed, you know it's certain or true."
+    },
+    {
+      "term": "precede",
+      "translation": "oldin kelmoq, oldinda bormoq",
+      "transcription": "/prɪˈsiːd/",
+      "example": "The US flag precedes other flags in a parade."
+    },
+    {
+      "term": "participate",
+      "translation": "qatnashmoq",
+      "transcription": "/pɑːrˈtɪsɪpeɪt/",
+      "example": "All students should participate in classroom discussions."
+    },
+    {
+      "term": "indicate",
+      "translation": "ko'rsatmoq, bildirmoq",
+      "transcription": "/ˈɪndɪkeɪt/",
+      "example": "This change in temperature indicates that winter will soon begin."
+    },
+    {
+      "term": "position",
+      "translation": "lavozim; nuqtai nazar; o'rin",
+      "transcription": "/pəˈzɪʃn/",
+      "example": "The US flag always has the position of honor in parades."
+    },
+    {
+      "term": "debt",
+      "translation": "qarz",
+      "transcription": "/det/",
+      "example": "We are planning to work with officials to reduce this debt."
+    },
+    {
+      "term": "discipline",
+      "translation": "intizom; tartibga o'rgatmoq",
+      "transcription": "/ˈdɪsəplɪn/",
+      "example": "It is mandatory for the soldiers to learn discipline first."
+    },
+    {
+      "term": "mandatory",
+      "translation": "majburiy",
+      "transcription": "/ˈmændətɔːri/",
+      "example": "Col Jones said the meeting was mandatory. We all have to go."
+    },
+    {
+      "term": "formal",
+      "translation": "rasmiy, tantanali",
+      "transcription": "/ˈfɔːrml/",
+      "example": "If you attend a wedding, it's a good idea to wear formal clothes."
+    },
+    {
+      "term": "informal",
+      "translation": "norasmiy, oddiy",
+      "transcription": "/ɪnˈfɔːrml/",
+      "example": "The party is informal, so you don't need a tie."
+    },
+    {
+      "term": "symbol",
+      "translation": "ramz, belgi",
+      "transcription": "/ˈsɪmbl/",
+      "example": "The US flag is a symbol of the nation."
+    },
+    {
+      "term": "anthem",
+      "translation": "madhiya",
+      "transcription": "/ˈænθəm/",
+      "example": "Before a sports event, a special person will sing the national anthem."
+    }
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Complete the tag question: You're going to watch the Air Force game tonight, ___?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "aren't you"
+          },
+          {
+            "id": "b",
+            "text": "are you"
+          },
+          {
+            "id": "c",
+            "text": "don't you"
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Tasdiq gapdan keyin inkor quyruq keladi; gapda BE fe'li (are) bo'lgani uchun quyruqda ham BE ishlatiladi.",
+      "topic_tag": "tag-questions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Write the tag for this negative sentence.",
+      "payload": {
+        "text_template": "Soldiers can't wear their hats indoors, ___ ___?",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "can"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "they"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Inkor gapdan keyin tasdiq quyruq: modal fe'l can qaytariladi, ega esa olmoshga aylanadi (soldiers → they).",
+      "topic_tag": "tag-questions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Retreat is a daily ceremony that is performed at the end of the official duty day.",
+      "payload": {
+        "answer": true
+      },
+      "points": 1,
+      "explanation": "Matnda: \"Retreat ... is performed on military installations at the end of the official duty day.\"",
+      "topic_tag": "flag-customs"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What does a civilian do when the national anthem is played?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "He places his right hand over his heart."
+          },
+          {
+            "id": "b",
+            "text": "He salutes with his right hand at his forehead."
+          },
+          {
+            "id": "c",
+            "text": "He lowers and folds the flag into a triangle."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "Formadagi harbiylar salom beradi; fuqarolar va formada bo'lmaganlar o'ng qo'lini yuragiga qo'yadi.",
+      "topic_tag": "flag-customs"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each pay grade with the correct Air Force rank.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "E-9 (Air Force)",
+            "right": "chief master sergeant"
+          },
+          {
+            "left": "E-8 (Air Force)",
+            "right": "senior master sergeant"
+          },
+          {
+            "left": "E-7 (Air Force)",
+            "right": "master sergeant"
+          },
+          {
+            "left": "E-7 (Navy)",
+            "right": "chief petty officer"
+          },
+          {
+            "left": "E-7 (Marine Corps)",
+            "right": "gunnery sergeant"
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "Bir xil daraja har bir qo'shin turida boshqacha ataladi; E-7 Air Force'da master sergeant, Navy'da chief petty officer, Marine Corps'da gunnery sergeant.",
+      "topic_tag": "military-ranks"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a sentence with a contrast conjunction.",
+      "payload": {
+        "items": [
+          {
+            "id": "w1",
+            "text": "Even"
+          },
+          {
+            "id": "w2",
+            "text": "though"
+          },
+          {
+            "id": "w3",
+            "text": "he"
+          },
+          {
+            "id": "w4",
+            "text": "had"
+          },
+          {
+            "id": "w5",
+            "text": "a"
+          },
+          {
+            "id": "w6",
+            "text": "fever,"
+          },
+          {
+            "id": "w7",
+            "text": "he"
+          },
+          {
+            "id": "w8",
+            "text": "worked"
+          }
+        ],
+        "correct_order": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "w8"
+        ]
+      },
+      "points": 1,
+      "explanation": "Zidlov bog'lovchisi (even though) ma'lumot beruvchi gap bilan turadi; \"kutilmagan fakt\" ikkinchi qismda keladi.",
+      "topic_tag": "contrast-conjunctions"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Shorten the embedded question to a to-infinitive phrase.",
+      "payload": {
+        "text_template": "I don't know which bus ___ ___.",
+        "blanks": [
+          {
+            "id": 1,
+            "accepted": [
+              "to"
+            ],
+            "case_sensitive": false
+          },
+          {
+            "id": 2,
+            "accepted": [
+              "take"
+            ],
+            "case_sensitive": false
+          }
+        ]
+      },
+      "points": 1,
+      "explanation": "which bus I can take → which bus to take. should/could/can bilan kelgan ichki savolni to-infinitive bilan qisqartiramiz.",
+      "topic_tag": "infinitive-phrases"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Choose the sentence with the correct meaning of *precede*.",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "A wedding ceremony precedes the reception."
+          },
+          {
+            "id": "b",
+            "text": "A wedding ceremony precedes for three hours."
+          },
+          {
+            "id": "c",
+            "text": "A wedding ceremony precedes with the guests."
+          }
+        ],
+        "correct_option_ids": [
+          "a"
+        ]
+      },
+      "points": 1,
+      "explanation": "precede — biror narsadan oldin kelmoq. To'y marosimi ziyofatdan oldin bo'ladi.",
+      "topic_tag": "vocabulary"
+    }
+  ]
+}

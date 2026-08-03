@@ -1,0 +1,226 @@
+{
+  "book": 23,
+  "lesson": 5,
+  "title": "Review",
+  "title_uz": "Takrorlash",
+  "skill": "mixed",
+  "is_checkpoint": true,
+  "xp_reward": 25,
+  "pass_threshold": 70,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Review - Book 23\n\nBu takroriy darsda 23-kitobning to'rt darsi bo'yicha o'rgangan hamma narsangizni bir joyga yig'asiz:\n\n1. **Topics in science** - modda va uning holatlari, atom va molekula, atmosfera, barometr.\n2. **First aid** - shok va qon ketishini davolash, vaqt bog'lovchilari, gerund + ot birikmalari, buyruq mayli.\n3. **Using maps** - kompas, orientirlash, *-ern/-ward*, o'rin va yo'nalish predloglari, bilvosita nutq.\n4. **Infantry and Field Artillery** - piyoda qo'shin va artilleriya, *should / ought to*, *-ance/-ence*, daraja ravishlari.\n\n### Find a person who ... (sifatdoshlar takrori)\nSinfdoshlaringizdan so'rang va \"ha\" degan odamning ismini yozing. Har bir savolda sifat vazifasidagi sifatdoshga e'tibor bering.\n\n- has seen a **falling** star\n- is an **expert** marksman\n- has ever held a **crying** baby\n- has bought a **used** car\n- is a **skilled** carpenter\n- has eaten **grilled** fish\n- has been to a **wrestling** match\n- likes to watch **cooking** shows\n- has had a serious **infection**\n- has ever hit a **parked** car\n- has been the **victim** of a crime\n- has gotten three or more **speeding** tickets\n\n*Have you ever jumped out of a **moving** car?*"
+    },
+    {
+      "type": "text",
+      "md": "## Review 1: Topics in science\n\n### True or false?\n1. Matter is anything that takes up space. - **True**\n2. Oxygen is a solid. - **False** (it's a gas)\n3. A phase is similar to an object you aim at. - **False** (a *target* is what you aim at; a *phase* is a step or stage)\n4. The atmosphere surrounds the earth. - **True**\n5. Water is made up of only one atom. - **False** (a water molecule has two hydrogen atoms and one oxygen atom)\n6. If something is immediate, it's going to happen later on. - **False** (it happens right now)\n7. All particles are gas. - **True/False?** - **False** (particles are the tiny parts of any matter)\n\n### Answer the questions\n1. **What are the three states of matter?** - Solids, liquids, and gases.\n2. **Name three cities that are at sea level.** - For example: New York, Amsterdam, Alexandria.\n3. **List three things you can crush.** - Ice, a can, a piece of paper.\n4. **What's the difference between a vein and an artery?** - Both are blood vessels; bleeding from an artery is much more dangerous.\n5. **What is the main purpose of a barometer?** - It measures atmospheric pressure, so it helps forecast the weather and show altitude.\n\n### Vocabulary in sentences\n*consist of - expand - occupy - layer - state - carry out - infection*\n\n- Water **consists of** hydrogen and oxygen.\n- Metal **expands** when it gets hot.\n- Two families **occupy** that small house.\n- The cake has three **layers** of chocolate.\n- Ice is the solid **state** of water.\n- All service members must **carry out** the mission of their unit.\n- Clean the wound to prevent an **infection**.\n\n**Izoh:** Ilmiy matnlarda ko'p uchraydigan fe'llar: *consist of* (...dan iborat bo'lmoq), *be composed of* (tarkib topmoq), *convert* (aylantirmoq), *occupy* (egallamoq)."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "molecule", "uz": "molekula"},
+        {"en": "barometer", "uz": "barometr"},
+        {"en": "sequence", "uz": "ketma-ketlik"},
+        {"en": "victim", "uz": "jabrlanuvchi"},
+        {"en": "destination", "uz": "manzil"},
+        {"en": "infantry", "uz": "piyoda qo'shin"},
+        {"en": "artillery", "uz": "artilleriya"},
+        {"en": "accuracy", "uz": "aniqlik"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 2: First aid and opposites\n\n### Words and their opposites\n- forward - **backward**\n- to start - **to stop**\n- elementary - **advanced**\n- to expose - **to hide**\n- to inhale - **to exhale**\n- to restrict - **to allow**\n- unconscious - **awake**\n- to elevate - **to lower**\n- beneath - **above**\n\n### Circle the word that best completes each sentence\n1. Don't forget to **inhale** while you're exercising.\n2. You should be very proud to have **progressed** in your studies.\n3. Did you already **carry out** the orders you were given?\n4. We were so tired after the long walk that we **collapsed** on the sofa and fell asleep.\n5. We have a **series** of books that we must read in order to graduate.\n6. Alcohol **evaporates** more quickly than water.\n7. After many failed attempts at baking the birthday cake, she **gave up** and went to the store to buy one.\n\n### Phrasal verbs\n*giving out - carry out - gone over - give up - run short of - carry on*\n\n1. Are you prepared to **carry out** first aid if necessary?\n2. Do you know that they are **giving out** free tickets to the game tonight?\n3. Did the Major tell us to **carry on**?\n4. Have you **gone over** the rules to the game?\n5. Why did you **give up**? The game wasn't over yet!\n6. We started to **run short of** water on the second day of the exercise.\n\n### Match the two parts\n1. Even though Mike was skilled enough to get the job, **someone else with more experience was hired**.\n2. I've made a lot of progress in my exercise routine because **a month ago I could only run half a mile, but now I can run five!**\n3. The collision was so severe **that the mechanic was not able to repair his car**.\n4. My foot hurt a lot but **I didn't know it was fractured until I got to the hospital**.\n5. Whenever I hear that song, **I am always reminded of our initial meeting**."
+    },
+    {
+      "type": "text",
+      "md": "## Review 3: Using maps\n\n### Complete with -ern or -ward\n1. Boston is in the Northeast of the US. It's a **northeastern** city.\n2. The plane is flying to the north. It's flying **northward**.\n3. I really enjoy the flavor of the food from the Southwest. **Southwestern** food is delicious.\n4. Be careful! That car in front of us is not going forward. It's coming back towards us. It's rolling **backward**.\n5. The storm clouds have changed their direction to the east. They're moving **eastward**.\n6. Seattle is in the Northwest of the US. It's one of the **northwestern** states.\n7. The travel agent spoke about famous museums in the South. He said a tour of **southern** museums would take several weeks.\n\n### Prepositions of place - describe the room\nSherigingiz ko'rmayotgan rasmni tasvirlab bering, u esa chizsin. O'rin predloglaridan foydalaning: *on, under, beside, between, behind, in front of, next to, on top of, beneath, opposite*.\n\n- The blue book is **on** the desk, **under** the papers.\n- The teacher's scarf is **under** the table, **beside** the shoe.\n\n### Giving directions with the imperative\n1. **What should I do to the wound?** - Clean it and put a bandage on it.\n2. **Which route is the best?** - Take the northward one.\n3. **All the kids are screaming.** - Tell them to be quiet!\n4. **Which pen should I use?** - Use the black one, please.\n5. **Where should I hide Mike's present?** - Put it under the bed. He'll never find it there.\n\n**Izoh:** Buyruq mayli fe'lning asosiy shakli bilan yasaladi va ega (*you*) aytilmaydi: *Take the northward one. Put it under the bed.*"
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "exhale", "uz": "nafas chiqarmoq"},
+        {"en": "elevate", "uz": "ko'tarmoq"},
+        {"en": "converge", "uz": "birlashmoq"},
+        {"en": "marksman", "uz": "mergan"},
+        {"en": "previous", "uz": "oldingi"},
+        {"en": "unconscious", "uz": "hushsiz"},
+        {"en": "satisfactory", "uz": "qoniqarli"},
+        {"en": "interfere", "uz": "xalaqit bermoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Review 4: Infantry, artillery and word forms\n\n### Rewrite each sentence using the adverb of degree\n1. I'm sorry I missed your wedding. (awfully) - *I'm **awfully** sorry I missed your wedding.*\n2. They carried out the orders quickly. (very) - *They carried out the orders **very** quickly.*\n3. The student made good progress during the course. (fairly) - *The student made **fairly** good progress during the course.*\n4. His hands were steady when he was applying first aid. (extremely) - *His hands were **extremely** steady when he was applying first aid.*\n5. The marksmen look tired. (quite) - *The marksmen look **quite** tired.*\n6. I was bored during the first aid demonstration. (somewhat) - *I was **somewhat** bored during the first aid demonstration.*\n7. It's a complicated procedure to replace an engine. (rather) - *It's a **rather** complicated procedure to replace an engine.*\n\n### Add -ance / -ence to the verbs in italics\n1. Joe was *accepted* into the best university in the country. He received his **acceptance** letter yesterday.\n2. After the collision, a woman offered to *assist* the victims. Her **assistance** helped save their lives.\n3. Playing sports *interferes* with Paul's grades. This negative **interference** must be dealt with promptly.\n4. I *attended* the first aid training. My supervisor told me **attendance** was mandatory.\n5. I don't understand how you can *tolerate* all this noise. Your level of **tolerance** must be higher than mine.\n6. John asked which ice cream flavor I *preferred*. I told him I like all flavors, so I don't really have a **preference**.\n\n### Expectations with should and ought to\n1. **Did you expect the grade that you got on the quiz?** - I should have gotten a better grade with all the studying I did.\n2. **When will Mary return the books?** - She ought to bring them back today.\n3. **Were you surprised when Mike didn't hit the target?** - Yes, I thought he would have done better.\n4. **Do you think your brother is home by now?** - Yes, he should have been home an hour ago.\n5. **When do you expect to start the artillery training?** - I should start in a week or two.\n6. **When will you know if you'll be able to go on vacation in June?** - I think I ought to know by the end of this week."
+    },
+    {
+      "type": "text",
+      "md": "## Review 5: Reported speech with the present perfect progressive\n\n### The rule\nBilvosita nutqda *have/has been doing* -> *had been doing* ga aylanadi; olmoshlar va vaqt ko'rsatkichlari ham mos ravishda o'zgaradi.\n\n**Mike:** Brad has been saying that he would get us all tickets to see the game.\n**Renee:** What did Mike say?\n**You:** He said that Brad **had been saying** he'd get us all tickets to see the game.\n\n### Complete the sentences\n1. **Captain Black:** \"You have been doing a good job.\" - Captain Black told the men that they **had been doing** a good job.\n2. **Lt Barr:** \"The men have been folding the papers for the last hour.\" - Lt Barr told me that the men **had been folding** the papers for the last hour.\n3. **Mr. Jones:** \"The salesman has been demonstrating the use of the computer.\" - Mr. Jones said that the salesman **had been demonstrating** the use of the computer.\n4. **Henry:** \"Have the police been investigating the collision?\" - He asked **if the police had been investigating** the collision.\n5. **Lt Rosas:** \"How have they been transporting the artillery?\" - Lt Rosas asked the sergeant **how they had been transporting** the artillery.\n6. **The architect:** \"Who's been inspecting the building materials?\" - The architect asked the engineer **who had been inspecting** the building materials.\n\n**Izoh:** So'roq gapni bilvosita yetkazganda so'z tartibi oddiy gapdek bo'ladi va *do/does/did* yordamchi fe'li tushib qoladi. Yes/no savol uchun *if* yoki *whether* qo'shiladi."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "matter", "uz": "modda"},
+        {"en": "atmosphere", "uz": "atmosfera"},
+        {"en": "fracture", "uz": "suyak sinishi"},
+        {"en": "bandage", "uz": "bint"},
+        {"en": "route", "uz": "marshrut"},
+        {"en": "intersect", "uz": "kesishmoq"},
+        {"en": "target", "uz": "nishon"},
+        {"en": "skilled", "uz": "malakali"},
+        {"en": "give up", "uz": "voz kechmoq"},
+        {"en": "aware", "uz": "xabardor"}
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "Speaking review: Discuss these questions with a partner, using full sentences and the vocabulary of Book 23. 1. How much progress have you made in learning English in the last month? 2. What is something that you are skilled at? 3. Do you think that life exists on other planets? 4. Have you ever been the victim of a crime? 5. Have you ever traveled a long distance by means of a boat or ship? 6. What safety measures do you take when you drive? 7. List, in sequence, all the things you did last weekend. Javoblaringizda daraja ravishlari (*quite, awfully, somewhat, extremely*) va vaqt bog'lovchilaridan (*first, then, after that, as soon as*) foydalaning.",
+      "reference": "I've made quite good progress in English this month. First of all, I studied new vocabulary every evening, and after that I watched a short film in English without subtitles. I'm fairly skilled at repairing cars, so I always evaluate the condition of my car before a long trip. I take several safety measures when I drive: I check the tires, I fasten my seat belt, and I never use my phone. I've never been the victim of a crime, but I once traveled a long distance by means of a ship, and it was an extremely interesting experience."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Are computers bad?\n\nMatnni o'qing, har bir xatboshining asosiy fikrini toping va bog'lovchi so'zlarga e'tibor bering.\n\nEven though technological advances have made people's lives easier, there are still many concerns with regard to computers. In fact, computers have a negative effect on people's lives in three areas: the safety of the people using computers, the effects computers have on social interaction, and the lack of privacy computers can create.\n\n**First and foremost**, there are several health concerns connected with the use of computers. Sitting in front of a computer screen all day isn't healthy. People can develop pulled muscles and also strain their joints without much movement. This lack of physical activity also causes people to be less fit and to have a weaker immune system; because of this, people get sick much more frequently. **Moreover**, a person's vision decreases as computer use increases.\n\n**Besides** being unsafe for people's health, computers also cause social problems. Spending too much time in front of a computer doesn't allow for much social contact with others. Many feel they are communicating via the computer; **however**, people who are using the computer to communicate instead of speaking face-to-face are losing social skills, language skills, and common politeness. **Furthermore**, people spend so much time alone that when they are forced to be with others, for work or school related projects, they feel uncomfortable.\n\n**In addition to** health and social risks, computers also affect people's privacy. Personal records, such as home addresses and telephone numbers, have now become public knowledge. **Also**, if people decide to use online banking or to shop online, they need to be aware that their personal information may be stolen and used in a dishonest way. Identity theft has reached very high levels and is only getting worse.\n\n**In summary**, having a computer can save people time and money. **However**, in most cases, computers have caused people's quality of life to decrease.\n\n### Transition words in the text\n*first and foremost - moreover - besides - however - furthermore - in addition to - also - in summary*\n\n**Izoh:** Bog'lovchi so'zlar matn tuzilishini ko'rsatadi: qo'shimcha fikr (*moreover, furthermore*), qarama-qarshilik (*however*), xulosa (*in summary*)."
+    },
+    {
+      "type": "writing",
+      "prompt": "Writing review: Choose ONE of the two tasks. 1) Outlining a text in phrases - \"Are computers bad?\" matnini reja shaklida yozing: MAIN IDEA, so'ng I. Health concerns, II. Social problems, III. Privacy problems bo'limlari va har biri ostida A, B qisqa iboralar (to'liq gap emas). 2) Write sentences - quyidagi so'zlarning har biri bilan bittadan gap tuzing: *consist of, expand, occupy, layer, state, carry out, infection, sequence, previous, satisfactory*. Gaplaringizda 23-kitobning grammatikasidan kamida uchtasini ishlating: sifat vazifasidagi sifatdosh (*a broken window*), vaqt bog'lovchisi (*as soon as, until, since*), *should / ought to* va daraja ravishi (*quite, extremely, somewhat*)."
+    }
+  ],
+  "vocab": [
+    {"term": "matter", "translation": "modda", "transcription": "/ˈmætər/", "example": "Matter is anything that takes up space."},
+    {"term": "convert", "translation": "aylantirmoq", "transcription": "/kənˈvɜːrt/", "example": "That's vapor that's created when water converts from a liquid to a gas."},
+    {"term": "atmosphere", "translation": "atmosfera", "transcription": "/ˈætməsfɪr/", "example": "The atmosphere surrounds the earth."},
+    {"term": "barometer", "translation": "barometr", "transcription": "/bəˈrɑːmɪtər/", "example": "The main purpose of a barometer is to measure air pressure."},
+    {"term": "inhale", "translation": "nafas olmoq", "transcription": "/ɪnˈheɪl/", "example": "Don't forget to inhale while you're exercising."},
+    {"term": "exhale", "translation": "nafas chiqarmoq", "transcription": "/eksˈheɪl/", "example": "Breathe in, count to five, then exhale."},
+    {"term": "victim", "translation": "jabrlanuvchi", "transcription": "/ˈvɪktɪm/", "example": "Have you ever been the victim of a crime?"},
+    {"term": "infection", "translation": "infeksiya", "transcription": "/ɪnˈfekʃn/", "example": "He has had a serious infection."},
+    {"term": "sequence", "translation": "ketma-ketlik", "transcription": "/ˈsiːkwəns/", "example": "List, in sequence, all the things you did last weekend."},
+    {"term": "carry out", "translation": "bajarmoq", "transcription": "/ˌkæri ˈaʊt/", "example": "Did you already carry out the orders you were given?"},
+    {"term": "carry on", "translation": "davom ettirmoq", "transcription": "/ˌkæri ˈɑːn/", "example": "Did the Major tell us to carry on?"},
+    {"term": "give up", "translation": "voz kechmoq", "transcription": "/ˌɡɪv ˈʌp/", "example": "Why did you give up? The game wasn't over yet!"},
+    {"term": "run short of", "translation": "yetishmay qolmoq", "transcription": "/ˌrʌn ˈʃɔːrt əv/", "example": "We started to run short of water on the second day."},
+    {"term": "previous", "translation": "oldingi", "transcription": "/ˈpriːviəs/", "example": "What was your previous work experience?"},
+    {"term": "route", "translation": "yo'l, marshrut", "transcription": "/ruːt/", "example": "Which route is the best? Take the northward one."},
+    {"term": "marksman", "translation": "mergan", "transcription": "/ˈmɑːrksmən/", "example": "Find a person who is an expert marksman."},
+    {"term": "skilled", "translation": "malakali, mohir", "transcription": "/skɪld/", "example": "What is something that you are skilled at?"},
+    {"term": "progress", "translation": "taraqqiyot, muvaffaqiyat", "transcription": "/ˈprɑːɡres/", "example": "How much progress have you made in learning English?"},
+    {"term": "satisfactory", "translation": "qoniqarli", "transcription": "/ˌsætɪsˈfæktəri/", "example": "His shooting performance was satisfactory."},
+    {"term": "aware", "translation": "xabardor, ogoh", "transcription": "/əˈwer/", "example": "People need to be aware that their information may be stolen."}
+  ],
+  "questions": [
+    {
+      "type": "true_false",
+      "prompt": "Matter is anything that takes up space.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "To'g'ri. Modda og'irlikka ega va bo'shliqni egallaydi; u egallagan bo'shliq hajm (*volume*) deb ataladi.",
+      "topic_tag": "science_review"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "What is the main purpose of a barometer?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "to measure atmospheric pressure"},
+          {"id": "b", "text": "to measure the volume of a solid"},
+          {"id": "c", "text": "to show the direction of north"},
+          {"id": "d", "text": "to measure body temperature"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Barometr havo bosimini o'lchaydi; shuning uchun u ob-havoni bashorat qilishda va balandlikni aniqlashda ishlatiladi. Shimolni kompas ko'rsatadi.",
+      "topic_tag": "science_review"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with the correct -ern or -ward form (north).",
+      "payload": {
+        "text_template": "The plane is flying to the north. It's flying ___.",
+        "blanks": [{"id": 1, "accepted": ["northward", "northwards"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Harakat yo'nalishi uchun *-ward(s)* qo'shimchasi ishlatiladi: *northward*. Joyni bildirish uchun esa *northern* bo'lardi.",
+      "topic_tag": "ern_ward"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "forward", "right": "backward"},
+          {"left": "to inhale", "right": "to exhale"},
+          {"left": "elementary", "right": "advanced"},
+          {"left": "to elevate", "right": "to lower"},
+          {"left": "beneath", "right": "above"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bu juftliklar 23-kitobning to'rt darsidagi asosiy so'zlar va ularning teskari ma'nolaridir.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a reported sentence.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "Captain Black"},
+          {"id": "w2", "text": "told the men"},
+          {"id": "w3", "text": "that they"},
+          {"id": "w4", "text": "had been doing"},
+          {"id": "w5", "text": "a good job"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5"]
+      },
+      "points": 1,
+      "explanation": "\"You have been doing a good job\" bilvosita nutqda *had been doing* shakliga o'tadi va so'z tartibi oddiy gapdek qoladi.",
+      "topic_tag": "reported_speech"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "We were so tired after the long walk that we ___ on the sofa and fell asleep.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "collided"},
+          {"id": "b", "text": "collapsed"},
+          {"id": "c", "text": "evaluated"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "*Collapse* - holdan toyib yiqilmoq. *Collide* - to'qnashmoq, *evaluate* - baholamoq.",
+      "topic_tag": "first_aid_review"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Add -ance or -ence to the verb in brackets (assist).",
+      "payload": {
+        "text_template": "After the collision, a woman offered to assist the victims. Her ___ helped save their lives.",
+        "blanks": [{"id": 1, "accepted": ["assistance"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "*Assist* fe'lidan *-ance* qo'shimchasi bilan *assistance* (yordam) oti yasaladi.",
+      "topic_tag": "ance_ence"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Do you think your brother is home by now? - Yes, he ___ home an hour ago.",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "should be"},
+          {"id": "b", "text": "should have been"},
+          {"id": "c", "text": "ought to be"}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "O'tgan vaqtdagi kutilma uchun *should have* + III shakl ishlatiladi: bir soat oldin uyda bo'lishi kerak edi.",
+      "topic_tag": "expectation"
+    }
+  ]
+}

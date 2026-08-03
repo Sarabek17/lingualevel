@@ -1,0 +1,240 @@
+{
+  "book": 8,
+  "lesson": 1,
+  "title": "Getting Directions",
+  "title_uz": "Yo'l so'rash va ko'rsatish",
+  "skill": "vocabulary",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Getting Directions\n\nBu darsda yo'nalishlarni (shimol, janub, sharq, g'arb) aytishni, xarita bo'yicha yo'l ko'rsatishni, harorat haqida gapirishni va *BE going to* bilan kelasi zamon yasashni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- give **directions** using a city or state map\n- talk about distance in **miles** and **kilometers**\n- read a **thermometer** in Fahrenheit and Celsius\n- talk about the future with **BE going to**\n- compare with **better / best** and **worse / worst**\n\n**Useful phrases:**\n\n- How can I get to the airport?\n- Take Highway 35 north for 15 miles.\n- Take exit 85 and turn left.\n- Go west for 4 blocks and take a right.\n- Go straight ahead for 2 blocks.\n- Go up Pine Street to Main Street and turn left.\n- Go down the street to the corner of Main and 3rd."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: In what direction is Los Angeles?\n\n**Direction** — yo'nalish. Amerikada masofa **mile** (mil) bilan o'lchanadi: 1 mile = 1.6 kilometer.\n\n**Student 1:** Are you going on a trip?\n**Student 2:** Yes, to San Antonio.\n**Student 1:** Where's that?\n**Student 2:** It's in the US.\n**Student 1:** Oh really! What part of the US is that in?\n**Student 2:** It's in the south, in the state of Texas.\n\n**Look at the map of the United States:**\n\n- North, south, east, and west are **directions**.\n- Houston is **south of** Dallas.\n- Chicago is in the north of the United States.\n- San Antonio is in the south of the United States.\n- Los Angeles (L.A.) is **west of** San Antonio.\n- L.A. is 1,403 **miles** from San Antonio. There are 1.6 **kilometers** in one mile.\n- You take a **freeway** or a **highway** going west to travel from San Antonio to L.A.\n\n**Look at the map of Texas:**\n\n- Travel between cities is much faster and easier when you use a freeway.\n- You can take Interstate Highway 35 (IH-35) north from San Antonio to Dallas.\n- IH-35 also goes through Austin.\n- To get from El Paso to Houston, drive east on IH-10 for about 12 hours.\n- To drive from Dallas to Houston, take IH-45 south for 240 miles.\n- US freeways end before you get into Mexico or Canada."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "north", "uz": "shimol"},
+        {"en": "south", "uz": "janub"},
+        {"en": "east", "uz": "sharq"},
+        {"en": "west", "uz": "g'arb"},
+        {"en": "highway", "uz": "katta yo'l, tract"},
+        {"en": "freeway", "uz": "avtomagistral"},
+        {"en": "mile", "uz": "mil (1,6 km)"},
+        {"en": "direction", "uz": "yo'nalish"},
+        {"en": "corner", "uz": "burchak"},
+        {"en": "block", "uz": "kvartal"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Finding a place in town\n\nShahar ichida joyni tushuntirishda **block** (kvartal), **corner** (ko'cha burchagi), **across the street** (ko'chaning narigi tomonida) iboralaridan foydalaniladi.\n\n- The bookstore is on the **corner** of Jefferson Avenue and 3rd Street, **across the street** from the barracks.\n- Quick Stop is on the same **block** as the bookstore.\n- From the bookstore, take Jefferson west and turn right on 1st Street. Go straight for one block to get to the Learning Center.\n- The Learning Center is at the corner of Eisenhower and 1st.\n- The library is across the street from the Learning Center. It's very large. It's on one city block.\n- The swimming pool is **between** the library and the bank on Eisenhower.\n- From the bank, go two blocks west on Eisenhower to 1st. Take a left and go one block.\n- There's a dining hall at the corner of Jefferson and 1st.\n- To get to the BX from the dining hall, go north on 1st for two blocks. Take a right on Washington Avenue and go two blocks. It's on the corner of Washington and 3rd, **next to** the commissary.\n\n**Say where things are:** The BX is next to the commissary on 3rd Street. It's across the street from the dispensary."
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Asking for and giving directions\n\nYo'l so'raganda *Excuse me* bilan boshlang. Javob berayotganda ko'chalar va burilishlarni ketma-ket, tartib bilan ayting.\n\n**Getting to the airport**\n\n**Joe:** Excuse me, Mary. Can you give me directions to the airport?\n**Mary:** Sure. Look at this map. We're in the south part of this map, on Lackland Air Force Base. There are three exits from this base. You'll want to use the exit from the base to Highway 90.\n**Joe:** Which direction do I drive on Highway 90?\n**Mary:** Drive east on the highway for about 10 miles. Then take Highway 37 north.\n**Joe:** Okay. Then what?\n**Mary:** Well, Highway 37 is also Highway 281. It changes its number on the map from 37 to 281 when you follow it north. You will drive on 281 and pass over Highway 410. After 410, you will see the exit for the airport to the right.\n**Joe:** Okay. Thank you for the directions.\n**Mary:** You're welcome.\n\n**Giving directions downtown**\n\n**Bill:** Excuse me, sir. How can I get to the Alamo from Market Square?\n**Man:** Take Commerce Street east. Go about five blocks to Alamo Street. The River Center mall is on that corner.\n**Bill:** Okay. Where do I go from there?\n**Man:** Take a left on Alamo Street. Go a block or two. You'll see the Alamo on the right.\n**Bill:** Thank you very much.\n**Man:** You're welcome.\n\n**Another way to ask:**\n\n**Bill:** Excuse me, ma'am. How do I find the Alamo from here?\n**Lady:** Go up Santa Rosa Street. Take a right on Houston and go six blocks. The Alamo's on the corner."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Houston is south of Dallas.",
+        "Drive east on the highway for ten miles.",
+        "Go straight ahead for two blocks.",
+        "The library is across the street.",
+        "Take a left on Alamo Street.",
+        "Water freezes at zero degrees Celsius."
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Measuring the temperature\n\nAmerikada harorat **Fahrenheit** (F), boshqa ko'p mamlakatlarda **Celsius** (C, centigrade) shkalasida o'lchanadi.\n\n**Joe:** It's very hot today! What's the temperature?\n**Kim:** I think it's near 100 degrees.\n**Joe:** There's a thermometer. What does it say?\n**Kim:** It's 98 degrees Fahrenheit (98F)! That's why you are hot.\n**Joe:** I don't like it, but the plants can **grow** tall in this weather.\n**Kim:** That's right. But I'll be happy when the temperature **falls** back down to the 70s.\n\n**Facts about temperature:**\n\n1. A **thermometer** tells you the temperature.\n2. The marks on a thermometer are called **degrees**.\n3. Doctors use a thermometer to take body temperature.\n4. We use 2 different scales for measuring temperature: Fahrenheit and Celsius. Celsius is also called centigrade.\n5. Water **freezes** at 32F or 0C and boils at 212F or 100C.\n6. Minus 40 degrees Fahrenheit is the same temperature as minus 40 degrees centigrade.\n7. Body temperature is usually 98.6 degrees Fahrenheit.\n8. A nice day will be sunny and 75 to 80 degrees F.\n9. This winter was cold. It fell to minus 5C. The water in the lake **froze**.\n10. In winter, the temperature in San Antonio is usually between 50 and 60 degrees F."
+    },
+    {
+      "type": "game",
+      "game_type": "crossword",
+      "pairs": [
+        {"en": "thermometer", "uz": "termometr"},
+        {"en": "temperature", "uz": "harorat"},
+        {"en": "highway", "uz": "katta yo'l"},
+        {"en": "freeway", "uz": "avtomagistral"},
+        {"en": "corner", "uz": "burchak"},
+        {"en": "kilometer", "uz": "kilometr"},
+        {"en": "north", "uz": "shimol"},
+        {"en": "exit", "uz": "chiqish yo'li"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Talking about the future with BE going to\n\nKelasi zamonni *will* bilan ham, *BE going to* bilan ham ifodalash mumkin. *BE going to* rejalashtirilgan yoki hozir ko'rinib turgan natija haqida ishlatiladi.\n\n**Mark:** A plane is landing over there. Do you think that's Susan's?\n**Jan:** That plane's not landing. It's **taking off**. See it going higher?\n**Mark:** Oh, you're right. When did her plane **take off** this morning?\n**Jan:** It **took off** at 8:30. It's **going to** arrive at 12:00 noon. Look! There's a plane that's **going to land** now. It's going to touch the **ground** in just a second.\n\n**Form:** subject + am / is / are + going to + base verb\n\n- I **am** going to leave at 8:00.\n- He / She / It **is** going to leave at 8:00.\n- We / You / They **are** going to leave at 8:00.\n\n**Contractions:** I'm, he's, she's, it's, we're, you're, they're + going to\n\n**Examples:**\n\n1. She's going to live with her daughter next year.\n2. I'm going to grow tomatoes this summer.\n3. Watch out! There's **ice** on the street. You're going to **fall** down.\n4. Be careful! That lamp is going to fall.\n5. We're going to **follow** you to the airport in our car.\n6. Sarah's going to pick up her brother, Jim.\n7. Mr. Phillip's plane's going to **land** at 7:00 this evening.\n\n*Note:* gapirganda ko'pincha **gonna** deyiladi, lekin yozuvda hech qachon *gonna* yozilmaydi."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Negatives and questions with BE going to\n\nBo'lishsiz shakl uchun *not*, savol uchun *am / is / are* fe'lini oldinga chiqaramiz.\n\n**Negative:** I am **not** going to leave at 8:00. / She **is not** going to leave. / They **are not** going to leave.\n\n**Contractions:** I'm not, he's not (he isn't), we're not (we aren't), you're not (you aren't), they're not (they aren't)\n\n- I'm going to buy a sweater. → I'm not going to buy a sweater. I'm going to buy a jacket.\n- The jet **will** land at midnight. → The jet **is going to** land at midnight.\n- Jeff won't buy a new car. → Jeff isn't going to buy a new car.\n- There will be ice on the roads tonight. → There is going to be ice on the roads tonight.\n\n**Yes/no questions:** He is going to leave at 5:00. → **Is he going to** leave at 5:00?\n\n- Is his plane going to land at 5:00 in the afternoon? — Yes, it is.\n- Is the temperature going to go below freezing tonight? — Yes, it is.\n- Is it going to rain? — No, it isn't.\n- Is our plane going to take off on time? — No, it isn't.\n\n**Wh-questions:** *What / Where / When / Which* + am, is, are + subject + going to + verb\n\n- **What** is Sara going to mail? — The packages.\n- **Where** are the students going to study? — In the library.\n- **When** are they going to arrive? — At 9:30.\n- **Which** shirt are you going to buy? — The blue one.\n- **When** is the plane going to take off? — In one hour."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Comparing with good / better / best and bad / worse / worst\n\nIkki narsani solishtirganda **better than** yoki **worse than**, uchta va undan ko'p narsa ichidan bittasini ajratganda **the best** yoki **the worst** ishlatiladi.\n\n- good → **better (than)** → **the best**\n- bad → **worse (than)** → **the worst**\n\n**Language test scores:** Robin 100, Kate 98, Lee 93, Scott 83, Gary 69, Tina 62, Bob 58.\n\n- Lee has a good score. Kate has a better score than Lee.\n- Robin has **the best** score of all the scores.\n- Bob's score is **the worst**.\n- Gary's score is better than Tina's and Bob's.\n- Scott's score is better than Gary's.\n\n**Dialog:**\n\n**Steve:** I'm going on a trip next week. I'm going to fly on Jet Stream Airlines.\n**George:** Is Jet Stream Airlines **better** than Blue Sky Air?\n**Steve:** Yes, I heard it was much better.\n**George:** A lot of people think Blue Sky is **the best** of all the airlines.\n**Steve:** That may be. But Jet Stream isn't **the worst** airline.\n**George:** Have a safe trip. It sure is **the best** time of year to travel."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Making inferences\n\n**Inference** — matnda to'g'ridan to'g'ri aytilmagan, lekin ma'nodan kelib chiqadigan xulosa. Gapni o'qing va to'g'ri xulosani tanlang.\n\n**Example:** Anne likes to run. She can run for hours. Last Saturday, she ran 10 miles. After that, she drank a lot of water. → *She was thirsty.*\n\n**Practice:**\n\n1. I studied last night, and I think I'll get a good score today. → You'll have a test today.\n2. Mr. and Mrs. White got their traveler's checks this morning, and now they're leaving. → They're going on a trip.\n3. Class starts at 8:30 a.m., and you're late! → It's after 9:00 a.m.\n4. Joe put on a heavy coat, a hat, and gloves, and left the building. → It was winter.\n5. My friend Maria is from Spain, and she speaks two languages. → Maria speaks English and Spanish.\n6. The Johnsons left the store with a couch, an armchair, a coffee table, and two end tables. → They needed living room furniture.\n7. Mary got her soap, a towel, and a washcloth. → Mary wants to take a shower.\n8. For lunch today, Sam ate two sandwiches, three pieces of chicken, some potato salad, and some fruit. → Sam was very hungry today."
+    },
+    {
+      "type": "text",
+      "md": "## Writing: Punctuating a paragraph\n\nInglizcha yozuvda tinish belgilari muhim. Quyidagi belgilarni eslab qoling.\n\n- **Capital letter** (bosh harf) — gap boshida va atoqli otlarda: *Captain Andrews works at an air force base.*\n- **Period** (nuqta) — darak gap oxirida: *He's in the US Air Force.*\n- **Comma** (vergul) — sanashda va bog'lovchidan oldin: *Captain Andrews flies on Monday, Wednesday, and Friday mornings, and he teaches the student pilots every afternoon.*\n- **Apostrophe** (apostrof) — qisqartma va egalikda: *He's a pilot, and he's also my friend's instructor.*\n- **Question mark** (so'roq belgisi): *Do you think Captain Andrews will come to our base to teach us?*\n- **Exclamation mark** (undov belgisi): *Great! We have class in the afternoons!*\n- **Quotation marks** (qo'shtirnoq) — to'g'ridan to'g'ri nutqda: *This morning the major said, \"Captain Andrews won't teach new students next month.\"*"
+    },
+    {
+      "type": "speaking",
+      "prompt": "Work with a partner. Student A asks: \"Excuse me, how can I get to the bus station from here?\" Student B gives directions with at least three steps (streets, blocks, turns). Then change roles. Sherigingiz bilan yo'l so'rang va ko'rsating: kamida uchta qadam (ko'cha nomi, nechta kvartal, qaysi tomonga burilish) ayting.",
+      "reference": "Excuse me, sir. How can I get to the bus station from here? — Sure. Go down Main Street to the corner of Main and 3rd. Take a right and go straight ahead for two blocks. The bus station is on your left, across the street from the park."
+    },
+    {
+      "type": "writing",
+      "prompt": "Put these sentences in the correct order and write them as one paragraph: (1) He went into the bathroom and took a shower. (2) Jim got up at 8:00 a.m. last Saturday. (3) After his shower, he wanted to brush his teeth, but he didn't have any toothpaste. (4) Jim got dressed and went to a drugstore. (5) He bought some toothpaste. Gaplarni mantiqiy ketma-ketlikda joylashtirib, bitta abzats qilib yozing va tinish belgilarini to'g'ri qo'ying."
+    }
+  ],
+  "vocab": [
+    {"term": "direction", "translation": "yo'nalish", "transcription": "/dəˈrekʃən/", "example": "North, south, east, and west are directions."},
+    {"term": "north", "translation": "shimol", "transcription": "/nɔːrθ/", "example": "Dallas is in the north of Texas."},
+    {"term": "south", "translation": "janub", "transcription": "/saʊθ/", "example": "Houston is south of Dallas."},
+    {"term": "east", "translation": "sharq", "transcription": "/iːst/", "example": "Drive east on the highway for about 10 miles."},
+    {"term": "west", "translation": "g'arb", "transcription": "/west/", "example": "Los Angeles is west of San Antonio."},
+    {"term": "highway", "translation": "katta yo'l, tract", "transcription": "/ˈhaɪweɪ/", "example": "Take Highway 35 north for 15 miles."},
+    {"term": "freeway", "translation": "avtomagistral", "transcription": "/ˈfriːweɪ/", "example": "You take a freeway going west to travel to L.A."},
+    {"term": "road", "translation": "yo'l", "transcription": "/roʊd/", "example": "Which road can I take to get to Houston?"},
+    {"term": "exit", "translation": "chiqish yo'li", "transcription": "/ˈeksɪt/", "example": "Take exit 85 and turn left."},
+    {"term": "block", "translation": "kvartal", "transcription": "/blɑːk/", "example": "Go west for 4 blocks and take a right."},
+    {"term": "corner", "translation": "burchak", "transcription": "/ˈkɔːrnər/", "example": "The bookstore is on the corner of Jefferson and 3rd."},
+    {"term": "avenue", "translation": "keng ko'cha, prospekt", "transcription": "/ˈævənuː/", "example": "Take a right on Washington Avenue."},
+    {"term": "mile", "translation": "mil (1,6 km)", "transcription": "/maɪl/", "example": "L.A. is 1,403 miles from San Antonio."},
+    {"term": "kilometer", "translation": "kilometr", "transcription": "/kɪˈlɑːmɪtər/", "example": "There are 1.6 kilometers in one mile."},
+    {"term": "temperature", "translation": "harorat", "transcription": "/ˈtemprətʃər/", "example": "It's very hot today! What's the temperature?"},
+    {"term": "thermometer", "translation": "termometr", "transcription": "/θərˈmɑːmɪtər/", "example": "A thermometer tells you the temperature."},
+    {"term": "degrees", "translation": "gradus", "transcription": "/dɪˈɡriːz/", "example": "Body temperature is usually 98.6 degrees Fahrenheit."},
+    {"term": "freeze", "translation": "muzlamoq", "transcription": "/friːz/", "example": "Water freezes at 32F or 0C."},
+    {"term": "land", "translation": "qo'nmoq", "transcription": "/lænd/", "example": "There's a plane that's going to land now."},
+    {"term": "take off", "translation": "uchib ketmoq (samolyot)", "transcription": "/ˌteɪk ˈɔːf/", "example": "Her plane took off at 8:30 this morning."},
+    {"term": "straight ahead", "translation": "to'g'riga", "transcription": "/ˌstreɪt əˈhed/", "example": "Go straight ahead for 2 blocks."},
+    {"term": "best", "translation": "eng yaxshi", "transcription": "/best/", "example": "Robin has the best score of all."},
+    {"term": "worst", "translation": "eng yomon", "transcription": "/wɜːrst/", "example": "Bob's score is the worst."}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which sentence gives correct directions?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Take Highway 35 north for 15 miles and take exit 85."},
+          {"id": "b", "text": "Take Highway 35 the north 15 miles for exit 85."},
+          {"id": "c", "text": "North take Highway 35 exit 85 for miles 15."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Yo'l ko'rsatishda tartib: fe'l (take/go) + yo'l nomi + yo'nalish + masofa.",
+      "topic_tag": "directions"
+    },
+    {
+      "type": "true_false",
+      "prompt": "Water freezes at 32 degrees Fahrenheit and 0 degrees Celsius.",
+      "payload": {"answer": true},
+      "points": 1,
+      "explanation": "Suv 32F yoki 0C da muzlaydi — bu ikki shkaladagi bir xil harorat.",
+      "topic_tag": "temperature"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Complete the sentence with BE going to.",
+      "payload": {
+        "text_template": "Look at that plane! It ___ going to land in a minute.",
+        "blanks": [{"id": 1, "accepted": ["is", "'s"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "\"It\" olmoshi bilan \"is\" ishlatiladi: It is (It's) going to land.",
+      "topic_tag": "be-going-to"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Robin got 100, Kate got 98, and Bob got 58. Which sentence is correct?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Bob has the best score."},
+          {"id": "b", "text": "Robin has the best score, and Bob has the worst score."},
+          {"id": "c", "text": "Kate's score is worse than Bob's score."},
+          {"id": "d", "text": "Robin's score is the worst of all."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Eng yuqori ball — the best (Robin, 100), eng past ball — the worst (Bob, 58).",
+      "topic_tag": "comparison"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the English word with its Uzbek meaning.",
+      "payload": {
+        "pairs": [
+          {"left": "corner", "right": "burchak"},
+          {"left": "block", "right": "kvartal"},
+          {"left": "exit", "right": "chiqish yo'li"},
+          {"left": "thermometer", "right": "termometr"},
+          {"left": "mile", "right": "mil"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Dars lug'atidagi asosiy so'zlar: corner, block, exit, thermometer, mile.",
+      "topic_tag": "vocabulary"
+    },
+    {
+      "type": "ordering",
+      "prompt": "Put the words in the correct order to make a question.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "When"},
+          {"id": "w2", "text": "are"},
+          {"id": "w3", "text": "we"},
+          {"id": "w4", "text": "going"},
+          {"id": "w5", "text": "to"},
+          {"id": "w6", "text": "leave"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Wh-savolda tartib: so'roq so'zi + BE + ega + going to + fe'l.",
+      "topic_tag": "be-going-to"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Joe put on a heavy coat, a hat, and gloves, and left the building. What can you infer?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "It was summer."},
+          {"id": "b", "text": "It was winter."},
+          {"id": "c", "text": "It was very hot."}
+        ],
+        "correct_option_ids": ["b"]
+      },
+      "points": 1,
+      "explanation": "Qalin palto, shapka va qo'lqop kiyish sovuq qish faslidan darak beradi.",
+      "topic_tag": "inferences"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make the sentence negative with BE going to.",
+      "payload": {
+        "text_template": "Jeff ___ going to buy a new car. He doesn't have enough money.",
+        "blanks": [{"id": 1, "accepted": ["isn't", "is not", "isnt"], "case_sensitive": false}]
+      },
+      "points": 1,
+      "explanation": "Bo'lishsiz shakl: is + not = isn't going to.",
+      "topic_tag": "be-going-to"
+    }
+  ]
+}

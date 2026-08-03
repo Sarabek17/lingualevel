@@ -1,0 +1,243 @@
+{
+  "book": 10,
+  "lesson": 3,
+  "title": "Changing a Tire",
+  "title_uz": "G'ildirakni almashtirish",
+  "skill": "grammar",
+  "is_checkpoint": false,
+  "xp_reward": 15,
+  "pass_threshold": 60,
+  "sections": [
+    {
+      "type": "text",
+      "md": "# Changing a Tire\n\nBu darsda g'ildirak almashtirish jarayonini tasvirlashni va odobli iltimos qilishni o'rganamiz.\n\nIn this lesson you will learn to:\n\n- talk about a **flat tire** and the tools you need\n- make and answer **polite requests** with *would, could, will,* and *can*\n- use *Would you mind ... ?* to ask for a favor\n- use **reported speech** with *say* and *ask*\n- use the **present tense to express future time**\n\n**Useful phrases:**\n\n- Would you open the door? - Yes, I will. / No, I can't.\n- Could you please close the window? - Sure, I'd be happy to.\n- Would you do me a favor? - Of course.\n- What did the officer say? - He said to stop.\n- What did she ask you? - She asked me to help her."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: A flat tire\n\nG'ildirak nima uchun \"pufakka tushadi\" va birinchi navbatda nima qilish kerak? Matnni o'qing.\n\nWhen a **tire** hits something hard, or when it runs over something sharp, it may go **flat**. A tire might also go flat after you park the vehicle. Sometimes a tire loses **air** slowly while the vehicle sits in a garage, parking lot, or on the street. A flat tire can be in **the front** or **the back** of the vehicle.\n\nA flat tire **certainly** never happens at a good time. It can happen when you're driving on a city street, a busy highway, a mountain road, or when you're waiting for a red light to change. Tires go flat in bad weather, too. When it's raining, or it's very hot outside, you'll want to make a **quick** tire change.\n\nWhen you have a flat tire, the first thing you should do is to move the vehicle off the road **quickly**. **Hurry** to move the vehicle out of traffic onto flat land; you don't want to get hit by another vehicle traveling on the road.\n\nThere should be an **extra** tire and some tools in your vehicle. In a car, the **spare** tire is under a **cover** inside the **trunk**. You will need your **key** to open the trunk. On an SUV, the spare tire is on the back of the vehicle. On a truck, the spare tire is between the two rear **wheels**.\n\nRemove the spare tire, **wrench**, and **jack** from the trunk. Put them on the ground by the flat tire."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: How to change a tire\n\nG'ildirak almashtirish qadamlari. *Never change a tire in a hurry* - shoshilmang!\n\nWhen you change a tire, work slowly and carefully. Never change a tire **in a hurry**. Take **enough** time to do the job safely and right.\n\n1. Use the wrench to **loosen** the **lug nuts**, but do not remove them. The nuts fasten the **hub cap** and the tire to the wheel.\n2. Then, put the **jack** under the vehicle near the flat tire. Slowly **jack up** the vehicle until the flat is above the ground. Be sure to **raise** the vehicle high enough.\n3. Next, **remove** the lug nuts and the hub cap from the wheel. To keep the lugs safe, put them near the spare tire or inside the hub cap.\n4. Pull off the flat tire. Put it under the vehicle near the jack. The vehicle could fall off the jack, but the tire will help you to raise it again.\n5. After that, put on the spare tire. **Replace** the hub cap and the lug nuts. **Tighten** the nuts with the wrench. Then, **lower** the vehicle until the wheel touches the ground.\n6. Make sure the lug nuts are **tight**. They shouldn't be **loose**. Your wheel could come off while you're driving, and you might have an accident.\n7. Finally, remove the jack. Clean the tools. Put the jack, wrench, and the flat tire into the trunk. Take your flat tire to a mechanic. He can repair it for you.\n\n**Some final advice:** be sure to keep enough air in the spare tire while it's in your trunk. It's a **common** mistake to forget to do this. Check the tire and **inflate** it when it needs air."
+    },
+    {
+      "type": "game",
+      "game_type": "word_match",
+      "pairs": [
+        {"en": "tire", "uz": "g'ildirak, shina"},
+        {"en": "flat", "uz": "pufakka tushgan, yassi"},
+        {"en": "spare tire", "uz": "zaxira g'ildirak"},
+        {"en": "wheel", "uz": "g'ildirak diski"},
+        {"en": "jack", "uz": "domkrat"},
+        {"en": "wrench", "uz": "gayka kaliti"},
+        {"en": "trunk", "uz": "bagaj"},
+        {"en": "hub cap", "uz": "g'ildirak qopqog'i"},
+        {"en": "loosen", "uz": "bo'shatmoq"},
+        {"en": "tighten", "uz": "mahkamlamoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using *would* and *could* in polite requests\n\n*Would* va *could* - *will* va *can* dan ko'ra odobliroq. Iltimosni yumshatish uchun oxiriga *please* qo'shiladi.\n\n**Polite requests and answers:**\n\n- **Would you** help me study for the test? - Yes, I'll be happy to help you. / I'd like to, but I can't right now.\n- **Could you** drive me to the bank? - Certainly, I'll be glad to. / Sorry, I can't today. I'm busy all day.\n- **Will you** open the door, please? - Of course, I will. / Sorry, I can't. My hands are full.\n- **Can I** use your car tomorrow? - Sure, you can. What time? / No, you can't. My car's in the garage.\n\n**In short dialogs:**\n\n**Bob:** Could I leave early this afternoon?\n**Tom:** Sure. See you tomorrow.\n\n**Ann:** Would you show me how this machine works, please?\n**Mary:** Yes, of course, I can.\n\n**John:** Will you pick up some groceries at the store after work?\n**Ann:** Sorry, but I have a doctor's appointment. I'll do it tomorrow.\n\n**Order of politeness (1 = most polite):**\n\n1. Would you answer the phone?\n2. Will you answer the phone?\n3. Answer the phone.\n\n*Could, would, can* va *will* bilan tuzilgan iltimoslar oddiy buyruqdan va *I want ...* gaplaridan doim odobliroq."
+    },
+    {
+      "type": "text",
+      "md": "## Vocabulary: Would you mind helping me?\n\n*Would you mind + -ing?* - juda odobli iltimos. Diqqat: *mind* dan keyin gerund (-ing) keladi. Javobi *No, I don't mind* bo'lsa - rozi degani!\n\n**Sgt Peters:** Could you do me a **favor**?\n**Sgt Green:** Of course. What can I do for you?\n**Sgt Peters:** Would you **mind** passing out the soldiers' mail this afternoon?\n**Sgt Green:** **Certainly.** I'll **hand it out** this afternoon.\n**Sgt Peters:** Are you sure you don't mind? There are two full boxes to hand out.\n**Sgt Green:** No problem. I can do it in no time.\n\n**Notes:**\n\n- *Would you do me a favor?* = yordam so'rash.\n- *Of course* va *certainly* = ha, albatta.\n- *Hand out* / *pass out* = bir guruhdagi har bir odamga tarqatmoq.\n\n**Examples:**\n\n- Do you mind **helping** me move this desk?\n- Would you mind **changing** seats with me?\n- I didn't mind **working** late yesterday.\n- We didn't mind **playing** soccer in the rain.\n- Sgt Green **handed out** bottles of water after we ran."
+    },
+    {
+      "type": "game",
+      "game_type": "hangman",
+      "pairs": [
+        {"en": "wrench", "uz": "gayka kaliti"},
+        {"en": "trunk", "uz": "bagaj"},
+        {"en": "spare", "uz": "zaxira"},
+        {"en": "tighten", "uz": "mahkamlamoq"},
+        {"en": "loosen", "uz": "bo'shatmoq"},
+        {"en": "inflate", "uz": "havo to'ldirmoq"},
+        {"en": "replace", "uz": "almashtirmoq"},
+        {"en": "hurry", "uz": "shoshilmoq"}
+      ]
+    },
+    {
+      "type": "text",
+      "md": "## Dialogs: Making and responding to polite requests\n\nIltimos qilish va unga javob berishning uch usuli. Sherigingiz bilan navbat bilan mashq qiling.\n\n**How to make a polite request:**\n\n1. Would you help me, please?\n2. Could you please help me?\n3. Will you help me, please?\n4. Can you do me a favor?\n5. Do you mind helping me?\n\n**How to say yes:**\n\n1. Of course. I'd be happy to.\n2. Certainly. How can I help?\n3. Sure. I'll be glad to.\n4. Yes, I can.\n5. No problem.\n\n**How to say no:**\n\n1. I'm sorry, I can't at the moment.\n2. I'd like to, but I can't right now.\n3. No, I'm sorry. I ... .\n4. Sorry, I can't. I ... .\n5. Sorry, no. I ... .\n\n**Matching requests and answers:**\n\n- Would you hand out the papers? - Certainly. I'll pass them out now.\n- Could I borrow your book? - Sure. Enjoy reading it!\n- Would you drive me to the mall? - Yes. When do you want to go?\n- Would you mind lending me $1? - I'd like to, but my wallet's at home.\n- Can you get me a cup of coffee? - Of course. Black or with cream?\n- Could you move your car, please? - No problem. I'll park it in front.\n\n**Lend or borrow?** *Lend* = birovga bermoq, *borrow* = birovdan olmoq.\n\n- Could I **borrow** a dollar for the soda machine, please?\n- Will you **lend** me your tapes tonight, please?"
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Reported speech with *say* and *ask*\n\nBirovning gapini boshqa odamga yetkazganda buyruq uchun *said to* + fe'l, iltimos uchun *asked (me) to* + fe'l ishlatiladi. Inkorda *said not to* bo'ladi.\n\n**Commands -> reported speech:**\n\n- \"Come here.\" -> He **said to come** here.\n- \"Don't go there.\" -> He **said not to go** there.\n- \"Don't forget the homework.\" -> She **said not to forget** the homework.\n- \"Drive carefully.\" -> He **said to drive** carefully.\n- \"Turn off the radio.\" -> She **said to turn off** the radio.\n\n**Requests -> reported speech:**\n\n- \"Would you open the door, please?\" -> She **asked me to open** the door.\n- \"Would you hold the box?\" -> He **asked me to hold** the box.\n- \"Can you give me a ride?\" -> He **asked me to give** him a ride.\n- \"Will you take a message?\" -> She **asked me to take** a message.\n\nDiqqat: olmoshlar ham o'zgaradi (*me -> him/her*, *my -> his/her*).\n\n**Example dialog:**\n\n**Sgt Rose:** Go to the dispensary at 0700.\n**Pvt Jones:** What did Sgt Rose say?\n**Pvt Berry:** He said to go to the dispensary at 0700.\n\n**Teller:** Would you say your full name, please?\n**Linda:** What did he ask you?\n**Susan:** He asked me to say my full name."
+    },
+    {
+      "type": "text",
+      "md": "## Reading: Topic, main idea, and summary\n\nMatnni o'qing va uning mavzusi (topic), asosiy fikri (main idea) hamda qisqacha mazmuni (summary) nima ekanini aniqlang.\n\n**Tires for Military Vehicles**\n\nThe tires on military vehicles must be strong enough to travel over different kinds of ground. Military vehicles travel across small rivers, up and down mountains, around trees, and over rocks. They have to move, stop, and turn quickly. The tires on military vehicles must be able to drive over many different kinds of ground.\n\nMilitary tires must be safe enough to travel through different kinds of weather. Military vehicles travel in windy, dry, and very hot weather. They also travel in snowy, rainy, and very cold weather. The tires must be safe enough to travel in both good and bad weather.\n\n- **Topic:** tires on military vehicles\n- **Main idea:** military tires must be strong and safe.\n- **Best summary:** military tires must be able to travel over different kinds of ground and in many kinds of weather.\n\n**Another paragraph - old tires:**\n\nYou can make many new things from old tires. You can put big tires in a park for children to climb. You can also make carpets, small rugs, and small things for the office with old tires. Some people cut out parts of the tire to make bottoms for shoes. Other people cut tires into very small pieces and put them on the ground around flowers and trees. Don't keep your old tires in the backyard. Use them to make other things!\n\n- **Summary:** you can make many things with old tires - for parks, offices, shoes, and gardens."
+    },
+    {
+      "type": "text",
+      "md": "## Grammar: Using the present tense to express future time\n\nJadval bo'yicha rejalashtirilgan kelajak ish hozirgi zamonda aytiladi. Gapda kelasi zamon so'zi (*tomorrow, tonight, next Thursday*) bo'lishi kerak.\n\nThe bus **will arrive** / **is going to arrive** / **is arriving** / **arrives** this afternoon at 4:30.\n\n**Examples:**\n\n- The plane **arrives** tomorrow morning at nine.\n- The test **begins** at 0730.\n- We **graduate** next Thursday.\n- Bob **leaves** work today at 4 o'clock.\n- Our vacation **ends** in two days.\n- The movie **starts** at 1:00, 3:00, or 5:00 on Saturday.\n\n**Change the future form into the present tense:**\n\n- The game will start tonight at 1800. -> The game **starts** tonight at 1800.\n- The train will arrive tomorrow morning at 7:30. -> The train **arrives** tomorrow morning at 7:30.\n- The mall is closing at 9:00 tonight. -> The mall **closes** at 9:00 tonight.\n- The class will end at 1330. -> The class **ends** at 1330.\n\n**Asking about a schedule:**\n\n**Student 1:** What time does the mess hall open tomorrow?\n**Student 2:** It opens at 6 o'clock in the morning."
+    },
+    {
+      "type": "game",
+      "game_type": "sentence_builder",
+      "sentences": [
+        "Could you help me, please?",
+        "He said to drive carefully.",
+        "She asked me to open the door.",
+        "The train arrives tomorrow at seven.",
+        "Would you mind helping me?",
+        "Never change a tire in a hurry."
+      ]
+    },
+    {
+      "type": "speaking",
+      "prompt": "With a partner, take turns making and answering polite requests. Use would, could, can, or will. Ask your partner to: lend you $20, spell his or her last name, tell you the time, drive you to the mall, buy you a cup of coffee, or help you get a taxi. Sherigingiz ba'zan rozi bo'lsin, ba'zan odob bilan rad etsin.",
+      "reference": "Student 1: Could you show me your ID card? Student 2: Of course. Here it is. Student 1: Thank you. Student 2: Would you mind driving me to the mall? Student 1: I'd like to, but I can't right now. My car is in the garage."
+    },
+    {
+      "type": "writing",
+      "prompt": "Write instructions: How to change a flat tire. Write 7-8 sentences in the correct order and use first, then, next, after that, finally, and lastly. G'ildirakni almashtirish bo'yicha ko'rsatmani o'z so'zlaringiz bilan yozing: qaysi asboblar kerak, qaysi qadam avval bajariladi. Dars lug'atidagi so'zlarni ishlating: jack, wrench, lug nuts, spare tire, raise, lower, tighten, loosen."
+    }
+  ],
+  "vocab": [
+    {"term": "tire", "translation": "g'ildirak, shina", "transcription": "/ˈtaɪər/", "example": "When a tire runs over something sharp, it may go flat."},
+    {"term": "flat", "translation": "pufakka tushgan", "transcription": "/flæt/", "example": "A flat tire never happens at a good time."},
+    {"term": "spare", "translation": "zaxira", "transcription": "/sper/", "example": "The spare tire is under a cover inside the trunk."},
+    {"term": "wheel", "translation": "g'ildirak diski", "transcription": "/wiːl/", "example": "The nuts fasten the tire to the wheel."},
+    {"term": "hub cap", "translation": "g'ildirak qopqog'i", "transcription": "/ˈhʌb kæp/", "example": "The hub cap covers the center of the wheel."},
+    {"term": "jack", "translation": "domkrat", "transcription": "/dʒæk/", "example": "Put the jack under the vehicle near the flat tire."},
+    {"term": "wrench", "translation": "gayka kaliti", "transcription": "/rentʃ/", "example": "Use the wrench to loosen the lug nuts."},
+    {"term": "nut", "translation": "gayka", "transcription": "/nʌt/", "example": "Make sure the lug nuts are tight."},
+    {"term": "trunk", "translation": "bagaj", "transcription": "/trʌŋk/", "example": "You will need your key to open the trunk."},
+    {"term": "cover", "translation": "qopqoq, yopqich", "transcription": "/ˈkʌvər/", "example": "The spare tire is under a cover."},
+    {"term": "inflate", "translation": "havo to'ldirmoq", "transcription": "/ɪnˈfleɪt/", "example": "Check the tire and inflate it when it needs air."},
+    {"term": "loosen", "translation": "bo'shatmoq", "transcription": "/ˈluːsən/", "example": "Loosen the lug nuts, but do not remove them."},
+    {"term": "tighten", "translation": "mahkamlamoq", "transcription": "/ˈtaɪtən/", "example": "Tighten the nuts with the wrench."},
+    {"term": "remove", "translation": "olib tashlamoq", "transcription": "/rɪˈmuːv/", "example": "Remove the lug nuts and the hub cap from the wheel."},
+    {"term": "replace", "translation": "almashtirmoq, joyiga qo'ymoq", "transcription": "/rɪˈpleɪs/", "example": "Replace the hub cap and the lug nuts."},
+    {"term": "raise", "translation": "ko'tarmoq", "transcription": "/reɪz/", "example": "Be sure to raise the vehicle high enough."},
+    {"term": "lower", "translation": "tushirmoq", "transcription": "/ˈloʊər/", "example": "Lower the vehicle until the wheel touches the ground."},
+    {"term": "loose", "translation": "bo'sh, qimirlaydigan", "transcription": "/luːs/", "example": "The nuts shouldn't be loose."},
+    {"term": "tight", "translation": "mahkam", "transcription": "/taɪt/", "example": "Make sure the lug nuts are tight."},
+    {"term": "hurry", "translation": "shoshilmoq", "transcription": "/ˈhɜːri/", "example": "Hurry to move the vehicle out of traffic."},
+    {"term": "extra", "translation": "qo'shimcha", "transcription": "/ˈekstrə/", "example": "There should be an extra tire in your vehicle."},
+    {"term": "common", "translation": "keng tarqalgan, oddiy", "transcription": "/ˈkɑːmən/", "example": "It's a common mistake to forget to check the spare tire."},
+    {"term": "certainly", "translation": "albatta", "transcription": "/ˈsɜːrtənli/", "example": "Certainly. I'll hand it out this afternoon."},
+    {"term": "hand out", "translation": "tarqatmoq", "transcription": "/hænd aʊt/", "example": "Would you mind handing out the soldiers' mail?"}
+  ],
+  "questions": [
+    {
+      "type": "mcq_single",
+      "prompt": "Which tool do you use to loosen and tighten the lug nuts?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "the wrench"},
+          {"id": "b", "text": "the jack"},
+          {"id": "c", "text": "the hub cap"},
+          {"id": "d", "text": "the key"}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Gaykalarni bo'shatish va mahkamlash uchun wrench (gayka kaliti) ishlatiladi. Jack esa mashinani ko'taradi.",
+      "topic_tag": "flat-tire"
+    },
+    {
+      "type": "true_false",
+      "prompt": "You should change a tire in a hurry.",
+      "payload": {"answer": false},
+      "points": 1,
+      "explanation": "Noto'g'ri. Kitobda: \"Never change a tire in a hurry.\" - sekin va ehtiyotkorlik bilan ishlash kerak.",
+      "topic_tag": "flat-tire"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Make the sentence a polite request.",
+      "payload": {
+        "text_template": "___ you please close the window? - Sure, I'd be happy ___.",
+        "blanks": [
+          {"id": 1, "accepted": ["could", "would", "will", "can"], "case_sensitive": false},
+          {"id": 2, "accepted": ["to"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Could/Would bilan boshlangan iltimos eng odobli. Javob: \"Sure, I'd be happy to.\"",
+      "topic_tag": "polite-requests"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match the word with its opposite.",
+      "payload": {
+        "pairs": [
+          {"left": "loosen", "right": "tighten"},
+          {"left": "raise", "right": "lower"},
+          {"left": "loose", "right": "tight"},
+          {"left": "remove", "right": "replace"},
+          {"left": "quick", "right": "slow"}
+        ]
+      },
+      "points": 1,
+      "explanation": "Bular qarama-qarshi ma'noli so'zlar juftliklari.",
+      "topic_tag": "opposites"
+    },
+    {
+      "type": "ordering",
+      "prompt": "The teacher said: \"Don't go there.\" Put the reported sentence in order.",
+      "payload": {
+        "items": [
+          {"id": "w1", "text": "He"},
+          {"id": "w2", "text": "said"},
+          {"id": "w3", "text": "not"},
+          {"id": "w4", "text": "to"},
+          {"id": "w5", "text": "go"},
+          {"id": "w6", "text": "there"}
+        ],
+        "correct_order": ["w1", "w2", "w3", "w4", "w5", "w6"]
+      },
+      "points": 1,
+      "explanation": "Inkor buyruq ko'chirilganda: said NOT TO + fe'l. \"He said not to go there.\"",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Ann said: \"Would you open the door, please?\" How do you report it?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "She asked me to open the door."},
+          {"id": "b", "text": "She said me open the door."},
+          {"id": "c", "text": "She asked to me open the door."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Iltimos ko'chirilganda: asked + kimga + to + fe'l. \"She asked me to open the door.\"",
+      "topic_tag": "reported-speech"
+    },
+    {
+      "type": "gap_fill",
+      "prompt": "Use the present tense to express future time.",
+      "payload": {
+        "text_template": "The train ___ (arrive) tomorrow morning at 7:30, and the class ___ (end) at 1330.",
+        "blanks": [
+          {"id": 1, "accepted": ["arrives"], "case_sensitive": false},
+          {"id": 2, "accepted": ["ends"], "case_sensitive": false}
+        ]
+      },
+      "points": 1,
+      "explanation": "Jadval bo'yicha rejalashtirilgan kelajak hozirgi zamonda beriladi: arrives, ends.",
+      "topic_tag": "present-for-future"
+    },
+    {
+      "type": "mcq_single",
+      "prompt": "Which request is the MOST polite?",
+      "payload": {
+        "options": [
+          {"id": "a", "text": "Could you hand me the keys?"},
+          {"id": "b", "text": "Can you hand me the keys?"},
+          {"id": "c", "text": "Hand me the keys."}
+        ],
+        "correct_option_ids": ["a"]
+      },
+      "points": 1,
+      "explanation": "Could va would eng odobli, can va will o'rtacha, oddiy buyruq esa eng qo'pol.",
+      "topic_tag": "polite-requests"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from datetime import datetime
 
+from fastapi import Request
 from sqlalchemy import DateTime, func
 from sqlalchemy.ext.asyncio import (
     AsyncSession,
@@ -20,6 +21,7 @@ from sqlalchemy.ext.asyncio import (
 )
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 from sqlalchemy.pool import NullPool
+from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.core.config import settings
 
@@ -84,15 +86,43 @@ class SoftDeleteMixin:
         return self.deleted_at is not None
 
 
-async def get_db() -> AsyncIterator[AsyncSession]:
-    """FastAPI dependency: har so'rov uchun bitta sessiya (tranzaksiya chegarasi)."""
+async def get_db(request: Request) -> AsyncIterator[AsyncSession]:
+    """FastAPI dependency: har so'rov uchun bitta sessiya (tranzaksiya chegarasi).
+
+    Sessiya `request.state` ga yoziladi — `DbCommitMiddleware` uni javob mijozga
+    ketishidan OLDIN commit qiladi (sababi pastda). Bu yerdagi commit zaxira:
+    middleware ishlamagan holatlar uchun.
+    """
     async with async_session_maker() as session:
+        request.state.db_session = session
         try:
             yield session
-            await session.commit()
+            if session.in_transaction():
+                await session.commit()
         except Exception:
             await session.rollback()
             raise
+
+
+class DbCommitMiddleware(BaseHTTPMiddleware):
+    """Tranzaksiyani javob yuborilishidan OLDIN yakunlaydi.
+
+    `yield` li FastAPI bog'liqliklarining "exit" kodi javob mijozga jo'natilgandan
+    KEYIN ishlaydi. Ya'ni `get_db` dagi commit kechikadi va mijoz 201 javobini olib
+    darhol yangi so'rov yuborsa (masalan modul yaratib darhol e'lon qilsa), o'sha
+    so'rov boshqa uvicorn worker'ida hali ko'rinmagan yozuvni izlab 404 oladi.
+    Yuk ostida bu haqiqatan uchraydi (e2e testlarda "Modul topilmadi" bilan tutildi).
+
+    Middleware `call_next` qaytgach commit qiladi — bu paytda javob hali Starlette
+    navbatida, mijozga chiqmagan. Shu bilan "yarat → darhol ishlat" poygasi yopiladi.
+    """
+
+    async def dispatch(self, request: Request, call_next):  # noqa: ANN001, ANN201
+        response = await call_next(request)
+        session: AsyncSession | None = getattr(request.state, "db_session", None)
+        if session is not None and session.in_transaction():
+            await session.commit()
+        return response
 
 
 @asynccontextmanager

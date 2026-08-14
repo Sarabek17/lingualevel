@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import settings
+from app.core.db import DbCommitMiddleware
 from app.core.exceptions import (
     AppError,
     app_error_handler,
@@ -41,6 +42,9 @@ def create_app() -> FastAPI:
         openapi_url="/api/openapi.json",
     )
 
+    # DbCommitMiddleware BIRINCHI qo'shiladi → eng ichkarida bo'ladi (routing'ga eng yaqin),
+    # ya'ni tranzaksiya javob mijozga ketishidan oldin commit qilinadi.
+    app.add_middleware(DbCommitMiddleware)
     app.add_middleware(RequestContextMiddleware)
     app.add_middleware(
         CORSMiddleware,

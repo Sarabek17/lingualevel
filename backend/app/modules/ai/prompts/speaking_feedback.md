@@ -21,3 +21,4 @@ Return ONLY a JSON object with EXACTLY this shape:
 
 Judge relevance to the task, coherence, and fluency. Do not penalize minor transcription
 noise. Do not add any text outside the JSON.
+Write "summary" in UZBEK (the learner's native language).

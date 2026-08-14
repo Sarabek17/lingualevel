@@ -25,3 +25,5 @@ Return ONLY a JSON object with EXACTLY this shape:
 }}
 
 Be encouraging but honest. Keep comments concise. Do not add any text outside the JSON.
+Write "summary", "strengths", "improvements" and every rubric "comment" in UZBEK
+(the learner's native language); keep the "criterion" names in English.

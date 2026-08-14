@@ -19,6 +19,7 @@ from app.modules.ai.schemas import (
     SpeakingReport,
     WritingFeedback,
 )
+from app.modules.ai.scoring import heuristic_speaking, heuristic_writing
 from app.worker import celery_app
 
 log = structlog.get_logger(__name__)
@@ -53,6 +54,10 @@ async def _run_writing(submission_id: uuid.UUID) -> None:
             grammar_summary=grammar_summary,
         )
         data = await get_llm().complete_json(rendered)
+        if not data.get("summary"):
+            # Model yuklanmagan (oflayn rejim) yoki bo'sh javob qaytardi —
+            # baho deterministik qoidalar bilan hisoblanadi.
+            data = heuristic_writing(text, prompt or "", len(issues))
         feedback = _parse_writing(data, issues)
     except Exception:
         async with session_scope() as db:
@@ -134,6 +139,13 @@ async def _run_speaking(submission_id: uuid.UUID) -> None:
             accuracy="n/a" if accuracy is None else f"{accuracy}%",
         )
         data = await get_llm().complete_json(rendered)
+        if not data.get("summary"):
+            data = heuristic_speaking(
+                transcription.text,
+                wpm=wpm,
+                duration=transcription.duration,
+                accuracy=accuracy,
+            )
 
         # Yakuniy ball: read-aloud bo'lsa aniqlik + ravonlik; aks holda LLM + ravonlik
         llm_overall = int(data.get("overall_score", 0))

@@ -19,6 +19,8 @@ _ALLOWED: dict[str, MediaKind] = {
     "audio/x-wav": MediaKind.audio,
     "audio/ogg": MediaKind.audio,
     "audio/webm": MediaKind.audio,
+    "audio/mp4": MediaKind.audio,
+    "audio/x-m4a": MediaKind.audio,
     "video/mp4": MediaKind.video,
     "video/webm": MediaKind.video,
     "application/pdf": MediaKind.pdf,
@@ -54,16 +56,49 @@ def _signature_mime(head: bytes) -> str | None:
     return None
 
 
+# WebM/Ogg/MP4 konteynerlari ham audio, ham videoni saqlaydi va libmagic
+# ikkalasini bir xil ataydi. Brauzer MediaRecorder'i speaking javobini audio-only
+# WebM qilib yozadi — u "video/webm" deb tanilsa kursantning javobi rad etiladi
+# (kursantga faqat audio ruxsat). Shuning uchun trek kodeki bo'yicha aniqlashtiramiz.
+_WEBM_VIDEO_CODECS = (b"V_VP8", b"V_VP9", b"V_AV01", b"V_MPEG")
+_WEBM_AUDIO_CODECS = (b"A_OPUS", b"A_VORBIS", b"A_AAC", b"A_MPEG")
+
+
+def _refine_container_mime(head: bytes, detected: str) -> str:
+    """Konteyner ichida video trek bo'lmasa — audio deb belgilaymiz."""
+    if detected in ("video/webm", "audio/webm"):
+        if any(codec in head for codec in _WEBM_VIDEO_CODECS):
+            return "video/webm"
+        if any(codec in head for codec in _WEBM_AUDIO_CODECS):
+            return "audio/webm"
+    elif detected in ("application/ogg", "audio/ogg", "video/ogg"):
+        if b"OpusHead" in head or b"vorbis" in head or b"Speex" in head:
+            return "audio/ogg"
+    elif detected in ("video/mp4", "audio/mp4", "audio/x-m4a", "application/mp4"):
+        # MP4 moov ichidagi handler turi: 'vide' — video treki, 'soun' — audio
+        if b"vide" in head:
+            return "video/mp4"
+        if b"soun" in head:
+            return "audio/mp4"
+    return detected
+
+
+def _base_mime(value: str | None) -> str:
+    """Parametrlarni tashlaydi: "audio/webm;codecs=opus" -> "audio/webm"."""
+    return (value or "").split(";")[0].strip().lower()
+
+
 def _sniff_mime(head: bytes, fallback: str) -> str:
+    fallback = _base_mime(fallback)
     try:
         import magic
 
-        detected = magic.from_buffer(head, mime=True)
+        detected = _base_mime(magic.from_buffer(head, mime=True))
     except Exception:
         detected = fallback
-    if detected in ("application/octet-stream", "text/plain", "", None):
-        return _signature_mime(head) or fallback
-    return detected
+    if detected in ("application/octet-stream", "text/plain", ""):
+        detected = _signature_mime(head) or fallback
+    return _refine_container_mime(head, detected)
 
 
 class MediaService:

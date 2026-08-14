@@ -15,11 +15,21 @@ def _use_fake() -> bool:
     return os.getenv("USE_FAKE_AI", "0") == "1"
 
 
+def _use_fake_grammar() -> bool:
+    """LanguageTool alohida konteynerda ishlaydi — GPU ham, model yuklash ham
+    talab qilmaydi. Shuning uchun uni LLM'dan mustaqil yoqish mumkin:
+    `USE_FAKE_AI=1` bo'lsa ham `USE_FAKE_GRAMMAR=0` bilan haqiqiy tekshiruv ishlaydi.
+    """
+    return os.getenv("USE_FAKE_GRAMMAR", os.getenv("USE_FAKE_AI", "0")) == "1"
+
+
 def get_llm() -> LLMProvider:
     if _use_fake():
+        # Bo'sh javob — chaqiruvchi oflayn baholash qoidalariga o'tadi
+        # (app.modules.ai.scoring). Soxta ball/matn UI'ga chiqmaydi.
         from app.modules.ai.fakes import FakeLLM
 
-        return FakeLLM(json_response={"overall_score": 70, "summary": "fake"})
+        return FakeLLM()
     from app.modules.ai.adapters.ollama_llm import OllamaLLM
 
     return OllamaLLM()
@@ -46,7 +56,7 @@ def get_tts() -> TTSProvider:
 
 
 def get_grammar_checker() -> GrammarChecker:
-    if _use_fake():
+    if _use_fake_grammar():
         from app.modules.ai.fakes import FakeGrammarChecker
 
         return FakeGrammarChecker()

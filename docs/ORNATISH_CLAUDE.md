@@ -210,25 +210,32 @@ docker compose exec api python -m scripts.seed_alc
 
 Idempotent — qayta ishga tushirilsa mavjud kitoblarni o'tkazib yuboradi.
 
-**Tekshiruv:**
+**Tekshiruv** — bitta buyruq bilan hammasini solishtir:
 
 ```bash
-docker compose exec postgres psql -U et -d englishteacher -c \
-  "select level, count(*) from courses where deleted_at is null group by level order by level;"
-# Kutilgan: A1, A2, B1, B2, C1 — har biriga 1 tadan kurs
-
-docker compose exec postgres psql -U et -d englishteacher -c \
-  "select count(*) from lessons where deleted_at is null;"
-# Kutilgan: ~149
+docker compose exec -T postgres psql -U et -d englishteacher -c "
+select 'kurslar'    as nima, count(*) from courses        where deleted_at is null
+union all select 'modullar',  count(*) from course_modules where deleted_at is null
+union all select 'darslar',   count(*) from lessons        where deleted_at is null
+union all select 'audio',     count(*) from media_files    where kind='audio'
+union all select 'savollar',  count(*) from questions
+union all select 'lugat',     count(*) from vocab_words;"
 ```
 
-Audio import qilinganini tekshir:
+Toza o'rnatishda tasdiqlangan qiymatlar:
 
-```bash
-docker compose exec postgres psql -U et -d englishteacher -c \
-  "select count(*) from media_files where kind='audio';"
-# Kutilgan: >0 (agar 0 bo'lsa — 3-qadam bajarilmagan, alc_media/ bo'sh edi)
-```
+| Nima | Kutilgan |
+|---|---|
+| kurslar | **5** (A1, A2, B1, B2, C1 — har biriga 1 tadan) |
+| modullar (kitoblar) | **30** |
+| darslar | **149** |
+| audio fayllar | **163** |
+| savollar | **1202** |
+| lug'at so'zlari | **2544** |
+
+> Audio **0** chiqsa — 3-qadam bajarilmagan (`alc_media/` bo'sh edi). Avval audioni
+> yuklab ol, so'ng modullarni o'chirib `seed_alc` ni qayta ishga tushir (import
+> idempotent bo'lgani uchun mavjud kitoblarni o'tkazib yuboradi).
 
 ---
 
@@ -368,6 +375,23 @@ docker compose logs -f nginx        # HTTPS / marshrutlash
 - [ ] Foydalanuvchi qo'llanmasi topshirilgan: `LinguaLevel_Foydalanuvchi_Qollanmasi.docx`
 
 ---
+
+---
+
+## 17. Bu runbook sinalganmi?
+
+Ha. Ushbu hujjat aynan shu repozitoriyaning **toza klonidan** boshdan-oxir bajarilib
+tekshirilgan (2026-08-14): klon → audio relizdan → sertifikat → `docker compose up
+--build` → **bo'sh bazada** `alembic upgrade head` (5 ta migratsiya) → `seed_badges` →
+`create_admin` → `seed_alc`.
+
+Natija yuqoridagi jadval bilan aynan bir xil chiqdi; daraja imtihonining qulflash va
+ochish oqimi ham ishladi (A1 banki 100 taga yetgach A2 qulflandi, imtihon o'chirilgach
+qaytadan ochildi); nginx audio faylni to'g'ri uzatdi; frontend bundle'ida bitta ham
+tashqi havola topilmadi.
+
+Sinov paytida `make_certs.sh` da ikkita xato topildi va tuzatildi — ular bo'lmasa
+o'rnatish 5-qadamda uzilardi. Tuzatishlar shu repozitoriyada.
 
 ## Qo'shimcha hujjatlar
 

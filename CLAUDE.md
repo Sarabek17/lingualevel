@@ -60,4 +60,5 @@ Migratsiya qo'shganda: `alembic revision -m "..."` → `alembic upgrade head` �
   «yarat → darhol o'qi» poygasini oldini oladi. Uni olib tashlama.
 - Daraja imtihoni: bank 100 taga yetmaguncha daraja **qulflanmaydi** (ataylab).
   Qoidalar `app/modules/testing/levels.py` da — sof funksiyalar.
-- ALC audio (372 MB) git'da emas — GitHub Release'da (`infra/scripts/fetch_media.sh`).
+- ALC audio (163 ta mp3, 372 MB) git'da emas — GitHub Release'da
+  (`infra/scripts/fetch_media.sh`).

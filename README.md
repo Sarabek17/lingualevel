@@ -43,7 +43,7 @@ docker compose exec api python -m scripts.create_admin admin "Administrator" "<K
 docker compose exec api python -m scripts.seed_alc      # 5 kurs, 149 dars, audio
 ```
 
-> **Audio:** `alc_media/` dagi 164 ta mp3 (372 MB) git'da saqlanmaydi —
+> **Audio:** `alc_media/` dagi 163 ta mp3 (372 MB) git'da saqlanmaydi —
 > u [relizga](https://github.com/Sarabek17/lingualevel/releases) zip bo'lib biriktirilgan.
 
 ## Tez boshlash (dev, GPU'siz — fake AI bilan)

@@ -75,7 +75,7 @@ infra/scripts/fetch_media.sh
 powershell -ExecutionPolicy Bypass -File infra\scripts\fetch_media.ps1
 ```
 
-**Tekshiruv:** `ls alc_media/*.mp3 | wc -l` → **164**.
+**Tekshiruv:** `ls alc_media/*.mp3 | wc -l` → **163**.
 
 > Internet yo'q bo'lsa: `alc_media.zip` ni boshqa kompyuterda yuklab, fleshka bilan
 > ko'chir va `alc_media/` ichiga och. Bu qadam o'tkazib yuborilsa platforma baribir

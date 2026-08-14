@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# ALC audio fayllarini (164 ta mp3, ~372 MB) GitHub Release'dan yuklab oladi.
+# ALC audio fayllarini (163 ta mp3, ~372 MB) GitHub Release'dan yuklab oladi.
 # Fayllar git repozitoriyasida saqlanmaydi — ular relizga zip qilib biriktirilgan.
 #
 # Foydalanish:  infra/scripts/fetch_media.sh [tag]
@@ -15,7 +15,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 have=$(find "$DEST" -name '*.mp3' 2>/dev/null | wc -l | tr -d ' ')
-if [ "$have" -ge 164 ]; then
+if [ "$have" -ge 163 ]; then
   echo "[OK] Audio allaqachon joyida: $have ta mp3 -> $DEST"
   exit 0
 fi
@@ -41,4 +41,4 @@ fi
 
 count=$(find "$DEST" -name '*.mp3' | wc -l | tr -d ' ')
 echo "[3/3] Tayyor: $count ta mp3 fayl."
-[ "$count" -ge 164 ] || { echo "[OGOHLANTIRISH] 164 ta kutilgan edi, $count ta topildi." >&2; }
+[ "$count" -ge 163 ] || { echo "[OGOHLANTIRISH] 163 ta kutilgan edi, $count ta topildi." >&2; }

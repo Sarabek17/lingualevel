@@ -1,4 +1,4 @@
-# ALC audio fayllarini (164 ta mp3, ~372 MB) GitHub Release'dan yuklab oladi.
+# ALC audio fayllarini (163 ta mp3, ~372 MB) GitHub Release'dan yuklab oladi.
 # Fayllar git repozitoriyasida saqlanmaydi - ular relizga zip qilib biriktirilgan.
 #
 # Foydalanish:  powershell -ExecutionPolicy Bypass -File infra\scripts\fetch_media.ps1 [tag]
@@ -11,7 +11,7 @@ $Dest = Join-Path $Root "alc_media"
 $Url  = "https://github.com/$Repo/releases/download/$Tag/alc_media.zip"
 
 $have = @(Get-ChildItem -Path $Dest -Filter *.mp3 -ErrorAction SilentlyContinue).Count
-if ($have -ge 164) {
+if ($have -ge 163) {
     Write-Host "[OK] Audio allaqachon joyida: $have ta mp3 -> $Dest"
     exit 0
 }
@@ -28,4 +28,4 @@ Remove-Item $tmp -Force
 
 $count = @(Get-ChildItem -Path $Dest -Filter *.mp3).Count
 Write-Host "[3/3] Tayyor: $count ta mp3 fayl."
-if ($count -lt 164) { Write-Warning "164 ta kutilgan edi, $count ta topildi." }
+if ($count -lt 163) { Write-Warning "163 ta kutilgan edi, $count ta topildi." }

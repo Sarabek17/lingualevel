@@ -4,9 +4,17 @@ Kursantlar uchun internetsiz, lokal tarmoqda brauzerda ishlaydigan, Duolingo usl
 (guruhsiz, darslar ketma-ket ochiladi) ingliz tili o'rgatish platformasi. Lokal sun'iy
 intellekt bilan Writing/Speaking baholanadi.
 
+- **⚡ O'rnatish (qadam-baqadam):** [docs/ORNATISH_CLAUDE.md](./docs/ORNATISH_CLAUDE.md)
 - **Talablar va reja:** [LOYIHA_REJASI.md](./LOYIHA_REJASI.md)
 - **Arxitektura:** [ARXITEKTURA.md](./ARXITEKTURA.md)
 - **Deploy yo'riqnomasi:** [docs/DEPLOY.md](./docs/DEPLOY.md)
+- **Topshirish hujjati:** [TOPSHIRISH.md](./TOPSHIRISH.md)
+
+## Nima bor
+
+5 daraja (A1–C1) · 30 ALC kitobi → **149 dars** · testlar, o'yinlar, lug'at (SRS),
+writing/speaking uchun lokal AI baholash, **daraja imtihoni** (100 savoldan 60 tasi
+to'g'ri bo'lsa keyingi daraja ochiladi), o'qituvchi uchun kontent va natijalar paneli.
 
 ## Texnologiya
 
@@ -17,6 +25,26 @@ intellekt bilan Writing/Speaking baholanadi.
 | DB / Navbat | PostgreSQL + Redis + Celery (gpu/cpu navbatlar) |
 | AI | Ollama (Llama 3.3 8B), faster-whisper, Piper TTS, LanguageTool |
 | Deploy | Docker Compose + Nginx (TLS, media streaming) |
+
+## O'rnatish (mijoz kompyuteriga)
+
+To'liq, tekshiruvlari bilan yozilgan runbook: **[docs/ORNATISH_CLAUDE.md](./docs/ORNATISH_CLAUDE.md)**.
+Qisqacha:
+
+```bash
+git clone https://github.com/Sarabek17/lingualevel.git && cd lingualevel
+infra/scripts/fetch_media.sh              # ALC audio (372 MB, relizdan)
+cd infra && cp .env.example .env          # JWT_SECRET, POSTGRES_PASSWORD, CORS_ORIGINS
+../infra/scripts/make_certs.sh 192.168.1.100
+docker compose up -d --build
+docker compose exec api alembic upgrade head
+docker compose exec api python -m scripts.seed_badges
+docker compose exec api python -m scripts.create_admin admin "Administrator" "<KUCHLI_PAROL>"
+docker compose exec api python -m scripts.seed_alc      # 5 kurs, 149 dars, audio
+```
+
+> **Audio:** `alc_media/` dagi 164 ta mp3 (372 MB) git'da saqlanmaydi —
+> u [relizga](https://github.com/Sarabek17/lingualevel/releases) zip bo'lib biriktirilgan.
 
 ## Tez boshlash (dev, GPU'siz — fake AI bilan)
 

@@ -23,6 +23,7 @@ from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.db import Base, SoftDeleteMixin, TimestampMixin, UUIDMixin
+from app.modules.users.models import CEFRLevel
 
 
 class QuestionType(str, enum.Enum):
@@ -91,6 +92,11 @@ class Test(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     # placement testi uchun: qaysi kursning yo'lini ochish kerakligi
     target_course_id: Mapped[uuid.UUID | None] = mapped_column(
         ForeignKey("courses.id", ondelete="SET NULL"), nullable=True
+    )
+    # `final` (daraja imtihoni) uchun: qaysi CEFR darajasini yopadi. Bu imtihondan
+    # o'tilmaguncha keyingi daraja kurslari ochilmaydi. Boshqa turlarda NULL.
+    level: Mapped[CEFRLevel | None] = mapped_column(
+        Enum(CEFRLevel, name="cefr_level"), index=True, nullable=True
     )
     pass_threshold: Mapped[int] = mapped_column(Integer, default=80, nullable=False)
     time_limit_seconds: Mapped[int | None] = mapped_column(Integer, nullable=True)

@@ -25,6 +25,11 @@ async def _on_activity_completed(event: DomainEvent) -> None:
     if not isinstance(event, ActivityCompleted):
         return
     ctx = event.context
+
+    if event.activity_type == "level_exam":
+        await _notify_level_exam(event, ctx)
+        return
+
     if not ctx.get("lesson_completed"):
         return
 
@@ -64,6 +69,40 @@ async def _on_activity_completed(event: DomainEvent) -> None:
                     "Olov kuchaymoqda — har kuni davom eting, natija o'zi keladi.",
                     icon="🔥",
                 )
+
+
+async def _notify_level_exam(event: ActivityCompleted, ctx: dict[str, object]) -> None:
+    """Daraja imtihoni natijasi — o'tsa tabrik + keyingi daraja, yiqilsa dalda."""
+    level = str(ctx.get("level") or "")
+    correct = ctx.get("correct_count")
+    total = ctx.get("question_count")
+    score_text = f"{correct}/{total} to'g'ri javob" if total else f"{event.score_percent}%"
+
+    async with session_scope() as db:
+        svc = NotificationService(db)
+        if event.passed:
+            unlocked = ctx.get("unlocked_level")
+            body = f"{level} daraja imtihonini topshirdingiz — {score_text}."
+            if unlocked:
+                body += f" {unlocked} darajasi ochildi!"
+            await svc.create(
+                event.user_id,
+                NotificationType.unlock,
+                "Daraja imtihonidan o'tdingiz! 🎉",
+                body,
+                icon="🏆",
+                link="/courses",
+            )
+        else:
+            await svc.create(
+                event.user_id,
+                NotificationType.system,
+                f"{level} daraja imtihoni topshirilmadi",
+                f"Natija: {score_text}. Darslarni takrorlab, qayta urinib ko'ring — "
+                "hammasi qo'lingizdan keladi.",
+                icon="💪",
+                link="/courses",
+            )
 
 
 async def _on_submission_reviewed(event: DomainEvent) -> None:

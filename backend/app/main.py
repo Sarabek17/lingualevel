@@ -23,6 +23,8 @@ from app.modules.notifications.subscriber import register_notification_subscribe
 from app.modules.path.router import router as path_router
 from app.modules.speaking.router import review_router as speaking_review_router
 from app.modules.speaking.router import router as speaking_router
+from app.modules.testing.exam_router import admin_router as exams_admin_router
+from app.modules.testing.exam_router import router as exams_router
 from app.modules.testing.router import admin_router as testing_admin_router
 from app.modules.testing.router import router as testing_router
 from app.modules.users.router import auth_router, users_router
@@ -72,6 +74,8 @@ def create_app() -> FastAPI:
         path_router,
         testing_router,
         testing_admin_router,
+        exams_router,
+        exams_admin_router,
         writing_router,
         writing_review_router,
         speaking_router,

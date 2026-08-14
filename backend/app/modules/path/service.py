@@ -35,6 +35,9 @@ from app.modules.path.unlock import (
 )
 from app.modules.users.models import User
 
+# Daraja imtihonidan birinchi marta o'tganda beriladigan bonus XP
+LEVEL_EXAM_XP = 200
+
 
 class PathService:
     def __init__(self, db: AsyncSession, clock: Clock = system_clock) -> None:
@@ -231,6 +234,63 @@ class PathService:
             unlocked_lesson_id=unlocked_id,
             new_badges=new_badges,
         )
+
+    # ── Daraja imtihoni yakuni ──
+    async def on_level_exam_completed(
+        self,
+        user: User,
+        *,
+        level: str,
+        score_percent: int,
+        passed: bool,
+        first_pass: bool,
+        unlocked_level: str | None,
+        correct_count: int,
+        question_count: int,
+    ) -> dict:
+        """Daraja imtihoni topshirildi — XP/streak yangilanadi va hodisa e'lon qilinadi.
+
+        `testing` moduli chaqiradi (u imtihonning o'zini biladi); bu yerda faqat
+        gamifikatsiya va hodisa. Daraja ochilishi urinishlardan hosila bo'lgani uchun
+        alohida yozuv saqlanmaydi.
+        """
+        today = self.clock.today()
+        if user.last_active_date != today:
+            user.xp_today = 0
+        streak = update_streak(user.last_active_date, today, user.streak_days)
+        user.streak_days = streak.new_streak
+        user.last_active_date = today
+
+        xp_gained = LEVEL_EXAM_XP if first_pass else 0
+        user.xp_total += xp_gained
+        user.xp_today += xp_gained
+        await self.repo.flush()
+
+        result = {
+            "level": level,
+            "passed": passed,
+            "score_percent": score_percent,
+            "correct_count": correct_count,
+            "question_count": question_count,
+            "first_pass": first_pass,
+            "unlocked_level": unlocked_level if passed else None,
+            "xp_gained": xp_gained,
+            "xp_total": user.xp_total,
+            "streak_days": user.streak_days,
+        }
+
+        await bus.publish(
+            ActivityCompleted(
+                user_id=user.id,
+                lesson_id=None,
+                activity_type="level_exam",
+                score_percent=score_percent,
+                passed=passed,
+                occurred_at=self.clock.now(),
+                context=dict(result),
+            )
+        )
+        return result
 
     # ── Placement (darajalash) testi natijasi bo'yicha yo'lni ochish ──
     async def apply_placement(

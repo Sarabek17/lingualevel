@@ -30,6 +30,7 @@ test('o‘qituvchi tomoni: barcha admin sahifalar ochiladi', async ({ page }) =>
     '/admin',
     '/admin/users',
     '/admin/content',
+    '/admin/exams',
     '/admin/media',
     '/admin/review',
     '/admin/analytics',

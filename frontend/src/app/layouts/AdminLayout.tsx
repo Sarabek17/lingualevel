@@ -10,6 +10,7 @@ const NAV = [
   // Foydalanuvchilarni boshqarish faqat admin huquqi (backend ham shunday talab qiladi)
   { to: '/admin/users', labelKey: 'admin.users', icon: '👥', adminOnly: true },
   { to: '/admin/content', labelKey: 'admin.content', icon: '📚' },
+  { to: '/admin/exams', labelKey: 'admin.exams', icon: '🎓' },
   { to: '/admin/media', labelKey: 'admin.media', icon: '🎬' },
   { to: '/admin/review', labelKey: 'admin.review', icon: '✅' },
   { to: '/admin/analytics', labelKey: 'admin.analytics', icon: '📈' },

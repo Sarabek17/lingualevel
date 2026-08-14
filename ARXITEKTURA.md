@@ -87,6 +87,48 @@ sequenceDiagram
     T-->>K: natija + "yangi dars ochildi!" ma'lumoti
 ```
 
+### 3.1b. Daraja imtihoni va keyingi darajaning ochilishi
+
+Har CEFR darajasi (A1…C2) oxirida yakuniy imtihon: bankdan **100 ta savol
+tasodifiy** tushadi, **60%** (ya'ni 60 ta to'g'ri javob) — o'tish chegarasi.
+O'tmaguncha keyingi darajaning kurslari qulflangan.
+
+```mermaid
+sequenceDiagram
+    participant O as O'qituvchi
+    participant K as Kursant (SPA)
+    participant A as FastAPI
+    participant E as testing.exam_service
+    participant T as testing.service
+    participant DB as PostgreSQL
+
+    O->>A: POST /exams/admin/levels/A1/exam (draw_count=100, pass=60)
+    O->>A: POST /exams/admin/levels/A1/questions/bulk (istalgancha savol)
+    Note over E: bank >= draw_count → daraja "gating" holatiga o'tadi
+
+    K->>A: GET /exams/levels
+    A->>E: student_levels() — kurs/dars holati + qulf + imtihon holati
+    E-->>K: A1: darslar 30/30 → imtihon "available"; A2: "locked"
+
+    K->>A: POST /exams/levels/A1/attempts
+    A->>E: ensure_can_start() (daraja ochiq? darslar tugagan? bank to'la?)
+    A->>T: start_attempt(check_access=False) → 100 savol tasodifiy
+    K->>A: POST /testing/attempts/{id}/submit
+    T->>T: grader'lar bilan baholash → 60% dan yuqorimi?
+    T->>DB: attempt (passed=true)
+    T-->>K: {level_exam: {correct: 63/100, unlocked_level: "A2", xp: +200}}
+    Note over E: "o'tilgan daraja" attempt'lardan HOSILA — alohida jadval yo'q
+```
+
+**Qulflash qoidasi (`testing/levels.py`, sof funksiya):** birinchi daraja doim ochiq;
+`i`-daraja ochiq ⇔ `i-1` ochiq **va** (`i-1` ning imtihoni tayyor emas **yoki**
+undan o'tilgan). Imtihoni sozlanmagan daraja keyingisini **bloklamaydi** — shu bois
+o'qituvchi imtihon tayyorlamaguncha eski kursantlar qulfda qolmaydi.
+
+Qulf HTTP kirish nuqtalarida majburlanadi (router kompozitsiyasi orqali):
+kurs yo'li, dars ochish, o'yin natijasi, test boshlash, writing/speaking topshirish.
+O'qituvchi/admin qulfga tushmaydi (kontentni ko'ra olishi kerak).
+
 ### 3.2. Speaking topshirish (AI, asinxron)
 
 ```mermaid
@@ -162,8 +204,11 @@ backend/
 │   │   │   ├── ...standart skelet...
 │   │   │   ├── unlock.py        # ochilish qoidalari — sof funksiya, testlash oson
 │   │   │   └── srs_clock.py     # server vaqti bilan ishlash (streak/SRS uchun yagona nuqta)
-│   │   ├── testing/             # savollar banki, testlar, urinishlar
+│   │   ├── testing/             # savollar banki, testlar, urinishlar, DARAJA IMTIHONI
 │   │   │   ├── ...standart skelet...
+│   │   │   ├── levels.py        # daraja qulflash qoidalari — sof funksiya (unit-test)
+│   │   │   ├── exam_service.py  # LevelExamService: bank, qulf, natijalar (content+path bilan kompozitsiya)
+│   │   │   ├── exam_repository.py, exam_schemas.py, exam_router.py
 │   │   │   └── graders/         # savol turi = bitta grader (strategy pattern)
 │   │   │       ├── base.py      # Grader protokoli: grade(question, answer) -> Score
 │   │   │       ├── mcq.py, gap_fill.py, matching.py, ordering.py, true_false.py
@@ -364,6 +409,9 @@ infra/
 - Ro'yxatlar: `?page=1&size=20` → `{items, total, page, size}`
 - Asinxron resurslar (writing/speaking submission): `status` maydoni `pending | processing | done | failed | approved` — frontend shu bo'yicha polling qiladi
 - Fayl yuklash: `multipart/form-data`, MIME sniffing (magic bytes) bilan tekshiriladi, kengaytmaga ishonilmaydi
+- **Tranzaksiya javob jo'natilishidan oldin commit qilinadi** (`DbCommitMiddleware`).
+  `yield` li FastAPI bog'liqligining exit kodi javobdan KEYIN ishlagani uchun
+  "yarat → darhol ishlat" ketma-ketligi yuk ostida 404 berardi (e2e'da tutildi)
 - OpenAPI sxemasi build vaqtida `frontend/src/shared/api/types.gen.ts` ga aylanadi
 
 ## 9. Xavfsizlik (yopiq LAN bo'lsa ham)

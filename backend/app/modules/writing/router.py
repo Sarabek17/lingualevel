@@ -7,6 +7,7 @@ import uuid
 from fastapi import APIRouter, Depends
 
 from app.core.deps import CurrentUser, DbSession, require_staff
+from app.modules.testing.exam_service import LevelExamService
 from app.modules.writing.schemas import TeacherReview, WritingOut, WritingSubmit
 from app.modules.writing.service import WritingService
 
@@ -15,6 +16,9 @@ router = APIRouter(prefix="/writing", tags=["writing"])
 
 @router.post("/submissions", response_model=WritingOut)
 async def submit(payload: WritingSubmit, user: CurrentUser, db: DbSession) -> WritingOut:
+    # Daraja imtihonidan o'tilmagan bo'lsa o'sha darajaning topshiriqlari ham yopiq
+    if payload.lesson_id is not None:
+        await LevelExamService(db).ensure_lesson_accessible(user, payload.lesson_id)
     sub = await WritingService(db).submit(user, payload)
     return WritingOut.model_validate(sub)
 

@@ -18,6 +18,7 @@ from app.modules.path.schemas import (
     StudentLessonOut,
 )
 from app.modules.path.service import PathService
+from app.modules.testing.exam_service import LevelExamService
 from app.modules.testing.service import TestingService
 
 router = APIRouter(prefix="/learn", tags=["learning-path"])
@@ -32,6 +33,8 @@ async def list_published_courses(_user: CurrentUser, db: DbSession) -> list[Cour
 
 @router.get("/courses/{course_id}/path", response_model=LearningPathOut)
 async def get_path(course_id: uuid.UUID, user: CurrentUser, db: DbSession) -> LearningPathOut:
+    # Daraja imtihonidan o'tilmagan bo'lsa kursning yo'li ham ko'rinmaydi
+    await LevelExamService(db).ensure_course_accessible(user, course_id)
     return await PathService(db).build_path(user, course_id)
 
 
@@ -40,7 +43,8 @@ async def open_lesson(
     lesson_id: uuid.UUID, user: CurrentUser, db: DbSession
 ) -> StudentLessonOut:
     # PathService ochilishni tekshiradi + kontentni beradi; TestingService test ID'sini
-    # topadi. Router ikki xizmatni birlashtiradi (modullararo bog'liqlik yo'q).
+    # topadi. Router xizmatlarni birlashtiradi (modullararo bog'liqlik yo'q).
+    await LevelExamService(db).ensure_lesson_accessible(user, lesson_id)
     lesson = await PathService(db).get_lesson_for_student(user, lesson_id)
     test_id = await TestingService(db).find_lesson_test_id(lesson_id)
     return StudentLessonOut.model_validate(lesson).model_copy(update={"test_id": test_id})
@@ -51,6 +55,8 @@ async def submit_game_result(
     section_id: uuid.UUID, payload: GameResultIn, user: CurrentUser, db: DbSession
 ) -> ProgressionResult:
     """O'yinli bo'lim tugadi — ball progress/XP/streak'ka yoziladi."""
+    section = await ContentService(db).get_section(section_id)
+    await LevelExamService(db).ensure_lesson_accessible(user, section.lesson_id)
     return await PathService(db).complete_game(user, section_id, payload.score_percent)
 
 

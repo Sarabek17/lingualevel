@@ -70,6 +70,18 @@ class AttemptLimitError(ConflictError):
     code = "ATTEMPT_LIMIT_REACHED"
 
 
+class LevelLockedError(PermissionError):
+    """Oldingi daraja imtihonidan o'tilmagan — bu daraja kontenti yopiq."""
+
+    code = "LEVEL_LOCKED"
+
+
+class ExamNotAvailableError(ConflictError):
+    """Daraja imtihonini hozir boshlab bo'lmaydi (sabab `details.reason` da)."""
+
+    code = "EXAM_NOT_AVAILABLE"
+
+
 class AlreadyGradedError(ConflictError):
     code = "ALREADY_GRADED"
 

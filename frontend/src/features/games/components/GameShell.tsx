@@ -116,13 +116,13 @@ function GameResult({
 
         <div className={styles.rewardRow}>
           {submitting && <span className="pill">Saqlanmoqda...</span>}
-          {progression && progression.xp_gained > 0 && (
+          {progression && (progression.xp_gained ?? 0) > 0 && (
             <span className={`${styles.rewardChip} animate-pop`}>⚡ +{progression.xp_gained} XP</span>
           )}
           {progression?.lesson_completed && (
             <span className={`${styles.rewardChip} animate-pop`}>✅ Dars tugatildi!</span>
           )}
-          {progression?.new_badges.map((b) => (
+          {progression?.new_badges?.map((b) => (
             <span key={b.code} className={`${styles.rewardChip} animate-pop`}>
               {b.icon} {b.title}
             </span>

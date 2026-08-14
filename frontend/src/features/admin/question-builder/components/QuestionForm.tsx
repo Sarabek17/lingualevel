@@ -1,13 +1,22 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Button, Card, toast } from '@/shared/ui';
+import { AudioPlayer } from '@/shared/media';
 import { isApiError } from '@/shared/api/client';
 import { errorMessage, t } from '@/app/i18n';
 import type { QuestionCreate, QuestionType, UUID } from '@/shared/api/types';
+import { useUploadMedia } from '@/features/admin/media-library/api/mediaApi';
 import { useCreateQuestion } from '../api/questionApi';
 import styles from '../../admin.module.css';
 
 interface QuestionFormProps {
   onCreated: (questionId: UUID, prompt: string) => void;
+  /**
+   * Savolni o'zi yaratish o'rniga tayyor ma'lumotni qaytarish (daraja imtihoni banki
+   * savolni boshqa endpoint orqali qo'shadi). Berilsa `POST /testing/admin/questions`
+   * chaqirilmaydi.
+   */
+  createQuestion?: (body: QuestionCreate) => Promise<{ id: UUID }>;
+  submitLabel?: string;
 }
 
 interface Option {
@@ -33,13 +42,18 @@ const TYPES: { value: QuestionType; label: string }[] = [
   { value: 'ordering', label: 'Tartiblash' },
 ];
 
-export function QuestionForm({ onCreated }: QuestionFormProps) {
+export function QuestionForm({ onCreated, createQuestion, submitLabel }: QuestionFormProps) {
   const create = useCreateQuestion();
+  const upload = useUploadMedia();
+  const fileRef = useRef<HTMLInputElement>(null);
   const [type, setType] = useState<QuestionType>('mcq_single');
   const [prompt, setPrompt] = useState('');
   const [points, setPoints] = useState(1);
   const [explanation, setExplanation] = useState('');
   const [topicTag, setTopicTag] = useState('');
+  // Listening savollari uchun audio (rasm ham qo'llab-quvvatlanadi)
+  const [mediaId, setMediaId] = useState<UUID | null>(null);
+  const [mediaName, setMediaName] = useState('');
 
   // Type-specific
   const [options, setOptions] = useState<Option[]>([
@@ -105,6 +119,18 @@ export function QuestionForm({ onCreated }: QuestionFormProps) {
     }
   };
 
+  const pickMedia = async (file: File | undefined) => {
+    if (!file) return;
+    try {
+      const media = await upload.mutateAsync(file);
+      setMediaId(media.id);
+      setMediaName(media.original_name);
+      toast.success('Fayl yuklandi');
+    } catch (e) {
+      toast.error(isApiError(e) ? errorMessage(e.code, e.message) : t('common.error'));
+    }
+  };
+
   const submit = async () => {
     const payload = buildPayload();
     if (!prompt.trim() || !payload) {
@@ -114,18 +140,22 @@ export function QuestionForm({ onCreated }: QuestionFormProps) {
     const body: QuestionCreate = {
       type,
       prompt: prompt.trim(),
+      media_id: mediaId,
       payload,
       points,
       explanation: explanation.trim() || null,
       topic_tag: topicTag.trim() || null,
     };
     try {
-      const q = await create.mutateAsync(body);
+      const q = createQuestion ? await createQuestion(body) : await create.mutateAsync(body);
       toast.success('Savol qo‘shildi');
       onCreated(q.id, prompt.trim());
       // Reset prompt for the next question, keep type.
       setPrompt('');
       setExplanation('');
+      setMediaId(null);
+      setMediaName('');
+      if (fileRef.current) fileRef.current.value = '';
     } catch (e) {
       toast.error(isApiError(e) ? errorMessage(e.code, e.message) : t('common.error'));
     }
@@ -153,6 +183,44 @@ export function QuestionForm({ onCreated }: QuestionFormProps) {
             value={prompt}
             onChange={(e) => setPrompt(e.target.value)}
           />
+        </div>
+
+        {/* Audio/rasm — listening savollari uchun */}
+        <div className="field">
+          <label>Audio yoki rasm (ixtiyoriy)</label>
+          <div className="row wrap">
+            <input
+              ref={fileRef}
+              type="file"
+              accept="audio/*,image/*"
+              data-testid="question-media-input"
+              onChange={(e) => void pickMedia(e.target.files?.[0])}
+            />
+            {upload.isPending && <span className="small muted">yuklanmoqda…</span>}
+            {mediaId && (
+              <>
+                <span className="pill pill-primary">🎧 {mediaName}</span>
+                <button
+                  className={styles.miniBtn}
+                  onClick={() => {
+                    setMediaId(null);
+                    setMediaName('');
+                    if (fileRef.current) fileRef.current.value = '';
+                  }}
+                >
+                  ×
+                </button>
+              </>
+            )}
+          </div>
+          {mediaId && (
+            <div style={{ marginTop: 8 }}>
+              <AudioPlayer mediaId={mediaId} />
+            </div>
+          )}
+          <div className="small muted">
+            Audio qo‘shsangiz kursant savol ustida pleyerni ko‘radi (tinglab javob beradi).
+          </div>
         </div>
 
         {/* Type-specific editor */}
@@ -211,8 +279,8 @@ export function QuestionForm({ onCreated }: QuestionFormProps) {
           <input className="input" value={explanation} onChange={(e) => setExplanation(e.target.value)} />
         </div>
 
-        <Button onClick={submit} loading={create.isPending}>
-          + Savolni qo‘shish
+        <Button onClick={submit} loading={create.isPending} data-testid="add-question">
+          {submitLabel ?? '+ Savolni qo‘shish'}
         </Button>
       </div>
     </Card>

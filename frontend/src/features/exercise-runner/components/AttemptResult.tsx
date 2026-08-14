@@ -15,10 +15,11 @@ interface AttemptResultProps {
 /** Dizayn 13 — dars tugadi (qorong'i gradient + statistika), 1:1. */
 export function AttemptResult({ result, questions, onBackToPath, onRetry }: AttemptResultProps) {
   const prog = result.progression;
+  const levelExam = prog?.level_exam ?? null;
   const promptById = new Map(questions.map((q) => [q.id, q.prompt]));
   const correct = result.results.filter((r) => r.is_correct).length;
   const scoreShown = useCountUp(result.score_percent, 900);
-  const xpShown = useCountUp(prog?.xp_gained ?? 0, 900);
+  const xpShown = useCountUp(prog?.xp_gained ?? levelExam?.xp_gained ?? 0, 900);
 
   return (
     <div style={wrap}>
@@ -29,7 +30,13 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
         </div>
         <div style={{ textAlign: 'center' }}>
           <div style={{ fontFamily: 'var(--font-display)', fontSize: 34, fontWeight: 700, color: '#fff' }}>
-            {result.passed ? 'Dars tugatildi!' : 'Yana urinib ko‘ring'}
+            {levelExam
+              ? result.passed
+                ? `${levelExam.level} daraja imtihonidan o‘tdingiz!`
+                : 'Imtihon topshirilmadi'
+              : result.passed
+                ? 'Dars tugatildi!'
+                : 'Yana urinib ko‘ring'}
           </div>
           <div style={{ fontSize: 15, color: '#a6ded6', marginTop: 6 }}>
             {correct} / {result.results.length} savol to‘g‘ri
@@ -66,7 +73,48 @@ export function AttemptResult({ result, questions, onBackToPath, onRetry }: Atte
               <span>🔓</span><b>{t('exercise.unlockedTitle')}</b> — keyingi dars ochildi!
             </div>
           )}
-          {prog && prog.new_badges.length > 0 && (
+
+          {/* Daraja imtihoni yakuni */}
+          {levelExam && (
+            <div
+              data-testid="level-exam-outcome"
+              data-passed={levelExam.passed ? 'true' : 'false'}
+              style={{
+                marginTop: 16,
+                background: levelExam.passed ? '#ECFDF5' : '#FEF3C7',
+                border: `1px solid ${levelExam.passed ? '#A7F3D0' : '#FDE68A'}`,
+                borderRadius: 12,
+                padding: '12px 14px',
+                color: levelExam.passed ? '#065F46' : '#8a5a12',
+                fontSize: 13,
+              }}
+            >
+              {levelExam.passed ? (
+                <>
+                  <b>🎓 {levelExam.correct_count} / {levelExam.question_count} to‘g‘ri javob</b>
+                  {levelExam.unlocked_level ? (
+                    <div style={{ marginTop: 4 }}>
+                      🔓 <b>{levelExam.unlocked_level}</b> darajasi ochildi — yangi kurslar mavjud!
+                    </div>
+                  ) : (
+                    <div style={{ marginTop: 4 }}>Barcha darajalarni yakunladingiz! 👑</div>
+                  )}
+                </>
+              ) : (
+                <>
+                  <b>
+                    {levelExam.correct_count} / {levelExam.question_count} to‘g‘ri javob
+                  </b>
+                  <div style={{ marginTop: 4 }}>
+                    Keyingi daraja ochilishi uchun kamida {levelExam.correct_needed} ta to‘g‘ri
+                    javob kerak. Darslarni takrorlab, qayta urinib ko‘ring.
+                  </div>
+                </>
+              )}
+            </div>
+          )}
+
+          {prog?.new_badges && prog.new_badges.length > 0 && (
             <div style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 8 }}>
               {prog.new_badges.map((b) => (
                 <div key={b.code} className="pill pill-gold" style={{ padding: '10px 16px', justifyContent: 'center' }}>

@@ -247,13 +247,17 @@ export interface Badge {
 }
 
 export interface Progression {
-  lesson_completed: boolean;
-  stars: number;
-  xp_gained: number;
-  xp_total: number;
-  streak_days: number;
-  unlocked_lesson_id: UUID | null;
-  new_badges: Badge[];
+  lesson_completed?: boolean;
+  stars?: number;
+  xp_gained?: number;
+  xp_total?: number;
+  streak_days?: number;
+  unlocked_lesson_id?: UUID | null;
+  new_badges?: Badge[];
+  /** Daraja imtihoni yakuni (faqat `final` test topshirilganda keladi) */
+  level_exam?: LevelExamResult;
+  /** Darajalash testi: nechta dars avtomatik ochildi */
+  placement_unlocked_lessons?: number;
 }
 
 export interface LeaderboardEntry {
@@ -352,6 +356,179 @@ export interface AttemptResult {
   stars: number;
   results: AnswerResult[];
   progression: Progression | null;
+}
+
+// ─────────────── Daraja imtihoni ───────────────
+export type ExamState =
+  | 'none'
+  | 'locked'
+  | 'not_ready'
+  | 'lessons_incomplete'
+  | 'available'
+  | 'attempts_exhausted'
+  | 'passed';
+
+export type LevelStateKind = 'locked' | 'in_progress' | 'exam_available' | 'passed';
+
+/** Imtihon topshirilgach `AttemptResult.progression.level_exam` ichida keladi. */
+export interface LevelExamResult {
+  level: CEFRLevel;
+  passed: boolean;
+  score_percent: number;
+  correct_count: number;
+  question_count: number;
+  first_pass: boolean;
+  unlocked_level: CEFRLevel | null;
+  xp_gained: number;
+  xp_total: number;
+  streak_days: number;
+  pass_threshold: number;
+  correct_needed: number;
+}
+
+export interface StudentExamInfo {
+  test_id: UUID;
+  title: string;
+  state: ExamState;
+  draw_count: number;
+  pass_threshold: number;
+  correct_needed: number;
+  time_limit_seconds: number | null;
+  max_attempts: number | null;
+  attempts_used: number;
+  best_score: number;
+  passed: boolean;
+}
+
+export interface StudentLevel {
+  level: CEFRLevel;
+  state: LevelStateKind;
+  accessible: boolean;
+  course_ids: UUID[];
+  lessons_total: number;
+  lessons_completed: number;
+  exam: StudentExamInfo | null;
+  blocked_by_level: CEFRLevel | null;
+}
+
+// ── O'qituvchi paneli ──
+export interface ExamConfig {
+  test_id: UUID;
+  level: CEFRLevel;
+  title: string;
+  pass_threshold: number;
+  draw_count: number;
+  time_limit_seconds: number | null;
+  max_attempts: number | null;
+  shuffle_questions: boolean;
+  bank_size: number;
+  bank_ready: boolean;
+  audio_questions: number;
+  type_counts: Record<string, number>;
+  correct_needed: number;
+}
+
+export interface ExamConfigIn {
+  title?: string | null;
+  pass_threshold: number;
+  draw_count: number;
+  time_limit_seconds?: number | null;
+  max_attempts?: number | null;
+  shuffle_questions: boolean;
+}
+
+export interface AdminLevelRow {
+  level: CEFRLevel;
+  course_count: number;
+  lesson_count: number;
+  exam: ExamConfig | null;
+  students_attempted: number;
+  students_passed: number;
+}
+
+export interface BankQuestion {
+  id: UUID;
+  type: QuestionType;
+  prompt: string;
+  media_id: UUID | null;
+  payload: Record<string, unknown>;
+  points: number;
+  explanation: string | null;
+  topic_tag: string | null;
+}
+
+export interface BankPage {
+  items: BankQuestion[];
+  total: number;
+  page: number;
+  size: number;
+}
+
+export interface BulkQuestionsResult {
+  created: number;
+  bank_size: number;
+  bank_ready: boolean;
+  skipped: string[];
+}
+
+export interface ExamStudentResult {
+  user_id: UUID;
+  full_name: string;
+  username: string;
+  attempts: number;
+  best_score: number;
+  correct_best: number;
+  passed: boolean;
+  last_attempt_at: string;
+}
+
+export interface ExamAttemptRow {
+  attempt_id: UUID;
+  user_id: UUID;
+  full_name: string;
+  username: string;
+  score_percent: number;
+  correct_count: number;
+  question_count: number;
+  passed: boolean;
+  status: string;
+  created_at: string;
+}
+
+export interface ExamAttemptPage {
+  items: ExamAttemptRow[];
+  total: number;
+  page: number;
+  size: number;
+}
+
+export interface AttemptAnswerDetail {
+  question_id: UUID;
+  type: QuestionType;
+  prompt: string;
+  media_id: UUID | null;
+  topic_tag: string | null;
+  response: Record<string, unknown>;
+  correct_payload: Record<string, unknown>;
+  is_correct: boolean | null;
+  points_awarded: number;
+  max_points: number;
+}
+
+export interface ExamAttemptDetail {
+  attempt_id: UUID;
+  level: CEFRLevel | null;
+  title: string;
+  user_id: UUID;
+  full_name: string;
+  username: string;
+  score_percent: number;
+  passed: boolean;
+  pass_threshold: number;
+  correct_count: number;
+  question_count: number;
+  created_at: string;
+  answers: AttemptAnswerDetail[];
 }
 
 // Admin savol qurish

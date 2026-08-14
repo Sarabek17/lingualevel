@@ -1,0 +1,150 @@
+/* Daraja imtihoni — kirish ekrani va kurslar sahifasidagi imtihon kartasi */
+
+.intro {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  color: #fff;
+  background: var(--grad-hero, linear-gradient(135deg, #17998c, #0c6e70));
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+.heroBadge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 800;
+  margin-top: var(--space-3);
+}
+.heroSub {
+  opacity: 0.88;
+  margin-top: 6px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-3);
+}
+.fact {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  text-align: center;
+}
+.factValue {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--c-primary);
+}
+.factLabel {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.rules {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+.rules ul {
+  margin: var(--space-3) 0 0 1.1em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.blocked {
+  background: var(--bg-sunken);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* ── Kurslar sahifasidagi daraja imtihoni chizig'i ── */
+.examBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  margin-bottom: var(--space-4);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.examBarReady {
+  border-color: var(--c-gold, #de9a2e);
+  background: linear-gradient(90deg, rgba(222, 154, 46, 0.12), transparent);
+}
+.examBarPassed {
+  border-color: #2e9e6b;
+  background: linear-gradient(90deg, rgba(46, 158, 107, 0.12), transparent);
+}
+.examBarText {
+  flex: 1;
+  min-width: 200px;
+}
+.examBarTitle {
+  font-weight: 700;
+}
+.examBarSub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Qulflangan daraja kartalari */
+.lockedStage {
+  opacity: 0.72;
+}
+.lockOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(20, 30, 28, 0.55);
+  backdrop-filter: blur(2px);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  padding: var(--space-3);
+}
+.lockIcon {
+  font-size: 26px;
+}
+.lockHint {
+  font-size: 0.78rem;
+  font-weight: 500;
+  opacity: 0.9;
+}

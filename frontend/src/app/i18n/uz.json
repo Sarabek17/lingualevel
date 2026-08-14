@@ -213,9 +213,22 @@
     "students": "Kursantlar",
     "stuck": "Tiqilib qolganlar",
     "weakTopics": "Zaif mavzular",
-    "export": "Excel yuklab olish"
+    "export": "Excel yuklab olish",
+    "exams": "Daraja imtihonlari"
+  },
+  "exam": {
+    "title": "Daraja imtihoni",
+    "start": "Imtihonni boshlash",
+    "retake": "Qayta topshirish",
+    "bank": "Savollar banki",
+    "bulkUpload": "Ommaviy yuklash",
+    "results": "Kursant natijalari",
+    "passed": "O'tdi",
+    "failed": "O'tmadi"
   },
   "errors": {
+    "LEVEL_LOCKED": "Bu daraja hali ochilmagan — avval oldingi daraja imtihonidan o'ting",
+    "EXAM_NOT_AVAILABLE": "Imtihonni hozir boshlab bo'lmaydi",
     "LESSON_LOCKED": "Bu dars hali ochilmagan",
     "NOT_FOUND": "Ma'lumot topilmadi",
     "UNAUTHORIZED": "Avtorizatsiya talab qilinadi",

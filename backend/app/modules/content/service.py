@@ -24,6 +24,7 @@ from app.modules.content.schemas import (
     ReorderRequest,
     SectionIn,
 )
+from app.modules.users.models import CEFRLevel
 
 
 class ContentService:
@@ -129,6 +130,15 @@ class ContentService:
         lesson = await self.get_lesson(lesson_id)
         module = await self.get_module(lesson.module_id)
         return module.course_id
+
+    async def level_of_lesson(self, lesson_id: uuid.UUID) -> CEFRLevel:
+        """Dars qaysi CEFR darajasiga tegishli (daraja imtihoni qulfi uchun)."""
+        course = await self.get_course(await self.course_of_lesson(lesson_id))
+        return course.level
+
+    async def published_lesson_ids_by_level(self) -> dict[CEFRLevel, list[uuid.UUID]]:
+        """E'lon qilingan darslar daraja bo'yicha guruhlangan holda."""
+        return await self.repo.published_lesson_ids_by_level()
 
     async def update_lesson(self, lesson_id: uuid.UUID, data: LessonIn) -> Lesson:
         lesson = await self.get_lesson(lesson_id)

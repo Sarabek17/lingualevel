@@ -8,6 +8,7 @@ from fastapi import APIRouter, Depends
 
 from app.core.deps import CurrentUser, DbSession, require_staff
 from app.modules.speaking.schemas import SpeakingOut, SpeakingSubmit, TeacherReview
+from app.modules.testing.exam_service import LevelExamService
 from app.modules.speaking.service import SpeakingService
 
 router = APIRouter(prefix="/speaking", tags=["speaking"])
@@ -15,6 +16,9 @@ router = APIRouter(prefix="/speaking", tags=["speaking"])
 
 @router.post("/submissions", response_model=SpeakingOut)
 async def submit(payload: SpeakingSubmit, user: CurrentUser, db: DbSession) -> SpeakingOut:
+    # Daraja imtihonidan o'tilmagan bo'lsa o'sha darajaning topshiriqlari ham yopiq
+    if payload.lesson_id is not None:
+        await LevelExamService(db).ensure_lesson_accessible(user, payload.lesson_id)
     sub = await SpeakingService(db).submit(user, payload)
     return SpeakingOut.model_validate(sub)
 

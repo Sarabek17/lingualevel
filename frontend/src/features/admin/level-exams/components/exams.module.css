@@ -1,0 +1,181 @@
+/* Daraja imtihonlari paneli (o'qituvchi) */
+
+.levelGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-4);
+}
+
+.levelCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 190px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+.levelHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.bankBar {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--bg-sunken);
+  overflow: hidden;
+}
+.bankFill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--c-primary);
+  transition: width 0.4s ease;
+}
+.bankText {
+  font-size: 0.9rem;
+}
+
+/* ── Bo'limlar ── */
+.tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 2px solid var(--border);
+  flex-wrap: wrap;
+}
+.tab {
+  border: none;
+  background: transparent;
+  padding: 10px 16px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+.tab:hover {
+  color: var(--text);
+}
+.tabActive {
+  color: var(--c-primary);
+  border-bottom-color: var(--c-primary);
+}
+
+/* ── Savollar banki ── */
+.bankHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.qList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.qRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.qIndex {
+  min-width: 34px;
+  font-weight: 700;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+.qBody {
+  flex: 1;
+  min-width: 0;
+}
+.qPrompt {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.qMeta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+}
+
+/* ── Ommaviy yuklash ── */
+.importGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+@media (max-width: 860px) {
+  .importGrid {
+    grid-template-columns: 1fr;
+  }
+}
+.importArea {
+  width: 100%;
+  min-height: 260px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.preview {
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  background: var(--bg-sunken);
+  font-size: 0.85rem;
+}
+.previewItem {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.previewItem:last-child {
+  border-bottom: none;
+}
+
+/* ── Natijalar ── */
+.answerRow {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+.answerRow:last-child {
+  border-bottom: none;
+}
+.answerMark {
+  width: 22px;
+  flex-shrink: 0;
+}
+.answerBody {
+  flex: 1;
+  min-width: 0;
+}
+.answerMeta {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}

@@ -25,11 +25,14 @@ class DomainEvent:
 
 @dataclass(frozen=True)
 class ActivityCompleted(DomainEvent):
-    """Kursant biror faoliyatni (dars mashqi, test) tugatdi."""
+    """Kursant biror faoliyatni (dars mashqi, test) tugatdi.
+
+    `lesson_id` darsga bog'lanmagan faoliyatlarda (daraja imtihoni) None bo'ladi.
+    """
 
     user_id: uuid.UUID
-    lesson_id: uuid.UUID
-    activity_type: str  # "lesson_exercise" | "checkpoint" | "vocab" | ...
+    lesson_id: uuid.UUID | None
+    activity_type: str  # "lesson_exercise" | "checkpoint" | "vocab" | "level_exam" | ...
     score_percent: int
     passed: bool
     occurred_at: datetime

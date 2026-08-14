@@ -15,6 +15,7 @@ from app.modules.content.models import (
     LessonSection,
     PublishStatus,
 )
+from app.modules.users.models import CEFRLevel
 
 
 class ContentRepository:
@@ -86,6 +87,30 @@ class ContentRepository:
             .order_by(CourseModule.order_index, Lesson.order_index)
         )
         return list(rows)
+
+    async def published_lesson_ids_by_level(self) -> dict[CEFRLevel, list[uuid.UUID]]:
+        """Barcha e'lon qilingan darslar CEFR darajasi bo'yicha — bitta so'rovda.
+
+        Daraja imtihoni "darajaning hamma darsi tugadimi?" savoliga javob berish uchun
+        ishlatadi (kurs → modul → dars zanjiri bo'ylab N so'rov o'rniga bittasi).
+        """
+        rows = await self.db.execute(
+            select(Course.level, Lesson.id)
+            .join(CourseModule, CourseModule.course_id == Course.id)
+            .join(Lesson, Lesson.module_id == CourseModule.id)
+            .where(
+                Course.status == PublishStatus.published,
+                Course.deleted_at.is_(None),
+                CourseModule.status == PublishStatus.published,
+                CourseModule.deleted_at.is_(None),
+                Lesson.status == PublishStatus.published,
+                Lesson.deleted_at.is_(None),
+            )
+        )
+        grouped: dict[CEFRLevel, list[uuid.UUID]] = {}
+        for level, lesson_id in rows.all():
+            grouped.setdefault(level, []).append(lesson_id)
+        return grouped
 
     # ── Section ──
     async def get_section(self, section_id: uuid.UUID) -> LessonSection | None:

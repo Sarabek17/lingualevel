@@ -13,14 +13,16 @@ test olish.
 Manzil: **https://<server-ip>/** (LAN ichida).
 Sertifikat o'z-imzoli — brauzer ogohlantirsa "Qo'shimcha → Baribir o'tish" bosiladi.
 
-| Rol | Login | Parol | Imkoniyatlari |
+> ⚠️ **Quyidagilar — namoyish uchun boshlang'ich parollar.** Repozitoriya ochiq,
+> shuning uchun tizim ishga tushirilishi bilanoq **hammasini almashtiring**
+> (Admin panel → Foydalanuvchilar → parolni tiklash). Yangi o'rnatishda admin paroli
+> `scripts.create_admin` da o'zingiz beradigan parol bo'ladi.
+
+| Rol | Login | Boshlang'ich parol | Imkoniyatlari |
 |---|---|---|---|
 | Administrator | `admin` | `admin123` | Hammasi: kontent, foydalanuvchilar, analitika, sozlamalar |
 | O'qituvchi | `teacher` | `teacher123` | Dars/test yaratish, javoblarni tekshirish, analitika |
 | Kursant (namuna) | `kursant` | `kursant123` | O'qish: darslar, o'yinlar, testlar, lug'at |
-
-> **Muhim:** topshirishdan keyin bu parollarni almashtiring
-> (Admin panel → Foydalanuvchilar → parolni tiklash).
 
 ---
 
@@ -60,10 +62,77 @@ Daraja taqsimoti klient bergan jadval bo'yicha (1-6 → A1, 7-12 → A2, 13-18 �
 
 ---
 
+## 2a. Daraja imtihoni (100 ta test, 60 tasi to'g'ri → keyingi bosqich)
+
+Har CEFR darajasi (A1 → A2 → B1 → B2 → C1 → C2) oxirida **yakuniy imtihon** bor.
+Kursant darajaning barcha darslarini tugatgach imtihon ochiladi: bankdan
+**100 ta savol tasodifiy** tushadi, kamida **60 tasiga** to'g'ri javob bersa
+**keyingi daraja ochiladi**. O'tmasa — keyingi darajaning kurslari qulfda qoladi
+va imtihonni qayta topshiradi (har safar boshqa savollar tushadi).
+
+### O'qituvchi imtihonni qanday tayyorlaydi
+
+Admin panel → **🎓 Daraja imtihonlari**:
+
+1. Kerakli daraja kartasida **«+ Imtihon yaratish»** (standart: 100 savol, 60%).
+2. **Savollar banki** bo'limida savol qo'shing — ikki yo'l bor:
+   - **⬆ Ommaviy yuklash** — bir vaqtda yuzlab savolni matn sifatida qo'yasiz
+     (quyidagi format) yoki `.txt`/`.json` faylni tanlaysiz. Yuklashdan oldin
+     "N ta savol topildi" ko'rinishi chiqadi.
+   - **+ Savol qo'shish** — bitta savolni qo'lda quriladi; shu yerda savolga
+     **audio yuklash** mumkin (listening savollari uchun — kursant pleyerni
+     ko'radi, tinglab javob beradi).
+3. Bank to'lguncha ("84 / 100") imtihon ishga tushmaydi va keyingi darajani
+   **bloklamaydi** — ya'ni tayyorlash jarayonida kursantlar to'xtab qolmaydi.
+   Bankda 100 tadan ko'p savol bo'lishi tavsiya etiladi (har kursantga boshqacha
+   variant tushadi, ko'chirishning oldi olinadi).
+
+**Ommaviy yuklash formati (Aiken):** savol matni, keyin variantlar, oxirida javob.
+Savollar bo'sh qator bilan ajratiladi.
+
+```
+She ___ to school every day.
+A. go
+B. goes
+C. going
+ANSWER: B
+
+London is the capital of the UK.
+ANSWER: TRUE
+
+Choose the correct sentences.
+A. I am a student
+B. I are a student
+C. He is a teacher
+ANSWER: A, C
+```
+
+`ANSWER: TRUE` / `ANSWER: FALSE` — to'g'ri/noto'g'ri savoli (variantsiz).
+`ANSWER: A, C` — bir nechta to'g'ri javobli savol.
+
+### Sozlamalar (ixtiyoriy)
+
+**Sozlamalar** bo'limida o'zgartirsa bo'ladi: nechta savol tushishi, o'tish bali (%),
+vaqt chegarasi (daqiqa), urinishlar soni. Ekranda darhol "kursant N tadan M tasiga
+to'g'ri javob berishi kerak" deb ko'rsatiladi. Shu yerda imtihonni butunlay
+**o'chirish** ham mumkin (keyin daraja bloklanmay qoladi).
+
+### Natijalarni kuzatish
+
+**Kursant natijalari** bo'limida: kim topshirgan, nechta urinish, eng yaxshi natija
+(nechta to'g'ri va necha foiz), o'tdi/o'tmadi, oxirgi topshirish sanasi. Har
+urinishning **«Tafsilot»** tugmasi — har savol, kursant javobi va to'g'ri javob
+(faqat xato javoblarni ko'rish filtri bilan). Shu orqali qaysi mavzu oqsayotganini
+ko'rasiz.
+
+---
+
 ## 3. Qanday ishlaydi
 
 **Kursant:** login → O'quv yo'li → dars (matn + audio + o'yin) → test →
 XP, yulduz, kunlik seriya (streak). Test o'tilsa keyingi dars ochiladi.
+Darajaning barcha darslari tugagach **daraja imtihoni** ochiladi (100 savol,
+60 tasi to'g'ri bo'lsa keyingi daraja ochiladi — 2a bo'limga qarang).
 Dars qilmasa avtomatik eslatma keladi (har kuni 10:00), seriya yo'qolish
 xavfi bo'lsa ogohlantirish (19:00).
 
@@ -83,7 +152,12 @@ qatorlarini yozish kifoya — qolganini tizim o'zi quradi.
 
 ### Kursant qo'shish
 Admin panel → Foydalanuvchilar → "Yangi foydalanuvchi" → rol: kursant.
-Ko'p kursantni birdan qo'shish uchun Excel import mavjud.
+Kursantlar ro'yxatini Excel'ga chiqarish: Analitika → "Excel yuklab olish".
+
+### Daraja imtihoniga savollar tayyorlash
+Admin panel → **Daraja imtihonlari** → daraja → **Savollar banki** →
+«⬆ Ommaviy yuklash» (Aiken formati, 2a bo'limga qarang). Audio kerak bo'lsa
+«+ Savol qo'shish» formasidan foydalaning.
 
 ### Zaxira nusxa
 ```bash
@@ -124,4 +198,5 @@ To'liq yo'riqnoma: `docs/DEPLOY.md`.
 | Audio faqat Books 1–5 da | Telegram orqali shu qismi yuborilgan; qolgani 5 GB fleshkada | 4-bo'limdagi yo'riqnoma bilan qo'shiladi |
 | Kitob rasmlari kiritilmagan | Skanerlar oq-qora va past sifatli edi | Kontent rangli zamonaviy UI bilan qayta terilgan |
 | Ba'zi rasm-mashqlar matnga aylantirilgan | Diagramma/rasm talab qiladigan mashqlar (masalan qurol qismlarini rasmda belgilash) | Matnli yoki speaking topshirig'i sifatida berilgan |
-| AI baholash "soxta" rejimda | `USE_FAKE_AI=1` — real modellar yuklab olinmagan | `.env` da o'chiring + `download_models.sh` ishga tushiring |
+| Writing bahosi qoidalar bilan hisoblanadi | Til modeli (Ollama) hali yuklanmagan | Grammatika tekshiruvi **haqiqiy** (LanguageTool, oflayn). Ball hajm, izchillik, xato zichligi va so'z boyligi bo'yicha `app/modules/ai/scoring.py` da hisoblanadi |
+| Speaking'da nutq matnga o'girilmaydi | Whisper modeli yuklanmagan | `download_models.sh` + `.env` da `USE_FAKE_AI=0` |

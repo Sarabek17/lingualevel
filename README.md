@@ -91,3 +91,11 @@ docs/       Deploy va boshqa hujjatlar
 ```bash
 cd backend && pip install -e ".[dev]" && pytest tests/unit -q
 ```
+
+## Kontent haqida
+
+`backend/scripts/alc_content/` dagi dars materiallari va relizga biriktirilgan audio —
+**American Language Course (ALC)** darsliklaridan olingan va mijoz tomonidan taqdim
+etilgan. Ular platformaning bir qismi sifatida, mijozning o'quv markazi ehtiyoji uchun
+raqamlashtirilgan. Bu materiallarning mualliflik huquqi asl egalariga tegishli —
+platforma kodidan farqli o'laroq, ularni erkin qayta tarqatish nazarda tutilmagan.

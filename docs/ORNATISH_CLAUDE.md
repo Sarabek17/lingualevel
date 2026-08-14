@@ -132,8 +132,8 @@ powershell -ExecutionPolicy Bypass -File infra\scripts\make_certs.ps1 192.168.1.
 
 **Tekshiruv:** `ls infra/nginx/certs/server.crt infra/nginx/certs/server.key` — ikkalasi ham bor.
 
-> Skript IP manzil kutadi (`IP.1` maydoni). Hostname berilsa openssl xato beradi —
-> IP ishlat.
+> Skript IP manzilni ham, hostname'ni ham qabul qiladi. **IP tavsiya etiladi** —
+> LAN'da DNS bo'lmasligi mumkin. Sertifikat 10 yilga yaraladi.
 
 ---
 
@@ -344,6 +344,8 @@ docker compose logs -f nginx        # HTTPS / marshrutlash
 
 ## 15. Qilma
 
+- ❌ `infra/bootstrap.sh` — u **dev/demo** uchun: `seed_demo` chaqiradi va parolni
+  `admin123` qilib qo'yadi. Mijoz o'rnatishida yuqoridagi 7–9 qadamlarni bajar
 - ❌ `scripts.seed_demo` — soxta demo kurslar yaratadi, mijoz bazasini iflos qiladi
 - ❌ `scripts.init_db` production'da — `alembic upgrade head` ishlat
 - ❌ `.env` faylini git'ga qo'shma (u `.gitignore` da)
